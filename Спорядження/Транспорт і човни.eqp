@@ -1,0 +1,406 @@
+{
+  "file_type": "equipment_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "eRij060jb36c5aCpy",
+      "description": "Brig, 50'",
+      "reference": "LT142",
+      "tech_level": "4",
+      "tags": [
+        "Boats and Ships"
+      ],
+      "base_value": "165000",
+      "base_weight": "140,000 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ek58L2pQhly6dXl3C",
+      "description": "Dogsled",
+      "reference": "LT135",
+      "local_notes": "Draft animals are dogs for the dogsled",
+      "tech_level": "0",
+      "tags": [
+        "Land Vehicle"
+      ],
+      "base_value": "400",
+      "base_weight": "580 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eJw9CA6my9Atfup6N",
+      "description": "Double Canoe, 30’",
+      "reference": "LT140",
+      "tech_level": "1",
+      "tags": [
+        "Boats and Ships"
+      ],
+      "base_value": "14000",
+      "base_weight": "6,400 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e_yE-SLPlCzkwquhp",
+      "description": "Dugout Canoe, 8’",
+      "reference": "LT140",
+      "tech_level": "0",
+      "tags": [
+        "Boats and Ships"
+      ],
+      "base_value": "920",
+      "base_weight": "520 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eKRVZU0HlFmDrMkp0",
+      "description": "Faering, 20'",
+      "reference": "LT142",
+      "tech_level": "3",
+      "tags": [
+        "Boats and Ships"
+      ],
+      "base_value": "2500",
+      "base_weight": "2,500 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eueBbfhdVAF8e7IX6",
+      "description": "Fifty-Man Sledge",
+      "reference": "LT135",
+      "tech_level": "1",
+      "tags": [
+        "Land Vehicle"
+      ],
+      "base_value": "2500",
+      "base_weight": "8,000 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e4wbAfmZ29YVuDYY6",
+      "description": "Fishing Boat, 27'",
+      "reference": "LT141",
+      "tech_level": "2",
+      "tags": [
+        "Boats and Ships"
+      ],
+      "base_value": "5000",
+      "base_weight": "4,200 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ebHpqHOIQBrtooe0_",
+      "description": "Fowling Boat, 16’",
+      "reference": "LT141",
+      "tech_level": "1",
+      "tags": [
+        "Boats and Ships"
+      ],
+      "base_value": "560",
+      "base_weight": "1,040 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eDuW2U7QUFTD1u777",
+      "description": "Jolly Boat, 18'",
+      "reference": "LT142",
+      "tech_level": "4",
+      "tags": [
+        "Boats and Ships"
+      ],
+      "base_value": "3000",
+      "base_weight": "2,700 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eVbjAVVcUQcmQre6l",
+      "description": "Kayak, 18’",
+      "reference": "LT140",
+      "tech_level": "0",
+      "tags": [
+        "Boats and Ships"
+      ],
+      "base_value": "500",
+      "base_weight": "240 lb",
+      "quantity": 1
+    },
+    {
+      "id": "euZf20k-X7ly3CAsi",
+      "description": "Large Bark Canoe, 20’",
+      "reference": "LT140",
+      "tech_level": "0",
+      "tags": [
+        "Boats and Ships"
+      ],
+      "base_value": "220",
+      "base_weight": "1,760 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eHqWty8AD986GwJqt",
+      "description": "Large Hide Boat, 36’",
+      "reference": "LT140",
+      "tech_level": "1",
+      "tags": [
+        "Boats and Ships"
+      ],
+      "base_value": "1000",
+      "base_weight": "6,680 lb",
+      "quantity": 1
+    },
+    {
+      "id": "emhAkqrfv2sko_5Z2",
+      "description": "Litter",
+      "reference": "LT136",
+      "local_notes": "Requires two porters",
+      "tech_level": "0",
+      "tags": [
+        "Land Vehicle"
+      ],
+      "base_value": "100",
+      "base_weight": "25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eGyiJVcbyEn6uwTHe",
+      "description": "Long Dugout Canoe, 30’",
+      "reference": "LT140",
+      "tech_level": "0",
+      "tags": [
+        "Boats and Ships"
+      ],
+      "base_value": "4000",
+      "base_weight": "5,500 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eWAv1hIYjdRAE_hHz",
+      "description": "Longboat, 30'",
+      "reference": "LT142",
+      "tech_level": "4",
+      "tags": [
+        "Boats and Ships"
+      ],
+      "base_value": "5000",
+      "base_weight": "3,500 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eMIxZVVEAJUt0d049",
+      "description": "Oblong Hide Boat, 5’",
+      "reference": "LT140",
+      "tech_level": "0",
+      "tags": [
+        "Boats and Ships"
+      ],
+      "base_value": "85",
+      "base_weight": "360 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e-XrHv7Td_FhVVbBf",
+      "description": "Outrigger Canoe, 30’",
+      "reference": "LT140",
+      "tech_level": "0",
+      "tags": [
+        "Boats and Ships"
+      ],
+      "base_value": "6000",
+      "base_weight": "5,900 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ebGpKI9qynbgyBKpZ",
+      "description": "Oxcart",
+      "reference": "LT136",
+      "local_notes": "Draft animals are oxen",
+      "tech_level": "1",
+      "tags": [
+        "Land Vehicle"
+      ],
+      "base_value": "340",
+      "base_weight": "1,800 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eBJ4Tl6MujSjYDTk2",
+      "description": "Raft, 10\" Logs",
+      "reference": "LT138",
+      "tech_level": "0",
+      "tags": [
+        "Boats and Ships"
+      ],
+      "base_value": "195",
+      "base_weight": "1,360 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ev8_DzRYKetjFUatr",
+      "description": "Raft, 12\" Logs",
+      "reference": "LT138",
+      "tech_level": "0",
+      "tags": [
+        "Boats and Ships"
+      ],
+      "base_value": "240",
+      "base_weight": "1,760 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eG3AAtwF8h9BInbty",
+      "description": "Raft, 4\" Logs",
+      "reference": "LT138",
+      "tech_level": "0",
+      "tags": [
+        "Boats and Ships"
+      ],
+      "base_value": "95",
+      "base_weight": "580 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e5IgEavQJXnqheOAP",
+      "description": "Raft, 6.5\" Reeds",
+      "reference": "LT138",
+      "tech_level": "0",
+      "tags": [
+        "Boats and Ships"
+      ],
+      "base_value": "330",
+      "base_weight": "1,180 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ewnIXWpFn0MKUR642",
+      "description": "Raft, 7\" Logs",
+      "reference": "LT138",
+      "tech_level": "0",
+      "tags": [
+        "Boats and Ships"
+      ],
+      "base_value": "140",
+      "base_weight": "960 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eHLIkJz3SVvamKc7G",
+      "description": "River Barge, 40'",
+      "reference": "LT141",
+      "tech_level": "1",
+      "tags": [
+        "Boats and Ships"
+      ],
+      "base_value": "12000",
+      "base_weight": "8,400 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eG8CXCN_D9w6Jsp_m",
+      "description": "Round Hide Boat, 5’",
+      "reference": "LT140",
+      "tech_level": "0",
+      "tags": [
+        "Boats and Ships"
+      ],
+      "base_value": "280",
+      "base_weight": "2,600 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eKPjKej6BN7Gj_y0u",
+      "description": "Sampan, 15’",
+      "reference": "LT141",
+      "tech_level": "1",
+      "tags": [
+        "Boats and Ships"
+      ],
+      "base_value": "1800",
+      "base_weight": "560 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e7LdKx-uD__NWLtD2",
+      "description": "Sewn-Plank Riverboat, 30’",
+      "reference": "LT141",
+      "tech_level": "1",
+      "tags": [
+        "Boats and Ships"
+      ],
+      "base_value": "1400",
+      "base_weight": "4,000 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e0Ni5zTUPNeQmPaxx",
+      "description": "Sewn-Plank Sailboat",
+      "reference": "LT142",
+      "tech_level": "3",
+      "tags": [
+        "Boats and Ships"
+      ],
+      "base_value": "1400",
+      "base_weight": "4,400 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e2EC_nm-5BYOi2M9y",
+      "description": "Sloop, 21'",
+      "reference": "LT142",
+      "tech_level": "4",
+      "tags": [
+        "Boats and Ships"
+      ],
+      "base_value": "5000",
+      "base_weight": "4,800 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eCNCjgx9862HdhFhi",
+      "description": "Square-Rigged Sailboat",
+      "reference": "LT141",
+      "tech_level": "2",
+      "tags": [
+        "Boats and Ships"
+      ],
+      "base_value": "15000",
+      "base_weight": "14,000 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ekfQurIBjkEISosOa",
+      "description": "Voyageur Canoe, 35’",
+      "reference": "LT141",
+      "tech_level": "4",
+      "tags": [
+        "Boats and Ships"
+      ],
+      "base_value": "1900",
+      "base_weight": "11,560 lb",
+      "quantity": 1
+    },
+    {
+      "id": "entHltdkZROZo9c35",
+      "description": "Wagon",
+      "reference": "LT136",
+      "local_notes": "Draft animals are horses; roadbound vehicle",
+      "tech_level": "3",
+      "tags": [
+        "Land Vehicle"
+      ],
+      "base_value": "680",
+      "base_weight": "1,680 lb",
+      "quantity": 1
+    },
+    {
+      "id": "et9fsTig2MSmnecF5",
+      "description": "War Canoe, 60’",
+      "reference": "LT140",
+      "tech_level": "0",
+      "tags": [
+        "Boats and Ships"
+      ],
+      "base_value": "18000",
+      "base_weight": "11,600 lb",
+      "quantity": 1
+    }
+  ]
+}

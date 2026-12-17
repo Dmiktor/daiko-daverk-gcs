@@ -1,0 +1,1056 @@
+{
+  "file_type": "template",
+  "version": 5,
+  "id": "BYsX8qNRTpqkD4jRL",
+  "traits": [
+    {
+      "id": "T8QoPxAsSb2aa_lca",
+      "name": "Таран",
+      "local_notes": "Архетип ролі «Боєць», 70 очок і вади на −20. Іде першим у двері, тримає прохід, валить з ніг. Важкий, упертий, з таких на аренах БраваДаїв роблять легенди, а в доках — вишибал.\n\nЯк граєш. Ти — двері, які не відчиняються. Стань у вузькому місці, і ворогам доведеться йти через тебе. Таранний удар (Slam, К 371): з ST 12 ти збиваєш з ніг, а лежачий б'є з −4 і захищається з −3. Wrestling — притиснути й тримати, поки Обличчя ставить питання. Між бійками виносиш двері (Forced Entry) і носиш поранених.\n\nФішка. Неспинний: High Pain Threshold — рана не збиває тебе з удару, і ти б'єш далі, коли інші хапаються за бік. І одна фішка тіла на вибір: бик, скеля, неспинний чи шрами.\n\nНабір: нижче, близько 240 совранів; решту докупи зі стартових грошей. У GCS ціни зі знаком $ — це совран.\n\nНа вільні очки: Very Fit, ще Hard to Kill, Lifting, Shield, Brawling.",
+      "children": [
+        {
+          "id": "tHgImAaN-rl18wJC3",
+          "name": "Increased Strength",
+          "reference": "B14",
+          "tags": [
+            "Advantage",
+            "Attribute",
+            "Physical"
+          ],
+          "modifiers": [
+            {
+              "id": "m7tsoIY98GSiWW3pd",
+              "name": "No Fine Manipulators",
+              "reference": "B15",
+              "cost_adj": "-40%",
+              "disabled": true
+            },
+            {
+              "id": "mYdidGzXKUauJVfCK",
+              "name": "Size",
+              "reference": "B15",
+              "cost_adj": "-10%",
+              "levels": 1,
+              "disabled": true
+            },
+            {
+              "id": "mRYqUP-mDBBahk6n4",
+              "name": "Super-Effort",
+              "reference": "SU24",
+              "cost_adj": "300%",
+              "disabled": true
+            }
+          ],
+          "points_per_level": 10,
+          "features": [
+            {
+              "type": "attribute_bonus",
+              "attribute": "st",
+              "amount": 1,
+              "per_level": true
+            }
+          ],
+          "can_level": true,
+          "levels": 2,
+          "local_notes": "ST 12: шкода й те, скільки втягнеш."
+        },
+        {
+          "id": "t06GIwJ4hni6I4QII",
+          "name": "Increased Health",
+          "reference": "B14",
+          "tags": [
+            "Advantage",
+            "Attribute",
+            "Physical"
+          ],
+          "points_per_level": 10,
+          "features": [
+            {
+              "type": "attribute_bonus",
+              "attribute": "ht",
+              "amount": 1,
+              "per_level": true
+            }
+          ],
+          "can_level": true,
+          "levels": 2,
+          "local_notes": "HT 12: тримати удар, не падати."
+        },
+        {
+          "id": "tbv62i1p6F6dH2opM",
+          "name": "High Pain Threshold",
+          "reference": "B59",
+          "local_notes": "Рана не збиває ні атаку, ні захист (Х 59).",
+          "tags": [
+            "Advantage",
+            "Physical"
+          ],
+          "base_points": 10,
+          "features": [
+            {
+              "type": "conditional_modifier",
+              "situation": "on all HT rolls to avoid knockdown and stunning",
+              "amount": 3
+            },
+            {
+              "type": "conditional_modifier",
+              "situation": "to resist torture",
+              "amount": 3
+            }
+          ]
+        },
+        {
+          "id": "TnaHCEWT05OQHQ1PM",
+          "name": "Фішка тіла: вибери одне (10 очок)",
+          "local_notes": "Що робить тебе тараном.",
+          "template_picker": {
+            "type": "count",
+            "qualifier": {
+              "compare": "is",
+              "qualifier": 1
+            }
+          },
+          "children": [
+            {
+              "id": "T7yufzE1gsY_z76Lb",
+              "name": "Бик",
+              "local_notes": "Ще сильніший.",
+              "children": [
+                {
+                  "id": "tqSoQW-_BPb5LYNZ7",
+                  "name": "Increased Strength",
+                  "reference": "B14",
+                  "tags": [
+                    "Advantage",
+                    "Attribute",
+                    "Physical"
+                  ],
+                  "modifiers": [
+                    {
+                      "id": "mR-UxRi-vaH70r8wd",
+                      "name": "No Fine Manipulators",
+                      "reference": "B15",
+                      "cost_adj": "-40%",
+                      "disabled": true
+                    },
+                    {
+                      "id": "mAgbrSIKFejX6PNm8",
+                      "name": "Size",
+                      "reference": "B15",
+                      "cost_adj": "-10%",
+                      "levels": 1,
+                      "disabled": true
+                    },
+                    {
+                      "id": "mt7Y4upe-9o4FjBSC",
+                      "name": "Super-Effort",
+                      "reference": "SU24",
+                      "cost_adj": "300%",
+                      "disabled": true
+                    }
+                  ],
+                  "points_per_level": 10,
+                  "features": [
+                    {
+                      "type": "attribute_bonus",
+                      "attribute": "st",
+                      "amount": 1,
+                      "per_level": true
+                    }
+                  ],
+                  "can_level": true,
+                  "levels": 1,
+                  "local_notes": "Ще +1 ST: ST 13."
+                }
+              ]
+            },
+            {
+              "id": "TuwOPZ3Ev3K3kE6BU",
+              "name": "Скеля",
+              "local_notes": "Ще витриваліший.",
+              "children": [
+                {
+                  "id": "tVYHWPORZegS3Muh-",
+                  "name": "Increased Health",
+                  "reference": "B14",
+                  "tags": [
+                    "Advantage",
+                    "Attribute",
+                    "Physical"
+                  ],
+                  "points_per_level": 10,
+                  "features": [
+                    {
+                      "type": "attribute_bonus",
+                      "attribute": "ht",
+                      "amount": 1,
+                      "per_level": true
+                    }
+                  ],
+                  "can_level": true,
+                  "levels": 1,
+                  "local_notes": "Ще +1 HT: HT 13."
+                }
+              ]
+            },
+            {
+              "id": "TGz_-Rf8ouiPG7Ghg",
+              "name": "Неспинний",
+              "local_notes": "Не вмирає й не падає.",
+              "children": [
+                {
+                  "id": "tMzVRCyvmsuzlPjIp",
+                  "name": "Hard to Kill",
+                  "reference": "B58",
+                  "tags": [
+                    "Advantage",
+                    "Physical"
+                  ],
+                  "points_per_level": 2,
+                  "features": [
+                    {
+                      "type": "conditional_modifier",
+                      "situation": "to HT rolls made for survival at -HP or below, and on any HT roll where failure means instant death. If this bonus makes the difference between success and failure, you collapse, apparently dead (or disabled), but come to in the usual amount of time. A successful Diagnosis roll reveals the truth.",
+                      "amount": 1,
+                      "per_level": true
+                    }
+                  ],
+                  "can_level": true,
+                  "levels": 2,
+                  "local_notes": "+2 до кидків HT, щоб не вмерти (Х 58)."
+                },
+                {
+                  "id": "t8Q-rnB-6PU2IpcdT",
+                  "name": "Hard to Subdue",
+                  "reference": "B59",
+                  "tags": [
+                    "Advantage",
+                    "Physical"
+                  ],
+                  "points_per_level": 2,
+                  "features": [
+                    {
+                      "type": "conditional_modifier",
+                      "situation": "to any HT roll to avoid unconsciousness",
+                      "amount": 1,
+                      "per_level": true
+                    }
+                  ],
+                  "can_level": true,
+                  "levels": 3,
+                  "local_notes": "+3 проти оглушення й непритомності (Х 59)."
+                }
+              ]
+            },
+            {
+              "id": "TfRFS29umgDInn9SD",
+              "name": "Шрами",
+              "local_notes": "Бачив усе й швидко гоїться.",
+              "children": [
+                {
+                  "id": "tRlRW-s4wOj4LlRd_",
+                  "name": "Fit",
+                  "reference": "B55",
+                  "local_notes": "+1 до кидків HT, швидше відновлює сили.",
+                  "tags": [
+                    "Advantage",
+                    "Physical"
+                  ],
+                  "base_points": 5,
+                  "features": [
+                    {
+                      "type": "conditional_modifier",
+                      "situation": "to all HT rolls to stay conscious, avoid death, resist disease, or resist poison",
+                      "amount": 1
+                    }
+                  ]
+                },
+                {
+                  "id": "t0vB6crAWRwpEJ2k4",
+                  "name": "Rapid Healing",
+                  "reference": "B79",
+                  "tags": [
+                    "Advantage",
+                    "Physical"
+                  ],
+                  "prereqs": {
+                    "type": "prereq_list",
+                    "all": true,
+                    "prereqs": [
+                      {
+                        "type": "attribute_prereq",
+                        "has": true,
+                        "qualifier": {
+                          "compare": "at_least",
+                          "qualifier": 10
+                        },
+                        "which": "ht"
+                      }
+                    ]
+                  },
+                  "base_points": 5,
+                  "features": [
+                    {
+                      "type": "conditional_modifier",
+                      "situation": "to your effective HT whenever you roll to recover lost HP or to see if you can get over a crippling injury",
+                      "amount": 5
+                    }
+                  ],
+                  "local_notes": "Рани гояться швидше (Х 79)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "TOsXAObMhGQCsuZhx",
+          "name": "Вади: вибери на −20 очок",
+          "local_notes": "Познач варіанти на суму рівно −20. Число самоконтролю (CR) 12: коли вада спрацьовує, кидаєш 3d; 12 чи менше — втримався (приблизно 3 рази з 4), більше — піддався (Х 120). Можна не кидати й піддатися одразу — це добрий відіграш. Як працює кожна вада — у її примітці.",
+          "template_picker": {
+            "type": "points",
+            "qualifier": {
+              "compare": "is",
+              "qualifier": -20
+            }
+          },
+          "children": [
+            {
+              "id": "tLDIG_4CnmrDZEpqf",
+              "name": "Code of Honor (Professional)",
+              "reference": "B127",
+              "local_notes": "Кодекс підрядника: не здає замовника, тримає слово за контрактом, не бере двох замовлень одне проти одного. Без кидка: ти просто так чиниш, навіть ризикуючи собою. Порушиш — у місті підуть чутки, а ГМ має право вважати це поганим відіграшем (Х 127).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "base_points": -5
+            },
+            {
+              "id": "tc9co7rJX_LLgpC6u",
+              "name": "Sense of Duty",
+              "reference": "B153",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "modifiers": [
+                {
+                  "id": "m2v9pfTNZtabgD0sX",
+                  "name": "Friends and Companions",
+                  "reference": "B153",
+                  "cost_adj": "-5"
+                },
+                {
+                  "id": "mUIN8FckKU4XSzqHQ",
+                  "name": "@Small Group@",
+                  "reference": "B153",
+                  "cost_adj": "-5",
+                  "disabled": true
+                },
+                {
+                  "id": "mQL7bs9vzyNqut2Er",
+                  "name": "@Individual@",
+                  "reference": "B153",
+                  "cost_adj": "-2",
+                  "disabled": true
+                },
+                {
+                  "id": "mm1z10hweqrHU0-7M",
+                  "name": "@Large Group@",
+                  "reference": "B153",
+                  "cost_adj": "-10",
+                  "disabled": true
+                },
+                {
+                  "id": "mkMoeJXpqdHnE7l4W",
+                  "name": "@Entire Race@",
+                  "reference": "B153",
+                  "cost_adj": "-15",
+                  "disabled": true
+                },
+                {
+                  "id": "mpSrN_UyqIWvKjJ8N",
+                  "name": "Every Living Being",
+                  "reference": "B153",
+                  "cost_adj": "-20",
+                  "disabled": true
+                }
+              ],
+              "local_notes": "Своя команда: не кине своїх на справі. Без кидка: ти не зрадиш своїх, не кинеш їх у біді й не даси їм страждати, якщо можеш допомогти (Х 153)."
+            },
+            {
+              "id": "t36PY624GgTn2a2Ig",
+              "name": "Overconfidence",
+              "reference": "B148",
+              "local_notes": "Певен, що впорається з чим завгодно. Кидок самоконтролю, коли ГМ вважає, що ти обережничаєш не за характером. Провал — дієш так, ніби впораєшся. Молоді й наївні реагують на тебе +2, досвідчені — −2 (Х 148).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -5,
+              "features": [
+                {
+                  "type": "reaction_bonus",
+                  "situation": "from young or naive individuals who believe you are as good as you say you are",
+                  "amount": 2
+                },
+                {
+                  "type": "reaction_bonus",
+                  "situation": "from experienced NPCs",
+                  "amount": -2
+                }
+              ]
+            },
+            {
+              "id": "ti2nNFMAtkI_8pPhy",
+              "name": "Enemy (@Хто@)",
+              "local_notes": "Дім чи банда, яким ти зірвав справу. Пам'ятають. Перед кожною сесією ГМ кидає 3d: на 6 чи менше ворог з'являється й заважає (Х 135). Ціна: середня група (−20), з'являється на 6 чи менше (×½) = −10.",
+              "tags": [
+                "Disadvantage",
+                "Social"
+              ],
+              "reference": "B135",
+              "base_points": -10
+            },
+            {
+              "id": "t72eLY3hMLt7qxP09",
+              "name": "Secret (@Таємниця@) — Serious Embarrassment",
+              "local_notes": "Ганебна таємниця: дізнаються — сміятимуться й перестануть наймати. Перед кожною сесією ГМ кидає 3d: на 6 чи менше таємниця загрожує вийти назовні — шантаж, свідок, доказ; у тебе є шанс її зам'яти. Якщо таємниця розкрилася, вона перетворюється на інші вади вдвічі дорожчі: ворога, лиху славу, тавро (Х 152).",
+              "tags": [
+                "Disadvantage",
+                "Social"
+              ],
+              "reference": "B152",
+              "base_points": -5
+            },
+            {
+              "id": "tymC_Hn0sD7QLiF9H",
+              "name": "Secret (@Таємниця@) — Utter Rejection",
+              "local_notes": "Таємниця, через яку від тебе відвернуться всі: працював на Наглядачів, здав своїх, порушив угоду дому. Перед кожною сесією ГМ кидає 3d: на 6 чи менше таємниця загрожує вийти назовні — шантаж, свідок, доказ; у тебе є шанс її зам'яти. Якщо таємниця розкрилася, вона перетворюється на інші вади вдвічі дорожчі: ворога, лиху славу, тавро (Х 152).",
+              "tags": [
+                "Disadvantage",
+                "Social"
+              ],
+              "reference": "B152",
+              "base_points": -10
+            },
+            {
+              "id": "tCyFY2TgDwye5OLwX",
+              "name": "Bad Temper",
+              "reference": "B124",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -10,
+              "local_notes": "Запальний. Кидок самоконтролю в будь-якій стресовій ситуації. Провал — зриваєшся: ображаєш, нападаєш чи інакше дієш проти того, хто тебе вивів (Х 124)."
+            },
+            {
+              "id": "thiKnPuZ5exy0BtRr",
+              "name": "Bloodlust",
+              "reference": "B125",
+              "local_notes": "Добиває, навіть коли не треба. Кидок самоконтролю, коли треба прийняти здачу, обійти вартового чи взяти полоненого. Провал — убиваєш, навіть якщо ворог здається чи вже лежить (Х 125).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -10
+            },
+            {
+              "id": "tyXY45zQ76s3SkwWn",
+              "name": "Bully",
+              "reference": "B125",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -10,
+              "features": [
+                {
+                  "type": "reaction_bonus",
+                  "situation": "from others",
+                  "amount": -2
+                }
+              ],
+              "local_notes": "Тисне на слабших. Тиснеш на людей, коли це сходить з рук: кулаками, глумом, становищем. Кидок самоконтролю — щоб стриматися там, де точно не можна. Довколишні реагують −2 (Х 125)."
+            },
+            {
+              "id": "tpD3Uab2YA4F1jk8y",
+              "name": "Alcoholism",
+              "reference": "B122",
+              "tags": [
+                "Disadvantage",
+                "Physical"
+              ],
+              "modifiers": [
+                {
+                  "id": "mVJ8tSozmHbxCAjdQ",
+                  "name": "Illegal",
+                  "reference": "B122",
+                  "cost_adj": "-5",
+                  "disabled": true
+                }
+              ],
+              "base_points": -15,
+              "local_notes": "П'є. Удень працюєш нормально, п'єш вечорами. Але поруч із випивкою — кидок Will, щоб не пити; провал — запій. З часом здоров'я й розум здають (Х 122)."
+            },
+            {
+              "id": "t-JTWvdgqmqs58EQG",
+              "name": "Compulsive Carousing",
+              "reference": "B128",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -5,
+              "features": [
+                {
+                  "type": "reaction_bonus",
+                  "situation": "from like-minded extroverts",
+                  "amount": 1
+                },
+                {
+                  "type": "reaction_bonus",
+                  "situation": "or worse from sober-minded citizens (GM discretion)",
+                  "amount": -1
+                }
+              ],
+              "local_notes": "Не пропускає жодної гулянки. Раз на день шукаєш компанію й гуляєш хоча б годину; не покликали — приходиш сам. Пропустити — кидок самоконтролю. Доба без гулянки — поводишся як із Bad Temper (Х 128)."
+            },
+            {
+              "id": "t9CanFBGjPLXypoNM",
+              "name": "Impulsiveness",
+              "reference": "B139",
+              "local_notes": "Спершу робить, потім думає. Кидок самоконтролю, коли розумніше почекати й подумати. Провал — дієш одразу (Х 139).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -10
+            },
+            {
+              "id": "tdgEW98A8rpMFxDer",
+              "name": "Social Stigma (Criminal Record)",
+              "reference": "B155",
+              "tags": [
+                "Disadvantage",
+                "Social"
+              ],
+              "base_points": -5,
+              "features": [
+                {
+                  "type": "reaction_bonus",
+                  "situation": "from non-criminals who learn of your Criminal Record. Police, judges, vigilantes, and other law-and-order types react at -2",
+                  "amount": -1
+                }
+              ],
+              "local_notes": "Сидів. Варта й доми це знають. Без кидка: тебе судили за серйозний злочин. Законно купити дещо (наприклад, зброю) чи обійняти деякі посади не можна; багато хто, дізнавшись, реагує −1 (Х 155)."
+            },
+            {
+              "id": "tQsyvrnOhXrtNUfFX",
+              "name": "Stubbornness",
+              "reference": "B157",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "base_points": -5,
+              "features": [
+                {
+                  "type": "reaction_bonus",
+                  "situation": "from others",
+                  "amount": -1
+                }
+              ],
+              "local_notes": "Не поступається в суперечці. Без кидка: завжди хочеш по-своєму, друзям доводиться вмовляти тебе навіть на розумні плани. Довколишні реагують −1 (Х 157)."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "SggFquAruKdTx3tsm",
+      "name": "Таран",
+      "local_notes": "Таран",
+      "children": [
+        {
+          "id": "SyFvqwVxtPXCrWATu",
+          "name": "Основна зброя: вибери одну (8 очків)",
+          "local_notes": "Твоє ремесло: рівень DX+2. Зброю з набору можна обміняти на іншу.",
+          "template_picker": {
+            "type": "count",
+            "qualifier": {
+              "compare": "is",
+              "qualifier": 1
+            }
+          },
+          "children": [
+            {
+              "id": "smEgpa1jQQh0gfsFc",
+              "name": "Two-Handed Axe/Mace",
+              "reference": "B208",
+              "tags": [
+                "Combat",
+                "Melee Combat",
+                "Weapon"
+              ],
+              "difficulty": "dx/a",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -5
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Axe/Mace"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Polearm"
+                  },
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Two-Handed Flail"
+                  },
+                  "modifier": -4
+                }
+              ],
+              "points": 8,
+              "local_notes": "Велика сокира чи молот: найсильніший удар."
+            },
+            {
+              "id": "sCyblAQJQleHHx3Ws",
+              "name": "Axe/Mace",
+              "reference": "B208",
+              "tags": [
+                "Combat",
+                "Melee Combat",
+                "Weapon"
+              ],
+              "difficulty": "dx/a",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -5
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Two-Handed Axe/Mace"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Flail"
+                  },
+                  "modifier": -4
+                }
+              ],
+              "points": 8,
+              "local_notes": "Сокира, булава, молот в одній руці."
+            },
+            {
+              "id": "sROlyjMREYR0-56co",
+              "name": "Broadsword",
+              "reference": "B208",
+              "tags": [
+                "Combat",
+                "Melee Combat",
+                "Weapon"
+              ],
+              "difficulty": "dx/a",
+              "defaults": [
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Force Sword"
+                  },
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Rapier"
+                  },
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Saber"
+                  },
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Shortsword"
+                  },
+                  "modifier": -2
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Two-Handed Sword"
+                  },
+                  "modifier": -4
+                },
+                {
+                  "type": "dx",
+                  "modifier": -5
+                }
+              ],
+              "points": 8,
+              "local_notes": "Довгий меч, кийок, бита."
+            },
+            {
+              "id": "sI0CNZ4PQucRfvISo",
+              "name": "Spear",
+              "reference": "B208",
+              "tags": [
+                "Combat",
+                "Melee Combat",
+                "Weapon"
+              ],
+              "difficulty": "dx/a",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -5
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Polearm"
+                  },
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Staff"
+                  },
+                  "modifier": -2
+                }
+              ],
+              "points": 8,
+              "local_notes": "Спис: тримає ворога на відстані."
+            },
+            {
+              "id": "sNZo7IIdz9Y0WsOyr",
+              "name": "Polearm",
+              "reference": "B208",
+              "tags": [
+                "Combat",
+                "Melee Combat",
+                "Weapon"
+              ],
+              "difficulty": "dx/a",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -5
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Spear"
+                  },
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Staff"
+                  },
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Two-Handed Axe/Mace"
+                  },
+                  "modifier": -4
+                }
+              ],
+              "points": 8,
+              "local_notes": "Алебарда, бердиш."
+            }
+          ]
+        },
+        {
+          "id": "sscristglQnwcfnKA",
+          "name": "Wrestling",
+          "reference": "B228,MA61",
+          "tags": [
+            "Combat",
+            "Melee Combat",
+            "Weapon"
+          ],
+          "difficulty": "dx/a",
+          "points": 1,
+          "local_notes": "Захоплення: повалити, притиснути, взяти живим (К 370)."
+        },
+        {
+          "id": "sTjgXTh4IrieuWkPN",
+          "name": "Forced Entry",
+          "reference": "B196",
+          "tags": [
+            "Criminal",
+            "Police",
+            "Spy",
+            "Street"
+          ],
+          "difficulty": "dx/e",
+          "points": 1,
+          "local_notes": "Вибити двері."
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    {
+      "id": "EYkYJpN43sy-TIHsv",
+      "description": "Набір: Таран",
+      "reference": "Дайко-Даверк",
+      "quantity": 1,
+      "local_notes": "Стартовий набір архетипу, близько 240 совранів.",
+      "children": [
+        {
+          "id": "e0oisnEhU9Jahu-NP",
+          "description": "Велика сокира",
+          "reference": "B274",
+          "tech_level": "1",
+          "tags": [
+            "Melee Weapon"
+          ],
+          "base_value": "100",
+          "base_weight": "8 lb",
+          "weapons": [
+            {
+              "id": "WX0pxY0WcHmyhPHRy",
+              "sv": 1,
+              "damage": {
+                "type": "cut",
+                "st": "sw",
+                "base": "3"
+              },
+              "strength": "12‡",
+              "usage": "Swung",
+              "reach": "1-2*",
+              "parry": "0U",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -5
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Two-Handed Axe/Mace"
+                  }
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Axe/Mace"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Polearm"
+                  },
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Two-Handed Flail"
+                  },
+                  "modifier": -4
+                }
+              ]
+            }
+          ],
+          "quantity": 1
+        },
+        {
+          "id": "ep-FQCBLzTVqODZBD",
+          "description": "Шкіряний обладунок",
+          "reference": "B283",
+          "tech_level": "1",
+          "tags": [
+            "Body Armor"
+          ],
+          "base_value": "100",
+          "base_weight": "10 lb",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "locations": [
+                "groin",
+                "torso",
+                "vitals"
+              ],
+              "amount": 2
+            }
+          ],
+          "quantity": 1
+        },
+        {
+          "id": "ewWzDbYQqmIOzI2tz",
+          "description": "Шкіряний шолом",
+          "reference": "B284",
+          "tech_level": "1",
+          "tags": [
+            "Headgear"
+          ],
+          "base_value": "20",
+          "base_weight": "0.5 lb",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "locations": [
+                "face",
+                "skull"
+              ],
+              "amount": 2
+            }
+          ],
+          "quantity": 1
+        },
+        {
+          "id": "e7esQcLXvAddGmS6T",
+          "description": "Лом",
+          "reference": "B289",
+          "tech_level": "2",
+          "tags": [
+            "Melee Weapon",
+            "Missile Weapon",
+            "Tools"
+          ],
+          "base_value": "20",
+          "base_weight": "3 lb",
+          "weapons": [
+            {
+              "id": "WwZ57PekeaWfdebJ2",
+              "sv": 1,
+              "damage": {
+                "type": "cr",
+                "st": "sw",
+                "base": "2"
+              },
+              "strength": "10",
+              "usage": "Swung",
+              "reach": "1",
+              "parry": "0U",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -6
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Axe/Mace"
+                  },
+                  "modifier": -1
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Flail"
+                  },
+                  "modifier": -5
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Two-Handed Axe/Mace"
+                  },
+                  "modifier": -4
+                }
+              ]
+            },
+            {
+              "id": "W9gG7gsj0isi2E4Wz",
+              "sv": 1,
+              "damage": {
+                "type": "cr",
+                "st": "sw",
+                "base": "2"
+              },
+              "strength": "10",
+              "usage": "Thrown",
+              "accuracy": "1",
+              "range": "x1/x1.5",
+              "rate_of_fire": "1",
+              "shots": "T",
+              "bulk": "-3",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -5
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Thrown Weapon"
+                  },
+                  "specialization": {
+                    "compare": "is",
+                    "qualifier": "Axe/Mace"
+                  },
+                  "modifier": -1
+                }
+              ]
+            }
+          ],
+          "quantity": 1
+        }
+      ]
+    }
+  ]
+}

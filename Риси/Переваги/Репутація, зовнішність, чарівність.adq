@@ -1,0 +1,825 @@
+{
+  "file_type": "trait_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "t4vo0qzgDDRWF8sjW",
+      "name": "Appearance",
+      "reference": "B21",
+      "tags": [
+        "Advantage",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "m99XzDHgEoaX8vBXK",
+          "name": "Attractive",
+          "reference": "B21",
+          "cost_adj": "4",
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from others",
+              "amount": 1
+            }
+          ],
+          "disabled": true
+        },
+        {
+          "id": "mpKFic5KxN20OnP0U",
+          "name": "Average",
+          "reference": "B21",
+          "disabled": true
+        },
+        {
+          "id": "mv5avEl6cEMwayG52",
+          "name": "Beautiful",
+          "reference": "B21",
+          "cost_adj": "12",
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from those attracted to members of your sex, +2 from everyone else",
+              "amount": 4
+            }
+          ],
+          "disabled": true
+        },
+        {
+          "id": "m_tWaVD-WGcN_EqyN",
+          "name": "Beautiful (Androgynous)",
+          "reference": "B21",
+          "cost_adj": "12",
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from others",
+              "amount": 3
+            }
+          ],
+          "disabled": true
+        },
+        {
+          "id": "myKh8C3Fj8fN8F_0s",
+          "name": "Beautiful (Impressive)",
+          "reference": "B21",
+          "cost_adj": "12",
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from others",
+              "amount": 3
+            }
+          ],
+          "disabled": true
+        },
+        {
+          "id": "mYdTf8Qc5aoQbOhQr",
+          "name": "Handsome",
+          "reference": "B21",
+          "cost_adj": "12",
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from those attracted to members of your sex, +2 from everyone else",
+              "amount": 4
+            }
+          ],
+          "disabled": true
+        },
+        {
+          "id": "mveYkiX2LETgYbnba",
+          "name": "Handsome (Androgynous)",
+          "reference": "B21",
+          "cost_adj": "12",
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from others",
+              "amount": 3
+            }
+          ],
+          "disabled": true
+        },
+        {
+          "id": "m7nMggffHgY3b9u87",
+          "name": "Handsome (Impressive)",
+          "reference": "B21",
+          "cost_adj": "12",
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from others",
+              "amount": 3
+            }
+          ],
+          "disabled": true
+        },
+        {
+          "id": "mwLAgLobk-edvYplN",
+          "name": "Hideous",
+          "reference": "B21,B202",
+          "cost_adj": "-16",
+          "features": [
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Intimidation"
+              },
+              "amount": 2
+            },
+            {
+              "type": "reaction_bonus",
+              "situation": "from others",
+              "amount": -4
+            }
+          ],
+          "disabled": true
+        },
+        {
+          "id": "mKeyCNrUnfNJzO6Uy",
+          "name": "Horrific",
+          "reference": "B21,B202",
+          "cost_adj": "-24",
+          "features": [
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Intimidation"
+              },
+              "amount": 4
+            },
+            {
+              "type": "reaction_bonus",
+              "situation": "from others",
+              "amount": -6
+            }
+          ],
+          "disabled": true
+        },
+        {
+          "id": "mUIGCi9H7iu6Cb01J",
+          "name": "Impressive",
+          "reference": "B21",
+          "disabled": true
+        },
+        {
+          "id": "myCHekfCfc443R196",
+          "name": "Monstrous",
+          "reference": "B21,B202",
+          "cost_adj": "-20",
+          "features": [
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Intimidation"
+              },
+              "amount": 3
+            },
+            {
+              "type": "reaction_bonus",
+              "situation": "from others",
+              "amount": -5
+            }
+          ],
+          "disabled": true
+        },
+        {
+          "id": "m1I2pJK7nB6NFLDAo",
+          "name": "Off-the-Shelf Looks",
+          "reference": "B21",
+          "local_notes": "Halves the usual reaction bonus - adjust manually",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mAbHuWNwOkEJhMKJv",
+          "name": "Transcendent",
+          "reference": "B21",
+          "cost_adj": "20",
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from those attracted to members of your sex, +2 from everyone else. Exception: Members of the same sex with reason to dislike you (more than -4 in reaction penalties regardless of bonuses) resent your good looks and react at -2 instead.",
+              "amount": 8
+            }
+          ],
+          "disabled": true
+        },
+        {
+          "id": "mTnN6IxRwhD_3Wvv6",
+          "name": "Transcendent (Androgynous)",
+          "reference": "B21",
+          "cost_adj": "20",
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from others",
+              "amount": 5
+            }
+          ],
+          "disabled": true
+        },
+        {
+          "id": "m3zqvPp2i8hLutcky",
+          "name": "Transcendent (Impressive)",
+          "reference": "B21",
+          "cost_adj": "20",
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from others",
+              "amount": 5
+            }
+          ],
+          "disabled": true
+        },
+        {
+          "id": "miZk13OExdx4QoLNf",
+          "name": "Ugly",
+          "reference": "B21",
+          "cost_adj": "-8",
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from others",
+              "amount": -2
+            }
+          ],
+          "disabled": true
+        },
+        {
+          "id": "mFKQHxn0UcIw307jK",
+          "name": "Unattractive",
+          "reference": "B21",
+          "cost_adj": "-4",
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from others",
+              "amount": -1
+            }
+          ],
+          "disabled": true
+        },
+        {
+          "id": "m-TqLVv2t1EE1QA4O",
+          "name": "Universal",
+          "reference": "B21",
+          "cost_adj": "25%",
+          "disabled": true
+        },
+        {
+          "id": "mBYTKVz-gfNwTugPa",
+          "name": "Very Beautiful",
+          "reference": "B21",
+          "cost_adj": "16",
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from those attracted to members of your sex, +2 from everyone else. Exception: Members of the same sex with reason to dislike you (more than -4 in reaction penalties regardless of bonuses) resent your good looks and react at -2 instead.",
+              "amount": 6
+            }
+          ],
+          "disabled": true
+        },
+        {
+          "id": "mOElglIlk05b9MuDC",
+          "name": "Very Beautiful (Androgynous)",
+          "reference": "B21",
+          "cost_adj": "16",
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from others",
+              "amount": 4
+            }
+          ],
+          "disabled": true
+        },
+        {
+          "id": "mju6nqky1IsWljkLp",
+          "name": "Very Beautiful (Impressive)",
+          "reference": "B21",
+          "cost_adj": "16",
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from others",
+              "amount": 4
+            }
+          ],
+          "disabled": true
+        },
+        {
+          "id": "mg7lYTtWH4G199h42",
+          "name": "Very Handsome",
+          "reference": "B21",
+          "cost_adj": "16",
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from those attracted to members of your sex, +2 from everyone else. Exception: Members of the same sex with reason to dislike you (more than -4 in reaction penalties regardless of bonuses) resent your good looks and react at -2 instead.",
+              "amount": 6
+            }
+          ],
+          "disabled": true
+        },
+        {
+          "id": "mHXaC4tbnAxn6TZDy",
+          "name": "Very Handsome (Androgynous)",
+          "reference": "B21",
+          "cost_adj": "16",
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from others",
+              "amount": 4
+            }
+          ],
+          "disabled": true
+        },
+        {
+          "id": "myQNer4dUDR_vKdVM",
+          "name": "Very Handsome (Impressive)",
+          "reference": "B21",
+          "cost_adj": "16",
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from others",
+              "amount": 4
+            }
+          ],
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tLaJiAIftXRHwqZ04",
+      "name": "Charisma",
+      "reference": "B41",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "points_per_level": 5,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "fortune-telling"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "leadership"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "panhandling"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "public speaking"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "reaction_bonus",
+          "situation": "from sapient being with whom you actively interact (converse, lecture, etc.)",
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "reaction_bonus",
+          "situation": "to Influence rolls",
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "toaopiMD1LeGfP24B",
+      "name": "Fashion Sense",
+      "reference": "B21",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "base_points": 5,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from others in social situations when you have a chance to plan your attire in advance",
+          "amount": 1
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "to someone else's reaction bonus from others when you put together their outfit",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "tLGaRWzmNFeBn18XF",
+      "name": "Good Reputation",
+      "reference": "B26,MA54",
+      "tags": [
+        "Advantage",
+        "Social"
+      ],
+      "modifiers": [
+        {
+          "id": "mJfnbIJAOh_EBrYJ-",
+          "name": "People Affected",
+          "reference": "B27",
+          "local_notes": "Almost everyone",
+          "cost_adj": "x1",
+          "disabled": true
+        },
+        {
+          "id": "mA2x4e4IM9OzpekAs",
+          "name": "People Affected",
+          "reference": "B27",
+          "local_notes": "Almost everyone except @large class of people@",
+          "cost_adj": "x2/3",
+          "disabled": true
+        },
+        {
+          "id": "muFqja9zCrFDWfsqO",
+          "name": "People Affected",
+          "reference": "B27",
+          "local_notes": "@Large class of people@",
+          "cost_adj": "x0.5",
+          "disabled": true
+        },
+        {
+          "id": "meN-vsX-ub8qfaS4U",
+          "name": "People Affected",
+          "reference": "B27",
+          "local_notes": "@Small class of people@",
+          "cost_adj": "x1/3",
+          "disabled": true
+        },
+        {
+          "id": "mODoGtME5QS8LvCzR",
+          "name": "Recognized all the time",
+          "reference": "B28",
+          "cost_adj": "x1",
+          "disabled": true
+        },
+        {
+          "id": "mx4LkAfgnxXT2Tcru",
+          "name": "Recognized sometimes",
+          "reference": "B28",
+          "local_notes": "10-",
+          "cost_adj": "x0.5",
+          "disabled": true
+        },
+        {
+          "id": "mMRx3HAoAUtsvboZv",
+          "name": "Recognized occasionally",
+          "reference": "B28",
+          "local_notes": "7-",
+          "cost_adj": "x1/3",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 5,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from others aware of your reputation",
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "round_down": true,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tYunG9miLlOoa4Vd9",
+      "name": "Pitiable",
+      "reference": "B22",
+      "tags": [
+        "Advantage",
+        "Physical",
+        "Social"
+      ],
+      "base_points": 5,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from those who consider you to be in a position of helplessness, weakness, or need (which never includes those with the Callous disadvantage)",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "id": "thxmUBqB-48no8D4i",
+      "name": "Rapier Wit",
+      "reference": "B79,P70",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mPPPU9eU6hcR9lOBP",
+          "name": "Words of Power",
+          "reference": "P70",
+          "cost_adj": "100%",
+          "disabled": true
+        }
+      ],
+      "base_points": 5
+    },
+    {
+      "id": "tG_q36DNBhVzjPog8",
+      "name": "Reputation",
+      "reference": "B26",
+      "tags": [
+        "Advantage",
+        "Social"
+      ],
+      "modifiers": [
+        {
+          "id": "m50U9NkU1AFASF6kC",
+          "name": "People Affected",
+          "reference": "B27",
+          "local_notes": "Almost everyone",
+          "cost_adj": "x1",
+          "disabled": true
+        },
+        {
+          "id": "mpJKcaALS8eHlGnDW",
+          "name": "People Affected",
+          "reference": "B27",
+          "local_notes": "Almost everyone except @large class of people@",
+          "cost_adj": "x2/3",
+          "disabled": true
+        },
+        {
+          "id": "mi9syP8DEwTHUejyR",
+          "name": "People Affected",
+          "reference": "B27",
+          "local_notes": "@Large class of people@",
+          "cost_adj": "x0.5",
+          "disabled": true
+        },
+        {
+          "id": "mBMOjvOqDz3LOoL8f",
+          "name": "People Affected",
+          "reference": "B27",
+          "local_notes": "@Small class of people@",
+          "cost_adj": "x1/3",
+          "disabled": true
+        },
+        {
+          "id": "mIKvUbZFKD4XvzA5N",
+          "name": "Recognized all the time",
+          "reference": "B28",
+          "cost_adj": "x1",
+          "disabled": true
+        },
+        {
+          "id": "mUlPWfnDp7TSG0D3P",
+          "name": "Recognized sometimes",
+          "reference": "B28",
+          "local_notes": "10-",
+          "cost_adj": "x0.5",
+          "disabled": true
+        },
+        {
+          "id": "myk3uSoYf9zOxV8ss",
+          "name": "Recognized occasionally",
+          "reference": "B28",
+          "local_notes": "7-",
+          "cost_adj": "x1/3",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tmKEtH2g6980AfSFb",
+      "name": "Reputation (Pinkerton Agent)",
+      "reference": "MYST108",
+      "tags": [
+        "Advantage",
+        "Social"
+      ],
+      "modifiers": [
+        {
+          "id": "mJwmk_JT6nRlw-vKo",
+          "name": "People Affected",
+          "reference": "B27",
+          "local_notes": "Law Enforcement",
+          "cost_adj": "x0.5"
+        },
+        {
+          "id": "mqDc3vW1zfb1U0O6u",
+          "name": "Recognized all the time",
+          "reference": "B28",
+          "cost_adj": "x1",
+          "disabled": true
+        },
+        {
+          "id": "mnU1ER8eO5hXkEni6",
+          "name": "Recognized sometimes",
+          "reference": "B28",
+          "local_notes": "10-",
+          "cost_adj": "x0.5",
+          "disabled": true
+        },
+        {
+          "id": "mVe6ZZOkucaFLGu2X",
+          "name": "Recognized occasionally",
+          "reference": "B28",
+          "local_notes": "7-",
+          "cost_adj": "x1/3",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 5,
+      "round_down": true,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tCMwPck0YP-8oWsEx",
+      "name": "Resistant (Influence)",
+      "reference": "SE77, B81",
+      "local_notes": "@Common: Influence rolls",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "muxGbBMQ2GPjgCIeq",
+          "name": "Immunity",
+          "reference": "SE77, B81, B60",
+          "local_notes": "Same as the Indomitable advantage",
+          "cost_adj": "x1",
+          "disabled": true
+        },
+        {
+          "id": "mmxsFeqORWpMDH_ab",
+          "name": "+8 to all HT rolls to resist",
+          "reference": "SE77, B81",
+          "cost_adj": "x0.5",
+          "disabled": true
+        },
+        {
+          "id": "mlIHqPqDQ20jpNA29",
+          "name": "+3 to all HT rolls to resist",
+          "reference": "SE77, B81",
+          "cost_adj": "x0.33",
+          "disabled": true
+        }
+      ],
+      "base_points": 15,
+      "round_down": true
+    },
+    {
+      "id": "tXdl2TsoXs2hQgfkc",
+      "name": "Social Chameleon",
+      "reference": "B86",
+      "local_notes": "Exempt from reaction penalties due to differences in Rank or Status",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "base_points": 5,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from those who demand respect in situations where there would be no penalties due to differences in Rank or Status",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "thVzr8ghJ49LYkJJA",
+      "name": "Voice",
+      "reference": "B97",
+      "tags": [
+        "Advantage",
+        "Physical"
+      ],
+      "base_points": 10,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "diplomacy"
+          },
+          "amount": 2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "fast-talk"
+          },
+          "amount": 2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "starts_with",
+            "qualifier": "mimicry"
+          },
+          "amount": 2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "performance"
+          },
+          "amount": 2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "politics"
+          },
+          "amount": 2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "public speaking"
+          },
+          "amount": 2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "sex appeal"
+          },
+          "amount": 2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "singing"
+          },
+          "amount": 2
+        },
+        {
+          "type": "reaction_bonus",
+          "situation": "from others who can hear your voice",
+          "amount": 2
+        }
+      ]
+    }
+  ]
+}

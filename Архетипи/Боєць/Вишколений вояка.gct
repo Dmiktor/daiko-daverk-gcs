@@ -1,0 +1,1986 @@
+{
+  "file_type": "template",
+  "version": 5,
+  "id": "BBvVpb57uNtc-L02k",
+  "traits": [
+    {
+      "id": "TWzzcU5VXUBNCceoi",
+      "name": "Вишколений вояка",
+      "local_notes": "Архетип ролі «Боєць», 70 очок і вади на −20. Пройшов справжню школу бою: стрій, прийоми, команди з півслова. Не найдорожчий клинок у місті, зате знає, що робить, і робить це щоразу однаково добре.\n\nЯк граєш. Ти б'єшся так, як учили, і це твоя сила. Обери школу бою — вона дає зброю, другу навичку й два прийоми. Прийом (техніка) — це окремо вивчений рух: фінт чи удар у вразливе місце з меншим штрафом (MA 64–65). На справі тримай стрій із Тараном, бери на себе найнебезпечнішого, і не забувай про Leadership: найнята охорона чи перелякана команда послухається тебе. Походження «Варта дому» лягає на тебе як рукавиця.\n\nФішка. Школа бою на вибір: школа варти, фехтування домів, довгий клинок, щит і сокира, жердина, кинджал, алебарда або кулачний бій. Кожна — справжній стиль із Martial Arts, перейменований під місто. Зброю для школи купуєш за стартові гроші: список — у примітці школи.\n\nНабір: нижче, близько 290 совранів; решту докупи зі стартових грошей. У GCS ціни зі знаком $ — це совран.\n\nНа вільні очки: ще прийоми школи, перки школи (Teamwork — разом із напарником), Enhanced Block чи Parry, Hard to Kill, Tactics.",
+      "children": [
+        {
+          "id": "tkBpI1g65AIYIBZFC",
+          "name": "Increased Dexterity",
+          "reference": "B15",
+          "tags": [
+            "Advantage",
+            "Attribute",
+            "Physical"
+          ],
+          "modifiers": [
+            {
+              "id": "mC7e5RZXwmeFnLQRy",
+              "name": "No Fine Manipulators",
+              "cost_adj": "-40%",
+              "disabled": true
+            }
+          ],
+          "points_per_level": 20,
+          "features": [
+            {
+              "type": "attribute_bonus",
+              "attribute": "dx",
+              "amount": 1,
+              "per_level": true
+            }
+          ],
+          "can_level": true,
+          "levels": 1,
+          "local_notes": "DX 11."
+        },
+        {
+          "id": "trZZWGcbT47NPAqkc",
+          "name": "Increased Health",
+          "reference": "B14",
+          "tags": [
+            "Advantage",
+            "Attribute",
+            "Physical"
+          ],
+          "points_per_level": 10,
+          "features": [
+            {
+              "type": "attribute_bonus",
+              "attribute": "ht",
+              "amount": 1,
+              "per_level": true
+            }
+          ],
+          "can_level": true,
+          "levels": 2,
+          "local_notes": "HT 12: витримати марш і удар."
+        },
+        {
+          "id": "t1cj7xGoCmKOnmAte",
+          "name": "Fit",
+          "reference": "B55",
+          "local_notes": "+1 до кидків HT, швидше відновлює сили.",
+          "tags": [
+            "Advantage",
+            "Physical"
+          ],
+          "base_points": 5,
+          "features": [
+            {
+              "type": "conditional_modifier",
+              "situation": "to all HT rolls to stay conscious, avoid death, resist disease, or resist poison",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "TEn4xl0waLHYhGk0r",
+          "name": "Школа бою: вибери одну (2 очки)",
+          "local_notes": "Школа, де тебе вишколили. У навичках вибери ТУ САМУ школу.",
+          "template_picker": {
+            "type": "count",
+            "qualifier": {
+              "compare": "is",
+              "qualifier": 1
+            }
+          },
+          "children": [
+            {
+              "id": "TgSO8V-YsqtnBGASV",
+              "name": "Школа варти",
+              "local_notes": "Короткий меч і щит, стрій, дротик з-за щита. Так учать у варті домів, де вузько й людно. Зброя: короткий меч, середній щит, дротики.",
+              "children": [
+                {
+                  "id": "tfUFh-lq9QZtrGnuP",
+                  "name": "Style Familiarity (Armatura)",
+                  "reference": "MA49",
+                  "tags": [
+                    "Mental",
+                    "Perk"
+                  ],
+                  "base_points": 1,
+                  "local_notes": "Style Familiarity (MA 49): ти знаєш школу. Відкриває її перки й техніки; фінти й обманні атаки бійців цієї школи проти тебе на 1 слабші; у школі тебе приймуть як свого. Школа «Школа варти» = Armatura (MA 150)."
+                },
+                {
+                  "id": "tQiGZ5DxFQXPblBMS",
+                  "name": "Shield-Wall Training",
+                  "reference": "MA51",
+                  "local_notes": "Shield-Wall Training (MA 51): можеш віддати свій блок, щоб закрити щитом сусіда; з великим щитом не маєш −2 до атаки в тісному строю.",
+                  "tags": [
+                    "Mental",
+                    "Perk"
+                  ],
+                  "base_points": 1
+                }
+              ]
+            },
+            {
+              "id": "T1JZRrBnT9gXrRqAz",
+              "name": "Фехтування домів",
+              "local_notes": "Рапіра й кинджал у лівій руці. Цьому вчать синів старшин і тих, хто хоче виглядати як вони. Зброя: рапіра, дага (main-gauche).",
+              "children": [
+                {
+                  "id": "tvGODBnpFPSHLgF2-",
+                  "name": "Style Familiarity (Italian School)",
+                  "reference": "MA49",
+                  "tags": [
+                    "Mental",
+                    "Perk"
+                  ],
+                  "base_points": 1,
+                  "local_notes": "Style Familiarity (MA 49): ти знаєш школу. Відкриває її перки й техніки; фінти й обманні атаки бійців цієї школи проти тебе на 1 слабші; у школі тебе приймуть як свого. Школа «Фехтування домів» = Italian School (MA 156–157)."
+                },
+                {
+                  "id": "tsrrZm1Z95W1KsPn3",
+                  "name": "Off-Hand Weapon Training (Main-Gauche)",
+                  "reference": "MA50",
+                  "local_notes": "Off-Hand Weapon Training (MA 50): друга рука б'є без −4.",
+                  "tags": [
+                    "Mental",
+                    "Perk"
+                  ],
+                  "base_points": 1
+                }
+              ]
+            },
+            {
+              "id": "TI9rORld-0t7zJ9ka",
+              "name": "Довгий клинок",
+              "local_notes": "Півторак: то в одній руці, то у двох. Школа найманців і тих, хто воює в обладунку. Зброя: півторак (bastard sword).",
+              "children": [
+                {
+                  "id": "t-dFusAu0jcvXAdvN",
+                  "name": "Style Familiarity (Longsword Fighting)",
+                  "reference": "MA49",
+                  "tags": [
+                    "Mental",
+                    "Perk"
+                  ],
+                  "base_points": 1,
+                  "local_notes": "Style Familiarity (MA 49): ти знаєш школу. Відкриває її перки й техніки; фінти й обманні атаки бійців цієї школи проти тебе на 1 слабші; у школі тебе приймуть як свого. Школа «Довгий клинок» = Longsword Fighting (MA 180–182)."
+                },
+                {
+                  "id": "tyUd3Ev79o4gCqyEZ",
+                  "name": "Grip Mastery (Півторак)",
+                  "reference": "MA50",
+                  "local_notes": "Grip Mastery (MA 50): перехопити зброю з однієї руки в дві й назад — без маневру Ready.",
+                  "tags": [
+                    "Mental",
+                    "Perk"
+                  ],
+                  "base_points": 1
+                }
+              ]
+            },
+            {
+              "id": "TlPHvN7VOTR1ToQbR",
+              "name": "Щит і сокира",
+              "local_notes": "Сокира, щит і плече. Портові вишибали й охорона складів кажуть, що це найчесніша школа міста. Зброя: сокира, середній щит.",
+              "children": [
+                {
+                  "id": "tJ1YS-arCqndnQgAr",
+                  "name": "Style Familiarity (Sword-and-Shield Fighting)",
+                  "reference": "MA49",
+                  "tags": [
+                    "Mental",
+                    "Perk"
+                  ],
+                  "base_points": 1,
+                  "local_notes": "Style Familiarity (MA 49): ти знаєш школу. Відкриває її перки й техніки; фінти й обманні атаки бійців цієї школи проти тебе на 1 слабші; у школі тебе приймуть як свого. Школа «Щит і сокира» = Sword-and-Shield Fighting (MA 199–200)."
+                },
+                {
+                  "id": "texIwQB9wJUVAPDwB",
+                  "name": "Shield-Wall Training",
+                  "reference": "MA51",
+                  "local_notes": "Shield-Wall Training (MA 51): можеш віддати свій блок, щоб закрити щитом сусіда; з великим щитом не маєш −2 до атаки в тісному строю.",
+                  "tags": [
+                    "Mental",
+                    "Perk"
+                  ],
+                  "base_points": 1
+                }
+              ]
+            },
+            {
+              "id": "TpdgG_d4EglPt6Ilu",
+              "name": "Жердина",
+              "local_notes": "Довга палиця: ковзає крізь натовп, збиває з ніг, не лишає трупів. Школа сторожів і паломників. Зброя: жердина.",
+              "children": [
+                {
+                  "id": "tT-K6vwj6O7fKb7Gz",
+                  "name": "Style Familiarity (Quarterstaff)",
+                  "reference": "MA49",
+                  "tags": [
+                    "Mental",
+                    "Perk"
+                  ],
+                  "base_points": 1,
+                  "local_notes": "Style Familiarity (MA 49): ти знаєш школу. Відкриває її перки й техніки; фінти й обманні атаки бійців цієї школи проти тебе на 1 слабші; у школі тебе приймуть як свого. Школа «Жердина» = Quarterstaff (MA 192–193)."
+                },
+                {
+                  "id": "tzqW_aNxTsm__z6IT",
+                  "name": "Grip Mastery (Жердина)",
+                  "reference": "MA50",
+                  "local_notes": "Grip Mastery (MA 50): перехопити зброю з однієї руки в дві й назад — без маневру Ready.",
+                  "tags": [
+                    "Mental",
+                    "Perk"
+                  ],
+                  "base_points": 1
+                }
+              ]
+            },
+            {
+              "id": "TTnJ2X5MoLzr8ycyp",
+              "name": "Кинджал",
+              "local_notes": "Ніж, хватка, удар у спину. Школа нижніх ярусів, якої ніхто офіційно не викладає. Зброя: два кинджали.",
+              "children": [
+                {
+                  "id": "tHme90S-138fqhpQB",
+                  "name": "Style Familiarity (Dagger Fighting)",
+                  "reference": "MA49",
+                  "tags": [
+                    "Mental",
+                    "Perk"
+                  ],
+                  "base_points": 1,
+                  "local_notes": "Style Familiarity (MA 49): ти знаєш школу. Відкриває її перки й техніки; фінти й обманні атаки бійців цієї школи проти тебе на 1 слабші; у школі тебе приймуть як свого. Школа «Кинджал» = Dagger Fighting (MA 155)."
+                },
+                {
+                  "id": "t1tBMfJhAj4V_28In",
+                  "name": "Off-Hand Weapon Training (Knife)",
+                  "reference": "MA50",
+                  "local_notes": "Off-Hand Weapon Training (MA 50): друга рука б'є без −4.",
+                  "tags": [
+                    "Mental",
+                    "Perk"
+                  ],
+                  "base_points": 1
+                }
+              ]
+            },
+            {
+              "id": "TyL0q-qfnuW5DXVL3",
+              "name": "Алебарда",
+              "local_notes": "Сокира на древку: гак, обух, вістря. Нею тримають ворота й мости. Зброя: алебарда.",
+              "children": [
+                {
+                  "id": "tbK4WszdVTTbJGxD2",
+                  "name": "Style Familiarity (Pollaxe Fighting)",
+                  "reference": "MA49",
+                  "tags": [
+                    "Mental",
+                    "Perk"
+                  ],
+                  "base_points": 1,
+                  "local_notes": "Style Familiarity (MA 49): ти знаєш школу. Відкриває її перки й техніки; фінти й обманні атаки бійців цієї школи проти тебе на 1 слабші; у школі тебе приймуть як свого. Школа «Алебарда» = Pollaxe Fighting (MA 191)."
+                },
+                {
+                  "id": "tWDgZ-0TKMJ9EcXEq",
+                  "name": "Grip Mastery (Алебарда)",
+                  "reference": "MA50",
+                  "local_notes": "Grip Mastery (MA 50): перехопити зброю з однієї руки в дві й назад — без маневру Ready.",
+                  "tags": [
+                    "Mental",
+                    "Perk"
+                  ],
+                  "base_points": 1
+                }
+              ]
+            },
+            {
+              "id": "T3ql9IEMdLD8scL4m",
+              "name": "Кулачний бій",
+              "local_notes": "Кулаки, клінч, голова. Бійка в таверні, яку колись вигадали підпільні арени БраваДаїв. Зброя: нічого, крім кастетів, якщо не соромно.",
+              "children": [
+                {
+                  "id": "tmdaLn7om0yt2fW9G",
+                  "name": "Style Familiarity (Bare-Knuckle Boxing)",
+                  "reference": "MA49",
+                  "tags": [
+                    "Mental",
+                    "Perk"
+                  ],
+                  "base_points": 1,
+                  "local_notes": "Style Familiarity (MA 49): ти знаєш школу. Відкриває її перки й техніки; фінти й обманні атаки бійців цієї школи проти тебе на 1 слабші; у школі тебе приймуть як свого. Школа «Кулачний бій» = Bare-Knuckle Boxing (MA 153)."
+                },
+                {
+                  "id": "t7l99GNBHHPPk5AlU",
+                  "name": "Neck Control (Boxing)",
+                  "reference": "MA50",
+                  "local_notes": "Neck Control (MA 52): у клінчі тримаєш за шию — +1 до ударів і захоплень, поки тримаєш.",
+                  "tags": [
+                    "Mental",
+                    "Perk"
+                  ],
+                  "base_points": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "T270RAuIvAhA97qd8",
+          "name": "Вади: вибери на −20 очок",
+          "local_notes": "Познач варіанти на суму рівно −20. Число самоконтролю (CR) 12: коли вада спрацьовує, кидаєш 3d; 12 чи менше — втримався (приблизно 3 рази з 4), більше — піддався (Х 120). Можна не кидати й піддатися одразу — це добрий відіграш. Як працює кожна вада — у її примітці.",
+          "template_picker": {
+            "type": "points",
+            "qualifier": {
+              "compare": "is",
+              "qualifier": -20
+            }
+          },
+          "children": [
+            {
+              "id": "tc4CiCuoT_NJbb6eD",
+              "name": "Code of Honor (Professional)",
+              "reference": "B127",
+              "local_notes": "Кодекс підрядника: не здає замовника, тримає слово за контрактом, не бере двох замовлень одне проти одного. Без кидка: ти просто так чиниш, навіть ризикуючи собою. Порушиш — у місті підуть чутки, а ГМ має право вважати це поганим відіграшем (Х 127).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "base_points": -5
+            },
+            {
+              "id": "t6kwGWG6KMmlx_JKu",
+              "name": "Sense of Duty",
+              "reference": "B153",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "modifiers": [
+                {
+                  "id": "mBcoIRg7mxN2vzQ3s",
+                  "name": "Friends and Companions",
+                  "reference": "B153",
+                  "cost_adj": "-5"
+                },
+                {
+                  "id": "mjN16ZzSvYnVFbb3d",
+                  "name": "@Small Group@",
+                  "reference": "B153",
+                  "cost_adj": "-5",
+                  "disabled": true
+                },
+                {
+                  "id": "mQSBwwYtqfYLenGTW",
+                  "name": "@Individual@",
+                  "reference": "B153",
+                  "cost_adj": "-2",
+                  "disabled": true
+                },
+                {
+                  "id": "mgthcb2e9VktsJoU1",
+                  "name": "@Large Group@",
+                  "reference": "B153",
+                  "cost_adj": "-10",
+                  "disabled": true
+                },
+                {
+                  "id": "mKd6RiPCC_-1E3oq3",
+                  "name": "@Entire Race@",
+                  "reference": "B153",
+                  "cost_adj": "-15",
+                  "disabled": true
+                },
+                {
+                  "id": "m3X2EDyEJBxZLqj7c",
+                  "name": "Every Living Being",
+                  "reference": "B153",
+                  "cost_adj": "-20",
+                  "disabled": true
+                }
+              ],
+              "local_notes": "Своя команда: не кине своїх на справі. Без кидка: ти не зрадиш своїх, не кинеш їх у біді й не даси їм страждати, якщо можеш допомогти (Х 153)."
+            },
+            {
+              "id": "toEMXmHnX7sM7yyFd",
+              "name": "Overconfidence",
+              "reference": "B148",
+              "local_notes": "Певен, що впорається з чим завгодно. Кидок самоконтролю, коли ГМ вважає, що ти обережничаєш не за характером. Провал — дієш так, ніби впораєшся. Молоді й наївні реагують на тебе +2, досвідчені — −2 (Х 148).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -5,
+              "features": [
+                {
+                  "type": "reaction_bonus",
+                  "situation": "from young or naive individuals who believe you are as good as you say you are",
+                  "amount": 2
+                },
+                {
+                  "type": "reaction_bonus",
+                  "situation": "from experienced NPCs",
+                  "amount": -2
+                }
+              ]
+            },
+            {
+              "id": "tJ5pnj40xaxRMffc0",
+              "name": "Enemy (@Хто@)",
+              "local_notes": "Дім чи банда, яким ти зірвав справу. Пам'ятають. Перед кожною сесією ГМ кидає 3d: на 6 чи менше ворог з'являється й заважає (Х 135). Ціна: середня група (−20), з'являється на 6 чи менше (×½) = −10.",
+              "tags": [
+                "Disadvantage",
+                "Social"
+              ],
+              "reference": "B135",
+              "base_points": -10
+            },
+            {
+              "id": "t_joyydlTljwFGc-0",
+              "name": "Secret (@Таємниця@) — Serious Embarrassment",
+              "local_notes": "Ганебна таємниця: дізнаються — сміятимуться й перестануть наймати. Перед кожною сесією ГМ кидає 3d: на 6 чи менше таємниця загрожує вийти назовні — шантаж, свідок, доказ; у тебе є шанс її зам'яти. Якщо таємниця розкрилася, вона перетворюється на інші вади вдвічі дорожчі: ворога, лиху славу, тавро (Х 152).",
+              "tags": [
+                "Disadvantage",
+                "Social"
+              ],
+              "reference": "B152",
+              "base_points": -5
+            },
+            {
+              "id": "t4SP-H2TDc2x1TCSb",
+              "name": "Secret (@Таємниця@) — Utter Rejection",
+              "local_notes": "Таємниця, через яку від тебе відвернуться всі: працював на Наглядачів, здав своїх, порушив угоду дому. Перед кожною сесією ГМ кидає 3d: на 6 чи менше таємниця загрожує вийти назовні — шантаж, свідок, доказ; у тебе є шанс її зам'яти. Якщо таємниця розкрилася, вона перетворюється на інші вади вдвічі дорожчі: ворога, лиху славу, тавро (Х 152).",
+              "tags": [
+                "Disadvantage",
+                "Social"
+              ],
+              "reference": "B152",
+              "base_points": -10
+            },
+            {
+              "id": "tcz4Nc8vlHpc7mt7X",
+              "name": "Code of Honor (Soldier's)",
+              "reference": "B127",
+              "local_notes": "Кодекс солдата. Без кидка: виконуєш законні накази, не кидаєш товаришів, б'єшся з ворогом чесно (Х 127).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "base_points": -10
+            },
+            {
+              "id": "tGIfATO6wMD6OLtMz",
+              "name": "Duty (колишній дім)",
+              "local_notes": "Дім, де ти служив, досі може покликати. Обов'язок кличе на 12 чи менше (Х 133): ГМ кидає перед справою, і на успіху треба щось зробити для того, кому ти винен.",
+              "tags": [
+                "Disadvantage",
+                "Social"
+              ],
+              "reference": "B133",
+              "base_points": -10
+            },
+            {
+              "id": "tsnvBlyeBY9S55UeU",
+              "name": "Alcoholism",
+              "reference": "B122",
+              "tags": [
+                "Disadvantage",
+                "Physical"
+              ],
+              "modifiers": [
+                {
+                  "id": "mY4oS_TiVuOJl1ube",
+                  "name": "Illegal",
+                  "reference": "B122",
+                  "cost_adj": "-5",
+                  "disabled": true
+                }
+              ],
+              "base_points": -15,
+              "local_notes": "П'є. Удень працюєш нормально, п'єш вечорами. Але поруч із випивкою — кидок Will, щоб не пити; провал — запій. З часом здоров'я й розум здають (Х 122)."
+            },
+            {
+              "id": "tYpzzpgkUxK8HX_cv",
+              "name": "Bloodlust",
+              "reference": "B125",
+              "local_notes": "Добиває, навіть коли не треба. Кидок самоконтролю, коли треба прийняти здачу, обійти вартового чи взяти полоненого. Провал — убиваєш, навіть якщо ворог здається чи вже лежить (Х 125).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -10
+            },
+            {
+              "id": "tFE40ktmHtiIYHicE",
+              "name": "Callous",
+              "reference": "B125",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "base_points": -5,
+              "features": [
+                {
+                  "type": "skill_bonus",
+                  "selection_type": "skills_with_name",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "psychology"
+                  },
+                  "amount": -3
+                },
+                {
+                  "type": "skill_bonus",
+                  "selection_type": "skills_with_name",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "teaching"
+                  },
+                  "amount": -3
+                },
+                {
+                  "type": "reaction_bonus",
+                  "situation": "from past victims and anyone with Empathy",
+                  "amount": -1
+                },
+                {
+                  "type": "conditional_modifier",
+                  "situation": "to Interrogation and Intimidation rolls when you use threats or torture",
+                  "amount": 1
+                }
+              ],
+              "local_notes": "Чужий біль його не зачіпає. Без кидка: чужий біль тобі байдужий. −3 до Teaching і до Psychology, коли допомагаєш; колишні жертви реагують −1. Зате +1 до Interrogation та Intimidation, коли погрожуєш (Х 125)."
+            },
+            {
+              "id": "tZW_vgANxkST26dgJ",
+              "name": "Stubbornness",
+              "reference": "B157",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "base_points": -5,
+              "features": [
+                {
+                  "type": "reaction_bonus",
+                  "situation": "from others",
+                  "amount": -1
+                }
+              ],
+              "local_notes": "Не поступається в суперечці. Без кидка: завжди хочеш по-своєму, друзям доводиться вмовляти тебе навіть на розумні плани. Довколишні реагують −1 (Х 157)."
+            },
+            {
+              "id": "to4cRFbFa1i2NQjdH",
+              "name": "Honesty",
+              "reference": "B138",
+              "local_notes": "Дотримується закону й угоди, навіть коли ніхто не бачить. Кидок самоконтролю, коли «треба» порушити навіть нерозумний закон чи угоду; провал — підкоряєшся. Якщо все ж порушив — другий кидок; провал — ідеш здаватися сам (Х 138).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -10
+            },
+            {
+              "id": "tZRzw4anMXaPpKkco",
+              "name": "Bad Temper",
+              "reference": "B124",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -10,
+              "local_notes": "Запальний. Кидок самоконтролю в будь-якій стресовій ситуації. Провал — зриваєшся: ображаєш, нападаєш чи інакше дієш проти того, хто тебе вивів (Х 124)."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "S-mRFIBBHEU39knnU",
+      "name": "Вишколений вояка",
+      "local_notes": "Вишколений вояка",
+      "children": [
+        {
+          "id": "Sy-66D5leUIWB5PPU",
+          "name": "Навички школи: вибери ту саму школу (18 очок)",
+          "local_notes": "Основна зброя на DX+2, друга навичка, і два прийоми. Прийом — це навичка всередині навички: фінт чи удар у вразливе місце, вивчений окремо (MA 64–65). Ще прийоми й перки школи купуй вільними очками: один перк на кожні 10 очок у навичках і прийомах школи (MA 49).",
+          "template_picker": {
+            "type": "count",
+            "qualifier": {
+              "compare": "is",
+              "qualifier": 1
+            }
+          },
+          "children": [
+            {
+              "id": "SVkvTi9ZAhd0IVPx5",
+              "name": "Школа варти",
+              "local_notes": "Armatura (MA 150). Короткий меч і щит, стрій, дротик з-за щита. Так учать у варті домів, де вузько й людно.",
+              "children": [
+                {
+                  "id": "sCTRiO_l_vpRTRVCw",
+                  "name": "Shortsword",
+                  "reference": "B209",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Weapon"
+                  ],
+                  "difficulty": "dx/a",
+                  "defaults": [
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Broadsword"
+                      },
+                      "modifier": -2
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Force Sword"
+                      },
+                      "modifier": -4
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Jitte/Sai"
+                      },
+                      "modifier": -3
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Knife"
+                      },
+                      "modifier": -4
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Saber"
+                      },
+                      "modifier": -4
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Smallsword"
+                      },
+                      "modifier": -4
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Tonfa"
+                      },
+                      "modifier": -3
+                    },
+                    {
+                      "type": "dx",
+                      "modifier": -5
+                    }
+                  ],
+                  "points": 8,
+                  "local_notes": "Короткий меч: основна зброя школи."
+                },
+                {
+                  "id": "s9QTWtKg959tlyB9x",
+                  "name": "Shield",
+                  "reference": "B220",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Weapon"
+                  ],
+                  "specialization": "Shield",
+                  "difficulty": "dx/e",
+                  "defaults": [
+                    {
+                      "type": "dx",
+                      "modifier": -4
+                    }
+                  ],
+                  "points": 4,
+                  "local_notes": "Щит: блок і удар краєм."
+                },
+                {
+                  "id": "s6j-17DQFyZPMsLRL",
+                  "name": "Thrown Weapon",
+                  "reference": "B226",
+                  "tags": [
+                    "Combat",
+                    "Ranged Combat",
+                    "Weapon"
+                  ],
+                  "specialization": "Spear",
+                  "difficulty": "dx/e",
+                  "defaults": [
+                    {
+                      "type": "dx",
+                      "modifier": -4
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Spear Thrower"
+                      },
+                      "modifier": -4
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Thrown Weapon"
+                      },
+                      "specialization": {
+                        "compare": "is",
+                        "qualifier": "Harpoon"
+                      },
+                      "modifier": -2
+                    }
+                  ],
+                  "points": 2,
+                  "local_notes": "Дротик чи спис з-за щита."
+                },
+                {
+                  "id": "q1hCqFYDN7GMohvvH",
+                  "name": "Feint",
+                  "reference": "MA73",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Technique",
+                    "Weapon"
+                  ],
+                  "difficulty": "h",
+                  "default": {
+                    "type": "skill",
+                    "name": {
+                      "compare": "is",
+                      "qualifier": "Shortsword"
+                    }
+                  },
+                  "limit": 4,
+                  "points": 2,
+                  "local_notes": "Фінт коротким мечем (MA 73, К 365)."
+                },
+                {
+                  "id": "qfIa2N9sIyjQQxfnP",
+                  "name": "Targeted Attack (Shortsword Thrust/Vitals)",
+                  "reference": "MA68",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Technique",
+                    "Weapon"
+                  ],
+                  "difficulty": "h",
+                  "default": {
+                    "type": "skill",
+                    "name": {
+                      "compare": "is",
+                      "qualifier": "Shortsword"
+                    },
+                    "modifier": -3
+                  },
+                  "limit": -1,
+                  "points": 2,
+                  "local_notes": "Укол у живіт: штраф −3 за ціль вишкіл зменшує, а шкода по життєвих органах ×3 (MA 68, К 399)."
+                }
+              ]
+            },
+            {
+              "id": "SWWeh3qNq0hNTwtEO",
+              "name": "Фехтування домів",
+              "local_notes": "Italian School (MA 156–157). Рапіра й кинджал у лівій руці. Цьому вчать синів старшин і тих, хто хоче виглядати як вони.",
+              "children": [
+                {
+                  "id": "saSV9mIPYCYJXibcZ",
+                  "name": "Rapier",
+                  "reference": "B208",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Weapon"
+                  ],
+                  "difficulty": "dx/a",
+                  "defaults": [
+                    {
+                      "type": "dx",
+                      "modifier": -5
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Broadsword"
+                      },
+                      "modifier": -4
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Main-Gauche"
+                      },
+                      "modifier": -3
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Saber"
+                      },
+                      "modifier": -3
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Smallsword"
+                      },
+                      "modifier": -3
+                    }
+                  ],
+                  "points": 8,
+                  "local_notes": "Рапіра: основна зброя школи."
+                },
+                {
+                  "id": "sU_dVRv-IPNRr_b3D",
+                  "name": "Main-Gauche",
+                  "reference": "B208,MA58",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Weapon"
+                  ],
+                  "difficulty": "dx/a",
+                  "defaults": [
+                    {
+                      "type": "dx",
+                      "modifier": -5
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Jitte/Sai"
+                      },
+                      "modifier": -4
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Knife"
+                      },
+                      "modifier": -4
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Rapier"
+                      },
+                      "modifier": -3
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Saber"
+                      },
+                      "modifier": -3
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Smallsword"
+                      },
+                      "modifier": -3
+                    }
+                  ],
+                  "points": 4,
+                  "local_notes": "Кинджал у лівій руці: парирувати й колоти."
+                },
+                {
+                  "id": "sFi5nXTp8y2uXFRxO",
+                  "name": "Wrestling",
+                  "reference": "B228,MA61",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Weapon"
+                  ],
+                  "difficulty": "dx/a",
+                  "points": 2,
+                  "local_notes": "Схопити за руку з клинком."
+                },
+                {
+                  "id": "qcXkhNeRFMlUrKQlP",
+                  "name": "Feint",
+                  "reference": "MA73",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Technique",
+                    "Weapon"
+                  ],
+                  "difficulty": "h",
+                  "default": {
+                    "type": "skill",
+                    "name": {
+                      "compare": "is",
+                      "qualifier": "Rapier"
+                    }
+                  },
+                  "limit": 4,
+                  "points": 2,
+                  "local_notes": "Фінт рапірою (MA 73)."
+                },
+                {
+                  "id": "qtPnvp2KGN-J10uDq",
+                  "name": "Counterattack",
+                  "reference": "MA70",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Technique",
+                    "Weapon"
+                  ],
+                  "difficulty": "h",
+                  "default": {
+                    "type": "skill",
+                    "name": {
+                      "compare": "is",
+                      "qualifier": "Rapier"
+                    },
+                    "modifier": -5
+                  },
+                  "limit": 0,
+                  "points": 2,
+                  "local_notes": "Удар у відповідь одразу після вдалого захисту (MA 70)."
+                }
+              ]
+            },
+            {
+              "id": "SDD07Kl_xMaJRWh0D",
+              "name": "Довгий клинок",
+              "local_notes": "Longsword Fighting (MA 180–182). Півторак: то в одній руці, то у двох. Школа найманців і тих, хто воює в обладунку.",
+              "children": [
+                {
+                  "id": "sLfZTZkbkK554yp-r",
+                  "name": "Two-Handed Sword",
+                  "reference": "B209",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Weapon"
+                  ],
+                  "difficulty": "dx/a",
+                  "defaults": [
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Broadsword"
+                      },
+                      "modifier": -4
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Force Sword"
+                      },
+                      "modifier": -4
+                    },
+                    {
+                      "type": "dx",
+                      "modifier": -5
+                    }
+                  ],
+                  "points": 8,
+                  "local_notes": "Півторак двома руками."
+                },
+                {
+                  "id": "sae6fZ-bovO0a5_dl",
+                  "name": "Broadsword",
+                  "reference": "B208",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Weapon"
+                  ],
+                  "difficulty": "dx/a",
+                  "defaults": [
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Force Sword"
+                      },
+                      "modifier": -4
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Rapier"
+                      },
+                      "modifier": -4
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Saber"
+                      },
+                      "modifier": -4
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Shortsword"
+                      },
+                      "modifier": -2
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Two-Handed Sword"
+                      },
+                      "modifier": -4
+                    },
+                    {
+                      "type": "dx",
+                      "modifier": -5
+                    }
+                  ],
+                  "points": 4,
+                  "local_notes": "Той самий клинок однією рукою."
+                },
+                {
+                  "id": "s_84TUwWLx7Lq-W-7",
+                  "name": "Wrestling",
+                  "reference": "B228,MA61",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Weapon"
+                  ],
+                  "difficulty": "dx/a",
+                  "points": 2,
+                  "local_notes": "Збити, звалити, перехопити."
+                },
+                {
+                  "id": "q5KRmzVG4G4n5JIpI",
+                  "name": "Feint",
+                  "reference": "MA73",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Technique",
+                    "Weapon"
+                  ],
+                  "difficulty": "h",
+                  "default": {
+                    "type": "skill",
+                    "name": {
+                      "compare": "is",
+                      "qualifier": "Two-Handed Sword"
+                    }
+                  },
+                  "limit": 4,
+                  "points": 2,
+                  "local_notes": "Фінт (MA 73)."
+                },
+                {
+                  "id": "qzIIMzQytcFbJuSSK",
+                  "name": "Disarming",
+                  "reference": "MA70",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Technique",
+                    "Weapon"
+                  ],
+                  "difficulty": "h",
+                  "default": {
+                    "type": "skill",
+                    "name": {
+                      "compare": "is",
+                      "qualifier": "Two-Handed Sword"
+                    }
+                  },
+                  "limit": 5,
+                  "points": 2,
+                  "local_notes": "Вибити зброю (MA 70)."
+                }
+              ]
+            },
+            {
+              "id": "SPLH853HiiG2iZ7ZE",
+              "name": "Щит і сокира",
+              "local_notes": "Sword-and-Shield Fighting (MA 199–200). Сокира, щит і плече. Портові вишибали й охорона складів кажуть, що це найчесніша школа міста.",
+              "children": [
+                {
+                  "id": "sTAu232xsJQd1_znE",
+                  "name": "Axe/Mace",
+                  "reference": "B208",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Weapon"
+                  ],
+                  "difficulty": "dx/a",
+                  "defaults": [
+                    {
+                      "type": "dx",
+                      "modifier": -5
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Two-Handed Axe/Mace"
+                      },
+                      "modifier": -3
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Flail"
+                      },
+                      "modifier": -4
+                    }
+                  ],
+                  "points": 8,
+                  "local_notes": "Сокира чи булава в одній руці."
+                },
+                {
+                  "id": "sLIBSWL6ksVUAwQ-i",
+                  "name": "Shield",
+                  "reference": "B220",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Weapon"
+                  ],
+                  "specialization": "Shield",
+                  "difficulty": "dx/e",
+                  "defaults": [
+                    {
+                      "type": "dx",
+                      "modifier": -4
+                    }
+                  ],
+                  "points": 4,
+                  "local_notes": "Щит."
+                },
+                {
+                  "id": "sYNJmPmgNG_AsVlbK",
+                  "name": "Wrestling",
+                  "reference": "B228,MA61",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Weapon"
+                  ],
+                  "difficulty": "dx/a",
+                  "points": 2,
+                  "local_notes": "Збити з ніг."
+                },
+                {
+                  "id": "q4Zt9ZySSn8A7nrjn",
+                  "name": "Feint",
+                  "reference": "MA73",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Technique",
+                    "Weapon"
+                  ],
+                  "difficulty": "h",
+                  "default": {
+                    "type": "skill",
+                    "name": {
+                      "compare": "is",
+                      "qualifier": "Axe/Mace"
+                    }
+                  },
+                  "limit": 4,
+                  "points": 2,
+                  "local_notes": "Фінт (MA 73)."
+                },
+                {
+                  "id": "qZvAgzkhb50Gxbih_",
+                  "name": "Counterattack",
+                  "reference": "MA70",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Technique",
+                    "Weapon"
+                  ],
+                  "difficulty": "h",
+                  "default": {
+                    "type": "skill",
+                    "name": {
+                      "compare": "is",
+                      "qualifier": "Axe/Mace"
+                    },
+                    "modifier": -5
+                  },
+                  "limit": 0,
+                  "points": 2,
+                  "local_notes": "Удар у відповідь після блоку (MA 70)."
+                }
+              ]
+            },
+            {
+              "id": "Svl76fU5R_0cmaHIO",
+              "name": "Жердина",
+              "local_notes": "Quarterstaff (MA 192–193). Довга палиця: ковзає крізь натовп, збиває з ніг, не лишає трупів. Школа сторожів і паломників.",
+              "children": [
+                {
+                  "id": "s2vcLfP3ZgpVcQVE6",
+                  "name": "Staff",
+                  "reference": "B208",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Weapon"
+                  ],
+                  "difficulty": "dx/a",
+                  "defaults": [
+                    {
+                      "type": "dx",
+                      "modifier": -5
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Polearm"
+                      },
+                      "modifier": -4
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Spear"
+                      },
+                      "modifier": -2
+                    }
+                  ],
+                  "points": 8,
+                  "local_notes": "Жердина чи ціпок."
+                },
+                {
+                  "id": "snSc8I44GgYI5NLz3",
+                  "name": "Wrestling",
+                  "reference": "B228,MA61",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Weapon"
+                  ],
+                  "difficulty": "dx/a",
+                  "points": 4,
+                  "local_notes": "Захоплення."
+                },
+                {
+                  "id": "sx0XIB9whbIm-jr-Z",
+                  "name": "Brawling",
+                  "reference": "B182,MA55",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Weapon"
+                  ],
+                  "difficulty": "dx/e",
+                  "features": [
+                    {
+                      "type": "weapon_bonus",
+                      "selection_type": "weapons_with_required_skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Brawling"
+                      },
+                      "level": {
+                        "compare": "at_least",
+                        "qualifier": 2
+                      },
+                      "amount": 1,
+                      "per_die": true
+                    }
+                  ],
+                  "points": 2,
+                  "local_notes": "Ногою, ліктем."
+                },
+                {
+                  "id": "qEx620omdf-1nM8n7",
+                  "name": "Feint",
+                  "reference": "MA73",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Technique",
+                    "Weapon"
+                  ],
+                  "difficulty": "h",
+                  "default": {
+                    "type": "skill",
+                    "name": {
+                      "compare": "is",
+                      "qualifier": "Staff"
+                    }
+                  },
+                  "limit": 4,
+                  "points": 2,
+                  "local_notes": "Фінт (MA 73)."
+                },
+                {
+                  "id": "qd7WhL75Vm6pXuqUg",
+                  "name": "Sweep",
+                  "reference": "MA81",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Technique",
+                    "Weapon"
+                  ],
+                  "difficulty": "h",
+                  "default": {
+                    "type": "skill",
+                    "name": {
+                      "compare": "is",
+                      "qualifier": "Staff"
+                    },
+                    "modifier": -3
+                  },
+                  "limit": 0,
+                  "points": 2,
+                  "local_notes": "Підсікти ноги жердиною (MA 81)."
+                }
+              ]
+            },
+            {
+              "id": "SCuvpnqQ2Vi8m7N1B",
+              "name": "Кинджал",
+              "local_notes": "Dagger Fighting (MA 155). Ніж, хватка, удар у спину. Школа нижніх ярусів, якої ніхто офіційно не викладає.",
+              "children": [
+                {
+                  "id": "sJRqsZ1jcfM0Ht6xn",
+                  "name": "Knife",
+                  "reference": "B208",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Weapon"
+                  ],
+                  "difficulty": "dx/e",
+                  "defaults": [
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Force Sword"
+                      },
+                      "modifier": -3
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Main-Gauche"
+                      },
+                      "modifier": -3
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Shortsword"
+                      },
+                      "modifier": -3
+                    },
+                    {
+                      "type": "dx",
+                      "modifier": -4
+                    }
+                  ],
+                  "points": 8,
+                  "local_notes": "Ніж чи кинджал."
+                },
+                {
+                  "id": "sAfYLGTAGwah3IgZM",
+                  "name": "Wrestling",
+                  "reference": "B228,MA61",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Weapon"
+                  ],
+                  "difficulty": "dx/a",
+                  "points": 4,
+                  "local_notes": "Схопити й не відпустити."
+                },
+                {
+                  "id": "sZPUCsU6IWWCiHK4n",
+                  "name": "Fast-Draw",
+                  "reference": "B194,MA56",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Weapon"
+                  ],
+                  "specialization": "Knife",
+                  "difficulty": "dx/e",
+                  "points": 2,
+                  "local_notes": "Ніж у руці раніше, ніж співрозмовник закінчить речення."
+                },
+                {
+                  "id": "q7Dmp4xP2_H0uuPpf",
+                  "name": "Feint",
+                  "reference": "MA73",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Technique",
+                    "Weapon"
+                  ],
+                  "difficulty": "h",
+                  "default": {
+                    "type": "skill",
+                    "name": {
+                      "compare": "is",
+                      "qualifier": "Knife"
+                    }
+                  },
+                  "limit": 4,
+                  "points": 2,
+                  "local_notes": "Фінт ножем (MA 73)."
+                },
+                {
+                  "id": "qKdtYVamCqSDu2Yv6",
+                  "name": "Armed Grapple",
+                  "reference": "MA67",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Technique",
+                    "Weapon"
+                  ],
+                  "difficulty": "h",
+                  "default": {
+                    "type": "skill",
+                    "name": {
+                      "compare": "is",
+                      "qualifier": "Knife"
+                    },
+                    "modifier": -2
+                  },
+                  "limit": 0,
+                  "points": 2,
+                  "local_notes": "Схопити, тримаючи ніж (MA 66)."
+                }
+              ]
+            },
+            {
+              "id": "SibwxlKLcNpFoYL3a",
+              "name": "Алебарда",
+              "local_notes": "Pollaxe Fighting (MA 191). Сокира на древку: гак, обух, вістря. Нею тримають ворота й мости.",
+              "children": [
+                {
+                  "id": "sghEYuDEWyjwGDalZ",
+                  "name": "Polearm",
+                  "reference": "B208",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Weapon"
+                  ],
+                  "difficulty": "dx/a",
+                  "defaults": [
+                    {
+                      "type": "dx",
+                      "modifier": -5
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Spear"
+                      },
+                      "modifier": -4
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Staff"
+                      },
+                      "modifier": -4
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Two-Handed Axe/Mace"
+                      },
+                      "modifier": -4
+                    }
+                  ],
+                  "points": 8,
+                  "local_notes": "Алебарда, бердиш, сокира на древку."
+                },
+                {
+                  "id": "sGG8mFjTiGH56RWHH",
+                  "name": "Brawling",
+                  "reference": "B182,MA55",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Weapon"
+                  ],
+                  "difficulty": "dx/e",
+                  "features": [
+                    {
+                      "type": "weapon_bonus",
+                      "selection_type": "weapons_with_required_skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Brawling"
+                      },
+                      "level": {
+                        "compare": "at_least",
+                        "qualifier": 2
+                      },
+                      "amount": 1,
+                      "per_die": true
+                    }
+                  ],
+                  "points": 4,
+                  "local_notes": "Коліном, ліктем, древком."
+                },
+                {
+                  "id": "srzvcetpDj9vvE8r3",
+                  "name": "Wrestling",
+                  "reference": "B228,MA61",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Weapon"
+                  ],
+                  "difficulty": "dx/a",
+                  "points": 2,
+                  "local_notes": "Звалити."
+                },
+                {
+                  "id": "qWvg0yBCHfeVDCLC4",
+                  "name": "Feint",
+                  "reference": "MA73",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Technique",
+                    "Weapon"
+                  ],
+                  "difficulty": "h",
+                  "default": {
+                    "type": "skill",
+                    "name": {
+                      "compare": "is",
+                      "qualifier": "Polearm"
+                    }
+                  },
+                  "limit": 4,
+                  "points": 2,
+                  "local_notes": "Фінт (MA 73)."
+                },
+                {
+                  "id": "qL4TOkJtDc3gKemem",
+                  "name": "Hook",
+                  "reference": "MA74",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Technique",
+                    "Weapon"
+                  ],
+                  "difficulty": "h",
+                  "default": {
+                    "type": "skill",
+                    "name": {
+                      "compare": "is",
+                      "qualifier": "Polearm"
+                    },
+                    "modifier": -5
+                  },
+                  "limit": 0,
+                  "points": 2,
+                  "local_notes": "Гаком стягнути з ніг, з коня, з воза (MA 74)."
+                }
+              ]
+            },
+            {
+              "id": "SvFcLbBj5LwwtHKv2",
+              "name": "Кулачний бій",
+              "local_notes": "Bare-Knuckle Boxing (MA 153). Кулаки, клінч, голова. Бійка в таверні, яку колись вигадали підпільні арени БраваДаїв.",
+              "children": [
+                {
+                  "id": "seZVR2RfkVPNxUo9B",
+                  "name": "Boxing",
+                  "reference": "B182,MA55",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Weapon"
+                  ],
+                  "difficulty": "dx/a",
+                  "features": [
+                    {
+                      "type": "weapon_bonus",
+                      "selection_type": "weapons_with_required_skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Boxing"
+                      },
+                      "level": {
+                        "compare": "at_least",
+                        "qualifier": 1
+                      },
+                      "amount": 1,
+                      "per_die": true
+                    },
+                    {
+                      "type": "weapon_bonus",
+                      "selection_type": "weapons_with_required_skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Boxing"
+                      },
+                      "level": {
+                        "compare": "at_least",
+                        "qualifier": 2
+                      },
+                      "amount": 1,
+                      "per_die": true
+                    }
+                  ],
+                  "points": 8,
+                  "local_notes": "Кулаки: точно й сильно."
+                },
+                {
+                  "id": "ss4pCDa48RHGROWNO",
+                  "name": "Wrestling",
+                  "reference": "B228,MA61",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Weapon"
+                  ],
+                  "difficulty": "dx/a",
+                  "points": 4,
+                  "local_notes": "Клінч."
+                },
+                {
+                  "id": "s5M8X9MlLFNUPc35T",
+                  "name": "Brawling",
+                  "reference": "B182,MA55",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Weapon"
+                  ],
+                  "difficulty": "dx/e",
+                  "features": [
+                    {
+                      "type": "weapon_bonus",
+                      "selection_type": "weapons_with_required_skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Brawling"
+                      },
+                      "level": {
+                        "compare": "at_least",
+                        "qualifier": 2
+                      },
+                      "amount": 1,
+                      "per_die": true
+                    }
+                  ],
+                  "points": 2,
+                  "local_notes": "Голова, коліно, все, що заборонено на арені."
+                },
+                {
+                  "id": "qIwbJgwkzC83yYVCI",
+                  "name": "Feint",
+                  "reference": "MA73",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Technique",
+                    "Weapon"
+                  ],
+                  "difficulty": "h",
+                  "default": {
+                    "type": "skill",
+                    "name": {
+                      "compare": "is",
+                      "qualifier": "Boxing"
+                    }
+                  },
+                  "limit": 4,
+                  "points": 2,
+                  "local_notes": "Фінт (MA 73)."
+                },
+                {
+                  "id": "qPhPWN-zl64aO142V",
+                  "name": "Targeted Attack (Boxing Thrust/Face)",
+                  "reference": "MA68",
+                  "tags": [
+                    "Combat",
+                    "Melee Combat",
+                    "Technique",
+                    "Weapon"
+                  ],
+                  "difficulty": "h",
+                  "default": {
+                    "type": "skill",
+                    "name": {
+                      "compare": "is",
+                      "qualifier": "Boxing"
+                    },
+                    "modifier": -5
+                  },
+                  "limit": -2,
+                  "points": 2,
+                  "local_notes": "Кулаком в обличчя (MA 68)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sqB4ZoDj06YFEyTm6",
+          "name": "Leadership",
+          "reference": "B204",
+          "tags": [
+            "Military",
+            "Social"
+          ],
+          "difficulty": "iq/a",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -5
+            }
+          ],
+          "points": 4,
+          "local_notes": "Вести стрій, найману охорону й команду, коли страшно (Х 204)."
+        },
+        {
+          "id": "s1pf-7o4WAd_1k6JP",
+          "name": "Armoury",
+          "reference": "B178",
+          "tags": [
+            "Maintenance",
+            "Military",
+            "Repair"
+          ],
+          "specialization": "Melee Weapons",
+          "difficulty": "iq/a",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Engineer"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Melee Weapons"
+              },
+              "modifier": -4
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Smith"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Bronze"
+              },
+              "modifier": -3,
+              "when_tl": {
+                "compare": "is",
+                "qualifier": 1
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Smith"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Iron"
+              },
+              "modifier": -3,
+              "when_tl": {
+                "compare": "at_most",
+                "qualifier": 4
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Machinist"
+              },
+              "modifier": -3,
+              "when_tl": {
+                "compare": "at_least",
+                "qualifier": 5
+              }
+            }
+          ],
+          "tech_level": "",
+          "points": 1,
+          "local_notes": "Доглядати свою зброю й обладунок."
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    {
+      "id": "EqyqeU2MdHBmZcXau",
+      "description": "Набір: Вишколений вояка",
+      "reference": "Дайко-Даверк",
+      "quantity": 1,
+      "local_notes": "Стартовий набір архетипу, близько 290 совранів.",
+      "children": [
+        {
+          "id": "efUiP4o7cmBdt0tVR",
+          "description": "Шкіряний обладунок",
+          "reference": "B283",
+          "tech_level": "1",
+          "tags": [
+            "Body Armor"
+          ],
+          "base_value": "100",
+          "base_weight": "10 lb",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "locations": [
+                "groin",
+                "torso",
+                "vitals"
+              ],
+              "amount": 2
+            }
+          ],
+          "quantity": 1
+        },
+        {
+          "id": "emrj9otapoUnSSKta",
+          "description": "Шолом",
+          "reference": "B284",
+          "tech_level": "3",
+          "tags": [
+            "Headgear"
+          ],
+          "base_value": "100",
+          "base_weight": "5 lb",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "locations": [
+                "skull"
+              ],
+              "amount": 4
+            }
+          ],
+          "quantity": 1
+        },
+        {
+          "id": "euEhJGJBHORvTWoj7",
+          "description": "Торба",
+          "reference": "B288",
+          "tech_level": "1",
+          "tags": [
+            "Camping and Survival Gear"
+          ],
+          "base_value": "60",
+          "base_weight": "3 lb",
+          "prereqs": {
+            "type": "prereq_list",
+            "all": true,
+            "prereqs": [
+              {
+                "type": "contained_weight_prereq",
+                "has": true,
+                "qualifier": {
+                  "compare": "at_most",
+                  "qualifier": "40 lb"
+                }
+              }
+            ]
+          },
+          "quantity": 1
+        },
+        {
+          "id": "eAtxJtmZy2G2zeY8S",
+          "description": "Шкіряні рукавички",
+          "reference": "B284",
+          "tech_level": "1",
+          "tags": [
+            "Gloves"
+          ],
+          "base_value": "30",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "locations": [
+                "hand"
+              ],
+              "amount": 2
+            }
+          ],
+          "quantity": 1
+        }
+      ]
+    }
+  ]
+}

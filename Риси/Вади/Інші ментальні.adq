@@ -1,0 +1,2675 @@
+{
+  "file_type": "trait_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "tpftUterPCzMgHW9a",
+      "name": "Absent-Mindedness",
+      "reference": "B122",
+      "local_notes": "Once adrift in your own thoughts, you must roll against Perception-5 in order to notice any event short of personal physical injury",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -15,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to all IQ and IQ-based skill rolls, save those for the task you are currently concentrating on",
+          "amount": -5
+        }
+      ]
+    },
+    {
+      "id": "tWT7XiHRtLZ0xXOFm",
+      "name": "Anti-Talent (@Large@)",
+      "reference": "PU3:19",
+      "tags": [
+        "Disadvantage",
+        "Mental",
+        "Talent"
+      ],
+      "points_per_level": -15,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@skill01@"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@skill02@"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@skill03@"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@skill04@"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@skill05@"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@skill06@"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@skill07@"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@skill08@"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@skill09@"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@skill10@"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@skill11@"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@skill12@"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@skill13@"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@skill14@"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@skill15@"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@skill16@"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@skill17@"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "reaction_bonus",
+          "situation": "@Reaction penalty from whom@",
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "@Additional drawback@",
+          "amount": -1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "taTtJ6VakC71WZoOL",
+      "name": "Anti-Talent (@Medium@)",
+      "reference": "PU3:19",
+      "tags": [
+        "Disadvantage",
+        "Mental",
+        "Talent"
+      ],
+      "points_per_level": -10,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@skill01@"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@skill02@"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@skill03@"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@skill04@"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@skill05@"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@skill06@"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@skill07@"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@skill08@"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@skill09@"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@skill10@"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@skill11@"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@skill12@"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "reaction_bonus",
+          "situation": "@Reaction penalty from whom@",
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "@Additional drawback@",
+          "amount": -1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tKKzQZjf1bbgN4Ee8",
+      "name": "Anti-Talent (@Small@)",
+      "reference": "PU3:19",
+      "tags": [
+        "Disadvantage",
+        "Mental",
+        "Talent"
+      ],
+      "points_per_level": -5,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@skill1@"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@skill2@"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@skill3@"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@skill4@"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@skill5@"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@skill6@"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "reaction_bonus",
+          "situation": "@Reaction penalty from whom@",
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "@Additional drawback@",
+          "amount": -1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "t5A-K2HWzFowVzd2a",
+      "name": "Anti-Talent (Animal Foe)",
+      "reference": "PU3:20",
+      "tags": [
+        "Disadvantage",
+        "Mental",
+        "Talent"
+      ],
+      "points_per_level": -5,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Animal Handling"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Falconry"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Packing"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Riding"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Teamster"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Veterinary"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "reaction_bonus",
+          "situation": "From all animals, all the time.",
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "Penalty to evaluate animals",
+          "amount": -1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "t7szdtmnPhqosYERC",
+      "name": "Anti-Talent (Couch Potato)",
+      "reference": "PU3:20",
+      "tags": [
+        "Disadvantage",
+        "Mental",
+        "Talent"
+      ],
+      "points_per_level": -10,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Acrobatics"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Bicycling"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Climbing"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Hiking"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Jumping"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Lifting"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Running"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Skating"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Skiing"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Sports"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Swimming"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Throwing"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "reaction_bonus",
+          "situation": "From athletes, fitness nuts, and anyone with higher HT than you.",
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "Penalty to recover from injuries due to physical feats",
+          "amount": -1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tJNKs1ZcFhupeVVWH",
+      "name": "Anti-Talent (Mind like a Sieve)",
+      "reference": "PU3:20",
+      "tags": [
+        "Disadvantage",
+        "Mental",
+        "Talent"
+      ],
+      "points_per_level": -5,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Area Knowledge"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Connoisseur"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Current Affairs"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Expert Skill"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Hidden Lore"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Hobby Skill"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "reaction_bonus",
+          "situation": "From anybody who values knowledge.",
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "Penalty anywhere Eidetic Memory would give a bonus",
+          "amount": -1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "taqAFn9Yywp5gDeNm",
+      "name": "Anti-Talent (Misfit)",
+      "reference": "PU3:20",
+      "tags": [
+        "Disadvantage",
+        "Mental",
+        "Talent"
+      ],
+      "points_per_level": -15,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Acting"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Administration"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Carousing"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Connoisseur"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Detect Lies"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Diplomacy"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Fast-Talk"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Gambling"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Gesture"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Intimidation"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Leadership"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Merchant"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Politics"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Propaganda"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Public Speaking"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Savoir-Faire"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Sex Appeal"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Streetwise"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Teaching"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "reaction_bonus",
+          "situation": "From anyone you try to impress.",
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "Penalty to resist Influence skills and manipulation",
+          "amount": -1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tdelSUThqNmjCt8JO",
+      "name": "Anti-Talent (Noncombatant)",
+      "reference": "PU3:21",
+      "tags": [
+        "Disadvantage",
+        "Mental",
+        "Talent"
+      ],
+      "points_per_level": -15,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "From anyone who would react poorly to Cowardice.",
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "tags": {
+            "compare": "contains",
+            "qualifier": "Combat"
+          },
+          "amount": -1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tcHhityQgn-vpFHaZ",
+      "name": "Anti-Talent (Unsubtle)",
+      "reference": "PU3:21",
+      "tags": [
+        "Disadvantage",
+        "Mental",
+        "Talent"
+      ],
+      "points_per_level": -5,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Camouflage"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Disguise"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Holdout"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Shadowing"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Smuggling"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Stealth"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "reaction_bonus",
+          "situation": "From sneaky people and anyone who catches you in the act.",
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "Bonus to others' rolls to notice or remember you",
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tSbof6SEeN5qo-k9K",
+      "name": "Callous",
+      "reference": "B125",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -5,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "psychology"
+          },
+          "amount": -3
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "teaching"
+          },
+          "amount": -3
+        },
+        {
+          "type": "reaction_bonus",
+          "situation": "from past victims and anyone with Empathy",
+          "amount": -1
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "to Interrogation and Intimidation rolls when you use threats or torture",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "tnBMRY05EeI619aKs",
+      "name": "Cannot Learn",
+      "reference": "B125",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -30
+    },
+    {
+      "id": "trs3E0dFW4dm9xaDa",
+      "name": "Chummy",
+      "reference": "B126",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -5,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "to others",
+          "amount": 2
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "to IQ-based skills when alone",
+          "amount": -1
+        }
+      ]
+    },
+    {
+      "id": "tCUIhjP9ESZiVyNT3",
+      "name": "Chummy (Gregarious)",
+      "reference": "B126",
+      "local_notes": "React to others at +4; -2 to IQ-based skills when alone, or -1 in a group of 4 or less",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "tNvdbWcBKD6SCnMY3",
+      "name": "Clueless",
+      "reference": "B126",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -10,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "starts_with",
+            "qualifier": "savoir-faire"
+          },
+          "amount": -4
+        },
+        {
+          "type": "reaction_bonus",
+          "situation": "from others aware of your clueless nature",
+          "amount": -2
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "to resist Sex Appeal",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "id": "tPw3A-aOo0A8hhwxf",
+      "name": "Crippling Shyness",
+      "reference": "B154",
+      "local_notes": "You avoid strangers whenever possible.",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Acting"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Carousing"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Diplomacy"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Fast-Talk"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Intimidation"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Leadership"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Merchant"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Panhandling"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Performance"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Politics"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Public Speaking"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Savoir-Faire"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Sex Appeal"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Streetwise"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Teaching"
+            }
+          }
+        ]
+      },
+      "base_points": -20,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Acting"
+          },
+          "amount": -4
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Carousing"
+          },
+          "amount": -4
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Diplomacy"
+          },
+          "amount": -4
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Fast-Talk"
+          },
+          "amount": -4
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Intimidation"
+          },
+          "amount": -4
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Leadership"
+          },
+          "amount": -4
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Merchant"
+          },
+          "amount": -4
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Panhandling"
+          },
+          "amount": -4
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Performance"
+          },
+          "amount": -4
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Politics"
+          },
+          "amount": -4
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Public Speaking"
+          },
+          "amount": -4
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Savoir-Faire"
+          },
+          "amount": -4
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Sex Appeal"
+          },
+          "amount": -4
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Streetwise"
+          },
+          "amount": -4
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Teaching"
+          },
+          "amount": -4
+        }
+      ]
+    },
+    {
+      "id": "tmTIgUrx5HsailCdA",
+      "name": "Decreased Intelligence",
+      "reference": "B15",
+      "tags": [
+        "Attribute",
+        "Disadvantage",
+        "Mental"
+      ],
+      "points_per_level": -20,
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "iq",
+          "amount": -1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tAj2W41qMDlbVtaw1",
+      "name": "Decreased Perception",
+      "reference": "B16",
+      "tags": [
+        "Attribute",
+        "Disadvantage",
+        "Mental",
+        "Physical"
+      ],
+      "points_per_level": -5,
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "per",
+          "amount": -1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "t8ZP6ulviLaXbGv_P",
+      "name": "Decreased Will",
+      "reference": "B16",
+      "tags": [
+        "Attribute",
+        "Disadvantage",
+        "Mental"
+      ],
+      "points_per_level": -5,
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "will",
+          "amount": -1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tqvNSwghrWOabYpBV",
+      "name": "Dyslexia",
+      "reference": "B134",
+      "local_notes": "You have a written comprehension level of \"None\" for all languages, which cannot be improved",
+      "tags": [
+        "Disadvantage",
+        "Language",
+        "Mental"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "tGTb6NRrRcXlES9d-",
+      "name": "Easy to Read",
+      "reference": "B134",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -10,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to others on all Empathy, Body Language, and Psychology rolls to discern your intentions or the truth of your words",
+          "amount": 4
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "to others on IQ, Detect Lies, and Gambling rolls in any Quick Contest with your Acting, Fast-Talk, or Gambling skill when you try to lie or bluff",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "id": "tpq6soAapbhJ_WY_z",
+      "name": "Gregarious",
+      "reference": "B126",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -10,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "to others",
+          "amount": 4
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "to IQ-based skills when alone, or only -1 if in a group of 4 or less",
+          "amount": -2
+        }
+      ]
+    },
+    {
+      "id": "tL76Z9JcBOjK9hEJV",
+      "name": "Guilt Complex",
+      "reference": "B137",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -5
+    },
+    {
+      "id": "tcG_9AbkCfgZ-dyE8",
+      "name": "Heteronomy",
+      "reference": "B138,B154",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -40
+    },
+    {
+      "id": "tGb-0qAq482G-UxLa",
+      "name": "Hidebound",
+      "reference": "B138",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -5,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "on any task that requires creativity or invention, including most rolls against Artist skill, all Engineer rolls for new inventions, and all skill rolls made to use the Gadgeteer advantage",
+          "amount": -2
+        }
+      ]
+    },
+    {
+      "id": "tFNSoIWDWSxwxaLdK",
+      "name": "Illiteracy",
+      "reference": "DFA61",
+      "tags": [
+        "Disadvantage",
+        "Language",
+        "Mental"
+      ],
+      "base_points": -3
+    },
+    {
+      "id": "tpvrgWi406sYpRIX1",
+      "name": "Innumerate",
+      "reference": "B140",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "contains",
+              "qualifier": "physics"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "contains",
+              "qualifier": "mathematics"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "market analysis"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "finance"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "contains",
+              "qualifier": "engineer"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "cryptography"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "astronomy"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "accounting"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "economics"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "computer programming"
+            }
+          }
+        ]
+      },
+      "base_points": -5,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to rolls to notice you've been cheated by dishonest merchants",
+          "amount": -4
+        }
+      ]
+    },
+    {
+      "id": "tGALu9J02r4js0e9G",
+      "name": "Jealousy",
+      "reference": "B140",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -10,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "toward those you are jealous of (may be as much as -4, at GM's discretion)",
+          "amount": -2
+        }
+      ]
+    },
+    {
+      "id": "tPkXRGF2dtS47ypNj",
+      "name": "Laziness",
+      "reference": "B142",
+      "local_notes": "Your chances of getting a raise or promotion in any job are halved. If you are self-employed, halve your monthly pay.",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "tc9ROx3dq90t9vOe_",
+      "name": "Low Empathy",
+      "reference": "B142",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "oblivious"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "callous"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "empathy"
+            }
+          }
+        ]
+      },
+      "base_points": -20,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "acting"
+          },
+          "amount": -3
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "carousing"
+          },
+          "amount": -3
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "criminology"
+          },
+          "amount": -3
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "detect lies"
+          },
+          "amount": -3
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "diplomacy"
+          },
+          "amount": -3
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "enthrallment"
+          },
+          "amount": -3
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "fast-talk"
+          },
+          "amount": -3
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "interrogation"
+          },
+          "amount": -3
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "leadership"
+          },
+          "amount": -3
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "merchant"
+          },
+          "amount": -3
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "politics"
+          },
+          "amount": -3
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "contains",
+            "qualifier": "psychology"
+          },
+          "amount": -3
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "contains",
+            "qualifier": "savoir-faire"
+          },
+          "amount": -3
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "sex appeal"
+          },
+          "amount": -3
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "sociology"
+          },
+          "amount": -3
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "streetwise"
+          },
+          "amount": -3
+        }
+      ]
+    },
+    {
+      "id": "tm4l2XAZd5VdTOgkf",
+      "name": "Low Self-Image",
+      "reference": "B143",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -10,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to all skill rolls whenever you believe that the odds are against you or others expect you to fail (GM’s judgment)",
+          "amount": -3
+        }
+      ]
+    },
+    {
+      "id": "tVWv1ERklHhu9zNMR",
+      "name": "Mild Shyness",
+      "reference": "B154",
+      "local_notes": "You are uneasy with strangers, especially assertive or attractive ones.",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -5,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Acting"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Carousing"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Diplomacy"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Fast-Talk"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Intimidation"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Leadership"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Merchant"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Panhandling"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Performance"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Politics"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Public Speaking"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Savoir-Faire"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Sex Appeal"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Streetwise"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Teaching"
+          },
+          "amount": -1
+        }
+      ]
+    },
+    {
+      "id": "tp-R6s8dOOTvJuifX",
+      "name": "Mundane Background",
+      "reference": "B144",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "typTKETLAax5uNMf0",
+      "name": "No Sense of Humor",
+      "reference": "B146",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -10,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from others in any situation where No Sense of Humor becomes evident",
+          "amount": -2
+        }
+      ]
+    },
+    {
+      "id": "ti0sg6uOdaAV4hgLC",
+      "name": "Non-Iconographic",
+      "reference": "B146",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "symbol drawing"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "heraldry"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "cartography"
+            }
+          }
+        ]
+      },
+      "base_points": -10
+    },
+    {
+      "id": "twqh3LMJSccM4TedA",
+      "name": "Oblivious",
+      "reference": "B146",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -5,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "diplomacy"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "fast-talk"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "intimidation"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "starts_with",
+            "qualifier": "savoir-faire"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "sex appeal"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "streetwise"
+          },
+          "amount": -1
+        },
+        {
+          "type": "reaction_bonus",
+          "situation": "to resist Influence skills: Diplomacy, Fast-Talk, Intimidation, Savoir-Faire, Sex Appeal, and Streetwise",
+          "amount": -1
+        }
+      ]
+    },
+    {
+      "id": "t4BLatpt2P7Nn5JIE",
+      "name": "Phantom Voices",
+      "reference": "B148",
+      "local_notes": "In any situation that the GM feels is stressful, he may roll 3d. On a 6 or less, you hear voices. The GM will always roll whenever you miss a Fright Check or make the roll exactly, and whenever you fail a self-control roll for another stress-related disadvantage.",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mCGjOr4mcuAyx315p",
+          "name": "Annoying",
+          "reference": "B148",
+          "cost_adj": "-5",
+          "disabled": true
+        },
+        {
+          "id": "mnDJHsvQ9aFUVeBRk",
+          "name": "Disturbing",
+          "reference": "B148",
+          "cost_adj": "-10",
+          "disabled": true
+        },
+        {
+          "id": "mSZwNo9ArDVQxiqFh",
+          "name": "Diabolical",
+          "reference": "B148",
+          "cost_adj": "-15",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tH6Uj0_nAoBiqFFai",
+      "name": "Severe Shyness",
+      "reference": "B154",
+      "local_notes": "You are very uncomfortable around strangers, and tend to be quiet even among friends.",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -10,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Acting"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Carousing"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Diplomacy"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Fast-Talk"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Intimidation"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Leadership"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Merchant"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Panhandling"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Performance"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Politics"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Public Speaking"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Savoir-Faire"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Sex Appeal"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Streetwise"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Teaching"
+          },
+          "amount": -2
+        }
+      ]
+    },
+    {
+      "id": "tAVHaptnKXfGQnAav",
+      "name": "Shyness",
+      "reference": "B154",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mo1pNVqGUcWNRB3lo",
+          "name": "Mild",
+          "reference": "B154",
+          "cost_adj": "-5",
+          "disabled": true
+        },
+        {
+          "id": "mvuqxVLdNmhBh0i_h",
+          "name": "Severe",
+          "reference": "B154",
+          "cost_adj": "-10",
+          "disabled": true
+        },
+        {
+          "id": "mmCmWiJwJQicssT4X",
+          "name": "Crippling",
+          "reference": "B154",
+          "cost_adj": "-15",
+          "disabled": true
+        }
+      ],
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "acting"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "carousing"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "diplomacy"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "fast-talk"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "intimidation"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "leadership"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "merchant"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "panhandling"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "performance"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "politics"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "public speaking"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "contains",
+            "qualifier": "savoir-faire"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "sex appeal"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "streetwise"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "teaching"
+          },
+          "amount": -1
+        }
+      ]
+    },
+    {
+      "id": "tm6FCbYLjuhmDTVui",
+      "name": "Slave Mentality",
+      "reference": "B154,B138",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -40
+    },
+    {
+      "id": "tTO9FijCGTo91X8lM",
+      "name": "Stubbornness",
+      "reference": "B157",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -5,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from others",
+          "amount": -1
+        }
+      ]
+    },
+    {
+      "id": "typ2tCU-blsxnMy2C",
+      "name": "Unluckiness",
+      "reference": "B160",
+      "local_notes": "Once per play session, the GM will arbitrarily and maliciously make something go wrong for you.",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -10
+    }
+  ]
+}

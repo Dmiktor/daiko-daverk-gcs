@@ -1,0 +1,542 @@
+{
+  "file_type": "trait_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "tLqmjFJzbeL5nYR2r",
+      "name": "Ally (@Who@)",
+      "reference": "B36,P41",
+      "tags": [
+        "Advantage",
+        "Social"
+      ],
+      "modifiers": [
+        {
+          "id": "MJLEYSTv-BN-bj_yn",
+          "name": "Point Total",
+          "reference": "B37",
+          "children": [
+            {
+              "id": "mNQODcXrfNc9R5UeM",
+              "name": "25% of your starting points",
+              "reference": "B37",
+              "cost_adj": "1",
+              "disabled": true
+            },
+            {
+              "id": "ml-4lvQdTpkl2OU23",
+              "name": "50% of your starting points",
+              "reference": "B37",
+              "cost_adj": "2",
+              "disabled": true
+            },
+            {
+              "id": "m6OsW4igJ6hqWAp4L",
+              "name": "75% of your starting points",
+              "reference": "B37",
+              "cost_adj": "3",
+              "disabled": true
+            },
+            {
+              "id": "m636UUdNbHNJfFHZ5",
+              "name": "100% of your starting points",
+              "reference": "B37",
+              "cost_adj": "5",
+              "disabled": true
+            },
+            {
+              "id": "muhAm_yLMdywHOHFH",
+              "name": "150% of your starting points",
+              "reference": "B37",
+              "cost_adj": "10",
+              "disabled": true
+            }
+          ]
+        },
+        {
+          "id": "MVMxKX6c2OZ3CGFKL",
+          "name": "Ally Group",
+          "reference": "B37",
+          "children": [
+            {
+              "id": "mpHdBdudzKeFPn6Zj",
+              "name": "Group of 6-10",
+              "reference": "B37",
+              "cost_adj": "x6",
+              "disabled": true
+            },
+            {
+              "id": "mX7XA94tteOpJLCbo",
+              "name": "Group of 11-20",
+              "reference": "B37",
+              "cost_adj": "x8",
+              "disabled": true
+            },
+            {
+              "id": "muRIb1BsSDtw7Fa7a",
+              "name": "Group of 21-50",
+              "reference": "B37",
+              "cost_adj": "x10",
+              "disabled": true
+            },
+            {
+              "id": "m_GpDckfdTCcmfxCh",
+              "name": "Group of 51-100",
+              "reference": "B37",
+              "cost_adj": "x12",
+              "disabled": true
+            },
+            {
+              "id": "mFR16-fhjN2jx6-cp",
+              "name": "Group of 101-1000",
+              "reference": "B37",
+              "cost_adj": "x18",
+              "disabled": true
+            },
+            {
+              "id": "mzrR1qyk2S5OKn9fX",
+              "name": "Group of 1001-10000",
+              "reference": "B37",
+              "cost_adj": "x24",
+              "disabled": true
+            },
+            {
+              "id": "m4Pn71UW-K-EA2fpt",
+              "name": "Group of 10001-100000",
+              "reference": "B37",
+              "cost_adj": "x30",
+              "disabled": true
+            },
+            {
+              "id": "mq79KgTYZO2HSi_yJ",
+              "name": "Group of 100001-1000000",
+              "reference": "B37",
+              "cost_adj": "x36",
+              "disabled": true
+            }
+          ]
+        },
+        {
+          "id": "m_G_EB0SBBZxUkoOn",
+          "name": "Minion",
+          "reference": "B38",
+          "local_notes": "IQ 0 or Heteronomy",
+          "disabled": true
+        },
+        {
+          "id": "mef_ZZK6D0LOmOelx",
+          "name": "Minion",
+          "reference": "B38",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mbab4ZLuRC9vJ4boT",
+          "name": "Special Abilities",
+          "reference": "B38",
+          "local_notes": "@Abilities@",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "MBLBasBEvKvnVWG4s",
+          "name": "Summonable",
+          "children": [
+            {
+              "id": "mdbZ77zNCPkwqxNpQ",
+              "name": "Summonable",
+              "reference": "B38,P41",
+              "cost_adj": "100%",
+              "disabled": true
+            },
+            {
+              "id": "mT6Vsa2Anrs004dXB",
+              "name": "Conjured",
+              "reference": "DF9:4,P41",
+              "cost_adj": "100%",
+              "disabled": true
+            },
+            {
+              "id": "m6r2oYtaQiUiKhQWC",
+              "name": "Harder Summoning 1",
+              "reference": "DF9:4",
+              "cost_adj": "-5%",
+              "disabled": true
+            },
+            {
+              "id": "meFmLNR1sMmrWwNj7",
+              "name": "Harder Summoning 2",
+              "reference": "DF9:4",
+              "cost_adj": "-10%",
+              "disabled": true
+            },
+            {
+              "id": "mZeWj9Ux9UpRv29CD",
+              "name": "Harder Summoning 3",
+              "reference": "DF9:4",
+              "cost_adj": "-20%",
+              "disabled": true
+            }
+          ]
+        },
+        {
+          "id": "McWRI4Vc6pS2dkb4f",
+          "name": "Sympathy",
+          "reference": "B38",
+          "children": [
+            {
+              "id": "mTvLF89hQKDPz463u",
+              "name": "Sympathy",
+              "reference": "B38",
+              "local_notes": "Death of one party reduces the other to 0 HP",
+              "cost_adj": "-25%",
+              "disabled": true
+            },
+            {
+              "id": "mPPE7UzOZiIcn5yWb",
+              "name": "Sympathy",
+              "reference": "B38",
+              "local_notes": "Death of one party reduces the other to 0 HP and wounds affect ally but not you",
+              "cost_adj": "-5%",
+              "disabled": true
+            },
+            {
+              "id": "mPcGOIY3kThatcYa6",
+              "name": "Sympathy",
+              "reference": "B38",
+              "local_notes": "Death of one party kills the other",
+              "cost_adj": "-50%",
+              "disabled": true
+            },
+            {
+              "id": "mlpM_95hqcdp34NA7",
+              "name": "Sympathy",
+              "reference": "B38",
+              "local_notes": "Death of one party kills the other and wounds affect ally but not you",
+              "cost_adj": "-10%",
+              "disabled": true
+            }
+          ]
+        },
+        {
+          "id": "mPa_8XYD2c3Nyy3wp",
+          "name": "Unwilling",
+          "reference": "B38",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "m1DKrmVs30LMpcDo1",
+          "name": "Favor",
+          "reference": "B55",
+          "cost_adj": "x0.2",
+          "disabled": true
+        }
+      ],
+      "frequency": 9
+    },
+    {
+      "id": "t-nz8dfiKnpOSqEzU",
+      "name": "Contact (@Who@)",
+      "reference": "B44",
+      "tags": [
+        "Advantage",
+        "Social"
+      ],
+      "modifiers": [
+        {
+          "id": "MBy-rue_A46A0z3NZ",
+          "name": "Effective Skill",
+          "children": [
+            {
+              "id": "m18jpdBeq9K0gL2a3",
+              "name": "Effective skill",
+              "reference": "B44",
+              "local_notes": "12",
+              "cost_adj": "1",
+              "disabled": true
+            },
+            {
+              "id": "m0GeZ6CTj1oz3t0tk",
+              "name": "Effective skill",
+              "reference": "B44",
+              "local_notes": "15",
+              "cost_adj": "2",
+              "disabled": true
+            },
+            {
+              "id": "mSQPKDb3jMePN1h7a",
+              "name": "Effective skill",
+              "reference": "B44",
+              "local_notes": "18",
+              "cost_adj": "3",
+              "disabled": true
+            },
+            {
+              "id": "m8rP5uCsRmilkm5R_",
+              "name": "Effective skill",
+              "reference": "B44",
+              "local_notes": "21",
+              "cost_adj": "4",
+              "disabled": true
+            },
+            {
+              "id": "mq2LR9lBC1ZqkzQWj",
+              "name": "Can obtain information using supernatural talents",
+              "reference": "B44",
+              "cost_adj": "1",
+              "disabled": true
+            }
+          ]
+        },
+        {
+          "id": "MKkgr7UlkrusMsdcF",
+          "name": "Reliability",
+          "children": [
+            {
+              "id": "mbdS8eHL22bvOsJTn",
+              "name": "Completely reliable",
+              "reference": "B44",
+              "cost_adj": "x3",
+              "disabled": true
+            },
+            {
+              "id": "mPS2Xf31iJa9om8kv",
+              "name": "Usually reliable",
+              "reference": "B44",
+              "cost_adj": "x2",
+              "disabled": true
+            },
+            {
+              "id": "mIfM7Ht8xvSve1GMs",
+              "name": "Somewhat reliable",
+              "reference": "B44",
+              "cost_adj": "x1",
+              "disabled": true
+            },
+            {
+              "id": "mKhz6VU2FHeUac9lT",
+              "name": "Unreliable",
+              "reference": "B44",
+              "cost_adj": "x0.5",
+              "disabled": true
+            }
+          ]
+        },
+        {
+          "id": "mRG0UGnxic53IKY1E",
+          "name": "Group",
+          "reference": "B44",
+          "cost_adj": "x5",
+          "disabled": true
+        },
+        {
+          "id": "mmtyP6IiEcHeIEM97",
+          "name": "Favor",
+          "reference": "B55",
+          "cost_adj": "x0.2",
+          "disabled": true
+        }
+      ],
+      "frequency": 9
+    },
+    {
+      "id": "tD_0e4dtIGBSD-ktV",
+      "name": "Patron",
+      "reference": "B72,P65",
+      "tags": [
+        "Advantage",
+        "Social"
+      ],
+      "modifiers": [
+        {
+          "id": "MkH_puprwR7PEeUiL",
+          "name": "Power",
+          "children": [
+            {
+              "id": "mYiTkARRqADlF_CG1",
+              "name": "@Who: Individual with 150% of PC's starting points@",
+              "reference": "B72",
+              "cost_adj": "10",
+              "disabled": true
+            },
+            {
+              "id": "mr314uwXWbZBaNf_-",
+              "name": "@Who: Organization with assets of at least 1000 times starting wealth@",
+              "reference": "B72",
+              "cost_adj": "10",
+              "disabled": true
+            },
+            {
+              "id": "msTE5EnH2xz8GZW-a",
+              "name": "@Who: Individual with twice the PC's starting points@",
+              "reference": "B72",
+              "cost_adj": "15",
+              "disabled": true
+            },
+            {
+              "id": "mD2QoVd4at0uBa_Hj",
+              "name": "@Who: Organization with assets of at least 10000 times starting wealth@",
+              "reference": "B72",
+              "cost_adj": "15",
+              "disabled": true
+            },
+            {
+              "id": "mC6NdbPiVMsakW9S-",
+              "name": "@Who: An ultra-powerful individual@",
+              "reference": "B72",
+              "cost_adj": "20",
+              "disabled": true
+            },
+            {
+              "id": "mW_xMI81p9LTZvw3o",
+              "name": "@Who: Organization with assets of at least 100000 times starting wealth@",
+              "reference": "B72",
+              "cost_adj": "20",
+              "disabled": true
+            },
+            {
+              "id": "md8FXpne0TQGMFQD8",
+              "name": "@Who: Organization with assets of at least 1000000 times starting wealth@",
+              "reference": "B72",
+              "cost_adj": "25",
+              "disabled": true
+            },
+            {
+              "id": "mBP57BOqzO-Qjid_n",
+              "name": "@Who: A national government or giant multi-national organization@",
+              "reference": "B72",
+              "cost_adj": "30",
+              "disabled": true
+            },
+            {
+              "id": "mFDax2e_p2xOglnUd",
+              "name": "@Who: A deity@",
+              "reference": "B72",
+              "cost_adj": "30",
+              "disabled": true
+            }
+          ]
+        },
+        {
+          "id": "mwbKVdrS5U1pZgfHh",
+          "name": "Equipment",
+          "reference": "B73",
+          "local_notes": "@Equipment worth no more than average starting wealth@",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "m3S7UCpmfBSFHC7f1",
+          "name": "Equipment",
+          "reference": "B73",
+          "local_notes": "@Equipment worth more than average starting wealth@",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mdT1yUarkW2gl2MKX",
+          "name": "Highly Accessible",
+          "reference": "B73",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mLswe0fUPpHJOUZX_",
+          "name": "Special Abilities",
+          "reference": "B73",
+          "local_notes": "@Extensive social or political power@",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mwU4ACSb4Wk0YB_uk",
+          "name": "Special Abilities",
+          "reference": "B73",
+          "local_notes": "@Magical powers in a non-magical world, higher TL equipment, grants special powers or is supernatural@",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mhrHeljXm5d8wYAeH",
+          "name": "Minimal Interventions",
+          "reference": "B73",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mn5qWKyYn8GuaWJrw",
+          "name": "Secret",
+          "reference": "B73",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mmPnO3nny1Zn9C-6D",
+          "name": "Unwilling",
+          "reference": "B74",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mf7rL0iFEXa2EB64W",
+          "name": "Favor",
+          "reference": "B55",
+          "cost_adj": "x0.2",
+          "disabled": true
+        }
+      ],
+      "frequency": 9
+    },
+    {
+      "id": "tbuRFAy47t2McO-6t",
+      "name": "Patrons",
+      "reference": "MH1:24",
+      "tags": [
+        "Advantage",
+        "Social"
+      ],
+      "modifiers": [
+        {
+          "id": "mXOzCouKKJzt5pCpv",
+          "name": "Heavy Influence",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "m2ilExBxhitDh9BgZ",
+          "name": "Large Budget",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mFgnX0L26o2aQlTW2",
+          "name": "Loaded Budget",
+          "cost_adj": "200%",
+          "disabled": true
+        },
+        {
+          "id": "m8aqNAKKXizdETOYk",
+          "name": "Modest Budget",
+          "disabled": true
+        },
+        {
+          "id": "m6PfFTwVtRQb5YIR-",
+          "name": "Light Influence",
+          "disabled": true
+        }
+      ],
+      "base_points": 10
+    },
+    {
+      "id": "tGr8RuuizEpLHiyyB",
+      "name": "Rallying Cry",
+      "reference": "DFA28",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "base_points": 5
+    }
+  ]
+}

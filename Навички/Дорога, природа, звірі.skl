@@ -1,0 +1,4100 @@
+{
+  "file_type": "skill_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "svXa1kgJ4klsoIN0W",
+      "name": "Animal Handling",
+      "reference": "B175",
+      "tags": [
+        "Animal"
+      ],
+      "specialization": "@Specialty@",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "s526lrmB-uvhD24pq",
+      "name": "Animal Handling",
+      "reference": "B175",
+      "tags": [
+        "Animal"
+      ],
+      "specialization": "Big Cats",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sZgHlgJKlAYd6fbjc",
+      "name": "Animal Handling",
+      "reference": "DFA72",
+      "tags": [
+        "Animal"
+      ],
+      "specialization": "Canines",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sfcXljd-p9tUk3qnK",
+      "name": "Animal Handling",
+      "reference": "B175",
+      "tags": [
+        "Animal"
+      ],
+      "specialization": "Dogs",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "s5NnJFaNOuwrJnNeV",
+      "name": "Animal Handling",
+      "reference": "B175",
+      "tags": [
+        "Animal"
+      ],
+      "specialization": "Equines",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sCu2ZdQaNFs-18XRw",
+      "name": "Animal Handling",
+      "reference": "DFA72",
+      "tags": [
+        "Animal"
+      ],
+      "specialization": "Felines",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sUa65s18ElDQNvgMj",
+      "name": "Animal Handling",
+      "reference": "B175",
+      "tags": [
+        "Animal"
+      ],
+      "specialization": "Raptors",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sPLQIIgtqxY16W6sF",
+      "name": "Animal Handling",
+      "reference": "DFA72",
+      "tags": [
+        "Animal"
+      ],
+      "specialization": "Snakes",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "skhHcKLnEqq2PjBa2",
+      "name": "Biology",
+      "reference": "B180",
+      "tags": [
+        "Natural Science",
+        "Plant"
+      ],
+      "specialization": "@Planet Type@",
+      "difficulty": "iq/vh",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "modifier": -6
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sKfhQftRHdWEdVv-0",
+      "name": "Biology",
+      "reference": "B180",
+      "tags": [
+        "Natural Science",
+        "Plant"
+      ],
+      "specialization": "@Specialty@",
+      "difficulty": "iq/vh",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "modifier": -6
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "siOWQ-rCKrE9xfjtq",
+      "name": "Biology",
+      "reference": "B180",
+      "tags": [
+        "Natural Science",
+        "Plant"
+      ],
+      "specialization": "Earthlike",
+      "difficulty": "iq/vh",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "modifier": -6
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sNFiyWDV-sbsnrclM",
+      "name": "Biology",
+      "reference": "B180",
+      "tags": [
+        "Natural Science",
+        "Plant"
+      ],
+      "specialization": "Gas Giants",
+      "difficulty": "iq/vh",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "modifier": -6
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sbpFsIUzPy2hvvC3P",
+      "name": "Biology",
+      "reference": "B180",
+      "tags": [
+        "Natural Science",
+        "Plant"
+      ],
+      "specialization": "Hostile Terrestrial",
+      "difficulty": "iq/vh",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "modifier": -6
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sknRJEQOm9amuLplz",
+      "name": "Biology",
+      "reference": "B180",
+      "tags": [
+        "Natural Science",
+        "Plant"
+      ],
+      "specialization": "Ice Dwarfs",
+      "difficulty": "iq/vh",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "modifier": -6
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "s2Yk5p7jHazncS1k7",
+      "name": "Biology",
+      "reference": "B180",
+      "tags": [
+        "Natural Science",
+        "Plant"
+      ],
+      "specialization": "Ice Worlds",
+      "difficulty": "iq/vh",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "modifier": -6
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sUzgzcWdns1wP1QIX",
+      "name": "Biology",
+      "reference": "B180",
+      "tags": [
+        "Natural Science",
+        "Plant"
+      ],
+      "specialization": "Rock Worlds",
+      "difficulty": "iq/vh",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "modifier": -6
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sDCnvev0Gz5mZsPVL",
+      "name": "Cartography",
+      "reference": "B183",
+      "tags": [
+        "Exploration",
+        "Humanities",
+        "Outdoor",
+        "Social Sciences"
+      ],
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "modifier": -2
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Mathematics"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Surveying"
+          },
+          "modifier": -2
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Navigation"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sGC40g8YtqF9hFon2",
+      "name": "Falconry",
+      "reference": "B194",
+      "tags": [
+        "Animal"
+      ],
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Animal Handling"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Raptors"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sPvBimGWXwHJhAsRV",
+      "name": "Farming",
+      "reference": "B194",
+      "tags": [
+        "Plant"
+      ],
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Biology"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Gardening"
+          },
+          "modifier": -3
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sNWm0uSIRPTd6BTeE",
+      "name": "Fishing",
+      "reference": "B195",
+      "tags": [
+        "Exploration",
+        "Outdoor"
+      ],
+      "difficulty": "per/e",
+      "defaults": [
+        {
+          "type": "per",
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sYJMN8HjngYf_iOOT",
+      "name": "Gardening",
+      "reference": "B197",
+      "tags": [
+        "Plant"
+      ],
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Farming"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sKmKbo2LVH7MNnls0",
+      "name": "Herb Lore",
+      "reference": "B199",
+      "tags": [
+        "Plant"
+      ],
+      "difficulty": "iq/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "contains",
+              "qualifier": "naturalist"
+            }
+          }
+        ]
+      },
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sbF73cc6alIjqaqCk",
+      "name": "Hiking",
+      "reference": "B200",
+      "tags": [
+        "Athletic",
+        "Exploration",
+        "Outdoor"
+      ],
+      "difficulty": "ht/a",
+      "defaults": [
+        {
+          "type": "ht",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sdgebcsN8dmTkepWt",
+      "name": "Mimicry",
+      "reference": "B210",
+      "tags": [
+        "Animal",
+        "Arts",
+        "Entertainment",
+        "Exploration",
+        "Outdoor"
+      ],
+      "specialization": "Animal Sounds",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Mimicry"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Bird Calls"
+          },
+          "modifier": -6
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "s402KOSN-c_Hi3Et2",
+      "name": "Mimicry",
+      "reference": "B210",
+      "tags": [
+        "Animal",
+        "Arts",
+        "Entertainment",
+        "Exploration",
+        "Outdoor"
+      ],
+      "specialization": "Bird Calls",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Mimicry"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Animal Sounds"
+          },
+          "modifier": -6
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sla14XVM0d8_vPCBY",
+      "name": "Mount",
+      "reference": "B210",
+      "tags": [
+        "Animal",
+        "Athletic"
+      ],
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sPCJ-guUH-bg6f4HR",
+      "name": "Naturalist",
+      "reference": "DFA83",
+      "tags": [
+        "Animal",
+        "Exploration",
+        "Natural Science",
+        "Outdoor",
+        "Plant"
+      ],
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Biology"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "s_L7qOQGCg8y4zMSv",
+      "name": "Naturalist",
+      "reference": "B211",
+      "tags": [
+        "Animal",
+        "Exploration",
+        "Natural Science",
+        "Outdoor",
+        "Plant"
+      ],
+      "specialization": "@Planet type@",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Biology"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sPnuJGE5bORy7kSPZ",
+      "name": "Naturalist",
+      "reference": "B211",
+      "tags": [
+        "Animal",
+        "Exploration",
+        "Natural Science",
+        "Outdoor",
+        "Plant"
+      ],
+      "specialization": "Earthlike",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Biology"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sjzuWG1ditOyUjfTx",
+      "name": "Naturalist",
+      "reference": "B211",
+      "tags": [
+        "Animal",
+        "Exploration",
+        "Natural Science",
+        "Outdoor",
+        "Plant"
+      ],
+      "specialization": "Gas Giants",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Biology"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sBGShM_TKHk1V4YzY",
+      "name": "Naturalist",
+      "reference": "B211",
+      "tags": [
+        "Animal",
+        "Exploration",
+        "Natural Science",
+        "Outdoor",
+        "Plant"
+      ],
+      "specialization": "Hostile Terrestrial",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Biology"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "szbjP85eAm01yDLl-",
+      "name": "Naturalist",
+      "reference": "B211",
+      "tags": [
+        "Animal",
+        "Exploration",
+        "Natural Science",
+        "Outdoor",
+        "Plant"
+      ],
+      "specialization": "Ice Dwarfs",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Biology"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sCk6QyVNW1BDxIBNu",
+      "name": "Naturalist",
+      "reference": "B211",
+      "tags": [
+        "Animal",
+        "Exploration",
+        "Natural Science",
+        "Outdoor",
+        "Plant"
+      ],
+      "specialization": "Ice Worlds",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Biology"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sS-egw7e-RUJWD2b8",
+      "name": "Naturalist",
+      "reference": "B211",
+      "tags": [
+        "Animal",
+        "Exploration",
+        "Natural Science",
+        "Outdoor",
+        "Plant"
+      ],
+      "specialization": "Rock Worlds",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Biology"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sKTTAUj_vh9mKQvn-",
+      "name": "Navigation",
+      "reference": "DFA84",
+      "tags": [
+        "Exploration",
+        "Outdoor",
+        "Technical",
+        "Vehicle"
+      ],
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Cartography"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Seamanship"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "scMnib9fycvvZr1Fl",
+      "name": "Navigation",
+      "reference": "B211",
+      "tags": [
+        "Exploration",
+        "Outdoor",
+        "Technical",
+        "Vehicle"
+      ],
+      "specialization": "@Environment@",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Astronomy"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Navigation"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Land"
+          },
+          "modifier": -2
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Navigation"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Sea"
+          },
+          "modifier": -2
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "s0Aabkl2logNDXQQh",
+      "name": "Navigation",
+      "reference": "B211",
+      "tags": [
+        "Exploration",
+        "Outdoor",
+        "Technical",
+        "Vehicle"
+      ],
+      "specialization": "Air",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Astronomy"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Navigation"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Land"
+          },
+          "modifier": -2
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Navigation"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Sea"
+          },
+          "modifier": -2
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "szgUSEj5WAsDHRqZS",
+      "name": "Navigation",
+      "reference": "B211",
+      "tags": [
+        "Exploration",
+        "Outdoor",
+        "Technical",
+        "Vehicle"
+      ],
+      "specialization": "Land",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Cartography"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Mathematics"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Surveying"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Navigation"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Air"
+          },
+          "modifier": -2
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Navigation"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Sea"
+          },
+          "modifier": -2
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Navigation"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Underground"
+          },
+          "modifier": -2
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "s8B7vz00R2QHhCLxk",
+      "name": "Navigation",
+      "reference": "B211",
+      "tags": [
+        "Exploration",
+        "Outdoor",
+        "Technical",
+        "Vehicle"
+      ],
+      "specialization": "Sea",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Astronomy"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Seamanship"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Navigation"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Air"
+          },
+          "modifier": -2
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Navigation"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Land"
+          },
+          "modifier": -2
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "s9TCV0yZ9pXntLsuu",
+      "name": "Navigation",
+      "reference": "B211",
+      "tags": [
+        "Exploration",
+        "Outdoor",
+        "Technical",
+        "Vehicle"
+      ],
+      "specialization": "Space",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Astronomy"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Mathematics"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Applied"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Navigation"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Hyperspace"
+          },
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "ssQ7-k1NJlu8RMNkh",
+      "name": "Packing",
+      "reference": "B212",
+      "tags": [
+        "Animal"
+      ],
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Animal Handling"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Equines"
+          },
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "s2S_tdb-gAvp5JRbi",
+      "name": "Paleontology",
+      "reference": "B212",
+      "tags": [
+        "Humanities",
+        "Natural Science",
+        "Plant",
+        "Social Sciences"
+      ],
+      "specialization": "Paleobotany",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Biology"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Paleontology"
+          },
+          "modifier": -2
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sI2vMeS4IF7cetV3t",
+      "name": "Pharmacy",
+      "reference": "DFA85",
+      "tags": [
+        "Design",
+        "Invention",
+        "Medical",
+        "Plant"
+      ],
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Biology"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Herb Lore"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "modifier": -5
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "naturalist"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sXAs8csosk5uVPa5k",
+      "name": "Pharmacy",
+      "reference": "B213",
+      "tags": [
+        "Design",
+        "Invention",
+        "Medical",
+        "Plant"
+      ],
+      "specialization": "Herbal",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Biology"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Herb Lore"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "modifier": -5
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "naturalist"
+            }
+          }
+        ]
+      },
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sfGIGjlFmRWv5ePq-",
+      "name": "Prospecting",
+      "reference": "B216",
+      "tags": [
+        "Exploration",
+        "Outdoor"
+      ],
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geology"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "s4XkH5y2V3qaAFuJU",
+      "name": "Riding",
+      "reference": "B217",
+      "tags": [
+        "Animal"
+      ],
+      "specialization": "@Specialty@",
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Animal Handling"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Specialty@"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sw99zcvOML88XGXHk",
+      "name": "Riding",
+      "reference": "B217",
+      "tags": [
+        "Animal"
+      ],
+      "specialization": "Camel",
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Animal Handling"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Camel"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "s0WOAHMeC9u2PFkaS",
+      "name": "Riding",
+      "reference": "B217",
+      "tags": [
+        "Animal"
+      ],
+      "specialization": "Dolphin",
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Animal Handling"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Dolphin"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sxi7_6AQ-MifHT3mc",
+      "name": "Riding",
+      "reference": "B217",
+      "tags": [
+        "Animal"
+      ],
+      "specialization": "Dragon",
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Animal Handling"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Dragon"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sLYJW6Pv8sSM8w-5G",
+      "name": "Riding",
+      "reference": "B217",
+      "tags": [
+        "Animal"
+      ],
+      "specialization": "Equines",
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Animal Handling"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Equines"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "s7VmVPEM_vkEDUMyZ",
+      "name": "Riding",
+      "reference": "DFA87",
+      "tags": [
+        "Animal"
+      ],
+      "specialization": "Horse",
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Animal Handling"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Horse"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "shsg3clPZL8cUWxOR",
+      "name": "Skating",
+      "reference": "B220",
+      "tags": [
+        "Exploration",
+        "Outdoor"
+      ],
+      "difficulty": "ht/h",
+      "defaults": [
+        {
+          "type": "ht",
+          "modifier": -6
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sj9dzb9nAeY2zMJMX",
+      "name": "Skiing",
+      "reference": "B221",
+      "tags": [
+        "Athletic",
+        "Exploration",
+        "Outdoor"
+      ],
+      "difficulty": "ht/h",
+      "defaults": [
+        {
+          "type": "ht",
+          "modifier": -6
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sV-GnvJCG7uYPzt18",
+      "name": "Survival",
+      "reference": "B223",
+      "tags": [
+        "Exploration",
+        "Outdoor"
+      ],
+      "specialization": "@Any Aquatic@",
+      "difficulty": "per/a",
+      "defaults": [
+        {
+          "type": "per",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Bank"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Deep Ocean Vent"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Fresh-Water Lake"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Open Ocean"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Reef"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "River/Stream"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Salt-Water Sea"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Tropical Lagoon"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "stJHp3P4497Qjvetn",
+      "name": "Survival",
+      "reference": "B223",
+      "tags": [
+        "Exploration",
+        "Outdoor"
+      ],
+      "specialization": "@Any Environment@",
+      "difficulty": "per/a",
+      "defaults": [
+        {
+          "type": "per",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sk0aRchmrU-IRGCi0",
+      "name": "Survival",
+      "reference": "B223",
+      "tags": [
+        "Exploration",
+        "Outdoor"
+      ],
+      "specialization": "@Any Land@",
+      "difficulty": "per/a",
+      "defaults": [
+        {
+          "type": "per",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Arctic"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Desert"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Island/Beach"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Jungle"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Mountain"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Plains"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Swamplands"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Woodlands"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sNTlRbG2tME9RARZ5",
+      "name": "Survival",
+      "reference": "DFA90",
+      "tags": [
+        "Exploration",
+        "Outdoor"
+      ],
+      "specialization": "@Environment@",
+      "difficulty": "per/a",
+      "defaults": [
+        {
+          "type": "per",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Bank"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Deep Ocean Vent"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Fresh-Water Lake"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Open Ocean"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Reef"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "River/Stream"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Tropical Lagoon"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sH7dpSWsLAgqKp6N2",
+      "name": "Survival",
+      "reference": "B223",
+      "tags": [
+        "Exploration",
+        "Outdoor"
+      ],
+      "specialization": "Arctic",
+      "difficulty": "per/a",
+      "defaults": [
+        {
+          "type": "per",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Desert"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Island/Beach"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Jungle"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Mountain"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Plains"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Swamplands"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Woodlands"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sMJfEl_CSnvZnO1uk",
+      "name": "Survival",
+      "reference": "B223",
+      "tags": [
+        "Exploration",
+        "Outdoor"
+      ],
+      "specialization": "Bank",
+      "difficulty": "per/a",
+      "defaults": [
+        {
+          "type": "per",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Deep Ocean Vent"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Fresh-Water Lake"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Open Ocean"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Reef"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "River/Stream"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Salt-Water Sea"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Tropical Lagoon"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "s85je_3S5EnBmFosa",
+      "name": "Survival",
+      "reference": "B223",
+      "tags": [
+        "Exploration",
+        "Outdoor"
+      ],
+      "specialization": "Deep Ocean Vent",
+      "difficulty": "per/a",
+      "defaults": [
+        {
+          "type": "per",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Bank"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Fresh-Water Lake"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Open Ocean"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Reef"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "River/Stream"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Salt-Water Sea"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Tropical Lagoon"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "st6m52nzmaAILe4OO",
+      "name": "Survival",
+      "reference": "B223",
+      "tags": [
+        "Exploration",
+        "Outdoor"
+      ],
+      "specialization": "Desert",
+      "difficulty": "per/a",
+      "defaults": [
+        {
+          "type": "per",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Arctic"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Island/Beach"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Jungle"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Mountain"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Plains"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Swampland"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Woodlands"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sQ1QFnAjVgnSCpgGl",
+      "name": "Survival",
+      "reference": "B223",
+      "tags": [
+        "Exploration",
+        "Outdoor"
+      ],
+      "specialization": "Fresh-Water Lake",
+      "difficulty": "per/a",
+      "defaults": [
+        {
+          "type": "per",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Bank"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Deep Ocean Vent"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Open Ocean"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Reef"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "River/Stream"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Salt-Water Sea"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Tropical Lagoon"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "swMph00M6njbVh7Bu",
+      "name": "Survival",
+      "reference": "B223",
+      "tags": [
+        "Exploration",
+        "Outdoor"
+      ],
+      "specialization": "Island/Beach",
+      "difficulty": "per/a",
+      "defaults": [
+        {
+          "type": "per",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Tropical Lagoon"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Arctic"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Desert"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Jungle"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Mountain"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Plains"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Swampland"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Woodlands"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "s8g6arcjOWtKDkRgR",
+      "name": "Survival",
+      "reference": "B223",
+      "tags": [
+        "Exploration",
+        "Outdoor"
+      ],
+      "specialization": "Jungle",
+      "difficulty": "per/a",
+      "defaults": [
+        {
+          "type": "per",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Arctic"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Desert"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Mountain"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Plains"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Swampland"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Island/Beach"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Woodlands"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sqCGQSXC7GxIT8CI0",
+      "name": "Survival",
+      "reference": "B223",
+      "tags": [
+        "Exploration",
+        "Outdoor"
+      ],
+      "specialization": "Mountain",
+      "difficulty": "per/a",
+      "defaults": [
+        {
+          "type": "per",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Arctic"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Desert"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Island/Beach"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Jungle"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Plains"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Swampland"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Woodlands"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sc0bxYbuUKkqvGjxi",
+      "name": "Survival",
+      "reference": "B223",
+      "tags": [
+        "Exploration",
+        "Outdoor"
+      ],
+      "specialization": "Open Ocean",
+      "difficulty": "per/a",
+      "defaults": [
+        {
+          "type": "per",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Bank"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Deep Ocean Vent"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Fresh-Water Lake"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Reef"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "River/Stream"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Salt-Water Sea"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Tropical Lagoon"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "suMfXb42zivVjDDrV",
+      "name": "Survival",
+      "reference": "B223",
+      "tags": [
+        "Exploration",
+        "Outdoor"
+      ],
+      "specialization": "Plains",
+      "difficulty": "per/a",
+      "defaults": [
+        {
+          "type": "per",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Arctic"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Desert"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Island/Beach"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Jungle"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Mountain"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Swampland"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Woodlands"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sVGb1cSuKG1LQImOs",
+      "name": "Survival",
+      "reference": "B223",
+      "tags": [
+        "Exploration",
+        "Outdoor"
+      ],
+      "specialization": "Reef",
+      "difficulty": "per/a",
+      "defaults": [
+        {
+          "type": "per",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Bank"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Deep Ocean Vent"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Fresh-Water Lake"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Open Ocean"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "River/Stream"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Salt-Water Sea"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Tropical Lagoon"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sl6EojMQ6qp_fuZVN",
+      "name": "Survival",
+      "reference": "B223",
+      "tags": [
+        "Exploration",
+        "Outdoor"
+      ],
+      "specialization": "River/Stream",
+      "difficulty": "per/a",
+      "defaults": [
+        {
+          "type": "per",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Swampland"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Bank"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Deep Ocean Vent"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Fresh-Water Lake"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Open Ocean"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Reef"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Salt-Water Sea"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Tropical Lagoon"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sIZ6DapdsmLZVP1nJ",
+      "name": "Survival",
+      "reference": "B223",
+      "tags": [
+        "Exploration",
+        "Outdoor"
+      ],
+      "specialization": "Salt-Water Sea",
+      "difficulty": "per/a",
+      "defaults": [
+        {
+          "type": "per",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Bank"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Deep Ocean Vent"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Fresh-Water Lake"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Open Ocean"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Reef"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "River/Stream"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Tropical Lagoon"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sdsBAo812gMh8a0HA",
+      "name": "Survival",
+      "reference": "B223",
+      "tags": [
+        "Exploration",
+        "Outdoor"
+      ],
+      "specialization": "Swampland",
+      "difficulty": "per/a",
+      "defaults": [
+        {
+          "type": "per",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "River/Stream"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Arctic"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Desert"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Jungle"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Mountain"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Plains"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Island/Beach"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Woodlands"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sPNPYo6v3_GJW0eed",
+      "name": "Survival",
+      "reference": "B223",
+      "tags": [
+        "Exploration",
+        "Outdoor"
+      ],
+      "specialization": "Tropical Lagoon",
+      "difficulty": "per/a",
+      "defaults": [
+        {
+          "type": "per",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Island/Beach"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Bank"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Deep Ocean Vent"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Fresh-Water Lake"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Open Ocean"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Reef"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Salt-Water Sea"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "River/Stream"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "spz0BTmHz5DQdNcNe",
+      "name": "Survival",
+      "reference": "B223",
+      "tags": [
+        "Exploration",
+        "Outdoor"
+      ],
+      "specialization": "Woodlands",
+      "difficulty": "per/a",
+      "defaults": [
+        {
+          "type": "per",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Arctic"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Desert"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Island/Beach"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Jungle"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Mountain"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Plains"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Swampland"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sCvBdEGCnnStAr0I4",
+      "name": "Survival ",
+      "reference": "B223",
+      "tags": [
+        "Exploration",
+        "Outdoor"
+      ],
+      "specialization": "Salt-Water Sea",
+      "difficulty": "per/a",
+      "defaults": [
+        {
+          "type": "per",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Bank"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Deep Ocean Vent"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Fresh-Water Lake"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Open Ocean"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Reef"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "River/Stream"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Tropical Lagoon"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sqX053Ak-xr-u-qx2",
+      "name": "Swimming",
+      "reference": "B224",
+      "tags": [
+        "Athletic",
+        "Exploration",
+        "Outdoor"
+      ],
+      "difficulty": "ht/e",
+      "encumbrance_penalty_multiplier": 2,
+      "defaults": [
+        {
+          "type": "ht",
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sDhGhcG2Zqiw4IvSQ",
+      "name": "Teamster",
+      "reference": "B225",
+      "tags": [
+        "Animal",
+        "Vehicle"
+      ],
+      "specialization": "@Specialty@",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Animal Handling"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Specialty@"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Riding"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Specialty@"
+          },
+          "modifier": -2
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Teamster"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "spC4F41CF_sZt2bpu",
+      "name": "Teamster",
+      "reference": "B225",
+      "tags": [
+        "Animal",
+        "Vehicle"
+      ],
+      "specialization": "Equines",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Animal Handling"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Equines"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Riding"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Equines"
+          },
+          "modifier": -2
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "s8AN97cO7DssLnZHO",
+      "name": "Tracking",
+      "reference": "B226",
+      "tags": [
+        "Exploration",
+        "Outdoor"
+      ],
+      "difficulty": "per/a",
+      "defaults": [
+        {
+          "type": "per",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sWGaM-pPcAU5uKbKO",
+      "name": "Veterinary",
+      "reference": "B228",
+      "tags": [
+        "Animal",
+        "Medical"
+      ],
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Animal Handling"
+          },
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Physician"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Surgery"
+          },
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "snY0xGDsd3DFoUeF9",
+      "name": "Weather Sense",
+      "reference": "B209",
+      "tags": [
+        "Everyman",
+        "Exploration",
+        "Outdoor"
+      ],
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    }
+  ]
+}

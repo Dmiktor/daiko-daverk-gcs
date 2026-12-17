@@ -1,0 +1,2017 @@
+{
+  "file_type": "trait_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "txMwer3OhtSyt0CQu",
+      "name": "Armor Mastery",
+      "reference": "DFA28",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": 5,
+      "features": [
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "eye"
+          ],
+          "amount": 1
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "skull"
+          ],
+          "amount": 1
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "face"
+          ],
+          "amount": 1
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "neck"
+          ],
+          "amount": 1
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "torso"
+          ],
+          "amount": 1
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "vitals"
+          ],
+          "amount": 1
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "groin"
+          ],
+          "amount": 1
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "arm"
+          ],
+          "amount": 1
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "hand"
+          ],
+          "amount": 1
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "leg"
+          ],
+          "amount": 1
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "foot"
+          ],
+          "amount": 1
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "tail"
+          ],
+          "amount": 1
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "wing"
+          ],
+          "amount": 1
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "fin"
+          ],
+          "amount": 1
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "brain"
+          ],
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "tBM7CQlDCquOwu8ph",
+      "name": "Damage Resistance",
+      "reference": "B46,B47,P45,MA43,PSI14",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "MGg0_DT4sXhQBGz2t",
+          "name": "Special Enhancements",
+          "children": [
+            {
+              "id": "m3uRYHY2q3FWWZW99",
+              "name": "Absorption",
+              "reference": "B46",
+              "local_notes": "Enhances @Trait@",
+              "cost_adj": "80%",
+              "disabled": true
+            },
+            {
+              "id": "m7f7AGPQ7zQXhjlSx",
+              "name": "Absorption",
+              "reference": "B46",
+              "local_notes": "Healing only",
+              "cost_adj": "80%",
+              "disabled": true
+            },
+            {
+              "id": "midp_6F_sqcD1Fsqz",
+              "name": "Absorption",
+              "reference": "B46",
+              "local_notes": "Enhances any trait",
+              "cost_adj": "100%",
+              "disabled": true
+            },
+            {
+              "id": "mtzHSD-HEI4eLqD8z",
+              "name": "Force Field",
+              "reference": "B47",
+              "cost_adj": "20%",
+              "disabled": true
+            },
+            {
+              "id": "m5_u1ek5jyvvvm_5x",
+              "name": "Hardened",
+              "reference": "B47",
+              "local_notes": "Reduces armor divisor by <script>self.level === 1 ? \"1 step\" : `${self.level} steps`</script>: \"ignores DR\"→100→10→5→3→2→\"no divisor\"",
+              "cost_adj": "20%",
+              "levels": 1,
+              "disabled": true
+            },
+            {
+              "id": "mfz_QA95FNcs7WY0K",
+              "name": "Laminate",
+              "reference": "RSWL18",
+              "cost_adj": "10%",
+              "disabled": true
+            },
+            {
+              "id": "mUyi0gbMQK7SgAyRw",
+              "name": "Malediction-Proof",
+              "reference": "PSI14",
+              "cost_adj": "50%",
+              "disabled": true
+            },
+            {
+              "id": "mVr5QeYcIRtE4g0gE",
+              "name": "Maledictions Only",
+              "reference": "PSI14",
+              "disabled": true
+            },
+            {
+              "id": "mLItFeRAGSvvjenlJ",
+              "name": "Reflection",
+              "reference": "B47",
+              "cost_adj": "100%",
+              "disabled": true
+            },
+            {
+              "id": "mQ4XhUI9kVermHf5D",
+              "name": "Mental Resilience",
+              "reference": "PY103:8",
+              "tags": [
+                "Mad as Bones"
+              ],
+              "cost_adj": "+100%",
+              "disabled": true
+            }
+          ]
+        },
+        {
+          "id": "M_qnbZ8vwnzpX1tIj",
+          "name": "Special Limitations",
+          "children": [
+            {
+              "id": "mLcFzgeWC-dX9_1n9",
+              "name": "Ablative",
+              "reference": "B47",
+              "cost_adj": "-80%",
+              "disabled": true
+            },
+            {
+              "id": "MkZ1l4JfyhoZBwLaY",
+              "name": "Bane",
+              "reference": "H14",
+              "choice": {
+                "type": "count",
+                "qualifier": {
+                  "compare": "at_most",
+                  "qualifier": 1
+                }
+              },
+              "children": [
+                {
+                  "id": "mwyIYuzNpVSCsEz7M",
+                  "name": "Very Common",
+                  "reference": "H14,B46",
+                  "local_notes": "Very broad: melee, ranged, physical or energy attacks, or one power source (magic, psionics, etc.)",
+                  "nameables": {
+                    "Bane": {
+                      "label": "Bane",
+                      "tooltip": "The attack or material your DR doesn't protect against.",
+                      "options": [
+                        "Ranged Attacks",
+                        "Melee Attacks",
+                        "Physical Attacks",
+                        "Energy Attacks",
+                        "Chi",
+                        "Magic",
+                        "Psionics"
+                      ],
+                      "free_form": true,
+                      "not_blank": true
+                    }
+                  },
+                  "cost_adj": "-15%",
+                  "features": [
+                    {
+                      "type": "title_note",
+                      "text": "Bane, @Bane@"
+                    }
+                  ],
+                  "hide_notes": true,
+                  "disabled": true
+                },
+                {
+                  "id": "majfXXdi7RC4v28fn",
+                  "name": "Common",
+                  "reference": "H14,B46",
+                  "local_notes": "Broad: one damage type (burning, crushing, etc.), a class of substances (metal, stone, wood, etc.), or acid, cold, electricity, fire, etc.",
+                  "nameables": {
+                    "Bane": {
+                      "label": "Bane",
+                      "tooltip": "The attack or material your DR doesn't protect against.",
+                      "options": [
+                        "Burning",
+                        "Corrosion",
+                        "Crushing",
+                        "Cutting",
+                        "Impaling",
+                        "Piercing",
+                        "Toxic",
+                        "Metal",
+                        "Stone",
+                        "Water",
+                        "Wood",
+                        "Flesh",
+                        "Acid",
+                        "Cold",
+                        "Electricity",
+                        "Heat & Fire",
+                        "Magical Energy",
+                        "Silver or Wolfsbane"
+                      ],
+                      "free_form": true,
+                      "not_blank": true
+                    }
+                  },
+                  "cost_adj": "-10%",
+                  "features": [
+                    {
+                      "type": "title_note",
+                      "text": "Bane, @Bane@"
+                    }
+                  ],
+                  "hide_notes": true,
+                  "disabled": true
+                },
+                {
+                  "id": "mtLB8zcirRuOLD8bE",
+                  "name": "Occasional",
+                  "reference": "H14,B46",
+                  "local_notes": "Fairly specific: one common substance (steel, lead, etc.), one exotic class (lasers, disintegrators, etc.), or a narrower Common class",
+                  "nameables": {
+                    "Bane": {
+                      "label": "Bane",
+                      "tooltip": "The attack or material your DR doesn't protect against.",
+                      "options": [
+                        "Steel",
+                        "Lead",
+                        "Particle Beams",
+                        "Lasers",
+                        "Disintegrators",
+                        "Shaped Charges",
+                        "Magical Electricity",
+                        "Piercing Metal"
+                      ],
+                      "free_form": true,
+                      "not_blank": true
+                    }
+                  },
+                  "cost_adj": "-5%",
+                  "features": [
+                    {
+                      "type": "title_note",
+                      "text": "Bane, @Bane@"
+                    }
+                  ],
+                  "hide_notes": true,
+                  "disabled": true
+                },
+                {
+                  "id": "moeBwJ_WDqGa2SJZu",
+                  "name": "Rare",
+                  "reference": "H14,B46",
+                  "local_notes": "Very narrow: dragon fire, piercing lead, an uncommon substance (silver, etc.), etc.; only worth a quirk",
+                  "nameables": {
+                    "Bane": {
+                      "label": "Bane",
+                      "tooltip": "The attack or material your DR doesn't protect against.",
+                      "options": [
+                        "Charged Particle Beams",
+                        "Dragon's Fire",
+                        "Piercing Lead",
+                        "Ultraviolet Lasers",
+                        "Silver",
+                        "Blessed Weapons",
+                        "Wolfsbane"
+                      ],
+                      "free_form": true,
+                      "not_blank": true
+                    }
+                  },
+                  "cost_adj": "-1",
+                  "features": [
+                    {
+                      "type": "title_note",
+                      "text": "Bane, @Bane@"
+                    }
+                  ],
+                  "hide_notes": true,
+                  "disabled": true
+                }
+              ]
+            },
+            {
+              "id": "mAYN-xrtX4zHD4UtP",
+              "name": "Can't wear armor",
+              "reference": "B47",
+              "cost_adj": "-40%",
+              "disabled": true
+            },
+            {
+              "id": "mRcOY9MhRL4JAFfm3",
+              "name": "Directional",
+              "reference": "B47",
+              "local_notes": "Front",
+              "cost_adj": "-20%",
+              "disabled": true
+            },
+            {
+              "id": "mzGiqJnlmTIyLc4m-",
+              "name": "Directional",
+              "reference": "B47",
+              "local_notes": "@Direction: Back, Right, Left, Top or Underside@",
+              "cost_adj": "-40%",
+              "disabled": true
+            },
+            {
+              "id": "mQBBFIEljF9UKalke",
+              "name": "Flexible",
+              "reference": "B47",
+              "cost_adj": "-20%",
+              "disabled": true
+            },
+            {
+              "id": "MZ1Mw1ahQQrenmYiv",
+              "name": "Limited",
+              "reference": "B46",
+              "choice": {
+                "type": "count",
+                "qualifier": {
+                  "compare": "at_most",
+                  "qualifier": 1
+                }
+              },
+              "children": [
+                {
+                  "id": "mII_ElQMLB_qWYjo9",
+                  "name": "Very Common",
+                  "reference": "B46",
+                  "local_notes": "Very broad: melee, ranged, physical or energy attacks, or one power source (magic, psionics, etc.)",
+                  "nameables": {
+                    "Attack Form": {
+                      "label": "Attack Form",
+                      "tooltip": "The attack form your DR protects against.",
+                      "options": [
+                        "Ranged Attacks",
+                        "Melee Attacks",
+                        "Physical Attacks",
+                        "Energy Attacks",
+                        "Chi",
+                        "Magic",
+                        "Psionics"
+                      ],
+                      "free_form": true,
+                      "not_blank": true
+                    }
+                  },
+                  "cost_adj": "-20%",
+                  "features": [
+                    {
+                      "type": "title_note",
+                      "text": "Limited, @Attack Form@"
+                    }
+                  ],
+                  "hide_notes": true,
+                  "disabled": true
+                },
+                {
+                  "id": "m6RO0uZO92YhheDMi",
+                  "name": "Common",
+                  "reference": "B46",
+                  "local_notes": "Broad: one damage type (burning, crushing, etc.), a class of substances (metal, stone, wood, etc.), or acid, cold, electricity, fire, etc.",
+                  "nameables": {
+                    "Attack Form": {
+                      "label": "Attack Form",
+                      "tooltip": "The attack form your DR protects against.",
+                      "options": [
+                        "Burning",
+                        "Corrosion",
+                        "Crushing",
+                        "Cutting",
+                        "Impaling",
+                        "Piercing",
+                        "Toxic",
+                        "Metal",
+                        "Stone",
+                        "Water",
+                        "Wood",
+                        "Flesh",
+                        "Acid",
+                        "Cold",
+                        "Electricity",
+                        "Heat & Fire",
+                        "Magical Energy"
+                      ],
+                      "free_form": true,
+                      "not_blank": true
+                    }
+                  },
+                  "cost_adj": "-40%",
+                  "features": [
+                    {
+                      "type": "title_note",
+                      "text": "Limited, @Attack Form@"
+                    }
+                  ],
+                  "hide_notes": true,
+                  "disabled": true
+                },
+                {
+                  "id": "mY_FUR9KG1RtIK74K",
+                  "name": "Occasional",
+                  "reference": "B46",
+                  "local_notes": "Fairly specific: one common substance (steel, lead, etc.), one exotic class (lasers, disintegrators, etc.), or a narrower Common class",
+                  "nameables": {
+                    "Attack Form": {
+                      "label": "Attack Form",
+                      "tooltip": "The attack form your DR protects against.",
+                      "options": [
+                        "Steel",
+                        "Lead",
+                        "Particle Beams",
+                        "Lasers",
+                        "Disintegrators",
+                        "Shaped Charges",
+                        "Magical Electricity",
+                        "Piercing Metal"
+                      ],
+                      "free_form": true,
+                      "not_blank": true
+                    }
+                  },
+                  "cost_adj": "-60%",
+                  "features": [
+                    {
+                      "type": "title_note",
+                      "text": "Limited, @Attack Form@"
+                    }
+                  ],
+                  "hide_notes": true,
+                  "disabled": true
+                },
+                {
+                  "id": "mZhZVC25BV3v85wcM",
+                  "name": "Rare",
+                  "reference": "B46",
+                  "local_notes": "Very narrow: dragon fire, piercing lead, an uncommon substance (silver, etc.), etc.",
+                  "nameables": {
+                    "Attack Form": {
+                      "label": "Attack Form",
+                      "tooltip": "The attack form your DR protects against.",
+                      "options": [
+                        "Charged Particle Beams",
+                        "Dragon's Fire",
+                        "Piercing Lead",
+                        "Ultraviolet Lasers",
+                        "Silver",
+                        "Blessed Weapons"
+                      ],
+                      "free_form": true,
+                      "not_blank": true
+                    }
+                  },
+                  "cost_adj": "-80%",
+                  "features": [
+                    {
+                      "type": "title_note",
+                      "text": "Limited, @Attack Form@"
+                    }
+                  ],
+                  "hide_notes": true,
+                  "disabled": true
+                }
+              ]
+            },
+            {
+              "id": "mKyktQ4ZLbqF6xrnm",
+              "name": "Partial (@Location, 1 level per -1 Per Hit Modifier, Torso is -10% thus level 1@)",
+              "reference": "B47",
+              "cost_adj": "-10%",
+              "disabled": true
+            },
+            {
+              "id": "mwutzFnTr73bBBFoc",
+              "name": "Semi-Ablative",
+              "reference": "B47",
+              "cost_adj": "-20%",
+              "disabled": true
+            },
+            {
+              "id": "mc7f82BaX2Db4SYw5",
+              "name": "Tough Skin",
+              "reference": "B47",
+              "local_notes": "Effects that just require skin contact or a scratch ignore this DR",
+              "cost_adj": "-40%",
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "points_per_level": 5,
+      "features": [
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "all"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "eye"
+          ],
+          "amount": -1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tZLOVLRuHuwbHKLeO",
+      "name": "Diffuse",
+      "reference": "DFM10",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mfSp3uUye2PEKN-yJ",
+          "name": "Infiltration",
+          "reference": "DFM10",
+          "cost_adj": "40%",
+          "disabled": true
+        }
+      ],
+      "base_points": 100
+    },
+    {
+      "id": "tniPYGT5yBu_YO-5i",
+      "name": "Doesn't Eat or Drink",
+      "reference": "B50",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": 10
+    },
+    {
+      "id": "tCDmpYLDho_bTHPzC",
+      "name": "Doesn't Sleep",
+      "reference": "B50",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": 20
+    },
+    {
+      "id": "t-gMcEEpPxAKL3fNa",
+      "name": "Dragon Skin",
+      "reference": "DFA31",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": 5,
+      "features": [
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "skull"
+          ],
+          "amount": 2
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "face"
+          ],
+          "amount": 2
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "neck"
+          ],
+          "amount": 2
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "torso"
+          ],
+          "amount": 2
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "vitals"
+          ],
+          "amount": 2
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "groin"
+          ],
+          "amount": 2
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "arm"
+          ],
+          "amount": 2
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "hand"
+          ],
+          "amount": 2
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "leg"
+          ],
+          "amount": 2
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "foot"
+          ],
+          "amount": 2
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "tail"
+          ],
+          "amount": 2
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "wing"
+          ],
+          "amount": 2
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "fin"
+          ],
+          "amount": 2
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "brain"
+          ],
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "id": "tbyjhV9fWTf0DMlId",
+      "name": "Elastic Skin",
+      "reference": "B51,P48",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": 20,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "disguise"
+          },
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "id": "t7zS67q8NtI-1dxjO",
+      "name": "Extended Lifespan",
+      "reference": "B53",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "points_per_level": 2,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "t1eAntdakWur8L5qm",
+      "name": "Extra Life",
+      "reference": "B55",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "m0fC1YXNCyeDNMrg5",
+          "name": "Copy",
+          "reference": "B55",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mpu4UbZmI6zFrA4vd",
+          "name": "Requires Body",
+          "reference": "B55",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mvWKgxYjWPCp5ecpI",
+          "name": "Requires Body",
+          "reference": "B55",
+          "local_notes": "@Illegal, rare or expensive body@",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "mVQ0QyzSC1m-aCUDP",
+          "name": "Brain Pod",
+          "reference": "RSWL19",
+          "cost_adj": "-20%",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 25,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tmeNenVv-chI3oROF",
+      "name": "Faith Healing",
+      "reference": "DFA21",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental"
+      ],
+      "base_points": 33
+    },
+    {
+      "id": "tJe-MKLmyZGJo5kWM",
+      "name": "Filter Lungs",
+      "reference": "B55",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": 5
+    },
+    {
+      "id": "twnqyasTcfPEu-Htb",
+      "name": "Healing",
+      "reference": "B59,P51,PSI14",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mtakkSyssGiQXZrox",
+          "name": "Faith Healing",
+          "reference": "B59",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "mBiXQfSKOOLh_2rkN",
+          "name": "Xenohealing",
+          "reference": "B59",
+          "local_notes": "All Mammals",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "mAMOTHqo0P4TYKCKU",
+          "name": "Xenohealing",
+          "reference": "B59",
+          "local_notes": "All Earthly Life",
+          "cost_adj": "40%",
+          "disabled": true
+        },
+        {
+          "id": "mVQnXCAo-qlxo-wWn",
+          "name": "Xenohealing",
+          "reference": "B59",
+          "local_notes": "All Carbon-Based Life",
+          "cost_adj": "60%",
+          "disabled": true
+        },
+        {
+          "id": "mBbrZ7Thz8tIV3G1z",
+          "name": "Xenohealing",
+          "reference": "B59",
+          "local_notes": "Anything Alive",
+          "cost_adj": "80%",
+          "disabled": true
+        },
+        {
+          "id": "mcJf3Gz9gUZzho2Zp",
+          "name": "Xenohealing",
+          "reference": "B59",
+          "local_notes": "Anything Animate",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "m1mi6DTY-look5uM7",
+          "name": "Disease Only",
+          "reference": "B59",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "mWjzNkmDJyqvjVgMa",
+          "name": "Injuries Only",
+          "reference": "B59",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mp-aiKB9tRZbyNiV3",
+          "name": "Own Race Only",
+          "reference": "B59",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "m5FaCR7I9_ZYMoyC_",
+          "name": "Psychic Healing",
+          "reference": "B59",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mJKC3V7Z1rJXu3QY7",
+          "name": "Affects Self",
+          "reference": "P51",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mTH32i2bG_vDGqA0z",
+          "name": "Cure Affliction",
+          "reference": "P51",
+          "cost_adj": "60%",
+          "disabled": true
+        },
+        {
+          "id": "mGHfR0_cU-A8caUF9",
+          "name": "Affliction Only",
+          "reference": "P51",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "mWUP_cdEpiuyXFKz4",
+          "name": "Capped",
+          "reference": "P51",
+          "local_notes": "2 FP",
+          "cost_adj": "-25%",
+          "disabled": true
+        },
+        {
+          "id": "mc-_H6-vCiMJxLKrD",
+          "name": "Capped",
+          "reference": "P51",
+          "local_notes": "4 FP",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mk44WJyBH1SuzOoj_",
+          "name": "Capped",
+          "reference": "P51",
+          "local_notes": "6 FP",
+          "cost_adj": "-15%",
+          "disabled": true
+        },
+        {
+          "id": "mdhsk_j4VJvENJ4TK",
+          "name": "Capped",
+          "reference": "P51",
+          "local_notes": "8 FP",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "m1jqlj18QXVITmpx9",
+          "name": "Capped",
+          "reference": "P51",
+          "local_notes": "10 FP",
+          "cost_adj": "-5%",
+          "disabled": true
+        },
+        {
+          "id": "ml67ECpzMjzWqviE6",
+          "name": "Empathic",
+          "reference": "P51",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mSzz0TYi416wHEcrq",
+          "name": "Restore Limbs",
+          "reference": "PSI14",
+          "cost_adj": "80%",
+          "disabled": true
+        },
+        {
+          "id": "mHIRmjwpsAmhD_IXo",
+          "name": "Psychiatric Healing",
+          "reference": "PY103:8",
+          "tags": [
+            "Mad as Bones"
+          ],
+          "cost_adj": "+100%",
+          "disabled": true
+        },
+        {
+          "id": "m0EzoS-Ir-K9haBks",
+          "name": "Psychiatric Healing Only",
+          "reference": "PY103:8",
+          "tags": [
+            "Mad as Bones"
+          ],
+          "cost_adj": "+0%",
+          "disabled": true
+        }
+      ],
+      "base_points": 30
+    },
+    {
+      "id": "tEni4uBD2u1p5WUdU",
+      "name": "Homogenous",
+      "reference": "DFM11",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": 40
+    },
+    {
+      "id": "tqp-3-GSJO_ZlPvl7",
+      "name": "Injury Reduction",
+      "reference": "DFM11",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": 25,
+      "points_per_level": 25,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tpHNBIT6D0vpvEYjP",
+      "name": "Injury Tolerance",
+      "reference": "B60,P52,MA45",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mIOdd3ChA7Y3norLU",
+          "name": "Diffuse",
+          "reference": "B60",
+          "local_notes": "Immune to crippling injuries. Brain, Vitals and Groin cannot be targeted. Most foes cannot slam or grapple you (GM's decision). Do not bleed. Unaffected by blood-borne toxins. Immune to attacks that rely on cutting off blood to part of your body. Impaling and piercing attacks of any size never do more than 1 HP of injury, regardless of penetrating damage. Other attacks never do more than 2 HP of injury. Exception: Area-effect, cone, and explosion attacks cause normal injury",
+          "cost_adj": "100",
+          "disabled": true
+        },
+        {
+          "id": "mqPneCvMz6dgK7TiD",
+          "name": "Homogenous",
+          "reference": "B60",
+          "local_notes": "Altered wound modifiers: imp & pi++ are x1/2, pi+ is x1/3, pi is x1/5, pi- is x1/10",
+          "cost_adj": "40",
+          "disabled": true
+        },
+        {
+          "id": "mmKd-bd8Av17DyvVb",
+          "name": "No Blood",
+          "reference": "B61",
+          "local_notes": "Do not bleed, unaffected by blood-borne toxins, immune to attacks that rely on cutting off blood to part of your body",
+          "cost_adj": "5",
+          "disabled": true
+        },
+        {
+          "id": "m9SGil3-RU2zRIXUr",
+          "name": "No Brain",
+          "reference": "B61",
+          "local_notes": "Brain cannot be targeted. Blows to the skull or eye are treated like blows to the face, except that eye injury can still cripple the eye",
+          "cost_adj": "5",
+          "disabled": true
+        },
+        {
+          "id": "meW-_TmHsRcI33G6E",
+          "name": "No Eyes",
+          "reference": "B61",
+          "local_notes": "Eyes may not be targeted. Immune to blinding attacks",
+          "cost_adj": "5",
+          "disabled": true
+        },
+        {
+          "id": "motYeJQm8Kbj0V0Nc",
+          "name": "No Head",
+          "reference": "B61",
+          "local_notes": "Skull, Brain and Face cannot be targeted",
+          "cost_adj": "7",
+          "disabled": true
+        },
+        {
+          "id": "mHK77iG3zHWm5i6KY",
+          "name": "No Neck",
+          "reference": "B61",
+          "local_notes": "Neck may not be targeted and cannot be decapitated, choked or strangled",
+          "cost_adj": "5",
+          "disabled": true
+        },
+        {
+          "id": "mmnCrulYZKNSIf6sb",
+          "name": "No Vitals",
+          "reference": "B61",
+          "local_notes": "Attacks to the Vitals or Groin are treated as attacks to the Torso",
+          "cost_adj": "5",
+          "disabled": true
+        },
+        {
+          "id": "mS95bLmTHdAGLqlrj",
+          "name": "Unliving",
+          "reference": "B61",
+          "local_notes": "Altered wound modifiers: imp & pi++ are x1, pi+ is x1/2, pi is x1/3, pi- is x1/5",
+          "cost_adj": "20",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "t80vNxaMSlpmYA8jh",
+      "name": "Injury Tolerance (Damage Reduction)",
+      "reference": "P53",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mghHdn__EnesU8wLs",
+          "name": "Limited",
+          "reference": "B46",
+          "local_notes": "@Common Attack Form@",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "mdfdfGgrjGEWs2Zxw",
+          "name": "Limited",
+          "reference": "B46",
+          "local_notes": "@Occasional Attack Form@",
+          "cost_adj": "-60%",
+          "disabled": true
+        },
+        {
+          "id": "mxBen7K_26-YEF11V",
+          "name": "Limited",
+          "reference": "B46",
+          "local_notes": "@Rare Attack Form@",
+          "cost_adj": "-80%",
+          "disabled": true
+        },
+        {
+          "id": "mEdSpD87Pkqom9xt3",
+          "name": "Limited",
+          "reference": "B46",
+          "local_notes": "@Very Common Attack Form@",
+          "cost_adj": "-20%",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 25,
+      "can_level": true,
+      "levels": 2
+    },
+    {
+      "id": "tpi-iR-EKdv5oPQa5",
+      "name": "Injury Tolerance (Independent Body Parts)",
+      "reference": "P53",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mMDA3AQ6NKXDI2e1y",
+          "name": "Detachable Head",
+          "reference": "P52",
+          "cost_adj": "15%",
+          "disabled": true
+        },
+        {
+          "id": "mgxj7cywL1SbTApPz",
+          "name": "Instant Reattachment",
+          "reference": "P52",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "m9hS3uHxT76SyRJBz",
+          "name": "No Reattachment",
+          "reference": "P52",
+          "cost_adj": "-60%",
+          "disabled": true
+        },
+        {
+          "id": "mxNacZCqbTCnbqQx1",
+          "name": "Reattachment Only",
+          "reference": "P52",
+          "cost_adj": "-50%",
+          "disabled": true
+        }
+      ],
+      "base_points": 35
+    },
+    {
+      "id": "tMVhd_BVKTSByeI3M",
+      "name": "Metabolism Control",
+      "reference": "B68,P60",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "miDdb8h__uyt07XD2",
+          "name": "Hibernation",
+          "reference": "B68",
+          "cost_adj": "-60%",
+          "disabled": true
+        },
+        {
+          "id": "mwHcblNxI4bZnrpNZ",
+          "name": "Mastery",
+          "reference": "P60",
+          "cost_adj": "40%",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tC0uHVdtiqn_gLAGB",
+      "name": "Nictitating Membrane",
+      "reference": "B71",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "points_per_level": 1,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to all HT rolls concerned with eye damage",
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "eye"
+          ],
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tJBcLeRkJ3HLB0VrE",
+      "name": "No Blood",
+      "reference": "DFM11",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": 5
+    },
+    {
+      "id": "t6Py505Q2EaZmUt45",
+      "name": "No Brain",
+      "reference": "DFM11",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": 5
+    },
+    {
+      "id": "tiDreNwyp94tKPbqY",
+      "name": "No Eyes",
+      "reference": "DFM11",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": 5
+    },
+    {
+      "id": "thCxmCR_AkI6yLUzz",
+      "name": "No Head",
+      "reference": "DFM11",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": 7
+    },
+    {
+      "id": "t8tJN8FXw9h2_VBji",
+      "name": "No Neck",
+      "reference": "DFM11",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": 5
+    },
+    {
+      "id": "tx6VvM4yIeZmNav5y",
+      "name": "No Vitals",
+      "reference": "DFM11",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": 5
+    },
+    {
+      "id": "tlOja77CXf5xy8khG",
+      "name": "Pressure Support",
+      "reference": "B77",
+      "local_notes": "<script>\nswitch (self.level) {\n    case 1:\n        \"Can survive pressures up to 10 times your normal.\";\n        break;\n    case 2:\n        \"Can survive pressures up to 100 times your normal.\";\n        break;\n    case 3:\n        \"Immune to the effects of high pressure.\";\n        break;\n}\n</script>",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "points_per_level": 5,
+      "max_levels": "3",
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tOS1K06CxaoLyuuz6",
+      "name": "Radiation Tolerance",
+      "reference": "B79,P70",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mYoTGPZmS24NMa-ai",
+          "name": "Extended",
+          "reference": "P70",
+          "local_notes": "@Type@",
+          "cost_adj": "30%",
+          "disabled": true
+        },
+        {
+          "id": "mw6E5PDB_jpHAzNpL",
+          "name": "PF: 2",
+          "reference": "B79",
+          "cost_adj": "5",
+          "disabled": true
+        },
+        {
+          "id": "miL2qpJE7zp8Q5Ez7",
+          "name": "PF: 5",
+          "reference": "B79",
+          "cost_adj": "10",
+          "disabled": true
+        },
+        {
+          "id": "mobeZhMSgj7wQNIfF",
+          "name": "PF: 10",
+          "reference": "B79",
+          "cost_adj": "15",
+          "disabled": true
+        },
+        {
+          "id": "mV6D6EJHx3HpdDzF9",
+          "name": "PF: 20",
+          "reference": "B79",
+          "cost_adj": "20",
+          "disabled": true
+        },
+        {
+          "id": "mtFf_A0Wmln88e-W6",
+          "name": "PF: 50",
+          "reference": "B79",
+          "cost_adj": "25",
+          "disabled": true
+        },
+        {
+          "id": "mhf6hbkLWQlwCjpCc",
+          "name": "PF: 100",
+          "reference": "B79",
+          "cost_adj": "30",
+          "disabled": true
+        },
+        {
+          "id": "mEaNrjmTsx8L_R-0U",
+          "name": "PF: 200",
+          "reference": "B79",
+          "cost_adj": "35",
+          "disabled": true
+        },
+        {
+          "id": "mcDJri8j0XCIJDm3M",
+          "name": "PF: 500",
+          "reference": "B79",
+          "cost_adj": "40",
+          "disabled": true
+        },
+        {
+          "id": "mC330feW6QxShYS9k",
+          "name": "PF: 1000",
+          "reference": "B79",
+          "cost_adj": "45",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tdTraqmIn5b2TJnih",
+      "name": "Recovery",
+      "reference": "B80",
+      "local_notes": "When determining the length of time you remain unconscious for any reason, divide all times by 60",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": 10
+    },
+    {
+      "id": "tewKr11sMz0k7E8L8",
+      "name": "Regeneration",
+      "reference": "B80,P70,MA47",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "ma53_qrcQhWKY-Np6",
+          "name": "Slow",
+          "reference": "B80",
+          "local_notes": "You recover 1 HP per 12 hours",
+          "cost_adj": "10",
+          "disabled": true
+        },
+        {
+          "id": "mHWKedyQ4Ye8W5kWR",
+          "name": "Regular",
+          "reference": "B80",
+          "local_notes": "You recover 1 HP per hour",
+          "cost_adj": "25",
+          "disabled": true
+        },
+        {
+          "id": "mEbpT9CNYzCZMiG6A",
+          "name": "Fast",
+          "reference": "B80",
+          "local_notes": "You recover 1 HP per minute",
+          "cost_adj": "50",
+          "disabled": true
+        },
+        {
+          "id": "mLPPGt_op2ipAK79z",
+          "name": "Very Fast",
+          "reference": "B80",
+          "local_notes": "You recover 1 HP per second",
+          "cost_adj": "100",
+          "disabled": true
+        },
+        {
+          "id": "mA-HEnIPXxPsI67FF",
+          "name": "Extreme",
+          "reference": "B80",
+          "local_notes": "You recover 10 HP per second",
+          "cost_adj": "150",
+          "disabled": true
+        },
+        {
+          "id": "mn0hltp84e0DoiEr4",
+          "name": "Heals Radiation",
+          "reference": "B80",
+          "cost_adj": "40%",
+          "disabled": true
+        },
+        {
+          "id": "mTPM1QkLLTfKrAmqn",
+          "name": "Radiation Only",
+          "reference": "B80",
+          "cost_adj": "-60%",
+          "disabled": true
+        },
+        {
+          "id": "mHikLop_gnSfxnh_T",
+          "name": "Fatigue Recovery",
+          "reference": "P70",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mOY-c2lHn87Zx54zR",
+          "name": "Fatigue Only",
+          "reference": "P70",
+          "disabled": true
+        },
+        {
+          "id": "mj0BdIDPHOS5VUc-1",
+          "name": "Limited: @Advantage@ Only",
+          "reference": "P70",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "m-UNb0T6wYW9yKHBJ",
+          "name": "Bane",
+          "reference": "H18",
+          "local_notes": "@Common or Very Common@",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mAWB4jMgVeJWwLxVS",
+          "name": "Bane",
+          "reference": "H18",
+          "local_notes": "@Occasional@",
+          "cost_adj": "-30%",
+          "disabled": true
+        },
+        {
+          "id": "mYgpzoHiAxfoi7Oj7",
+          "name": "Bane",
+          "reference": "H18",
+          "local_notes": "@Rare@",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "t2N-UtfYFOLD3-CRU",
+      "name": "Regrowth",
+      "reference": "B80,P71",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mWCTjWWeX0egjwjK_",
+          "name": "Minor",
+          "reference": "B80",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mjVPh8UNZDeZJ1Y1C",
+          "name": "Doubling",
+          "reference": "P71",
+          "local_notes": "@Body Part@ Only",
+          "cost_adj": "25%",
+          "disabled": true
+        },
+        {
+          "id": "m3M74zy5rPs5146xp",
+          "name": "Doubling",
+          "reference": "P71",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mezer7HmYeubCE84q",
+          "name": "Reattachment",
+          "reference": "P71",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mEXClhP3S5CB5fUjM",
+          "name": "Bane",
+          "reference": "P71",
+          "local_notes": "@Rare@",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mLgLXeP6SActaa_X3",
+          "name": "Bane",
+          "reference": "P71",
+          "local_notes": "@Occasional@",
+          "cost_adj": "-30%",
+          "disabled": true
+        },
+        {
+          "id": "m1CWUo5m6-ugd9vZe",
+          "name": "Bane",
+          "reference": "P71",
+          "local_notes": "@Common or Very Common@",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "m0evhVgVrHG4ru7du",
+          "name": "Reattachment Only",
+          "reference": "P71",
+          "cost_adj": "-50%",
+          "disabled": true
+        }
+      ],
+      "base_points": 40
+    },
+    {
+      "id": "t_ZBrEQmcbZkk-meb",
+      "name": "Sealed",
+      "reference": "B82",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": 15
+    },
+    {
+      "id": "thaLLwA4FjrCZnuwm",
+      "name": "Tough Skin",
+      "reference": "DFA16",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "points_per_level": 3,
+      "features": [
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "skull"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "face"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "neck"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "torso"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "vitals"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "groin"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "arm"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "hand"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "leg"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "foot"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "tail"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "wing"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "fin"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "brain"
+          ],
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tcpMJQAwvRJsjT3Qo",
+      "name": "Unaging",
+      "reference": "B95,PSI18",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mXTz9HttU9zLCycU3",
+          "name": "Age Control",
+          "reference": "B95",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "mRBqM_Pz-rIp-OdPz",
+          "name": "IQ Only",
+          "reference": "RSWL24",
+          "cost_adj": "-75%",
+          "disabled": true
+        },
+        {
+          "id": "m7c4t_NiPocSz7oyE",
+          "name": "Halt Aging, Weekly",
+          "reference": "PSI18",
+          "cost_adj": "80%",
+          "disabled": true
+        },
+        {
+          "id": "mLIvoZ8YcZUVmuP6_",
+          "name": "Halt Aging, Monthly",
+          "reference": "PSI18",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mVQDB7idZQXYiTOd-",
+          "name": "Halt Aging, Yearly",
+          "reference": "PSI18",
+          "cost_adj": "130%",
+          "disabled": true
+        },
+        {
+          "id": "mx7jGYTYWlmiY0BT9",
+          "name": "Life Extension",
+          "reference": "PSI18",
+          "cost_adj": "-30%",
+          "disabled": true
+        }
+      ],
+      "base_points": 15
+    },
+    {
+      "id": "t4uACVokO1K04xsva",
+      "name": "Universal Digestion",
+      "reference": "B95,P86",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mwDX_tQsAihKiK0T4",
+          "name": "Matter Eater",
+          "reference": "P86",
+          "cost_adj": "300%",
+          "disabled": true
+        }
+      ],
+      "base_points": 5
+    },
+    {
+      "id": "tucVyhv8qbY_-0TeI",
+      "name": "Unkillable",
+      "reference": "B95",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mpIX7EO40Gxic-52W",
+          "name": "Achilles' Heel",
+          "reference": "B95",
+          "local_notes": "@Rare Achilles' Heel@",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mdVGncI-40AyvcUHX",
+          "name": "Achilles' Heel",
+          "reference": "B95",
+          "local_notes": "@Occasional Achilles' Heel@",
+          "cost_adj": "-30%",
+          "disabled": true
+        },
+        {
+          "id": "mDzTln9g9PhrIvU1V",
+          "name": "Achilles' Heel",
+          "reference": "B95",
+          "local_notes": "@Common Achilles' Heel@",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mQRYrz5qXdGH1hAyL",
+          "name": "Hindrance",
+          "reference": "B95",
+          "local_notes": "@Rare Hindrance@",
+          "cost_adj": "-5%",
+          "disabled": true
+        },
+        {
+          "id": "mYk_1V0_oLc0EKBvt",
+          "name": "Hindrance",
+          "reference": "B95",
+          "local_notes": "@Occasional Hindrance@",
+          "cost_adj": "-15%",
+          "disabled": true
+        },
+        {
+          "id": "mD9wmGL2pTOigLrIk",
+          "name": "Hindrance",
+          "reference": "B95",
+          "local_notes": "@Common Hindrance@",
+          "cost_adj": "-25%",
+          "disabled": true
+        },
+        {
+          "id": "m5yANcGTNo4w6gcDl",
+          "name": "Reincarnation",
+          "reference": "B95",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mDSFg7-UzeH0VA6dM",
+          "name": "Trigger",
+          "reference": "B95",
+          "local_notes": "@Rare Trigger@",
+          "cost_adj": "-25%",
+          "disabled": true
+        },
+        {
+          "id": "mOf7mkEL1J6zRXV_6",
+          "name": "Trigger",
+          "reference": "B95",
+          "local_notes": "@Occasional Trigger@",
+          "cost_adj": "-15%",
+          "disabled": true
+        },
+        {
+          "id": "msyo-tXmyw_BWSigQ",
+          "name": "Trigger",
+          "reference": "B95",
+          "local_notes": "@Common Trigger@",
+          "cost_adj": "-5%",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 50,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tJvV04jiFuKnz1rXr",
+      "name": "Unkillable (Total)",
+      "reference": "DFM12",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "m5XfOtVmAkmOp8ipc",
+          "name": "Achilles' Heel",
+          "reference": "DFM12",
+          "local_notes": "@Rare Achilles' Heel@",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "m6miM_HDfodBZNkUe",
+          "name": "Achilles' Heel",
+          "reference": "DFM12",
+          "local_notes": "@Occasional Achilles' Heel@",
+          "cost_adj": "-30%",
+          "disabled": true
+        },
+        {
+          "id": "mufat-B5fFlliwLW3",
+          "name": "Achilles' Heel",
+          "reference": "DFM12",
+          "local_notes": "@Common Achilles' Heel@",
+          "cost_adj": "-50%",
+          "disabled": true
+        }
+      ],
+      "base_points": 100
+    },
+    {
+      "id": "tkLxZr-X3O57dA59Y",
+      "name": "Unliving",
+      "reference": "DFM12",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": 20
+    }
+  ]
+}

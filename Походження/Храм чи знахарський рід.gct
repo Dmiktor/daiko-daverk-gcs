@@ -1,0 +1,117 @@
+{
+  "file_type": "template",
+  "version": 5,
+  "id": "BJepsq1zszq-Kloq-",
+  "skills": [
+    {
+      "id": "Sy2ehjSnrayC45BRz",
+      "name": "Храм чи знахарський рід",
+      "local_notes": "Походження, 10 очок. Виріс біля обрядів і духів: свічки, сіль, пісні декадам. Знаєш, що духи пам'ятають кожну обіцянку. Якщо навичка звідси вже є в ролі чи архетипі, GCS покаже її двічі: залиш один рядок і додай очки до нього.",
+      "children": [
+        {
+          "id": "s8Ml1uPKi-hS5n279",
+          "name": "Theology",
+          "reference": "B226",
+          "tags": [
+            "Humanities",
+            "Social Sciences"
+          ],
+          "specialization": "Декади",
+          "difficulty": "iq/h",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -6
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Religious Ritual"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Декади"
+              },
+              "modifier": -4
+            }
+          ],
+          "points": 4,
+          "local_notes": "Учення про декади."
+        },
+        {
+          "id": "sr1mPTN3Lzr5iKpVn",
+          "name": "Savoir-Faire",
+          "reference": "B218,MA59",
+          "tags": [
+            "Knowledge",
+            "Social"
+          ],
+          "specialization": "Храм",
+          "difficulty": "iq/e",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -4
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Games"
+              },
+              "modifier": -3
+            }
+          ],
+          "points": 2,
+          "local_notes": "Звичаї храму й знахарських родів."
+        },
+        {
+          "id": "sbjCi4z6BI0U5iJ6H",
+          "name": "Singing",
+          "reference": "B220",
+          "tags": [
+            "Arts",
+            "Entertainment"
+          ],
+          "difficulty": "ht/e",
+          "defaults": [
+            {
+              "type": "ht",
+              "modifier": -4
+            }
+          ],
+          "points": 2,
+          "local_notes": "Співати на обрядах."
+        },
+        {
+          "id": "sjchAV2AAlgmO3OIo",
+          "name": "Area Knowledge",
+          "reference": "B176",
+          "local_notes": "Свій прихід і його люди.",
+          "tags": [
+            "Everyman",
+            "Knowledge"
+          ],
+          "specialization": "Свій прихід",
+          "difficulty": "iq/e",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Geography"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "@Specialty@"
+              },
+              "modifier": -3
+            }
+          ],
+          "points": 2
+        }
+      ]
+    }
+  ]
+}

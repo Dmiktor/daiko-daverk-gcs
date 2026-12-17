@@ -1,0 +1,123 @@
+{
+  "file_type": "template",
+  "version": 5,
+  "id": "BSaXSk9nlzyI3Xvf-",
+  "skills": [
+    {
+      "id": "SbwybJh4XBlv0POph",
+      "name": "Вулиця",
+      "local_notes": "Походження, 10 очок. Виріс на нижніх ярусах, де совран бачать раз на місяць, а ніж — щодня. Знаєш, хто що продає, кому вклонитися й куди тікати. Якщо навичка звідси вже є в ролі чи архетипі, GCS покаже її двічі: залиш один рядок і додай очки до нього.",
+      "children": [
+        {
+          "id": "s0AXWJoKXxwY6H922",
+          "name": "Streetwise",
+          "reference": "B223",
+          "tags": [
+            "Criminal",
+            "Police",
+            "Social",
+            "Street"
+          ],
+          "difficulty": "iq/a",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -5
+            }
+          ],
+          "points": 4,
+          "local_notes": "Вулиця: хто що продає, до кого йти (Х 223)."
+        },
+        {
+          "id": "ssfLh_EZ4r2Czn54c",
+          "name": "Area Knowledge",
+          "reference": "B176",
+          "local_notes": "Свій квартал: кожен двір і кожна крамниця.",
+          "tags": [
+            "Everyman",
+            "Knowledge"
+          ],
+          "specialization": "Свій квартал",
+          "difficulty": "iq/e",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Geography"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "@Specialty@"
+              },
+              "modifier": -3
+            }
+          ],
+          "points": 2
+        },
+        {
+          "id": "sfF83kAzSFBEtUUKN",
+          "name": "Savoir-Faire",
+          "reference": "B218,MA59",
+          "tags": [
+            "Knowledge",
+            "Social"
+          ],
+          "specialization": "Банди",
+          "difficulty": "iq/e",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -4
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Games"
+              },
+              "modifier": -3
+            }
+          ],
+          "points": 2,
+          "local_notes": "Звичаї банд: кому вклонитися, кому не дивитися в очі."
+        },
+        {
+          "id": "s07hvLKuFezd1iYjs",
+          "name": "Panhandling",
+          "reference": "B212",
+          "tags": [
+            "Criminal",
+            "Social",
+            "Street"
+          ],
+          "difficulty": "iq/e",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -4
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Fast-Talk"
+              },
+              "modifier": -2
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Public Speaking"
+              },
+              "modifier": -3
+            }
+          ],
+          "points": 2,
+          "local_notes": "Випросити, виклянчити."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "file_type": "template",
+  "version": 5,
+  "id": "BMPr5Vxs4dGZH3TOT",
+  "traits": [
+    {
+      "id": "TsamWpD5Cnev2IlGj",
+      "name": "ЗахріДай",
+      "local_notes": "Расовий шаблон, −1 очко. Відкинули страх, і Захрі це вразило.",
+      "children": [
+        {
+          "id": "tgLIfcJG2AiHTG1TU",
+          "name": "Unfazeable",
+          "reference": "B95",
+          "local_notes": "Страху немає: не роблять Fright Check і не губляться.",
+          "tags": [
+            "Advantage",
+            "Mental"
+          ],
+          "modifiers": [
+            {
+              "id": "mVnlOte-vMRg7SqMH",
+              "name": "Familiar Horrors",
+              "reference": "H20",
+              "cost_adj": "-50%",
+              "disabled": true
+            }
+          ],
+          "base_points": 15
+        },
+        {
+          "id": "t6PtppRMQ7acsrz52",
+          "name": "Infravision",
+          "reference": "B60,P87",
+          "tags": [
+            "Advantage",
+            "Exotic",
+            "Physical"
+          ],
+          "modifiers": [
+            {
+              "id": "mK-Baa8VCwAYkLgxD",
+              "name": "No normal vision",
+              "reference": "B60",
+              "cost_adj": "-10",
+              "disabled": true
+            }
+          ],
+          "base_points": 10,
+          "local_notes": "Бачать тепло, а не світло: орієнтуються в темряві за живими тілами."
+        },
+        {
+          "id": "t9_DjMMzLvt7M39Ye",
+          "name": "Weakness (Сонячне світло, 1d per 30 min)",
+          "local_notes": "Шкіра й очі не зносять дня: під прямим сонцем 1d кожні 30 хвилин. Побудова: 1d/30 хв −5 × Very Common ×3 = −15.",
+          "tags": [
+            "Disadvantage",
+            "Exotic",
+            "Physical"
+          ],
+          "reference": "B161",
+          "base_points": -15
+        },
+        {
+          "id": "tWiT5F09Q_IpvS253",
+          "name": "On the Edge",
+          "reference": "B146",
+          "local_notes": "Без страху немає й гальм: лізуть у смертельний ризик. Рідкісний ЗахріДай доживає до 50.",
+          "tags": [
+            "Disadvantage",
+            "Mental"
+          ],
+          "cr": 12,
+          "base_points": -15,
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from others if they witness your On the Edge behavior, unless it is someone who values bravery over self-preservation (GM’s decision), who will react at +2 instead",
+              "amount": -2
+            }
+          ]
+        },
+        {
+          "id": "tgUZxfsKRvkpnTj4v",
+          "name": "Адреналін (Extra Effort)",
+          "reference": "B357,MA131",
+          "tags": [
+            "Advantage",
+            "Physical",
+            "Дайко-Даверк"
+          ],
+          "base_points": 5,
+          "local_notes": "Ризик — їхній наркотик. Щойно ЗахріДай кинувся в смертельну небезпеку (провалив самоконтроль On the Edge або пішов на неї сам), кров закипає: до кінця бою він може робити Extra Effort у бою (Х 357; MA 131) навіть там, де ГМ не дозволяє його іншим, і перші 3 FP на це — безкоштовні. Прийоми: +2 до одного захисту, сильний удар без All-Out Attack, ривок на крок, кидок у Move and Attack без штрафу. Не більше одного атакувального й одного захисного за хід. Побудова: як запас 3 FP (9 очок), лише на Extra Effort і лише після ризику (−50%) ≈ 5."
+        },
+        {
+          "id": "t_xnsWxMCEZAfRALo",
+          "name": "Мовчазний, сидить у кутку",
+          "local_notes": "Тихий мовчун у кутку таверни — найпевніше, ЗахріДай.",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "reference": "B163",
+          "base_points": -1
+        }
+      ],
+      "ancestry": "Human",
+      "container_type": "ancestry"
+    }
+  ]
+}

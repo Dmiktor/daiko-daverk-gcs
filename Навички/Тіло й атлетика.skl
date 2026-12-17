@@ -1,0 +1,441 @@
+{
+  "file_type": "skill_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "sflgJkte1FPN1PANr",
+      "name": "Acrobatics",
+      "reference": "B174,MA54",
+      "tags": [
+        "Athletic"
+      ],
+      "difficulty": "dx/h",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Aerobatics"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Aquabatics"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sREwubMKDo66FfGwD",
+      "name": "Aerobatics",
+      "reference": "B174",
+      "tags": [
+        "Athletic"
+      ],
+      "difficulty": "dx/h",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Acrobatics"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Aquabatics"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "szmG5JilWX2q4W8Cv",
+      "name": "Aquabatics",
+      "reference": "B174",
+      "tags": [
+        "Athletic"
+      ],
+      "difficulty": "dx/h",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Acrobatics"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Aerobatics"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sEe-DZZKVis706o2R",
+      "name": "Body Sense",
+      "reference": "B181",
+      "tags": [
+        "Athletic"
+      ],
+      "difficulty": "dx/h",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Acrobatics"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "scAKX3rzSOALM8yMB",
+      "name": "Breath Control",
+      "reference": "B182",
+      "tags": [
+        "Athletic"
+      ],
+      "difficulty": "ht/h",
+      "points": 1
+    },
+    {
+      "id": "swcxQB-SyvyQj-0F0",
+      "name": "Combat Art",
+      "reference": "B184,MA55",
+      "tags": [
+        "Athletic"
+      ],
+      "specialization": "@Average Skill@",
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "@Average Skill@"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Combat Sport"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Average Skill@"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "dx",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sQhDJkVWqGdb7Dako",
+      "name": "Combat Art",
+      "reference": "B184,MA55",
+      "tags": [
+        "Athletic"
+      ],
+      "specialization": "@Easy Skill@",
+      "difficulty": "dx/e",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "@Easy Skill@"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Combat Sport"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Easy Skill@"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "dx",
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sKPy_WeNCOPgLuJ2z",
+      "name": "Combat Art",
+      "reference": "B184,MA55",
+      "tags": [
+        "Athletic"
+      ],
+      "specialization": "@Hard Skill@",
+      "difficulty": "dx/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "@Hard Skill@"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Combat Sport"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Hard Skill@"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "dx",
+          "modifier": -6
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sos7fsgqEZNWwXs2e",
+      "name": "Combat Sport",
+      "reference": "B184,MA55",
+      "tags": [
+        "Athletic"
+      ],
+      "specialization": "@Average Skill@",
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "@Average Skill@"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Combat Art"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Average Skill@"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "dx",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "s__Pv2ezXVbSeGTwp",
+      "name": "Combat Sport",
+      "reference": "B184,MA55",
+      "tags": [
+        "Athletic"
+      ],
+      "specialization": "@Easy Skill@",
+      "difficulty": "dx/e",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "@Easy Skill@"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Combat Art"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Easy Skill@"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "dx",
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sZxzIlveSO7NsTCEN",
+      "name": "Combat Sport",
+      "reference": "B184,MA55",
+      "tags": [
+        "Athletic"
+      ],
+      "specialization": "@Hard Skill@",
+      "difficulty": "dx/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "@Hard Skill@"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Combat Art"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Hard Skill@"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "dx",
+          "modifier": -6
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sJJGqBECibsdziMQm",
+      "name": "Flight",
+      "reference": "B195",
+      "tags": [
+        "Athletic"
+      ],
+      "difficulty": "ht/a",
+      "defaults": [
+        {
+          "type": "ht",
+          "modifier": -5
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "starts_with",
+              "qualifier": "flight"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "snNecXc_U9XTfMjgf",
+      "name": "Jumping",
+      "reference": "B203,MA57",
+      "tags": [
+        "Athletic"
+      ],
+      "difficulty": "dx/e",
+      "points": 1
+    },
+    {
+      "id": "slMcVDSaDWXRpDH8w",
+      "name": "Lifting",
+      "reference": "B205",
+      "tags": [
+        "Athletic"
+      ],
+      "difficulty": "ht/a",
+      "points": 1
+    },
+    {
+      "id": "sXL_gk3GCNFv8hHeG",
+      "name": "Running",
+      "reference": "B218",
+      "tags": [
+        "Athletic"
+      ],
+      "difficulty": "ht/a",
+      "defaults": [
+        {
+          "type": "ht",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "s2R1q1JjAfhr8K1_e",
+      "name": "Sports",
+      "reference": "B222,MA59",
+      "tags": [
+        "Athletic"
+      ],
+      "specialization": "@Speciality@",
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    }
+  ]
+}

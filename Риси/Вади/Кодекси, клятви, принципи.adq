@@ -1,0 +1,865 @@
+{
+  "file_type": "trait_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "taPZTLyRFH1H5OIkh",
+      "name": "Charitable",
+      "reference": "B125",
+      "local_notes": "Make a self-control roll in any situation where you could render aid or are specifically asked for help, but should resist the urge",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "cr": 12,
+      "base_points": -15
+    },
+    {
+      "id": "t4IXDAC-ZafET5sMx",
+      "name": "Code of Honor (\"Fight fair!\")",
+      "reference": "B127,ACT3:7",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -5
+    },
+    {
+      "id": "t_o6vkOMip2Qd68Vf",
+      "name": "Code of Honor (@Subject@)",
+      "reference": "B127",
+      "reference_highlight": "Code of Honor",
+      "local_notes": "@Principles@",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "MTgPYk4kUNHnImiqT",
+          "name": "How broad and strict is it?",
+          "choice": {
+            "type": "count",
+            "qualifier": {
+              "compare": "is",
+              "qualifier": 1
+            }
+          },
+          "children": [
+            {
+              "id": "mkXyBrWwQ4Vb0R-lJ",
+              "name": "Informal and only among peers",
+              "cost_adj": "-5",
+              "disabled": true
+            },
+            {
+              "id": "mWNGWFx3a343zVYG0",
+              "name": "Informal and all the time",
+              "cost_adj": "-10",
+              "disabled": true
+            },
+            {
+              "id": "mAf6Yti8szBpjt7up",
+              "name": "Formal and only among peers",
+              "cost_adj": "-10",
+              "disabled": true
+            },
+            {
+              "id": "mRb5JJdbLygiZM-W6",
+              "name": "Formal and all the time",
+              "cost_adj": "-15",
+              "disabled": true
+            },
+            {
+              "id": "m_grs9Y6xB77DTVJA",
+              "name": "Formal and requires suicide if broken",
+              "cost_adj": "-15",
+              "disabled": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tyq-a9_8Df7HDtIki",
+      "name": "Code of Honor (Arab)",
+      "reference": "B185",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "to7n-uBZ5YMPnMURa",
+      "name": "Code of Honor (Bushido)",
+      "reference": "MA53,B127",
+      "local_notes": "Loyalty to master.  Death before failure. Ritual suicide if ordered. Face any challenge or insult to your lord. Face everything stoicly. Never overlook disrespect.",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -15
+    },
+    {
+      "id": "tEPOyDRjRnm7zcFsF",
+      "name": "Code of Honor (Chivalry)",
+      "reference": "B127",
+      "local_notes": "Protect any lady, and anyone weaker than yourself. Never break your word. Never ignore an insult to yourself, a lady, your liege-lord, or your faith; insults may only be wiped out by an apology or a duel (not necessarily to the death!). Never take advantage of an opponent in any way; weapons and circumstances must be equal (even in open war if the foe is also noble and chivalrous). Accept any challenge to arms from anyone of greater or equal rank.",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -15
+    },
+    {
+      "id": "tOAzuHc1KILg4EF1-",
+      "name": "Code of Honor (Comics Code)",
+      "reference": "SU31",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -15
+    },
+    {
+      "id": "td7MOCkl2iEuGQy77",
+      "name": "Code of Honor (Confucian)",
+      "reference": "TCEP18",
+      "local_notes": "Show humanity to others, especially\rthose who owe you duties; goodwill is more important than\rfollowing exact rules. Respect society and its customs and traditions. Perform your duties to the emperor, your parents, your spouse, your older siblings, and your friends; this includes\rduties to the dead, even remote ancestors.",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "tNrCSzuoVM6dZ8Vz7",
+      "name": "Code of Honor (Elven)",
+      "reference": "B185",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "t0cDnViTy59EXIbxZ",
+      "name": "Code of Honor (Gentleman P.I.)",
+      "reference": "MYST109",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -5
+    },
+    {
+      "id": "tJCyGL3Oe3kNelBRF",
+      "name": "Code of Honor (Gentleman's)",
+      "reference": "B127",
+      "local_notes": "Never break your word. Never ignore an insult to yourself, a lady, or your flag; insults may only be wiped out by an apology or a duel (not necessarily to the death!). Never take advantage of an opponent in any way; weapons and circumstances must be equal (except in open war). This only applies between gentlemen.",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "t3-07ggL6p8EdWKim",
+      "name": "Code of Honor (Halfling)",
+      "reference": "B185",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -5
+    },
+    {
+      "id": "toGCCZukpp7oDjiZ_",
+      "name": "Code of Honor (Highwayman's)",
+      "reference": "F132",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -5
+    },
+    {
+      "id": "tcavKV80BJS0LjOiG",
+      "name": "Code of Honor (Northman's)",
+      "reference": "B185",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "ttP-QrmFCOJJQV9xg",
+      "name": "Code of Honor (Outlaw's)",
+      "reference": "DFA58",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -5
+    },
+    {
+      "id": "tPRzl1BwtFxGcVJxo",
+      "name": "Code of Honor (Pirate's)",
+      "reference": "B127",
+      "local_notes": "Always avenge an insult, regardless of the danger; your buddy’s foe is your own; never attack a fellow crewman or buddy except in a fair, open duel.",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -5
+    },
+    {
+      "id": "t9hrO9s7dpFcsTHh-",
+      "name": "Code of Honor (Police)",
+      "reference": "MYST109",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -5
+    },
+    {
+      "id": "tYahSkJS-fNZlL_2S",
+      "name": "Code of Honor (Prisioner's)",
+      "reference": "SE80, B127",
+      "local_notes": "Always avenge an insult, regardless of the danger; defend what’s yours; stand up for yourself and your gang. Tell the man what he wants to hear, but never snitch. Anything else goes.",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -5
+    },
+    {
+      "id": "tIbzcOXOYZ1RILips",
+      "name": "Code of Honor (Private Investigator)",
+      "reference": "MYST109",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "tA8xFDgqcpIXX0w0I",
+      "name": "Code of Honor (Professional)",
+      "reference": "B127",
+      "local_notes": "Adhere to the ethics of your profession; always do your job to the best of your ability; support your guild, union, or professional association.",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -5
+    },
+    {
+      "id": "t7P2Zcd12OvHYSfPL",
+      "name": "Code of Honor (Sahudese)",
+      "reference": "B185",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "tcd29bGg6jJV7bnnu",
+      "name": "Code of Honor (Soldier's)",
+      "reference": "B127",
+      "local_notes": "An officer should be tough but fair, lead from the front, and look out for his men; an enlisted man should look out for his buddies and take care of his kit. Every soldier should be willing to fight and die for the honor of his unit, service, and country; follow orders; obey the “rules of war”; treat an honorable enemy with respect (a dishonorable enemy deserves a bullet); and wear the uniform with pride.",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "tDQcmw6YNdCYIuxTr",
+      "name": "Code of Honor (Stays Bought)",
+      "reference": "B185",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -5
+    },
+    {
+      "id": "t76i5NDI2uCqynm4t",
+      "name": "Code of Honor (Theatrical)",
+      "reference": "B127, BS186",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -5
+    },
+    {
+      "id": "tMneb95aLcphOUNlm",
+      "name": "Code of Honor (Xia)",
+      "reference": "MA53,B127",
+      "local_notes": "Be skilled at arms. Honor your word. Be humble and brave. Uphold justice. Use force as needed but with restraint. Respect your teacher.",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "tJVxwwPWQB2kHT8Pt",
+      "name": "Compulsive Vowing",
+      "reference": "B129",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "cr": 12,
+      "base_points": -5
+    },
+    {
+      "id": "tWcb9ogugIoU47Jhl",
+      "name": "Disciplines of Faith (Asceticism)",
+      "reference": "B132",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -15
+    },
+    {
+      "id": "t2QdDXcL89l_J62Aj",
+      "name": "Disciplines of Faith (Chi Rituals)",
+      "reference": "DFA59",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "tXkonJ_Lmmn6kTX-9",
+      "name": "Disciplines of Faith (Contemplation)",
+      "reference": "TCEP18",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -5,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from others who are not Contemplatives",
+          "amount": -1
+        }
+      ]
+    },
+    {
+      "id": "t_gDLPWH8KFk5C0ND",
+      "name": "Disciplines of Faith (Monasticism)",
+      "reference": "B132",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "tQ3DKjvw-LQ5rftcJ",
+      "name": "Disciplines of Faith (Mysticism)",
+      "reference": "B132",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "ta-s83viarQg-lByI",
+      "name": "Disciplines of Faith (Ritualism)",
+      "reference": "B132",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -5
+    },
+    {
+      "id": "t6ClhbrQE9fDItpQQ",
+      "name": "Fanaticism (@Employer, nation, or service@)",
+      "reference": "B136",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mZ9yyIoE5LGnLkDYi",
+          "name": "Extreme",
+          "reference": "B136",
+          "disabled": true
+        }
+      ],
+      "base_points": -15
+    },
+    {
+      "id": "t-6qlxRdNKhNRiCkG",
+      "name": "Fanaticism (@Group or ideal@)",
+      "reference": "B136",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mAeNI9wG5BQWlHXwx",
+          "name": "Extreme",
+          "reference": "B136",
+          "disabled": true
+        }
+      ],
+      "base_points": -15
+    },
+    {
+      "id": "thX8tZ2JPZKVCbbjY",
+      "name": "Fanaticism (The Mission)",
+      "reference": "B136",
+      "tags": [
+        "Disadvantage",
+        "Mental",
+        "Why we fight"
+      ],
+      "modifiers": [
+        {
+          "id": "mSpfOqaZF0rl07pmP",
+          "name": "Extreme",
+          "reference": "B136",
+          "disabled": true
+        }
+      ],
+      "base_points": -15
+    },
+    {
+      "id": "t9TatlpCVydVTDGiZ",
+      "name": "Honesty",
+      "reference": "B138",
+      "local_notes": "Make a self-control roll when faced with the “need” to break unreasonable laws; if you fail, you must obey the law, whatever the consequences. If you manage to resist your urges and break the law, make a second self-control roll afterward. If you fail, you must turn yourself in to the authorities!",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "cr": 12,
+      "base_points": -10
+    },
+    {
+      "id": "tDoXArhFz2lepTkZo",
+      "name": "Intolerance (@Class, Ethnicity, Nationality, Religion, Sex, or Species@)",
+      "reference": "B140",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "m3b32Xi-QxGpkXGla",
+          "name": "Scope: Common",
+          "reference": "B140",
+          "cost_adj": "-5",
+          "disabled": true
+        },
+        {
+          "id": "mIU9qAfJbxFzc-CYP",
+          "name": "Scope: Occasional",
+          "reference": "B140",
+          "cost_adj": "-2",
+          "disabled": true
+        },
+        {
+          "id": "mpkJG_wSb5AXKF1-G",
+          "name": "Scope: Rare",
+          "reference": "B140",
+          "cost_adj": "-1",
+          "disabled": true
+        },
+        {
+          "id": "mRcjIgLiAK3bp_Wom",
+          "name": "Scope: Anyone unlike you",
+          "reference": "B140",
+          "cost_adj": "-10",
+          "disabled": true
+        }
+      ],
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from victims of your intolerance (may be as much as -5, at GM's discretion)",
+          "amount": -1
+        }
+      ]
+    },
+    {
+      "id": "tm-cf-NMgj5Lly4y0",
+      "name": "Intolerance (@Rival nation or other large group@)",
+      "reference": "B140",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mgEW-aTqJBWQi-Ni-",
+          "name": "Scope: Common",
+          "reference": "B140",
+          "cost_adj": "-5",
+          "disabled": true
+        },
+        {
+          "id": "mS5uY-B_ECtPfrrdN",
+          "name": "Scope: Occasional",
+          "reference": "B140",
+          "cost_adj": "-2",
+          "disabled": true
+        },
+        {
+          "id": "mR_StTWiB3iZWYduH",
+          "name": "Scope: Rare",
+          "reference": "B140",
+          "cost_adj": "-1",
+          "disabled": true
+        },
+        {
+          "id": "mTEn9OtaZMHDU7nc8",
+          "name": "Scope: Anyone unlike you",
+          "reference": "B140",
+          "cost_adj": "-10",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "t4P4mbaoweWtxlymd",
+      "name": "Intolerance (Non-cops)",
+      "reference": "MYST109",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mCnmg9kyPtb2x3VxS",
+          "name": "Scope: Common",
+          "reference": "B140",
+          "cost_adj": "-5"
+        }
+      ]
+    },
+    {
+      "id": "tevVSWC2yDc3FTqiW",
+      "name": "Pacifism: Cannot Harm Innocents",
+      "reference": "B148",
+      "local_notes": "You may fight – you may even start fights – but you may only use deadly force on a foe that is attempting to do you serious harm. Capture is not “serious harm” unless you are already under penalty of death or have a Code of Honor that would require suicide if captured. You never intentionally do anything that causes, or even threatens to cause, injury to the uninvolved – particularly if they are “ordinary folks.”",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "m9WzlGBxqYEfSU_Ye",
+          "name": "Species-Specific",
+          "reference": "UT32",
+          "cost_adj": "-80%",
+          "disabled": true
+        }
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "tDwYcYK9zV7GAW6cA",
+      "name": "Pacifism: Cannot Kill",
+      "reference": "B148",
+      "local_notes": "You may fight – you may even start fights – but you may never do anything that seems likely to kill another. This includes abandoning a wounded foe to die “on his own”! You must do your best to keep your companions from killing, too. If you do kill someone (or feel responsible for a death), you immediately suffer a nervous breakdown. Roll 3d and be totally morose and useless for that many days. During this time, you must make a Will roll to offer any sort of violence toward anyone, for any reason.",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mh46wtSr_gIVDVrgb",
+          "name": "Species-Specific",
+          "reference": "UT32",
+          "cost_adj": "-80%",
+          "disabled": true
+        }
+      ],
+      "base_points": -15
+    },
+    {
+      "id": "tyt4G2LQ5ZLdBdgnl",
+      "name": "Pacifism: Reluctant Killer",
+      "reference": "B148",
+      "local_notes": "You are psychologically unprepared to kill people. Whenever you make a deadly attack (e.g., with a knife or a gun) against an obvious person whose face is visible to you, you are at -4 to hit and may not Aim. If you cannot see the foe’s face (due to a mask, darkness, or distance, or because you attacked from behind), the penalty is only -2, save in close combat. You have no penalty to attack a vehicle (even an occupied one), an opponent you do not believe is a person (including things with Horrific or Monstrous appearance), or a target you can’t actually see (e.g., a set of map coordinates or a blip on a radar screen). If you kill a recognizable person, the effect on you is the same as for Pacifism: Cannot Kill. You have no problem with your allies killing; you may even supply ammo, loaded weapons, and encouragement! You just can’t do the killing yourself.",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "m4zI3uL6MN8HBg41r",
+          "name": "Species-Specific",
+          "reference": "UT32",
+          "cost_adj": "-80%",
+          "disabled": true
+        }
+      ],
+      "base_points": -5
+    },
+    {
+      "id": "taPzBZvNF51xwM8OI",
+      "name": "Pacifism: Self-Defense Only",
+      "reference": "B148",
+      "local_notes": "You only fight to defend yourself or those in your care, using only as much force as necessary (no pre-emptive strikes allowed!). You must do your best to discourage others from starting fights.",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mjzkQ2qPFqE4VtyzY",
+          "name": "Species-Specific",
+          "reference": "UT32",
+          "cost_adj": "-80%",
+          "disabled": true
+        }
+      ],
+      "base_points": -15
+    },
+    {
+      "id": "tHV8T93d4aTvAF1Lh",
+      "name": "Pacifism: Total Nonviolence",
+      "reference": "B148",
+      "local_notes": "You will not lift a hand against another intelligent creature, for any reason. You must do your nonviolent best to discourage violent behavior in others, too. You are free to defend yourself against attacks by animals, mosquitoes, etc.",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mltQu_vr87cN7to9j",
+          "name": "Species-Specific",
+          "reference": "UT32",
+          "cost_adj": "-80%",
+          "disabled": true
+        }
+      ],
+      "base_points": -30
+    },
+    {
+      "id": "tz3STEnhuOtP0ahCI",
+      "name": "Selfless",
+      "reference": "B153",
+      "local_notes": "You must make a self-control roll to put your needs – even survival – before those of someone else.",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "cr": 12,
+      "base_points": -5
+    },
+    {
+      "id": "tlV9rmsqunw7q7nFK",
+      "name": "Sense of Duty",
+      "reference": "B153",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mLNNCkhk_5ByISrV5",
+          "name": "Friends and Companions",
+          "reference": "B153",
+          "cost_adj": "-5",
+          "disabled": true
+        },
+        {
+          "id": "mR_Eo-IQmRkSmpNcU",
+          "name": "@Small Group@",
+          "reference": "B153",
+          "cost_adj": "-5",
+          "disabled": true
+        },
+        {
+          "id": "mDLo54XcGolDxEKA9",
+          "name": "@Individual@",
+          "reference": "B153",
+          "cost_adj": "-2",
+          "disabled": true
+        },
+        {
+          "id": "mTCX5LGxGjI2yPM9D",
+          "name": "@Large Group@",
+          "reference": "B153",
+          "cost_adj": "-10",
+          "disabled": true
+        },
+        {
+          "id": "m-WmJAI8t43PHi57e",
+          "name": "@Entire Race@",
+          "reference": "B153",
+          "cost_adj": "-15",
+          "disabled": true
+        },
+        {
+          "id": "muIRbcpxib1fNydwm",
+          "name": "Every Living Being",
+          "reference": "B153",
+          "cost_adj": "-20",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tpkMk97rJ_zKzQ1TZ",
+      "name": "Sense of Duty (Client)",
+      "reference": "B153",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mX0RjW4b2R_vU8YKr",
+          "name": "Clients",
+          "reference": "MYST110",
+          "cost_adj": "-5"
+        },
+        {
+          "id": "mX50jj97bVNr7HJxi",
+          "name": "Will commit illegal acts",
+          "reference": "MYST110",
+          "cost_adj": "-5",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tw_weZCIKZ3Dekynm",
+      "name": "Truthfulness",
+      "reference": "B159",
+      "local_notes": "Make a self-control roll whenever you must keep silent about an uncomfortable truth (lying by omission). Roll at -5 if you actually have to tell a falsehood! If you fail, you blurt out the truth, or stumble so much that your lie is obvious.",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "cr": 12,
+      "base_points": -5,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "fast-talk"
+          },
+          "amount": -5
+        }
+      ]
+    },
+    {
+      "id": "tOsv8AEoJzIWBM85C",
+      "name": "Vow (@Great@)",
+      "reference": "B160",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -15
+    },
+    {
+      "id": "tbTxoqQkNsOu7ZpKL",
+      "name": "Vow (@Major@)",
+      "reference": "B160",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "tqASg8js54MW75ggG",
+      "name": "Vow (@Minor@)",
+      "reference": "B160",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -5
+    },
+    {
+      "id": "t0tlWjWTy_eT6Qid4",
+      "name": "Vow (@Subject@)",
+      "reference": "DFA67",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mZsAkZmtRBXjdA6jm",
+          "name": "Minor",
+          "reference": "B161",
+          "cost_adj": "-5",
+          "disabled": true
+        },
+        {
+          "id": "mNeNBPWgdEIuwWhgi",
+          "name": "Major",
+          "reference": "B161",
+          "cost_adj": "-10",
+          "disabled": true
+        },
+        {
+          "id": "mV4sHllpnIMWKtedR",
+          "name": "Great",
+          "reference": "B161",
+          "cost_adj": "-15",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tfP_In5-fVN8QqIWI",
+      "name": "Vow (Always fight unarmed)",
+      "reference": "B160,ACT3:5",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -15
+    },
+    {
+      "id": "tkws7nODp9cInBVWI",
+      "name": "Vow (Three Treasures)",
+      "reference": "TCEP18",
+      "local_notes": "Mercy/Non-agression, Frugality/Economy, Daring not to put oneself first",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "base_points": -5
+    },
+    {
+      "id": "trO8VjcOtAW-mnEwi",
+      "name": "Vow (Use only muscle-powered attacks)",
+      "reference": "B160,ACT3:8",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -10
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "file_type": "template",
+  "version": 5,
+  "id": "BDpyp2msxMZowKVJB",
+  "traits": [
+    {
+      "id": "TRcOoW0v-Ml_2GI6T",
+      "name": "ДаЯлт",
+      "local_notes": "Расовий шаблон, 10 очок. Вогняне дихання дано, коли люди вмирали від холоду.",
+      "children": [
+        {
+          "id": "txmNF-OvBtm09b0kS",
+          "name": "Вогняне дихання (Burning Attack 1d)",
+          "local_notes": "Видихають вогонь: 1d опіку, дальність ×1/5, підпалює пальне. 5 × (Reduced Range −20%) = 4. Ремісники користуються ним біля горна й склодувної трубки.",
+          "tags": [
+            "Advantage",
+            "Exotic",
+            "Physical"
+          ],
+          "reference": "B61",
+          "base_points": 4,
+          "weapons": [
+            {
+              "id": "W6k9_34XHHxtbn01s",
+              "sv": 1,
+              "damage": {
+                "type": "burn",
+                "base": "1d"
+              },
+              "usage": "Breath",
+              "accuracy": "3",
+              "range": "2/20",
+              "rate_of_fire": "1",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Innate Attack"
+                  },
+                  "specialization": {
+                    "compare": "is",
+                    "qualifier": "Breath"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tSn6HV38UiXbIGBJ0",
+          "name": "Temperature Tolerance 2 (жар)",
+          "local_notes": "Жар горна їм дарма.",
+          "tags": [
+            "Advantage",
+            "Physical"
+          ],
+          "reference": "B93",
+          "base_points": 2
+        },
+        {
+          "id": "tzdOpwvnwkFP6ijsd",
+          "name": "Talent (Горн)",
+          "reference": "B89",
+          "local_notes": "Важке ремесло: +1 за рівень до Smith, Masonry, Armoury, Machinist, Professional Skill (склодув). Малий талант.",
+          "tags": [
+            "Advantage",
+            "Mental",
+            "Talent"
+          ],
+          "points_per_level": 5,
+          "can_level": true,
+          "levels": 1,
+          "features": [
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Smith"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Masonry"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Armoury"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Machinist"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Professional Skill"
+              },
+              "amount": 1,
+              "per_level": true,
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Склодув"
+              }
+            }
+          ]
+        },
+        {
+          "id": "tKTGhzCgB9kgP6W7G",
+          "name": "Холодний у спілкуванні",
+          "local_notes": "Холодна вдача.",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "reference": "B163",
+          "base_points": -1
+        },
+        {
+          "id": "tb5rviRd3v9eYB7y_",
+          "name": "Іній на шкірі",
+          "local_notes": "Шкіра в інеї, очі морозного кольору, з рота завжди йде пара від вогняного дихання.",
+          "tags": [
+            "Feature",
+            "Physical"
+          ],
+          "reference": "B261"
+        }
+      ],
+      "ancestry": "Human",
+      "container_type": "ancestry"
+    }
+  ]
+}

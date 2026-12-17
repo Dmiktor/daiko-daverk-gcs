@@ -1,0 +1,255 @@
+{
+  "file_type": "trait_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "trOTdkd3LVxn1IUMs",
+      "name": "Daredevil",
+      "reference": "B47",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "base_points": 15,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to skill rolls any time you take an unnecessary risk (in the GM’s opinion)",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "tGoLhvxnWb_F2Qy7O",
+      "name": "Extraordinary Luck",
+      "reference": "B66",
+      "local_notes": "Usable once per 30 minutes of play",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "m_4ksR42kgPF0mKT-",
+          "name": "Active",
+          "reference": "B66",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "mA6iUX61QgO2EGtTt",
+          "name": "Aspected",
+          "reference": "B66",
+          "local_notes": "@Aspect@",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mxGaiMD35ZiQX-LBe",
+          "name": "Defensive",
+          "reference": "B66",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mMlbOMFs3ImPTi_MY",
+          "name": "Wishing",
+          "reference": "P59",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mPM1SM8JeKz3lyctM",
+          "name": "Game Time",
+          "reference": "P108",
+          "local_notes": "Uses per game day equal to its maximum possible uses per real hour",
+          "disabled": true
+        }
+      ],
+      "base_points": 30
+    },
+    {
+      "id": "thdTVqNDmPLui172T",
+      "name": "Luck",
+      "reference": "B66,P59",
+      "local_notes": "Usable once per hour of play",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mkPOjoYlok0lTBCN_",
+          "name": "Active",
+          "reference": "B66",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "mApltJGHwhvibl2gu",
+          "name": "Aspected",
+          "reference": "B66",
+          "local_notes": "@Aspect@",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "m2IqZu-5WaNuLyNnL",
+          "name": "Defensive",
+          "reference": "B66",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mZOXLyVpPWLy95D87",
+          "name": "Wishing",
+          "reference": "P59",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mFF9RD2wPHrMt1_kj",
+          "name": "Game Time",
+          "reference": "P108",
+          "local_notes": "Uses per game day equal to its maximum possible uses per real hour",
+          "disabled": true
+        }
+      ],
+      "base_points": 15
+    },
+    {
+      "id": "tu0BnUHVYTnXhw0wX",
+      "name": "Luck, Extraordinary",
+      "reference": "DFA51",
+      "local_notes": "Usable once per 30 minutes of play",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "starts_with",
+              "qualifier": "Luck"
+            }
+          }
+        ]
+      },
+      "base_points": 30
+    },
+    {
+      "id": "te0PXdlnRQS8gTLb9",
+      "name": "Luck, Ridiculous",
+      "reference": "DFA51",
+      "local_notes": "Usable once per 10 minutes of play",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "starts_with",
+              "qualifier": "Luck"
+            }
+          }
+        ]
+      },
+      "base_points": 60
+    },
+    {
+      "id": "t-xm3wM186mp_70YI",
+      "name": "Ridiculous Luck",
+      "reference": "B66",
+      "local_notes": "Usable once per 10 minutes of play",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mL930V5SSj9X8pqq7",
+          "name": "Active",
+          "reference": "B66",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "mxGp2wgOHIDr6W6Wc",
+          "name": "Aspected",
+          "reference": "B66",
+          "local_notes": "@Aspect@",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "miXQuDzs1hof9xn0q",
+          "name": "Defensive",
+          "reference": "B66",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "m_bK4N8_tI5BGfZex",
+          "name": "Wishing",
+          "reference": "P59",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "m2B2NhC_lgKUBddTw",
+          "name": "Game Time",
+          "reference": "P108",
+          "local_notes": "Uses per game day equal to its maximum possible uses per real hour",
+          "disabled": true
+        }
+      ],
+      "base_points": 60
+    },
+    {
+      "id": "tMcWhRfPnqiL6kFi3",
+      "name": "Serendipity",
+      "reference": "B83,P73",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mQDlYnlJQu1MYiKaj",
+          "name": "Wishing",
+          "reference": "P73",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mTq-l-ewiJZsuNu8r",
+          "name": "Wishing",
+          "reference": "P73",
+          "local_notes": "For others only",
+          "disabled": true
+        },
+        {
+          "id": "mZ51eDkUXrevtJwVr",
+          "name": "Game Time",
+          "reference": "P108",
+          "local_notes": "Uses per game week equal to its maximum possible uses per session",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 15,
+      "can_level": true,
+      "levels": 1
+    }
+  ]
+}

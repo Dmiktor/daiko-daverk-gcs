@@ -1,0 +1,3365 @@
+{
+  "file_type": "trait_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "Tm9YsyfR-pgkacntI",
+      "name": "Ментальні",
+      "children": [
+        {
+          "id": "tGIOTP4ySSxWdwurT",
+          "name": "@Easily Suppressed Disadvantage@",
+          "reference": "PU6:10",
+          "reference_highlight": "Easily Suppressed Disadvantage",
+          "local_notes": "Easily Suppressed @Disadvantage@",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tP_QfR0efPOrv5hGH",
+          "name": "@Mental Quirk@",
+          "reference": "B162, PU6:17",
+          "reference_highlight": "Mental Quirks",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tFo3_KavhGhSrJuRh",
+          "name": "@Missing Disadvantage@",
+          "reference": "PU6:15",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tJ313QRYMNp4IMMvD",
+          "name": "Admiration",
+          "reference": "PU6:25",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tt1xkHrpFsgKt-LHg",
+          "name": "Admiration (@Subject@)",
+          "reference": "DFA68",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t10SESoh013qppw2a",
+          "name": "Aloof",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Loner",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tgI3DQDi0URxAlmoJ",
+          "name": "Altruistic",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Selfless",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t-j8HevPeMmkenbXL",
+          "name": "Ambitious",
+          "reference": "FUR14",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tBZuID4Q0eg35vX_d",
+          "name": "Amoral",
+          "reference": "PU6:15",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tCf_FAydUJiI3ssp8",
+          "name": "Atheist",
+          "reference": "PU6:8",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tVmPtBH5JHBKqlJ0K",
+          "name": "Attentive",
+          "reference": "B163",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1,
+          "features": [
+            {
+              "type": "conditional_modifier",
+              "situation": "to skill rolls when working on lengthy tasks, but -3 to notice any important interruption",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "tAukB5yWuNabcDqak",
+          "name": "Audacious",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Overconfidence",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tvp8V29Fj95MoUQmu",
+          "name": "Bad dreams",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Nightmares",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tWhCgEhfih4NH2r7T",
+          "name": "Big Spender",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Compulsive Spending",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t1qoHME0FpnZyyYZR",
+          "name": "Bold",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Overconfidence",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "taEq75I-8mFKp_rJb",
+          "name": "Born Goon",
+          "reference": "PU6:18",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tsqjmoJDjm9PwLTmO",
+          "name": "Broad-Minded",
+          "reference": "B163",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tLA4DdHkRMU60D_jh",
+          "name": "Can’t Read Music",
+          "reference": "PU6:31",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "trOCVRaKo3tbm7YiQ",
+          "name": "Careful",
+          "reference": "B163",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tonLbSrsxlhahpgxk",
+          "name": "Careful planner",
+          "reference": "PU6:30",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tZhkn5BvF8QSmw2Fz",
+          "name": "Carries backup weapons",
+          "reference": "PU6:30",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tPVVaxX4n9xf1iLWg",
+          "name": "Chauvinistic",
+          "reference": "B163",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1,
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from individuals sensitive to criticism or insults that you interact with",
+              "amount": -1
+            }
+          ]
+        },
+        {
+          "id": "taJAc9FX5qKW59kOB",
+          "name": "Cheerful",
+          "reference": "PU6:15",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tXkDDFH86zKDmO-oS",
+          "name": "Clean freak",
+          "reference": "PU6:30",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tCEg5BCQm4woxYwBO",
+          "name": "Code of Honor (@Minor Subject@)",
+          "reference": "B163,MA53,PU6:9",
+          "reference_highlight": "Code of Honor",
+          "local_notes": "@Principles@",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tz2FGd0IA9dBwG2Jn",
+          "name": "Collector (@Subject@)",
+          "reference": "PU6:27",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tt7p7JKiSFEy0iTmK",
+          "name": "Compulsion",
+          "reference": "PU6:27",
+          "local_notes": "@Subject@",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tU9YM3QEuYMSP_2_F",
+          "name": "Conceited",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Selfish",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tshSNlNoQHazPV8Lm",
+          "name": "Confident",
+          "reference": "FUR14",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tWhI62vRlNUMU652I",
+          "name": "Congenial",
+          "reference": "B164",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tGRlmtE8dvabZx04R",
+          "name": "Cooperative",
+          "reference": "PU6:18",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t8-wnLp6tcioDwnru",
+          "name": "Credulous",
+          "reference": "PU6:18",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "th1E1cUwZtz1cQDWk",
+          "name": "Cyclothymic",
+          "reference": "PU6:17",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tcrWEROxp76aYH4XP",
+          "name": "Daily Ritual",
+          "reference": "PU6:28",
+          "local_notes": "@Subject@",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tbQ7mg4PXcRgnYpWF",
+          "name": "Decisive",
+          "reference": "PU6:17",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tO7SUTMTClGQ2Tft8",
+          "name": "Delusion",
+          "reference": "PU6:17",
+          "local_notes": "@Subject@",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tWRhMF37RxnNjfIFn",
+          "name": "Delusional Competence (@Skill@)",
+          "reference": "PU6:17",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "prereqs": {
+            "type": "prereq_list",
+            "all": true,
+            "prereqs": [
+              {
+                "type": "script_prereq",
+                "script": "if (entity.exists) {\n  var points = 0;\n  for (const skill of entity.findSkills(\"@Skill@\")) {\n    points += skill.points;\n  }\n  if (points > 0) {\n    \"No points are invested in @Skill@\"\n  } else {\n    \"\"\n  }\n} else {\n  \"\"\n}"
+              }
+            ]
+          },
+          "base_points": -1
+        },
+        {
+          "id": "t67xPczMtSHp4sdx4",
+          "name": "Delusions",
+          "reference": "B164,MA53",
+          "local_notes": "@Subject@",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tzSbTIZ5m49ZEXiP3",
+          "name": "Desirous",
+          "reference": "PU6:18",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tZfYLemDQIMYDMfIM",
+          "name": "Determined",
+          "reference": "PU6:18",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tvHMiy2rlPmyJeGTC",
+          "name": "Disciplined",
+          "reference": "PU6:18",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tsCMHMTb1HeOs3dZT",
+          "name": "Dislike (@Subject@)",
+          "reference": "DFA68",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t86q2aeGNMAHH9N6U",
+          "name": "Dislikes @Item@",
+          "reference": "B164",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tXz1zssqaN4G1k0CD",
+          "name": "Disorganized",
+          "reference": "PU6:18",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "taBGw9bQdUlA3Io2I",
+          "name": "Displays wealth ostentatiously",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Compulsive Spending",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tv3Yk-pZFisyICbzc",
+          "name": "Distinctive Speech",
+          "reference": "PU6:16",
+          "local_notes": "@Subject@",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tdoWy5JcNaasZVadY",
+          "name": "Distractible",
+          "reference": "B164",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1,
+          "features": [
+            {
+              "type": "conditional_modifier",
+              "situation": "on any long task",
+              "amount": -1
+            }
+          ]
+        },
+        {
+          "id": "tzXRAPANawDxq4JUv",
+          "name": "Doesn’t trust banks",
+          "reference": "PU6:30",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "taov-oMKcbGsjyC9t",
+          "name": "Dorky",
+          "reference": "PU6:18",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tgoC4Rc89ctW8VKs8",
+          "name": "Dreamer",
+          "reference": "B164",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1,
+          "features": [
+            {
+              "type": "conditional_modifier",
+              "situation": "on any long task",
+              "amount": -1
+            }
+          ]
+        },
+        {
+          "id": "tRkfAMwd28NBNjt2g",
+          "name": "Dress Code (@Subject@)",
+          "reference": "DFA68",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tTpjy3e3j6kM0p41n",
+          "name": "Dull",
+          "reference": "B164",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tv4zsVbbUjLQR7SU1",
+          "name": "Eavesdropper",
+          "reference": "PU6:28",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t2m2YlW-qHEhpMg8a",
+          "name": "Enjoys Carousing",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Compulsive Carousing",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t9TftZlYkrvl96nyv",
+          "name": "Enjoys Gambling",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Compulsive Gambling",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tTYR0lFIaLbapqXCX",
+          "name": "Enthusiastic",
+          "reference": "PU6:15",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tidw1GHa_aTUa09J_",
+          "name": "Epitome (@Subject@)",
+          "reference": "PU6:14",
+          "tags": [
+            "Mental",
+            "Physical",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tBDgdhlFgczb_-KQ_",
+          "name": "Expensive Habit (@Subject@)",
+          "reference": "PU6:28",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t-5bIEw3agvK7kGB_",
+          "name": "Expression",
+          "reference": "B164",
+          "local_notes": "\"@Saying@\"",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tvac-oBlN8k437Jdp",
+          "name": "External Mood Influence",
+          "reference": "PU6:18",
+          "local_notes": "@Subject@",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tkEO8z9sfznm5u9u1",
+          "name": "False Memory",
+          "reference": "PU6:17",
+          "local_notes": "@Subject@",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tykp557Pmdeu29owE",
+          "name": "Fashion Disaster",
+          "reference": "PU6:14",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tY2gzp7hrHuxOBG_a",
+          "name": "Fast Talker",
+          "reference": "PU6:16",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tCIT8qjan3xs_hojy",
+          "name": "Firebug",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Pyromania",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tJ2utyFKLqmhua30u",
+          "name": "Flirtatious",
+          "reference": "PU6:28",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tNARFYiBLZ8mIRwfW",
+          "name": "Fond of food and drink",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Gluttony",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tF7xEaxkJZu8XvDVc",
+          "name": "Forbidden Word (@Word@)",
+          "reference": "PU6:16",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tdjnyi3jaj7JO8Wmw",
+          "name": "Forgetful",
+          "reference": "PU6:19",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "teRmQJfIYRpkguXwK",
+          "name": "Former Alcoholic",
+          "reference": "PU6:29",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tQ-lv8-0X_SuohPLc",
+          "name": "Forthright",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Truthfulness",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t4R1-Q3HlAmNBq157",
+          "name": "Friendly Drunk",
+          "reference": "PU6:29",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tLPD7TLPpCqb2RldV",
+          "name": "Gallant",
+          "reference": "PU6:15",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tTSpuAbdooygV73O9",
+          "name": "Generous",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Compulsive Generosity",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tkw5OnejhqsxsbLrJ",
+          "name": "Glimpses of Clarity",
+          "reference": "PU6:19",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tGpRK6Dk95vRSqG7k",
+          "name": "Gourmand",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Gluttony",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "thFlA18ChoBrqSe_W",
+          "name": "Habit",
+          "reference": "B164",
+          "local_notes": "@Habit@",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tuFmMkweiX4XvNo-4",
+          "name": "Habit (@Subject@)",
+          "reference": "DFA68",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tSTIkNmruCI_p_X7H",
+          "name": "Haughty",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Selfish",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "ts7wmflbUYQy_RFnF",
+          "name": "Hedonist",
+          "reference": "PU6:28",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tUDh6C-mlsbnt-lgh",
+          "name": "Hoarder",
+          "reference": "PU6:28",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tTDDbBVbPVxz8lAq9",
+          "name": "Hobby (@Subject@)",
+          "reference": "DFA68",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tchWLa9uj-WhnGhmX",
+          "name": "Humble",
+          "reference": "B164",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tPpmXd5Wo-CES4p59",
+          "name": "Idealistic",
+          "reference": "PU6:19",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "touopJKgRRZeFNePw",
+          "name": "Ill-Advised Hobby (@Subject@)",
+          "reference": "PU6:28",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t2HzSJikJ-f6H_4M9",
+          "name": "Imaginative",
+          "reference": "B164",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t1HhonhS0NzLyvvQv",
+          "name": "Impatient",
+          "reference": "PU6:19",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t5QN6J1OB1LYiFVtR",
+          "name": "Inaccessible Idioms",
+          "reference": "PU6:16",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tHFOQ1R0UmHyHUube",
+          "name": "Inappropriate Manner (@Subject@)",
+          "reference": "PU6:14",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tkfbrFnCYfP9AkKvh",
+          "name": "Inappropriate Manner (Aristocratic)",
+          "reference": "PU6:15",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tFQrNlvuUr-i1Yhxd",
+          "name": "Inappropriate Manner (Oily)",
+          "reference": "PU6:15",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tGsFj975Fb1HX9OIn",
+          "name": "Inappropriate Manner (Pushy)",
+          "reference": "PU6:15",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tDlnZYBQI07G9W2Xk",
+          "name": "Inappropriate Manner (Salacious)",
+          "reference": "PU6:15",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tYLN9W1hJLUW3HYRU",
+          "name": "Inappropriate Manner (Scummy)",
+          "reference": "PU6:15",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t1mttUmMxZcIRPGrd",
+          "name": "Inappropriate Manner (Wishy-Washy)",
+          "reference": "PU6:15",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tBSw1JtBzX4vT1LhY",
+          "name": "Incompetence (@Skill@)",
+          "reference": "B164",
+          "local_notes": "May only know @Skill@ at default (i.e. no points spent)",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "prereqs": {
+            "type": "prereq_list",
+            "all": true,
+            "prereqs": [
+              {
+                "type": "script_prereq",
+                "script": "if (entity.exists) {\n  var points = 0;\n  for (const skill of entity.findSkills(\"@Skill@\")) {\n    points += skill.points;\n  }\n  if (points > 0) {\n    \"No points are invested in @Skill@\"\n  } else {\n    \"\"\n  }\n} else {\n  \"\"\n}"
+              }
+            ]
+          },
+          "base_points": -1,
+          "features": [
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "@Skill@"
+              },
+              "amount": -4
+            }
+          ]
+        },
+        {
+          "id": "tsQTqH68jkvvO6JlK",
+          "name": "Ingenuous",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Truthfulness",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "taAQpOyqJvh0H_pmi",
+          "name": "Inquisitive",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Curious",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tHJJA7eR-W_5vGZ0S",
+          "name": "Insensitive",
+          "reference": "PU6:19",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t7oOHvVfszOSGgayN",
+          "name": "Interviews Badly",
+          "reference": "PU6:15",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tuTun8OKtKaCGfGxV",
+          "name": "Intolerance (@Small Group@)",
+          "reference": "PU6:26",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tgCKhecm0AkkgIDBr",
+          "name": "Involuntary Utterance",
+          "reference": "PU6:16",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tyt5DvyT028KzKuDB",
+          "name": "Irritable",
+          "reference": "FUR14",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "toLz3_e9twgSANiAB",
+          "name": "Jovial",
+          "reference": "PU6:15",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tuDiUNqpcSmxqCprE",
+          "name": "Keeps to self",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Loner",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t4vA7znqmZXp5ngXy",
+          "name": "Layabout",
+          "reference": "PU6:19",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tPRV-04N_Vv_-hgem",
+          "name": "Lazy Skill (@Attribute@-based @Skill@)",
+          "reference": "PU6:31",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "prereqs": {
+            "type": "prereq_list",
+            "all": true,
+            "prereqs": [
+              {
+                "type": "skill_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "@Skill@"
+                }
+              }
+            ]
+          },
+          "base_points": -1
+        },
+        {
+          "id": "tz2tK0u7uDav5PdLw",
+          "name": "Legalistic",
+          "reference": "PU6:9",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tAPBxuYBFrkC6iBVZ",
+          "name": "Like (@Subject@)",
+          "reference": "DFA68",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tGtRPzZc37BuRHczM",
+          "name": "Likes @Item@",
+          "reference": "B164",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tSbgCVIavBMTb19k2",
+          "name": "Likes bets",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Compulsive Gambling",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tVksdRJ0NkBe42VVn",
+          "name": "Likes fire",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Pyromania",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tUp2bc9mo2ve_SpQO",
+          "name": "Likes games of chance",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Compulsive Gambling",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tnmg5AHMHGwwvlS-d",
+          "name": "Likes to eat",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Gluttony",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t6Kb4_piwEH41L9uD",
+          "name": "Literal-Minded",
+          "reference": "PU6:19",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tZHSNn8Kywhr1tO5_",
+          "name": "Loud Voice",
+          "reference": "PU6:16",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tj5w4GTriqmNNwNLN",
+          "name": "Magnanimous",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Compulsive Generosity",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tUvhzia3-nXmXY1np",
+          "name": "Math-Shy",
+          "reference": "PU6:31",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tBmhlQJ7l0FbnpcFl",
+          "name": "Methodical",
+          "reference": "PU6:19",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tTOsHqzr-xxJaqbkx",
+          "name": "Mild Dyslexia",
+          "reference": "PU6:31",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tx8aqJb5ofb4zyEIn",
+          "name": "Mind-Numbing Magnetism",
+          "reference": "PU6:15",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tYS2iT6rxRIULKaHo",
+          "name": "Minor Addiction",
+          "reference": "B164",
+          "local_notes": "@Substance@",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tOZ27DqOxeCoHDgyj",
+          "name": "Minor Addiction (@Subject@)",
+          "reference": "PU6:29",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tebL52_rCzKBXM_v_",
+          "name": "Minor Alcoholism",
+          "reference": "PU6:29",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tDNeGnvKZA6psXDmX",
+          "name": "Munificent",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Compulsive Generosity",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tuWK_tng1XIdYoQKZ",
+          "name": "Never raises voice",
+          "reference": "PU6:30",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "twVfHEk0GVzQTnNdX",
+          "name": "Nostalgic",
+          "reference": "PU6:19",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tNb417Z8GRzXkS9_z",
+          "name": "Nosy",
+          "reference": "B164",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tFkfeXG-UCzUAWGtC",
+          "name": "Oath-taker",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Compulsive Vowing",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tZpBY1KwOwP64TXho",
+          "name": "Obsession",
+          "reference": "B164",
+          "local_notes": "@Subject@",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t0hBol7zRYxHgvhT4",
+          "name": "Obsession (@Subject@)",
+          "reference": "PU6:29",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t_8-MIQhYJRbzcH_N",
+          "name": "Odd Belief (@Subject@)",
+          "reference": "DFA68",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tDdIIr09Y35n-thXL",
+          "name": "Opportunistic",
+          "reference": "FUR14",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tTy22VP9cqdDX5Lbc",
+          "name": "Optimistic",
+          "reference": "PU6:15",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tqeaAOVmBw-z8bJ85",
+          "name": "Overcautious Habit",
+          "reference": "PU6:30",
+          "local_notes": "@Subject@",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tDpObr59SKf-coeQy",
+          "name": "Overspecialization (@Skill@)",
+          "reference": "PU6:31",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "prereqs": {
+            "type": "prereq_list",
+            "all": true,
+            "prereqs": [
+              {
+                "type": "skill_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "@Skill@"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                }
+              }
+            ]
+          },
+          "base_points": -1
+        },
+        {
+          "id": "tLT7yc8iTu8u4B9vO",
+          "name": "Party Animal",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Compulsive Carousing",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tLK4dYvoQshGu-OaF",
+          "name": "Pensive",
+          "reference": "PU6:15",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tsrFeAUiY5P-GsBcL",
+          "name": "Perfectionist",
+          "reference": "PU6:20",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tH09I5OBtGwBGfyFt",
+          "name": "Personality Change",
+          "reference": "B164",
+          "local_notes": "@Circumstance@",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tqJHXwzYfhSk7XB4s",
+          "name": "Philosophical Belief (@Subject@)",
+          "reference": "PU6:8",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tJq0IwIcwIM4CBoOa",
+          "name": "Playful",
+          "reference": "PU6:15",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tXXoErP6bWWJPbPmm",
+          "name": "Pompous",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Selfish",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tZdDDuCRaekAOIQYG",
+          "name": "Posh",
+          "reference": "PU6:18",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t0h1GBHU8WefA8AJs",
+          "name": "Practical Joker",
+          "reference": "PU6:30",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t6sLzdOC_2iR-VaP9",
+          "name": "Precise",
+          "reference": "PU6:15",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t0KGgJUnlMPNWt2ab",
+          "name": "Preferred Looks",
+          "reference": "PU6:26",
+          "local_notes": "@Subject@",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t0ie3NaMmZrSOk87F",
+          "name": "Preferred Tactics",
+          "reference": "PU6:26",
+          "local_notes": "@Subject@",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tePH27t2bkEcsEIQv",
+          "name": "Prefers being alone",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Loner",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "trGozJKZxFb6ka47t",
+          "name": "Proud",
+          "reference": "B164",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1,
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "to orders, insults, or social slights",
+              "amount": -1
+            }
+          ]
+        },
+        {
+          "id": "tZgG7DTFU6f2gckPP",
+          "name": "Prying",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Curious",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tNuZqDvd462MnEkaF",
+          "name": "Record-Keeper",
+          "reference": "PU6:29",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tJ4UFVr8t2fvpRIl2",
+          "name": "Religious Belief (@Subject@)",
+          "reference": "PU6:8",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tPi5NBZCZ--pwTPnU",
+          "name": "Responsible",
+          "reference": "PU6:20",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tPxosPGhC2wbunZ7s",
+          "name": "Responsive",
+          "reference": "B164",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tFK_7k6ILVoXW7EK7",
+          "name": "Risk-Taking Behavior",
+          "reference": "PU6:30",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t8hxpyKahwbgbSPw0",
+          "name": "Rivalrous",
+          "reference": "FUR14",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tiS8vm5HrTzgrWkRt",
+          "name": "Romantic",
+          "reference": "PU6:15",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tWjIeNIpFyd7x9ZIZ",
+          "name": "Secretive",
+          "reference": "PU6:20",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tZnYCwZQfOcs_Hant",
+          "name": "Self-Imposed Limit",
+          "reference": "PU6:27",
+          "local_notes": "@Subject@",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tlb3cKLOt1uYlI6Ix",
+          "name": "Serious",
+          "reference": "PU6:20",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tXN4x9c1lOSB1uBtH",
+          "name": "Sharpens weapons at every opportunity",
+          "reference": "PU6:30",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tR276vdaAR17Pwvvr",
+          "name": "Shocking Affectation",
+          "reference": "PU6:15",
+          "local_notes": "@Subject@",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tplg1AeFrF5OfJXT8",
+          "name": "Shopaholic",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Compulsive Spending",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tldbavBZHWhBj0EM1",
+          "name": "Show-Off (@Skill@)",
+          "reference": "PU6:32",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "prereqs": {
+            "type": "prereq_list",
+            "all": true,
+            "prereqs": [
+              {
+                "type": "skill_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "@Skill@"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                }
+              }
+            ]
+          },
+          "base_points": -1
+        },
+        {
+          "id": "tGnZ36vuCZOzp4byo",
+          "name": "Sincere",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Truthfulness",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tjImv_ay3ED_NDidw",
+          "name": "Sleepy Drinker",
+          "reference": "PU6:29",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t5AL0cDeuOmPRZWus",
+          "name": "Snobby",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Selfish",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tATyy_w24vzTlviaa",
+          "name": "Snooty",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Selfish",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t2HaE15tXLM4_TxdY",
+          "name": "Social",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Compulsive Carousing",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t9jh-xKWwfUQ9n-6W",
+          "name": "Soft Spot (@Group@)",
+          "reference": "PU6:27",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tR_PUeF68or-6dm69",
+          "name": "Solitary",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Loner",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tjMalR18NbtNY0vtq",
+          "name": "Speech Mannerism (@Subject@)",
+          "reference": "DFA68",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tRBhmkBFjgL0KQYvh",
+          "name": "Staid",
+          "reference": "B164",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tKsv_RBTT1QnVqTH4",
+          "name": "Status-conscious",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Selfish",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tRDjmi-7vCQtGqRIr",
+          "name": "Stereotype (@Subject@)",
+          "reference": "PU6:16",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tWeH2pTxVC7FOTDQt",
+          "name": "Superstition",
+          "reference": "PU6:9",
+          "local_notes": "@Subject@",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tSosM-ul9f_TCtlOz",
+          "name": "Suspicious",
+          "reference": "PU6:20",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t6cHpiUUYLJ6T0Iin",
+          "name": "Symbol-Shy",
+          "reference": "PU6:31",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t86atWogO2MhU9pIf",
+          "name": "Talkative",
+          "reference": "PU6:15",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tcUstgtEc_nER3_Rs",
+          "name": "Tattletale",
+          "reference": "PU6:30",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tTOllXbTX7FAmbo3M",
+          "name": "Taunting",
+          "reference": "PU6:15",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tIpvxdlUVg4YR1eCM",
+          "name": "Third Person",
+          "reference": "PU6:16",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "trJzm3mwZEyUbHv1T",
+          "name": "Timid",
+          "reference": "PU6:18",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t-CnBnvuEzJx6t0mP",
+          "name": "Token (@Subject@)",
+          "reference": "PU6:16",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tccN35Kgiy8GoCP9X",
+          "name": "Trademark",
+          "reference": "B164",
+          "local_notes": "@Description@",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t_C7NnFTHO_qZ5-2p",
+          "name": "Uncongenial",
+          "reference": "B165, PU6:20",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tIImHkpzAPo7spq0i",
+          "name": "Unfriendly",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Loner",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tsg3HvNz6MJmQ83kj",
+          "name": "Unquestioning",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Incurious",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "thTxo9S-oM89NsO6U",
+          "name": "Unselfish",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Selfless",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "ti0PkbDQM4QPyGwK5",
+          "name": "Vainglorious",
+          "reference": "PU6:10",
+          "local_notes": "Easily Suppressed Selfish",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t9vndEO7arMv5B8sk",
+          "name": "Villain-Worshipper",
+          "reference": "PU6:15",
+          "tags": [
+            "Mental",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tXUTNlrAYLOi4P78N",
+          "name": "Vow",
+          "reference": "B165",
+          "local_notes": "@Subject@",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "td6drJ549m5rb7o2n",
+          "name": "Willful Ignorance",
+          "reference": "PU6:9",
+          "local_notes": "@Subject@",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "base_points": -1
+        }
+      ]
+    },
+    {
+      "id": "TrMJ0uHFAros39hsb",
+      "name": "Інші",
+      "children": [
+        {
+          "id": "tmTpn_nEjksjDwV1h",
+          "name": "@Quirk@",
+          "reference": "DFA68",
+          "tags": [
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t0c1wFtrhnLDxU_qg",
+          "name": "@Supernatural Quirk@",
+          "reference": "B162, PU6:33",
+          "reference_highlight": "Quirks",
+          "tags": [
+            "Quirk",
+            "Supernatural"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tgGn_j1P_kT-ZMAht",
+          "name": "Can Be Turned By True Faith",
+          "reference": "PU6:33",
+          "tags": [
+            "Quirk",
+            "Supernatural"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t9OOAVWTSiwA7P_SI",
+          "name": "College Incompetence (@Subject@)",
+          "reference": "PU6:34",
+          "tags": [
+            "Quirk",
+            "Supernatural"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tjzCkJ6-lojngy9s3",
+          "name": "Damned",
+          "reference": "PU6:34",
+          "tags": [
+            "Quirk",
+            "Supernatural"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t3R9J-9YhMB72MrQM",
+          "name": "Embellishment to Disadvantage (@Subject@)",
+          "reference": "DFA68",
+          "tags": [
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "txSN5IxAJbII01l0v",
+          "name": "Extra Drawback (@Rule@)",
+          "reference": "PU6:21",
+          "tags": [
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tfWIpdubEBOByJ5ml",
+          "name": "Name-Bound",
+          "reference": "PU6:34",
+          "tags": [
+            "Quirk",
+            "Supernatural"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tUTv2ldZyEcz7h97O",
+          "name": "Residual Personality",
+          "reference": "PU6:34",
+          "tags": [
+            "Quirk",
+            "Supernatural"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tj6YLpyad2Wiwa4Eb",
+          "name": "Restricted Casting Style",
+          "reference": "PU6:34",
+          "local_notes": "@Subject@",
+          "tags": [
+            "Quirk",
+            "Supernatural"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t9RVyYgUKQ6I_mbHf",
+          "name": "Rule of 15 (@Class of skills@)",
+          "reference": "PU6:34",
+          "local_notes": "Requires at least one applicable skill at 16+.",
+          "tags": [
+            "Quirk",
+            "Supernatural"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tVpiaifVC5bW6VjZc",
+          "name": "Rules Exclusion (@Rule@)",
+          "reference": "PU6:21",
+          "tags": [
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tU4wWsVVtWHHQ-p5t",
+          "name": "Spell Signature",
+          "reference": "PU6:34",
+          "local_notes": "@Subject@",
+          "tags": [
+            "Quirk",
+            "Supernatural"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t_WAuM4L0gHXZee9N",
+          "name": "Spell Susceptibility (@Spell@)",
+          "reference": "PU6:34",
+          "tags": [
+            "Quirk",
+            "Supernatural"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tYR1fo5PcnVqp-wyf",
+          "name": "Successful at @Ability@",
+          "reference": "PU6:21",
+          "tags": [
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tVsdZx_KBmk2OqAxR",
+          "name": "Supernatural Dislike",
+          "reference": "PU6:34",
+          "local_notes": "@Subject@",
+          "tags": [
+            "Quirk",
+            "Supernatural"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tVNpJGut9W1fWg9bg",
+          "name": "Taboo Traits (@Subject@)",
+          "reference": "PU6:21",
+          "tags": [
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t9AqyWDhjlczNybS_",
+          "name": "Trivial Destiny",
+          "reference": "PU6:34",
+          "local_notes": "@Subject@",
+          "tags": [
+            "Quirk",
+            "Supernatural"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t2Yf207vfKy3wCVb6",
+          "name": "Trivial Disadvantage (@Subject@)",
+          "reference": "DFA68",
+          "tags": [
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tmXPaedamKoXZzadZ",
+          "name": "Unbelievable at @Ability@",
+          "reference": "PU6:21",
+          "tags": [
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "thJUYNLF47nSTKYLD",
+          "name": "Variable Quirk",
+          "reference": "PU6:21",
+          "local_notes": "@Subject@",
+          "tags": [
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tNEcQDCyHibwHJqnQ",
+          "name": "Weak Disadvantage (@Subject@)",
+          "reference": "DFA68",
+          "tags": [
+            "Quirk"
+          ],
+          "base_points": -1
+        }
+      ]
+    },
+    {
+      "id": "TL66aU5-vWo4uZA7m",
+      "name": "Соціальні",
+      "children": [
+        {
+          "id": "tGe8RTpVuYs2P5dlO",
+          "name": "@Social Quirk@",
+          "reference": "B162, PU6:32",
+          "reference_highlight": "Quirks",
+          "tags": [
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tgDLHY670t0hHG2BE",
+          "name": "Checkered Past",
+          "reference": "PU6:32",
+          "local_notes": "@Subject@",
+          "tags": [
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "teSuUp4aG60ywP91C",
+          "name": "Complicated",
+          "reference": "PU6:32",
+          "local_notes": "@Subject@",
+          "tags": [
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tYTRTF5zj7r3rag9J",
+          "name": "Dual Identity",
+          "reference": "PU6:33",
+          "tags": [
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tRtg1J2yhnjTp2_bS",
+          "name": "Duty (Legal Ethics)",
+          "reference": "MYST109",
+          "tags": [
+            "Disadvantage",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tXPUfxBmn26TL-LdZ",
+          "name": "Favor Owed",
+          "reference": "PU6:32",
+          "local_notes": "@Subject@",
+          "tags": [
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tFZglp-jav4L_25fR",
+          "name": "Grudge",
+          "reference": "PU6:32",
+          "local_notes": "@Subject@",
+          "tags": [
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tj5i6PJZSmNkrqA55",
+          "name": "Hated by @Group@",
+          "reference": "PU6:33",
+          "tags": [
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tUJsuYWqr5quojf4l",
+          "name": "Positive Secret",
+          "reference": "PU6:33",
+          "local_notes": "@Subject@",
+          "tags": [
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tA62gtRbPlI8e3UYE",
+          "name": "Pretense",
+          "reference": "PU6:33",
+          "local_notes": "@Subject@",
+          "tags": [
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t11tqhcnQkiW1c-8q",
+          "name": "Red Tape",
+          "reference": "PU6:33",
+          "local_notes": "@Subject@",
+          "tags": [
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tqn5qjd3AWFk_X6zn",
+          "name": "Secret Powers",
+          "reference": "PU6:33",
+          "local_notes": "@Subject@",
+          "tags": [
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tRAKgySF9Y57mfxcU",
+          "name": "Trivial Secret",
+          "reference": "PU6:33",
+          "local_notes": "@Subject@",
+          "tags": [
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        }
+      ]
+    },
+    {
+      "id": "TUWJguBN3l2AWvRQX",
+      "name": "Фізичні",
+      "children": [
+        {
+          "id": "tysPUoaIj_T5i2y-R",
+          "name": "@Physical Quirk@",
+          "reference": "B165, PU6:22",
+          "reference_highlight": "Physical Quirks",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tnwacO6XmW-tZEj6B",
+          "name": "Acceleration Weakness",
+          "reference": "B165",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tr7BNfmeWOMR79oGX",
+          "name": "Aches and Pains",
+          "reference": "PU6:22",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tTQzVo7u60O7f7dKh",
+          "name": "Affected by Magnetism",
+          "reference": "PU6:12",
+          "tags": [
+            "Exotic",
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tu84VqRAZ0imjP0KL",
+          "name": "Affected by Rust",
+          "reference": "TT2:46",
+          "tags": [
+            "Disadvantage",
+            "Exotic",
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tqIIx9Eym6LysWrbu",
+          "name": "Alcohol Intolerance",
+          "reference": "B165",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1,
+          "features": [
+            {
+              "type": "conditional_modifier",
+              "situation": "on all HT rolls related to drinking",
+              "amount": -2
+            }
+          ]
+        },
+        {
+          "id": "tN4dXFRhe34ZQB0bp",
+          "name": "Allergy (@Subject@)",
+          "reference": "PU6:22",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tvmUKKRQrlYIEl48O",
+          "name": "Bad Posture",
+          "reference": "PU6:13",
+          "tags": [
+            "Physical",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tQHgHrMaw9XiNsZPo",
+          "name": "Bowlegged",
+          "reference": "B165",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1,
+          "features": [
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Jumping"
+              },
+              "amount": -1
+            },
+            {
+              "type": "reaction_bonus",
+              "situation": "from those who think Bowlegged looks funny",
+              "amount": -1
+            }
+          ]
+        },
+        {
+          "id": "tn0rAz7p4PmvV74A6",
+          "name": "Bulky Frame",
+          "reference": "PU6:22",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t4QS_Xi9Gr5UIsIwa",
+          "name": "Cannot Float",
+          "reference": "B165",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t_-QFVsCtnuIOLk_l",
+          "name": "Cannot Jump",
+          "reference": "TT2:46",
+          "tags": [
+            "Disadvantage",
+            "Exotic",
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t4lz2MfZcH21kMW9N",
+          "name": "Care (@Subject@)",
+          "reference": "PU6:22",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t6gJ14iHZs18yYPL2",
+          "name": "Clumsy Runner",
+          "reference": "PU6:22",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tAnVvfi5ZxurLiTF9",
+          "name": "Cold Intolerance",
+          "reference": "PU6:25",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tp48S-K4ckc4jTXCn",
+          "name": "Combat Hesitancy",
+          "reference": "PU6:22",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tnqnvFQSbp9kAiPB0",
+          "name": "Cosmetic Eyeglasses",
+          "reference": "PU6:13",
+          "tags": [
+            "Physical",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tcqKEwpGCQx5E-G9D",
+          "name": "Dead Giveaway",
+          "reference": "PU6:13",
+          "local_notes": "@Subject@",
+          "tags": [
+            "Physical",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tInq7VtaqZhXD2Rph",
+          "name": "Dead Weight",
+          "reference": "PU6:22",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tL_51Lc0SrI6G3dzO",
+          "name": "Dishonest Face",
+          "reference": "PU6:14",
+          "tags": [
+            "Physical",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t7RsEamqHuQdx28Te",
+          "name": "Distinctive Features",
+          "reference": "B165",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1,
+          "features": [
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "disguise"
+              },
+              "amount": -1
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "shadowing"
+              },
+              "amount": -1
+            },
+            {
+              "type": "conditional_modifier",
+              "situation": "to others’ attempts to identify or follow you",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "t6Idx0k0VKUUpHzYc",
+          "name": "Dull Smell",
+          "reference": "PU6:22",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tlMu5RYLDvBnrKwvR",
+          "name": "Dull Taste",
+          "reference": "PU6:22",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tb5H4FrdDB97j948n",
+          "name": "Dull Taste and Smell",
+          "reference": "PU6:22",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tecliY92l2sEwYFjE",
+          "name": "Easily Mistaken Sex",
+          "reference": "PU6:14",
+          "tags": [
+            "Physical",
+            "Quirk",
+            "Social"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tJwHytZLkW7E34dXS",
+          "name": "Easily Winded",
+          "reference": "PU6:22",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tJ4tL7MBJxFFocrLs",
+          "name": "Fatigues Easily Under Loads",
+          "reference": "PU6:22",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tMK_zgcrU9gw-5KzR",
+          "name": "Heat Intolerance",
+          "reference": "PU6:25",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tvjsO36MGwn8m7P0x",
+          "name": "High Rejection Threshold",
+          "reference": "PU6:22",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tYFUoFfce4kj82f10",
+          "name": "High-Frequency Hearing Loss",
+          "reference": "PU6:23",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tWi6s_suLtD8uadZY",
+          "name": "High-Pressure Intolerance",
+          "reference": "PU6:12",
+          "tags": [
+            "Exotic",
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tgGC2_uahE7W3B0fO",
+          "name": "Horrible Hangovers",
+          "reference": "B165",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1,
+          "features": [
+            {
+              "type": "conditional_modifier",
+              "situation": "added to any penalties assessed for excessive drinking the previous evening and add 3 hours to hangover duration",
+              "amount": -3
+            }
+          ]
+        },
+        {
+          "id": "tHpWFezvTRjCS8K_Y",
+          "name": "Hungry",
+          "reference": "PU6:23",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tDq5kw0GB9Ug2mtzW",
+          "name": "Limited Colorblindness",
+          "reference": "PU6:23",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tZGvcaqFH9fc2ZidA",
+          "name": "Low-Frequency Hearing Loss",
+          "reference": "PU6:23",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tEP6AaA9qHULywkwQ",
+          "name": "Low-Pressure Intolerance",
+          "reference": "PU6:12",
+          "tags": [
+            "Exotic",
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tIcn5iXJ8sJ1yx7gR",
+          "name": "Mild Toxicity (@Substance@)",
+          "reference": "TT2:20",
+          "local_notes": "Must make HT roll every 24 hours to avoid 1 pt of toxic damage",
+          "tags": [
+            "Disadvantage",
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tTwXbwinokYsPV3D3",
+          "name": "Minor Handicap",
+          "reference": "B165",
+          "local_notes": "@Body Part@",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tOrXcoW_ulS41pla6",
+          "name": "Minor Handicap (@Body Part@)",
+          "reference": "B165",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1,
+          "features": [
+            {
+              "type": "conditional_modifier",
+              "situation": "to attribute, skill, or reaction rolls, as appropriate, in situations where Minor Handicap (@Body Part@) would logically interfere",
+              "amount": -1
+            }
+          ]
+        },
+        {
+          "id": "tWyR3kHRGXD0vhTGN",
+          "name": "Minor Handicap (@Subject@)",
+          "reference": "PU6:23",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tf-ESysvuNB_6Qn8L",
+          "name": "Missing Teeth",
+          "reference": "PU6:23",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "twCXWjU5oev1fqh8d",
+          "name": "Missing Toes",
+          "reference": "PU6:23",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tE0d1wVjPfydZMV8P",
+          "name": "Nervous Stomach",
+          "reference": "B165",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1,
+          "features": [
+            {
+              "type": "conditional_modifier",
+              "situation": "to HT rolls to avoid illness brought on by rich or spicy food, strong drink, etc.",
+              "amount": -3
+            }
+          ]
+        },
+        {
+          "id": "tOOStLakKhZzllWfp",
+          "name": "Neutered",
+          "reference": "B165",
+          "local_notes": "Immune to seduction",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tZRaCWUAAj98E56z_",
+          "name": "Obvious (@sense@)",
+          "reference": "PU6:12",
+          "tags": [
+            "Exotic",
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1,
+          "features": [
+            {
+              "type": "conditional_modifier",
+              "situation": "to detect you by @sense@",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "t3gbk9kd9f0INu543",
+          "name": "Overweight",
+          "reference": "B19",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1,
+          "features": [
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "disguise"
+              },
+              "amount": -1
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "shadowing"
+              },
+              "amount": -1
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "swimming"
+              },
+              "amount": 1
+            },
+            {
+              "type": "conditional_modifier",
+              "situation": "to ST vs. knockback",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "tkhiUjvd6WLmiFboN",
+          "name": "Pain-Sensitive",
+          "reference": "PU6:23",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tx0v3ZF2epg794Q2-",
+          "name": "Photosensitivity",
+          "reference": "PU6:24",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tA-v0Z057WoJ6dx5W",
+          "name": "Poor Night Vision",
+          "reference": "PU6:24",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tcdPNCyAkIrfzhn3S",
+          "name": "Restless Sleeper",
+          "reference": "PU6:24",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t9q1MhQNTA029PCSB",
+          "name": "Sexless",
+          "reference": "B165",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tvt0IyKpnJNFdPfHW",
+          "name": "Shaky Hands",
+          "reference": "PU6:24",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t1b9RW15O8mYyGVYa",
+          "name": "Sleep of the Dead",
+          "reference": "PU6:24",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "txSRen1tdLj0swUsv",
+          "name": "Sleeptalker",
+          "reference": "PU6:24",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tJflrizIqe9yx7vlD",
+          "name": "Sleepyhead",
+          "reference": "PU6:24",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t45TFLOJ0emaNmUdp",
+          "name": "Slightly Unusual Biochemistry",
+          "reference": "PU6:24",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tLOqFzt1G8ofgUpOK",
+          "name": "Slow Reflexes",
+          "reference": "PU6:24",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "t__nux9scAfgh2u8D",
+          "name": "Substance Intolerance (@Subject@)",
+          "reference": "PU6:25",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tAwmovzZGazwOYMep",
+          "name": "Sunburns Easily",
+          "reference": "PU6:24",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "teTtSG3ft4Du1Uzy3",
+          "name": "Susceptible to @Item@",
+          "reference": "PU6:24",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "ta7Vo-65zQKe-HU2U",
+          "name": "Tests Positive for @Condition@",
+          "reference": "PU6:25",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tY3VQ5ENb-V_uU2JX",
+          "name": "Thin Skull",
+          "reference": "PU6:25",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1,
+          "features": [
+            {
+              "type": "dr_bonus",
+              "locations": [
+                "skull"
+              ],
+              "amount": -1
+            }
+          ]
+        },
+        {
+          "id": "taQt0QU6ZLNBXllgn",
+          "name": "Tiny Hands",
+          "reference": "PU6:25",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tvYyCLtgmJyQKUyxC",
+          "name": "Tone-Deaf",
+          "reference": "PU6:25",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tHr5gGoJGcbYoA1o3",
+          "name": "Twitchy",
+          "reference": "PU6:25",
+          "tags": [
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        },
+        {
+          "id": "tl_a7KAoLom0sWmzW",
+          "name": "Unwelcome Accessory (@Subject@)",
+          "reference": "PU6:13",
+          "tags": [
+            "Exotic",
+            "Physical",
+            "Quirk"
+          ],
+          "base_points": -1
+        }
+      ]
+    }
+  ]
+}

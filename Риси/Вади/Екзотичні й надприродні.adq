@@ -1,0 +1,1868 @@
+{
+  "file_type": "trait_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "tydpMK5_NKrv3KFtq",
+      "name": "Automaton",
+      "reference": "DFM12",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": -85
+    },
+    {
+      "id": "tYkoxlVC2vPOIdlBn",
+      "name": "Bad Sight (Low Resolution)",
+      "reference": "TT2:45",
+      "local_notes": "-4 to spot objects at any range; ‑8 to resolve fine details in an object you have focused on",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": -25
+    },
+    {
+      "id": "t8ootstiJ7VOioLzZ",
+      "name": "Bestial",
+      "reference": "B124",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Mental"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "tYciTM0iLZGvym6Ex",
+      "name": "Brittle",
+      "reference": "DFM13",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": -15
+    },
+    {
+      "id": "tn11Jjw0lLOC0KPhZ",
+      "name": "Cold-Blooded",
+      "reference": "B127",
+      "local_notes": "Under 50-degrees",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": -5,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to HT to resist the effects of temperature",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "id": "thNYljmy-aLfLYoP9",
+      "name": "Cursed",
+      "reference": "B129",
+      "tags": [
+        "Disadvantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "base_points": -75
+    },
+    {
+      "id": "tkEROdizlxwBq1Prb",
+      "name": "Decreased Time Rate",
+      "reference": "B129",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Mental"
+      ],
+      "base_points": -100
+    },
+    {
+      "id": "tiNOs7X9_uU259B_8",
+      "name": "Dependency (@Substance@)",
+      "reference": "B130",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mp-lqIW8E7_1vip1X",
+          "name": "Rarity: Rare",
+          "reference": "B130",
+          "cost_adj": "-30",
+          "disabled": true
+        },
+        {
+          "id": "m0QGE3LNEIn2LwvZl",
+          "name": "Rarity: Occasional",
+          "reference": "B130",
+          "cost_adj": "-20",
+          "disabled": true
+        },
+        {
+          "id": "msA3Ue8XmUrnFvUUn",
+          "name": "Rarity: Common",
+          "reference": "B130",
+          "cost_adj": "-10",
+          "disabled": true
+        },
+        {
+          "id": "mcAe8JQIo9Hl5Ur58",
+          "name": "Rarity: Very Common",
+          "reference": "B130",
+          "cost_adj": "-5",
+          "disabled": true
+        },
+        {
+          "id": "msMRl-G71UNEhjTu4",
+          "name": "Illegal",
+          "reference": "B130",
+          "cost_adj": "-5",
+          "disabled": true
+        },
+        {
+          "id": "mx6s_zxwAKKuCPkxk",
+          "name": "Frequency: Constantly",
+          "reference": "B130",
+          "local_notes": "Lose 1 HP per minute without it",
+          "cost_adj": "x5",
+          "disabled": true
+        },
+        {
+          "id": "mONi09ysHpTL00cuh",
+          "name": "Frequency: Hourly",
+          "reference": "B130",
+          "local_notes": "Lose 1 HP per 10 minutes after missing a hourly dose",
+          "cost_adj": "x4",
+          "disabled": true
+        },
+        {
+          "id": "mzwVXqXDuTiZv1FS7",
+          "name": "Frequency: Daily",
+          "reference": "B130",
+          "local_notes": "Lose 1 HP per hour after missing a daily dose",
+          "cost_adj": "x3",
+          "disabled": true
+        },
+        {
+          "id": "mtdhoOzBL_8Pi1gwL",
+          "name": "Frequency: Weekly",
+          "reference": "B130",
+          "local_notes": "Lose 1 HP per six hours after missing a weekly dose",
+          "cost_adj": "x2",
+          "disabled": true
+        },
+        {
+          "id": "mTWC8e4Xtz8T-y5WJ",
+          "name": "Frequency: Monthly",
+          "reference": "B130",
+          "local_notes": "Lose 1 HP per day after missing a monthly dose",
+          "cost_adj": "x1",
+          "disabled": true
+        },
+        {
+          "id": "m1k_740pmReIChUuA",
+          "name": "Frequency: Seasonally",
+          "reference": "B130",
+          "local_notes": "Lose 1 HP per 3 days after missing a seasonal dose",
+          "cost_adj": "x1/3",
+          "disabled": true
+        },
+        {
+          "id": "mzFiaJPrnnOYCdnj_",
+          "name": "Frequency: Yearly",
+          "reference": "B130",
+          "local_notes": "Lose 1 HP per 2 weeks after missing a yearly dose",
+          "cost_adj": "x0.1",
+          "disabled": true
+        },
+        {
+          "id": "m1O8FnWZfkpQZL9Ey",
+          "name": "Aging",
+          "reference": "B130",
+          "local_notes": "Age 2 years for each HP lost due to this dependency",
+          "cost_adj": "30%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tFhLYJn23AbEOtIip",
+      "name": "Destiny (@Disadvantage@)",
+      "reference": "B132",
+      "tags": [
+        "Disadvantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "m4K__PeIGnfTctmyz",
+          "name": "Minor",
+          "reference": "B132",
+          "cost_adj": "-5",
+          "disabled": true
+        },
+        {
+          "id": "mIX7G09SRV6rjTDqe",
+          "name": "Major",
+          "reference": "B132",
+          "cost_adj": "-10",
+          "disabled": true
+        },
+        {
+          "id": "m0s3XsxA5CY2Innax",
+          "name": "Great",
+          "reference": "B132",
+          "cost_adj": "-15",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tnGXc8bqfsMoK7Aeq",
+      "name": "Disadvantageous Alternate Form (@Form@)",
+      "reference": "TT2:46",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mM1hm5KS5J91NoQUA",
+          "name": "Triggered by @Rare Trigger@",
+          "reference": "TT2:46",
+          "cost_adj": "-5",
+          "disabled": true
+        },
+        {
+          "id": "mQ-cumCbboFXOTTFi",
+          "name": "Triggered by @Occasional Trigger@",
+          "reference": "TT2:46",
+          "cost_adj": "-10",
+          "disabled": true
+        },
+        {
+          "id": "mxDAxy__R698jQVbS",
+          "name": "Triggered by @Common Trigger@",
+          "reference": "TT2:46",
+          "cost_adj": "-20",
+          "disabled": true
+        },
+        {
+          "id": "mJ6d0CxUQ-RUZQsom",
+          "name": "Triggered by @Very Common Trigger@",
+          "reference": "TT2:46",
+          "cost_adj": "-30",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tPe_eGvujvzxbr00n",
+      "name": "Divine Curse",
+      "reference": "B132",
+      "tags": [
+        "Disadvantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "myJJCzx8NL1wRRCaj",
+          "name": "Minor",
+          "local_notes": "@Curse@",
+          "cost_adj": "-5",
+          "disabled": true
+        },
+        {
+          "id": "mdhSWDAdTMXVpqSat",
+          "name": "Major",
+          "local_notes": "@Curse@",
+          "cost_adj": "-10",
+          "disabled": true
+        },
+        {
+          "id": "m0r7afevbSchgSPmn",
+          "name": "Severe",
+          "local_notes": "@Curse@",
+          "cost_adj": "-15",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tSXt_jAR_3k23NNc1",
+      "name": "Divine Curse (@Curse@)",
+      "reference": "DFM13",
+      "tags": [
+        "Disadvantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "m1vcs36qTjUvFnK9G",
+          "name": "Minor",
+          "cost_adj": "-5",
+          "disabled": true
+        },
+        {
+          "id": "mOkQsra_zypVO7ZtZ",
+          "name": "Major",
+          "cost_adj": "-10",
+          "disabled": true
+        },
+        {
+          "id": "mmxfFQA52_4Z7Q3A7",
+          "name": "Severe",
+          "cost_adj": "-15",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tRtTidcLwcs55JlVV",
+      "name": "Divine Curse (Monster Magnet)",
+      "reference": "B132",
+      "tags": [
+        "Disadvantage",
+        "Mental",
+        "Supernatural",
+        "Why we fight"
+      ],
+      "modifiers": [
+        {
+          "id": "mR7n9iSn8GiCueog9",
+          "name": "Minor",
+          "cost_adj": "-5",
+          "disabled": true
+        },
+        {
+          "id": "mTZmwxRSNga0sL3NY",
+          "name": "Major",
+          "cost_adj": "-10",
+          "disabled": true
+        },
+        {
+          "id": "maIVEeuOTSmpbyNtA",
+          "name": "Severe",
+          "cost_adj": "-15"
+        }
+      ]
+    },
+    {
+      "id": "turIQuufFkaQjNfsr",
+      "name": "Draining",
+      "reference": "B132",
+      "tags": [
+        "Disadvantage",
+        "Physical",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "mO9t232fjBM9wtAfq",
+          "name": "Common",
+          "local_notes": "@Substance@",
+          "cost_adj": "-5",
+          "disabled": true
+        },
+        {
+          "id": "m-voU6Igu9zdn-bDN",
+          "name": "Occasional",
+          "local_notes": "@Substance@",
+          "cost_adj": "-10",
+          "disabled": true
+        },
+        {
+          "id": "mgqbO8sHNRe06Ij7R",
+          "name": "Rare",
+          "local_notes": "@Substance@",
+          "cost_adj": "-15",
+          "disabled": true
+        },
+        {
+          "id": "m8ycAupgy-6pjH3fu",
+          "name": "Illegal",
+          "cost_adj": "-5",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "t58Z9SjNCzVekbqBl",
+      "name": "Dread",
+      "reference": "B132",
+      "local_notes": "May not come within level yards of @What@",
+      "tags": [
+        "Disadvantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "mi_NuJO28_GL5a-nA",
+          "name": "Very Common",
+          "reference": "B161",
+          "local_notes": "@What@",
+          "cost_adj": "x3",
+          "disabled": true
+        },
+        {
+          "id": "mqPwKGv1i5qk9QGXW",
+          "name": "Common",
+          "reference": "B161",
+          "local_notes": "@What@",
+          "cost_adj": "x2",
+          "disabled": true
+        },
+        {
+          "id": "miuE3js4Dcy2c2Hxt",
+          "name": "Occasional",
+          "reference": "B161",
+          "local_notes": "@What@",
+          "cost_adj": "x1",
+          "disabled": true
+        },
+        {
+          "id": "m5OsYDu4gtTn5cXxk",
+          "name": "Rare",
+          "reference": "B161",
+          "local_notes": "@What@",
+          "cost_adj": "x0.5",
+          "disabled": true
+        },
+        {
+          "id": "mDcwlndml-C7HCvPL",
+          "name": "Cannot be trapped",
+          "reference": "B133",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mNTVjfQpMJKYamE2b",
+          "name": "Insensitive",
+          "reference": "H25",
+          "cost_adj": "-50%",
+          "disabled": true
+        }
+      ],
+      "base_points": -9,
+      "points_per_level": -1,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tnfon6RJtIL6BugLC",
+      "name": "Dread (@Item@)",
+      "reference": "DFM13",
+      "tags": [
+        "Disadvantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "m8h_6X_xfaFZ4FR0U",
+          "name": "Very Common",
+          "reference": "B161",
+          "cost_adj": "x3",
+          "disabled": true
+        },
+        {
+          "id": "mz2fvNW_V7yW1g7hW",
+          "name": "Common",
+          "reference": "B161",
+          "cost_adj": "x2",
+          "disabled": true
+        },
+        {
+          "id": "mhl5HYrlU3f0RFQin",
+          "name": "Occasional",
+          "reference": "B161",
+          "cost_adj": "x1",
+          "disabled": true
+        },
+        {
+          "id": "m7iDhFMrvejnNvLzY",
+          "name": "Rare",
+          "reference": "B161",
+          "cost_adj": "x0.5",
+          "disabled": true
+        }
+      ],
+      "base_points": -9,
+      "points_per_level": -1,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tKU4-UQ_uXj-T7W9F",
+      "name": "Electrical",
+      "reference": "B134",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": -20
+    },
+    {
+      "id": "tLlIFV0269zVNIGGo",
+      "name": "Fragile (Brittle)",
+      "reference": "B136",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": -15
+    },
+    {
+      "id": "tfvh5Jez2cZ4s3K9G",
+      "name": "Fragile (Combustible)",
+      "reference": "B136",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": -5
+    },
+    {
+      "id": "t4NWS4Iq8vr05OyYn",
+      "name": "Fragile (Flammable)",
+      "reference": "B137",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "tUlO4jtdKp8osR2oW",
+      "name": "Fragile (Unnatural)",
+      "reference": "B137",
+      "local_notes": "Automatically fail HT roll to stay alive if reduced to -HP or below",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": -50
+    },
+    {
+      "id": "tZSHTw8VrgdekxDa7",
+      "name": "Frightens Animals",
+      "reference": "B137",
+      "tags": [
+        "Disadvantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "tryoccpMuZeEuxAXs",
+      "name": "Horizontal",
+      "reference": "B139",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "tKZdiExVQztDDdb61",
+      "name": "Increased Life Support (Extreme Cold, below 0)",
+      "reference": "B139",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "taF6M_QEHMhdQt0hJ",
+      "name": "Increased Life Support (Extreme Heat, above 200)",
+      "reference": "B139",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "tkM1GRGghlF1tulSL",
+      "name": "Increased Life Support (Massive)",
+      "reference": "B139",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "to8Gh8iN7Ez2N5jSC",
+      "name": "Increased Life Support (Pressurized)",
+      "reference": "B139",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "tpjyROeqog6dZ4JsQ",
+      "name": "Increased Life Support (Radioactive)",
+      "reference": "B139",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "tOkdsN0bhQpYbaMF1",
+      "name": "Infectious Attack",
+      "reference": "B140",
+      "tags": [
+        "Disadvantage",
+        "Physical",
+        "Supernatural"
+      ],
+      "base_points": -5
+    },
+    {
+      "id": "tMsrR7zEN9XK33gDx",
+      "name": "Invertebrate",
+      "reference": "B140",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": -20
+    },
+    {
+      "id": "tK7dG-sVzrXPpnfC3",
+      "name": "Lifebane",
+      "reference": "B142",
+      "tags": [
+        "Disadvantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "t2UI_DMtlrXj4D_Ql",
+      "name": "Magic Susceptibility",
+      "reference": "B143",
+      "local_notes": "Max of 5 levels",
+      "tags": [
+        "Disadvantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "magic resistance"
+            }
+          }
+        ]
+      },
+      "points_per_level": -3,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to skill for others to cast a spell on you",
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "to resist spells",
+          "amount": -1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "t8HbYTdmb7zWP608G",
+      "name": "Modified Arm",
+      "reference": "B53",
+      "reference_highlight": "Modifying Beings With One or Two Arms",
+      "tags": [
+        "Advantage",
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "m70OwlrDLx27WRtKY",
+          "name": "Extra-Flexible",
+          "reference": "B53",
+          "cost_adj": "5",
+          "use_level_from_trait": true,
+          "disabled": true
+        },
+        {
+          "id": "mgCcI11LpWynKZLTA",
+          "name": "Long",
+          "reference": "B53",
+          "cost_adj": "10",
+          "use_level_from_trait": true,
+          "levels": 1,
+          "disabled": true
+        },
+        {
+          "id": "mWaCczj__KRdwupBc",
+          "name": "Foot Manipulators",
+          "reference": "B53",
+          "cost_adj": "-3",
+          "use_level_from_trait": true,
+          "disabled": true
+        },
+        {
+          "id": "m8rsRQ6D6e0P_hEO6",
+          "name": "No Physical Attack",
+          "reference": "B53",
+          "cost_adj": "-5",
+          "use_level_from_trait": true,
+          "disabled": true
+        },
+        {
+          "id": "mdwF6UsqTsUGG3OF7",
+          "name": "Short",
+          "reference": "B53",
+          "cost_adj": "-5",
+          "use_level_from_trait": true,
+          "disabled": true
+        },
+        {
+          "id": "mz_Q1GNp1ElOfWpTi",
+          "name": "Weak",
+          "reference": "B53",
+          "local_notes": "Half body ST",
+          "cost_adj": "-2.5",
+          "use_level_from_trait": true,
+          "disabled": true
+        },
+        {
+          "id": "mg0449nU4fi8sghrC",
+          "name": "Weak",
+          "reference": "B53",
+          "local_notes": "Quarter body ST",
+          "cost_adj": "-5",
+          "use_level_from_trait": true,
+          "disabled": true
+        },
+        {
+          "id": "mfB42f0HFgN84KWBO",
+          "name": "Weapon Mount",
+          "reference": "B53",
+          "cost_adj": "-8",
+          "use_level_from_trait": true,
+          "disabled": true
+        },
+        {
+          "id": "m9sFkek2FjmtOHe5w",
+          "name": "No Grasping Hand",
+          "reference": "MATG28",
+          "cost_adj": "-4",
+          "use_level_from_trait": true,
+          "disabled": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "teVEUxdx3cvVBV4C3",
+      "name": "Modified Legs",
+      "reference": "B54",
+      "reference_highlight": "Modifying Beings With Two Legs",
+      "tags": [
+        "Advantage",
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mTwKsHAcpcWmJoTtF",
+          "name": "Long",
+          "reference": "B55",
+          "cost_adj": "10",
+          "levels": 1,
+          "disabled": true
+        },
+        {
+          "id": "m-7Vl0_zRujw6PNmt",
+          "name": "Cannot Kick",
+          "reference": "B55",
+          "cost_adj": "-5",
+          "disabled": true
+        },
+        {
+          "id": "mplhoJ_QgRPdX1HrA",
+          "name": "Extra Flexible",
+          "reference": "MATG27",
+          "cost_adj": "5",
+          "disabled": true
+        },
+        {
+          "id": "mNv8ja0c9L87FTyP6",
+          "name": "Prehensile Feet",
+          "reference": "MATG28",
+          "cost_adj": "2",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tmQ6L1lOpefmwbWdm",
+      "name": "No Fine Manipulators",
+      "reference": "B145",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": -30,
+      "features": [
+        {
+          "type": "cost_reduction",
+          "attribute": "st",
+          "percentage": 40
+        },
+        {
+          "type": "cost_reduction",
+          "attribute": "dx",
+          "percentage": 40
+        }
+      ]
+    },
+    {
+      "id": "tFIOQlzZD7Id7q5RM",
+      "name": "No Legs (Aerial)",
+      "reference": "B145",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "flight"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "tDmIUJ4OQ5IIHndY1",
+      "name": "No Legs (Aquatic)",
+      "reference": "B145",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mWgd98Ukn0hype32B",
+          "name": "Can't dive",
+          "reference": "B145",
+          "cost_adj": "-5",
+          "disabled": true
+        },
+        {
+          "id": "mm65NF8TTwY-DwcnZ",
+          "name": "Can't armor @Fins/Masts/Sails/Paddles@",
+          "reference": "B145",
+          "cost_adj": "-5",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tmvRSNdFcl512HVx1",
+      "name": "No Legs (Aquatic, Passive)",
+      "reference": "TT2:46",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mQWC0sK3HLZPnSVtc",
+          "name": "Can't dive",
+          "reference": "B145",
+          "cost_adj": "-5",
+          "disabled": true
+        },
+        {
+          "id": "mLH97k_d0Si8dtEdm",
+          "name": "Can't armor @Fins/Masts/Sails/Paddles@",
+          "reference": "B145",
+          "cost_adj": "-5",
+          "disabled": true
+        }
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "tEM8R7Bofh_endRmY",
+      "name": "No Legs (Bounces)",
+      "reference": "B145",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ]
+    },
+    {
+      "id": "tOmUOzbqOUVeKVUoL",
+      "name": "No Legs (Rolls)",
+      "reference": "B145",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ]
+    },
+    {
+      "id": "t1isT3B55Vj4Qmor-",
+      "name": "No Legs (Semi-Aquatic)",
+      "reference": "B145",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ]
+    },
+    {
+      "id": "td35HnsApsjGRXYeT",
+      "name": "No Legs (Sessile)",
+      "reference": "B145",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": -50
+    },
+    {
+      "id": "tSbMYkAgaJdYN1x3h",
+      "name": "No Legs (Slithers)",
+      "reference": "B145",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ]
+    },
+    {
+      "id": "txcC79mgHd707Mro5",
+      "name": "No Legs (Wheeled)",
+      "reference": "B145",
+      "local_notes": "@Number of Wheels@ wheels",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": -20
+    },
+    {
+      "id": "tIAWZttDcyxPpZKwi",
+      "name": "No Legs (Wheeled, Passive)",
+      "reference": "TT2:46",
+      "local_notes": "@Number of Wheels@ wheels",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": -30
+    },
+    {
+      "id": "trvm3wcdK9XmD_b36",
+      "name": "No Manipulators",
+      "reference": "B145",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": -50,
+      "features": [
+        {
+          "type": "cost_reduction",
+          "attribute": "st",
+          "percentage": 40
+        },
+        {
+          "type": "cost_reduction",
+          "attribute": "dx",
+          "percentage": 40
+        }
+      ]
+    },
+    {
+      "id": "tORQqyDDNil3uq75l",
+      "name": "No Skull DR",
+      "reference": "TT2:29",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": -2,
+      "features": [
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "skull"
+          ],
+          "amount": -2
+        }
+      ]
+    },
+    {
+      "id": "tMBj7ff7hnOwKN5BI",
+      "name": "Nocturnal",
+      "reference": "B146",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "moHFll4_62sNRwH1O",
+          "name": "Permanent Paralysis",
+          "reference": "B146",
+          "cost_adj": "100%",
+          "disabled": true
+        }
+      ],
+      "base_points": -20
+    },
+    {
+      "id": "tRwqqVbGbOE_oNzXh",
+      "name": "Quadruped",
+      "reference": "DFM13",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": -35
+    },
+    {
+      "id": "tgz_BtyYw3FoRcJhZ",
+      "name": "Reprogrammable",
+      "reference": "B150",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Mental"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "tbcq5fCV8AMfCdpm1",
+      "name": "Revulsion (@Common substance@)",
+      "reference": "B151",
+      "tags": [
+        "Disadvantage",
+        "Physical",
+        "Supernatural"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "tJRdUPQH4pLIAnkis",
+      "name": "Revulsion (@Occasional substance@)",
+      "reference": "B151",
+      "tags": [
+        "Disadvantage",
+        "Physical",
+        "Supernatural"
+      ],
+      "base_points": -5
+    },
+    {
+      "id": "tV4bgJLKbQpWY5DeP",
+      "name": "Revulsion (@Very Common substance@)",
+      "reference": "B151",
+      "tags": [
+        "Disadvantage",
+        "Physical",
+        "Supernatural"
+      ],
+      "base_points": -15
+    },
+    {
+      "id": "tS_OBBUUhVM3m1v4T",
+      "name": "Self-Destruct",
+      "reference": "B153",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "starts_with",
+              "qualifier": "terminally ill"
+            }
+          }
+        ]
+      },
+      "base_points": -10
+    },
+    {
+      "id": "t1G4grQtdasdnDSjy",
+      "name": "Semi-Upright",
+      "reference": "B153",
+      "local_notes": "Moving while upright reduces Move by 40%",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": -5
+    },
+    {
+      "id": "t5pHs6H2B92mRM1Ki",
+      "name": "Sessile",
+      "reference": "DFM14",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": -50
+    },
+    {
+      "id": "tEKd-Q5cUG2IWADQF",
+      "name": "Shadow Form (Can't Turn Off)",
+      "reference": "B153",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": -20
+    },
+    {
+      "id": "tHATbugZD3ZH_jXvt",
+      "name": "Short Lifespan",
+      "reference": "B154",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "points_per_level": -10,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "t0FSTwqFfdFzQojtz",
+      "name": "Sleepy",
+      "reference": "B154",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "m-BFy-yq-jQ0U2GZN",
+          "name": "1/2 time",
+          "reference": "B154",
+          "cost_adj": "-8",
+          "disabled": true
+        },
+        {
+          "id": "mQ9VSih7Xthj4U_1U",
+          "name": "2/3 time",
+          "reference": "B154",
+          "cost_adj": "-16",
+          "disabled": true
+        },
+        {
+          "id": "mQF9K79cRivVLNJ4O",
+          "name": "3/4 time",
+          "reference": "B154",
+          "cost_adj": "-20",
+          "disabled": true
+        },
+        {
+          "id": "mSg19iKlDi4RVd3Lp",
+          "name": "7/8 time",
+          "reference": "B154",
+          "cost_adj": "-26",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tHJaKh-iWjz3vjtfp",
+      "name": "Slithers",
+      "reference": "DFM14",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ]
+    },
+    {
+      "id": "tZt9_pU8Wrg7mtAoK",
+      "name": "Slow Eater",
+      "reference": "B155",
+      "local_notes": "Each meal takes about two hours, as opposed to about ½ hour for most humans. This reduces the time available for study, long tasks, and travel on foot by 4½ hours per day.",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "thtBMAiKiNUTBh672",
+      "name": "Stress Atavism",
+      "reference": "B156",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "m8uLPK0hMCoEwMDeX",
+          "name": "Mild",
+          "reference": "B156",
+          "cost_adj": "-10",
+          "disabled": true
+        },
+        {
+          "id": "miFLhCf9nwLYfH6g4",
+          "name": "Moderate",
+          "reference": "B156",
+          "cost_adj": "-15",
+          "disabled": true
+        },
+        {
+          "id": "miiW-kgYtG6OYZEFa",
+          "name": "Severe",
+          "reference": "B156",
+          "cost_adj": "-20",
+          "disabled": true
+        }
+      ],
+      "cr": 12
+    },
+    {
+      "id": "twKPUYLm6wsB1hmbI",
+      "name": "Supernatural Features",
+      "reference": "B157",
+      "tags": [
+        "Disadvantage",
+        "Physical",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "m9sBGJrghLZJkmD6M",
+          "name": "No Body Heat",
+          "reference": "B157",
+          "local_notes": "Gives +1 on all rolls to deduce your secret",
+          "cost_adj": "-5",
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from those who touch you, shake your hand, kiss you, etc.",
+              "amount": -1
+            }
+          ],
+          "disabled": true
+        },
+        {
+          "id": "mJHjojhOMh4ClIboF",
+          "name": "No Body Heat",
+          "reference": "B157",
+          "local_notes": "Can gain warmth temporarily, such as after feeding for a vampire. Gives +1 on all rolls to deduce your secret",
+          "cost_adj": "-1",
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from those who touch you, shake your hand, kiss you, etc.",
+              "amount": -1
+            }
+          ],
+          "disabled": true
+        },
+        {
+          "id": "mz9BU4B0xFbr5XkJq",
+          "name": "No Reflection",
+          "reference": "B157",
+          "local_notes": "Gives +2 on all rolls to deduce your secret",
+          "cost_adj": "-10",
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from others who notice you have no reflection",
+              "amount": -2
+            }
+          ],
+          "disabled": true
+        },
+        {
+          "id": "mZ20T6rNoNBa-wgsZ",
+          "name": "No Shadow",
+          "reference": "B157",
+          "local_notes": "Gives +2 on all rolls to deduce your secret",
+          "cost_adj": "-10",
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from others that notice you have no shadow",
+              "amount": -2
+            }
+          ],
+          "disabled": true
+        },
+        {
+          "id": "m4nenSyf6trnjF-0d",
+          "name": "Pallor",
+          "reference": "B157",
+          "local_notes": "Gives +2 on all rolls to deduce your secret",
+          "cost_adj": "-10",
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from others who can see you without makeup in good light",
+              "amount": -2
+            }
+          ],
+          "disabled": true
+        },
+        {
+          "id": "m79_FVF8WxNquqXw9",
+          "name": "Pallor",
+          "reference": "B157",
+          "local_notes": "Can gain the flush of life temporarily, such as after feeding for a vampire. Gives +2 on all rolls to deduce your secret",
+          "cost_adj": "-5",
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from others who can see you without makeup in good light",
+              "amount": -2
+            }
+          ],
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tVZmcMrCEHDSMlvH_",
+      "name": "Supersensitive",
+      "reference": "B158",
+      "tags": [
+        "Disadvantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "base_points": -15
+    },
+    {
+      "id": "tDVFnXm5Q4EotMCfk",
+      "name": "Uncontrollable Appetite (@Craving@)",
+      "reference": "B159",
+      "tags": [
+        "Disadvantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "cr": 12,
+      "base_points": -15
+    },
+    {
+      "id": "teJIyowOEWwVbPhx6",
+      "name": "Unhealing",
+      "reference": "DFM14",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": -20
+    },
+    {
+      "id": "t8y76LpqeMqzDmGpb",
+      "name": "Unhealing (Partial)",
+      "reference": "B160",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": -20
+    },
+    {
+      "id": "tXBaCANKq-85cZx8L",
+      "name": "Unhealing (Total)",
+      "reference": "B160",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": -30
+    },
+    {
+      "id": "t6PIeSrf5kUv4MMP7",
+      "name": "Unique",
+      "reference": "B160",
+      "tags": [
+        "Disadvantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "base_points": -5
+    },
+    {
+      "id": "tZYRGh7jV78LI89vY",
+      "name": "Unnatural",
+      "reference": "DFM14",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": -50
+    },
+    {
+      "id": "tgcsP3mfBKlFI4JyN",
+      "name": "Unusual Biochemistry",
+      "reference": "B160",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": -5
+    },
+    {
+      "id": "tOrbFvBoTksOyuPGK",
+      "name": "Vermiform",
+      "reference": "DFM14",
+      "tags": [
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": -35
+    },
+    {
+      "id": "tjQHK18p1BL5NTqSU",
+      "name": "Vulnerability",
+      "reference": "B161",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "MppTAUttF9p7tbmKK",
+          "name": "Rarity",
+          "choice": {
+            "type": "count",
+            "qualifier": {
+              "compare": "is",
+              "qualifier": 1
+            }
+          },
+          "children": [
+            {
+              "id": "makc0C1iO-6pNn6KX",
+              "name": "Rare",
+              "reference": "B161,B46",
+              "local_notes": "Very narrow: dragon fire, piercing lead, an uncommon substance (silver, etc.), etc.",
+              "nameables": {
+                "Attack Form": {
+                  "label": "Attack Form",
+                  "tooltip": "The attack form that does extra damage to you.",
+                  "options": [
+                    "Charged Particle Beams",
+                    "Dragon's Fire",
+                    "Piercing Lead",
+                    "Ultraviolet Lasers",
+                    "Silver",
+                    "Blessed Weapons"
+                  ],
+                  "free_form": true,
+                  "not_blank": true
+                }
+              },
+              "cost_adj": "-5",
+              "hide_notes": true,
+              "disabled": true
+            },
+            {
+              "id": "m5B1B2P1l0ZY43ghp",
+              "name": "Occasional",
+              "reference": "B161,B46",
+              "local_notes": "Fairly specific: one common substance (steel, lead, etc.), one exotic class (lasers, disintegrators, etc.), or a narrower Common class",
+              "nameables": {
+                "Attack Form": {
+                  "label": "Attack Form",
+                  "tooltip": "The attack form that does extra damage to you.",
+                  "options": [
+                    "Steel",
+                    "Lead",
+                    "Particle Beams",
+                    "Lasers",
+                    "Disintegrators",
+                    "Shaped Charges",
+                    "Magical Electricity",
+                    "Piercing Metal"
+                  ],
+                  "free_form": true,
+                  "not_blank": true
+                }
+              },
+              "cost_adj": "-10",
+              "hide_notes": true,
+              "disabled": true
+            },
+            {
+              "id": "mlV4QVVg_zogzWk3p",
+              "name": "Common",
+              "reference": "B161,B46",
+              "local_notes": "Broad: one damage type (burning, crushing, etc.), a class of substances (metal, stone, wood, etc.), or acid, cold, electricity, fire, etc.",
+              "nameables": {
+                "Attack Form": {
+                  "label": "Attack Form",
+                  "tooltip": "The attack form that does extra damage to you.",
+                  "options": [
+                    "Burning",
+                    "Corrosion",
+                    "Crushing",
+                    "Cutting",
+                    "Impaling",
+                    "Piercing",
+                    "Toxic",
+                    "Metal",
+                    "Stone",
+                    "Water",
+                    "Wood",
+                    "Flesh",
+                    "Acid",
+                    "Cold",
+                    "Electricity",
+                    "Heat & Fire",
+                    "Magical Energy"
+                  ],
+                  "free_form": true,
+                  "not_blank": true
+                }
+              },
+              "cost_adj": "-15",
+              "hide_notes": true,
+              "disabled": true
+            },
+            {
+              "id": "mUiqUqfXLYqrWfxJh",
+              "name": "Very Common",
+              "reference": "B161,B46",
+              "local_notes": "Very broad: melee, ranged, physical or energy attacks, or one power source (magic, psionics, etc.)",
+              "nameables": {
+                "Attack Form": {
+                  "label": "Attack Form",
+                  "tooltip": "The attack form that does extra damage to you.",
+                  "options": [
+                    "Ranged Attacks",
+                    "Melee Attacks",
+                    "Physical Attacks",
+                    "Energy Attacks",
+                    "Chi",
+                    "Magic",
+                    "Psionics"
+                  ],
+                  "free_form": true,
+                  "not_blank": true
+                }
+              },
+              "cost_adj": "-20",
+              "hide_notes": true,
+              "disabled": true
+            }
+          ]
+        },
+        {
+          "id": "Mf8Sp7PpegO4JlDhA",
+          "name": "Wounding Multiplier",
+          "choice": {
+            "type": "count",
+            "qualifier": {
+              "compare": "is",
+              "qualifier": 1
+            }
+          },
+          "children": [
+            {
+              "id": "muILqr7ogzwFFIZY4",
+              "name": "x2",
+              "reference": "B161",
+              "cost_adj": "x2",
+              "show_in_title": true,
+              "disabled": true
+            },
+            {
+              "id": "mTnDV9RPuttDZBVh7",
+              "name": "x3",
+              "reference": "B161",
+              "cost_adj": "x3",
+              "show_in_title": true,
+              "disabled": true
+            },
+            {
+              "id": "m1Pm1vtn0_oH1-pKe",
+              "name": "x4",
+              "reference": "B161",
+              "cost_adj": "x4",
+              "show_in_title": true,
+              "disabled": true
+            }
+          ]
+        },
+        {
+          "id": "mm5kdPKRnDKhYY0Ii",
+          "name": "Fatigue Only",
+          "reference": "B161",
+          "local_notes": "Extra FP loss instead of HP injury, from FP-draining attacks or mundane causes like hot weather",
+          "cost_adj": "-50%",
+          "hide_notes": true,
+          "disabled": true
+        }
+      ],
+      "features": [
+        {
+          "type": "title_note",
+          "text": "@Attack Form@",
+          "before_built_in": true
+        }
+      ]
+    },
+    {
+      "id": "tivMKAiJ3spCFQEkb",
+      "name": "Weak Bite",
+      "reference": "B161",
+      "tags": [
+        "Animal",
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": -2,
+      "weapons": [
+        {
+          "id": "wbt7WAHYbKXrwoUHr",
+          "sv": 1,
+          "damage": {
+            "type": "cr",
+            "st": "thr",
+            "base": "-1",
+            "modifier_per_die": -2
+          },
+          "usage": "Bite",
+          "reach": "C",
+          "defaults": [
+            {
+              "type": "dx"
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Brawling"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tILGnfZGUjK15PD1W",
+      "name": "Weakness",
+      "reference": "B161",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "m94IQVZuC2dSEw358",
+          "name": "1d damage per minute",
+          "reference": "B161",
+          "cost_adj": "-20",
+          "disabled": true
+        },
+        {
+          "id": "mqZlJdFjil3jQYmPn",
+          "name": "1d damage per 5 minutes",
+          "reference": "B161",
+          "cost_adj": "-10",
+          "disabled": true
+        },
+        {
+          "id": "mvcQqddWKy0P5B0Li",
+          "name": "1d damage per 30 minutes",
+          "reference": "B161",
+          "cost_adj": "-5",
+          "disabled": true
+        },
+        {
+          "id": "mjx4j0o30C2WCDn6C",
+          "name": "@Rare Substance@",
+          "reference": "B161",
+          "cost_adj": "x0.5",
+          "disabled": true
+        },
+        {
+          "id": "mKVfzs7Xx_grB7zWu",
+          "name": "@Occasional Substance@",
+          "reference": "B161",
+          "cost_adj": "x1",
+          "disabled": true
+        },
+        {
+          "id": "m5RyDbtlHKN_Urk5L",
+          "name": "@Common Substance@",
+          "reference": "B161",
+          "cost_adj": "x2",
+          "disabled": true
+        },
+        {
+          "id": "mCxws6SReEFv0xmgd",
+          "name": "@Very Common Substance@",
+          "reference": "B161",
+          "cost_adj": "x3",
+          "disabled": true
+        },
+        {
+          "id": "mDSlHzayrA-IdWnXZ",
+          "name": "Fatigue Only",
+          "reference": "B161",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mZD21y7WLLhdBVXoG",
+          "name": "Variable",
+          "reference": "B161",
+          "cost_adj": "-40%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tiWrzYwungYg3NDzZ",
+      "name": "Weirdness Magnet",
+      "reference": "B161",
+      "tags": [
+        "Disadvantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "m1Nqb69zZoiJoF91o",
+          "name": "Origins Magnet",
+          "reference": "SU32",
+          "disabled": true
+        }
+      ],
+      "base_points": -15,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from others who realize you are a weirdness magnet (except parapsychologists, cultists, conspiracy theorists, thrill-seekers)",
+          "amount": -2
+        }
+      ]
+    },
+    {
+      "id": "t-Wo8rsU1XBZlsOx-",
+      "name": "Wild Animal",
+      "reference": "DFM14",
+      "tags": [
+        "Disadvantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": -30,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to any non-combat roll for an unexpected task or one not trained for",
+          "amount": -2
+        }
+      ]
+    }
+  ]
+}

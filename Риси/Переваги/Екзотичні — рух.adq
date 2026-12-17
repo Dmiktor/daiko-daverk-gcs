@@ -1,0 +1,946 @@
+{
+  "file_type": "trait_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "tS56MoDET3NEjPKgA",
+      "name": "Aerial",
+      "reference": "DFM12",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ]
+    },
+    {
+      "id": "tjDiIijYXDpPuh6L-",
+      "name": "Amphibious",
+      "reference": "B40,P42",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": 10
+    },
+    {
+      "id": "tncj1DN5PGM7oZuBJ",
+      "name": "Beast Flight",
+      "reference": "DFA24",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": 14
+    },
+    {
+      "id": "t_miZ9mU6KRFQG7MU",
+      "name": "Brachiator",
+      "reference": "B41",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": 5,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "climbing"
+          },
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "id": "t7KzdichIY72XPAjB",
+      "name": "Catfall",
+      "reference": "B41,P43",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "m58bL0LCb5wcrlosi",
+          "name": "Feather Fall",
+          "reference": "P43",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "mnLe6g3bnTvtYZC4X",
+          "name": "Parachute",
+          "reference": "P43",
+          "cost_adj": "-30%",
+          "disabled": true
+        }
+      ],
+      "base_points": 10
+    },
+    {
+      "id": "tYiK82SySDVIXAlSs",
+      "name": "Clinging",
+      "reference": "B43,P45",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mSJq4fGwYFfC5fKI5",
+          "name": "Specific",
+          "reference": "B43",
+          "local_notes": "@Common Material@",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "mzhk1XkzfRJrKwipS",
+          "name": "Specific",
+          "reference": "B43",
+          "local_notes": "@Uncommon Material@",
+          "cost_adj": "-60%",
+          "disabled": true
+        },
+        {
+          "id": "m1GiXME0GDO1NcTBT",
+          "name": "Specific",
+          "reference": "B43",
+          "local_notes": "@Absurd Material@",
+          "cost_adj": "-80%",
+          "disabled": true
+        },
+        {
+          "id": "mOcmD9F6rpEvHZvhj",
+          "name": "Attraction",
+          "reference": "P45",
+          "cost_adj": "25%",
+          "disabled": true
+        },
+        {
+          "id": "myVvBIn-UvsBURCzk",
+          "name": "Requires Low Gravity",
+          "reference": "P45",
+          "cost_adj": "-5%",
+          "levels": 1,
+          "disabled": true
+        }
+      ],
+      "base_points": 20
+    },
+    {
+      "id": "t-jTaLXSYOAm0xBEn",
+      "name": "Enhanced Move (@New Move@)",
+      "reference": "DFM10",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "points_per_level": 20,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tgJOnQBtJo8r3sKcs",
+      "name": "Enhanced Move (@type@)",
+      "reference": "B52,P49",
+      "local_notes": "Double your normal @type@ Move for each level",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "m3BxO4I9jlUOMfK7W",
+          "name": "Handling Bonus",
+          "reference": "B52",
+          "cost_adj": "5%",
+          "levels": 1,
+          "disabled": true
+        },
+        {
+          "id": "mJw7FRx6qyCI0Ctem",
+          "name": "Handling Penalty",
+          "reference": "B52",
+          "cost_adj": "-5%",
+          "levels": 1,
+          "disabled": true
+        },
+        {
+          "id": "mquETBzyjXlHnFly1",
+          "name": "Newtonian",
+          "reference": "B52",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "muOpsXIkVCUofA3no",
+          "name": "Road-Bound",
+          "reference": "B52",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "m5OXPXDrUdEOozFmO",
+          "name": "All-Out",
+          "reference": "P49",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "m4jCiwvDFk-bzHm7A",
+          "name": "Cosmic",
+          "reference": "SU26",
+          "local_notes": "Instantaneous Acceleration",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "md0aLlsj1fQLrbU7y",
+          "name": "Cosmic",
+          "reference": "SU27",
+          "local_notes": "Complete Maneuverability",
+          "cost_adj": "50%",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 20,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tUpc0-2gKz3ggxPoa",
+      "name": "Extra-Flexible",
+      "reference": "DFM10",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tftvQUGTYn5G8jHs3",
+      "name": "Flight",
+      "reference": "B56,P50,PSI14",
+      "local_notes": "Air Move is Basic Speed x 2 (drop all fractions)",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mBd27yBFLu9Jscr2W",
+          "name": "Newtonian Space Flight",
+          "reference": "B56",
+          "cost_adj": "25%",
+          "disabled": true
+        },
+        {
+          "id": "mxEc6q7PuKkwfwESF",
+          "name": "Space Flight",
+          "reference": "B56",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mayrSZahLEFNbQ0a0",
+          "name": "Cannot Hover",
+          "reference": "B56",
+          "cost_adj": "-15%",
+          "disabled": true
+        },
+        {
+          "id": "ml7Qd5vHCokOEhZx9",
+          "name": "Controlled Gliding",
+          "reference": "B56",
+          "cost_adj": "-45%",
+          "disabled": true
+        },
+        {
+          "id": "mJE-Ekq3ioqdCajuk",
+          "name": "Gliding",
+          "reference": "B56",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "m4Bs355GzdVR6mOlw",
+          "name": "Lighter Than Air",
+          "reference": "B56",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "milZTCX8mL01yNyww",
+          "name": "Low Ceiling",
+          "reference": "B56",
+          "local_notes": "30'",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mEpYzcSLvpX-hQWEv",
+          "name": "Low Ceiling",
+          "reference": "B56",
+          "local_notes": "10'",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "muu9iSCdvnIkdcHpk",
+          "name": "Low Ceiling",
+          "reference": "B56",
+          "local_notes": "5'",
+          "cost_adj": "-25%",
+          "disabled": true
+        },
+        {
+          "id": "mXMyqXnMM5aYYoAp7",
+          "name": "Small Wings",
+          "reference": "B56",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mNEiM5lWY5O1OWUQL",
+          "name": "Space Flight Only",
+          "reference": "B56",
+          "cost_adj": "-75%",
+          "disabled": true
+        },
+        {
+          "id": "mvcnNm_FMPg-6ELmv",
+          "name": "Winged",
+          "reference": "B56",
+          "cost_adj": "-25%",
+          "disabled": true
+        },
+        {
+          "id": "ms1RbddaaKLOGODZM",
+          "name": "Planetary",
+          "reference": "P50",
+          "cost_adj": "-5%",
+          "disabled": true
+        },
+        {
+          "id": "mXKxYggv35FJb6D_t",
+          "name": "Requires Surface",
+          "reference": "P50",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mhjIwyT_vh2O63VP6",
+          "name": "Slow",
+          "reference": "PSI14",
+          "local_notes": "Basic Speed",
+          "cost_adj": "-25%",
+          "disabled": true
+        },
+        {
+          "id": "mzTbOFG4lQ7WoEd9s",
+          "name": "Slow, Move 1",
+          "reference": "PSI14",
+          "cost_adj": "-45%",
+          "disabled": true
+        },
+        {
+          "id": "mV0U_OHdvNGoiBA8b",
+          "name": "Encumbrance-Limited (No encumbrance)",
+          "reference": "FFWF12",
+          "reference_highlight": "Encumbrance-Limited",
+          "local_notes": "Can only glide at best when overburdened",
+          "cost_adj": "-15%",
+          "disabled": true
+        },
+        {
+          "id": "mrH3aIN1-sQewd8gt",
+          "name": "Encumbrance-Limited (Light encumbrance)",
+          "reference": "FFWF12",
+          "reference_highlight": "Encumbrance-Limited",
+          "local_notes": "Can only glide at best when overburdened",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mFMQxT8bl3aLj_tAm",
+          "name": "Encumbrance-Limited (Medium encumbrance)",
+          "reference": "FFWF12",
+          "reference_highlight": "Encumbrance-Limited",
+          "local_notes": "Can only glide at best when overburdened",
+          "cost_adj": "-5%",
+          "disabled": true
+        }
+      ],
+      "base_points": 40
+    },
+    {
+      "id": "txgDQ9CkANPvIhs3o",
+      "name": "Insubstantiality",
+      "reference": "B62,P55,PSI14",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "maII2uaN8pmAECPIC",
+          "name": "Affect Substantial",
+          "reference": "B63",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "ml_7NjzdHbhYVVd_4",
+          "name": "Can Carry Objects",
+          "reference": "B63",
+          "local_notes": "Up to No Encumbrance",
+          "cost_adj": "10%",
+          "disabled": true
+        },
+        {
+          "id": "mkSekKZgVnuBhhRDj",
+          "name": "Can Carry Objects",
+          "reference": "B63",
+          "local_notes": "Up to Light Encumbrance",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "m5hIL3vXAoadH5BPr",
+          "name": "Can Carry Objects",
+          "reference": "B63",
+          "local_notes": "Up to Medium Encumbrance",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mmKaY3GR-likjRSvR",
+          "name": "Can Carry Objects",
+          "reference": "B63",
+          "local_notes": "Up to Heavy Encumbrance",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mWMguLaHNpg6bS1T9",
+          "name": "Partial Change",
+          "reference": "B63",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "mjX2yJIKkZpa5tKF1",
+          "name": "Partial Change",
+          "reference": "B63",
+          "local_notes": "Can turn an item you are carrying substantial without dropping it",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "msWlT13xbU7ht2dc-",
+          "name": "Always On",
+          "reference": "B63",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mGuucCwkiMf9erxuB",
+          "name": "Usually On",
+          "reference": "B63",
+          "local_notes": "Materialization costs 1 FP per second",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "mQlM3krVN-6s_xgxq",
+          "name": "No Vertical Move",
+          "reference": "P56",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mOZmpiGRH3ZNXCG_z",
+          "name": "Noisy",
+          "reference": "P56",
+          "cost_adj": "-5%",
+          "disabled": true
+        },
+        {
+          "id": "mppOZ2vEhoj--yJym",
+          "name": "Projection",
+          "reference": "P56",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "m87x4ywSLKP6pgSl8",
+          "name": "Reversion",
+          "reference": "H16",
+          "cost_adj": "60%",
+          "disabled": true
+        },
+        {
+          "id": "mi8YbRPHdUmMVwWS-",
+          "name": "Touch",
+          "reference": "H16",
+          "local_notes": "Always On",
+          "disabled": true
+        },
+        {
+          "id": "mCyy9twx_0t_KfLA3",
+          "name": "Touch",
+          "reference": "H16",
+          "local_notes": "Switchable",
+          "cost_adj": "5%",
+          "disabled": true
+        },
+        {
+          "id": "m970aQDlRhM5HuQeC",
+          "name": "Difficult Materialization",
+          "reference": "H16",
+          "local_notes": "Mutually exclusive with Usually On.",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mSEJ9_Pj3mp5kodgd",
+          "name": "Ectoplasmic Materialization",
+          "reference": "H16",
+          "cost_adj": "-35%",
+          "disabled": true
+        },
+        {
+          "id": "mER0PVEVRwnCriPOo",
+          "name": "Ghost Air",
+          "reference": "PSI14",
+          "cost_adj": "10%",
+          "disabled": true
+        },
+        {
+          "id": "mTATyECBuEgX1_LVE",
+          "name": "Substantial Communication",
+          "reference": "PSI14",
+          "cost_adj": "40%",
+          "disabled": true
+        }
+      ],
+      "base_points": 80
+    },
+    {
+      "id": "tMAzI5GIcJnv75atl",
+      "name": "Permeation",
+      "reference": "B75,P66",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mVBNgayOVHFXooyHs",
+          "name": "@Very Common Substance: Earth, Metal, Stone, Wood, etc.@",
+          "reference": "B75",
+          "cost_adj": "40",
+          "disabled": true
+        },
+        {
+          "id": "mgJGge25Jz_Z42aIr",
+          "name": "@Common Substance: Concrete, Plastic, Steel, etc.@",
+          "reference": "B75",
+          "cost_adj": "20",
+          "disabled": true
+        },
+        {
+          "id": "mIvPfick-HJpsaIwt",
+          "name": "@Occasional Substance: Glass, Ice, Sand, Aluminum, Copper, etc.@",
+          "reference": "B75",
+          "cost_adj": "10",
+          "disabled": true
+        },
+        {
+          "id": "mkvDhRerjxdKAPwsn",
+          "name": "@Rare Substance: Bone, Flesh, Paper, etc.@",
+          "reference": "B75",
+          "cost_adj": "5",
+          "disabled": true
+        },
+        {
+          "id": "mYO9Hv4wjrjTsZKKi",
+          "name": "Can Carry Objects",
+          "reference": "B75",
+          "local_notes": "Up to No Encumbrance",
+          "cost_adj": "10%",
+          "disabled": true
+        },
+        {
+          "id": "mvmqTRgeCiH0Vpn63",
+          "name": "Can Carry Objects",
+          "reference": "B75",
+          "local_notes": "Up to Light Encumbrance",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "mOptjP11U3EKqHmQC",
+          "name": "Can Carry Objects",
+          "reference": "B75",
+          "local_notes": "Up to Medium Encumbrance",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "m7pD3y5uZKUlZwvUU",
+          "name": "Can Carry Objects",
+          "reference": "B75",
+          "local_notes": "Up to Heavy Encumbrance",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mXJNPxgiNkIzJBqHo",
+          "name": "Tunnel",
+          "reference": "B75",
+          "cost_adj": "40%",
+          "disabled": true
+        },
+        {
+          "id": "medLKkBkwHoOMnifS",
+          "name": "Extended",
+          "reference": "P66",
+          "local_notes": "@Related Class@",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "m376IZ3fC7h1-GcIQ",
+          "name": "Meld",
+          "reference": "P66",
+          "cost_adj": "150%",
+          "levels": 1,
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tdNjajPpuKDsWDUId",
+      "name": "Slippery",
+      "reference": "B85",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mB5uIBoc1dGddX5p2",
+          "name": "Affects Others Only",
+          "reference": "MATG29",
+          "cost_adj": "100%",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 2,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "escape"
+          },
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tyz7J6w8jBryiEd3C",
+      "name": "Spider Climb",
+      "reference": "DFA31",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": 18
+    },
+    {
+      "id": "tmPn7ksUyVlm4MCVj",
+      "name": "Spider-Climb",
+      "reference": "DFM12",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": 20
+    },
+    {
+      "id": "tCOhTyPe8qh3dgada",
+      "name": "Super Climbing",
+      "reference": "B89,P79",
+      "local_notes": "Climbing Move: @New Climbing Move@",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mjJEm4b6q_JsG2ZmK",
+          "name": "Specific",
+          "reference": "P79",
+          "local_notes": "@Common Surface@",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "mAQBBziW9YFxDhlPw",
+          "name": "Specific",
+          "reference": "P79",
+          "local_notes": "Ferrous Metals",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mMGj6VwnMVd2HpMsE",
+          "name": "Specific",
+          "reference": "P79",
+          "local_notes": "@Uncommon Surface@",
+          "cost_adj": "-60%",
+          "disabled": true
+        },
+        {
+          "id": "mxhRQYuCpm5Cn2GNU",
+          "name": "Requires Low Gravity",
+          "reference": "P79",
+          "local_notes": "@Threshold@",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 3,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "taWkzmpwOiIa0qHuz",
+      "name": "Super Jump",
+      "reference": "B89,P79",
+      "local_notes": "@New Move and Jump Stats@",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mPNGCdYhPtBId1M_h",
+          "name": "Bouncing",
+          "reference": "P80",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mRHujDlIcjenAg_q0",
+          "name": "Maneuverable",
+          "reference": "P80",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "m2nS66w93JZKJcyl8",
+          "name": "Full Power Only",
+          "reference": "P80",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "m8KvIDW2iVfA-WAdX",
+          "name": "Horizontal Only",
+          "reference": "P80",
+          "cost_adj": "-25%",
+          "disabled": true
+        },
+        {
+          "id": "m6cAkbix4S8Vbu6t8",
+          "name": "Lighter Than Air",
+          "reference": "P80",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mAUqCVIn8HkIGSHXf",
+          "name": "Planetary",
+          "reference": "P80",
+          "cost_adj": "-5%",
+          "disabled": true
+        },
+        {
+          "id": "mp1N1_oGBg_5aVrdl",
+          "name": "Projectile",
+          "reference": "P80",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mhCdDhKX5XZroceli",
+          "name": "Vertical Only",
+          "reference": "P80",
+          "cost_adj": "-25%",
+          "disabled": true
+        },
+        {
+          "id": "m2-Eya5YtI0IOaZbB",
+          "name": "Bouncing Only",
+          "reference": "SU28",
+          "cost_adj": "-50%",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 10,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "ttVxgxq5zXF7moxiY",
+      "name": "Tiger Sprint",
+      "reference": "DFA31",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "points_per_level": 9,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tRqQvmSBw2u0Iffsl",
+      "name": "Tunneling (@Tunnel Move@)",
+      "reference": "B94,P85",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mQNOXdBEspSEqRg3y",
+          "name": "Hands Free",
+          "reference": "P86",
+          "cost_adj": "20%",
+          "disabled": true
+        }
+      ],
+      "base_points": 30,
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tIT0h50DPMr4VNNpw",
+      "name": "Walk On Air",
+      "reference": "B97,P87",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mt1f7qBdKKfv5l8IV",
+          "name": "Specific",
+          "reference": "P87",
+          "local_notes": "@Substance@",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "mxo5Fbtw9AEfej935",
+          "name": "Lighter than Air",
+          "reference": "P87",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mnzf41y-V9V8qYS2v",
+          "name": "Maximum Height",
+          "reference": "P87",
+          "local_notes": "30 ft",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mq8J1lRXhdwRW_UsA",
+          "name": "Maximum Height",
+          "reference": "P87",
+          "local_notes": "10 ft",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "m4wHzYnht8dyf9GeK",
+          "name": "Maximum Height",
+          "reference": "P87",
+          "local_notes": "5 ft",
+          "cost_adj": "-25%",
+          "disabled": true
+        },
+        {
+          "id": "mktuDjbE0nkGashjU",
+          "name": "Vertical Only",
+          "reference": "P87",
+          "cost_adj": "-25%",
+          "disabled": true
+        }
+      ],
+      "base_points": 20
+    },
+    {
+      "id": "tAD_HzbX0WIcZ7e9V",
+      "name": "Walk On Liquid",
+      "reference": "B97,P88",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mDWW87PQrJAeuhKPi",
+          "name": "Specific",
+          "reference": "P88",
+          "local_notes": "Water",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mCCCmd9j2TQ3BqbZD",
+          "name": "Submerged",
+          "reference": "P88",
+          "cost_adj": "20%",
+          "disabled": true
+        }
+      ],
+      "base_points": 15
+    }
+  ]
+}

@@ -1,0 +1,3268 @@
+{
+  "file_type": "equipment_modifier_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "FgAbxX0F0VLK3pnRn",
+      "name": "Свої (домашні правила)",
+      "children": [
+        {
+          "id": "fjCQFAg1RYjBTAQEh",
+          "name": "Замаскована",
+          "reference": "",
+          "local_notes": "Домашнє правило (не з книжок). Зброя виглядає як побутова річ — ціпок, палиця, парасоля, інструмент — і її носять відкрито, а не ховають через Holdout. Розпізнати в ній зброю: Observation чи Search з −4; хто знає, що шукає, — без штрафу. Щойно зброю пустили в хід, таємниці більше немає. Годиться лише для зброї, яка правдоподібно схожа на річ; вирішує ГМ. Ціна: +1 CF, тобто вдвічі дорожче.",
+          "cost_type": "to_base_cost",
+          "cost": "+1 CF",
+          "tech_level": ""
+        }
+      ]
+    },
+    {
+      "id": "FoVDrxFtrroWZ0N5-",
+      "name": "Посилення (+%)",
+      "children": [
+        {
+          "id": "fWiNaxuu8_Pp1t0u_",
+          "name": "@Flanges, Spikes, or End Caps@",
+          "reference": "LTC2:14",
+          "cost": "+40%"
+        },
+        {
+          "id": "fioBFZg10wWwFSXJK",
+          "name": "Brim",
+          "reference": "LT112",
+          "local_notes": "Protects face on 1/6 or 5/6 from above",
+          "cost": "+15%",
+          "weight": "+15%"
+        },
+        {
+          "id": "fCpk_oinQKbjGcpfg",
+          "name": "Cheek Guards",
+          "reference": "LT112",
+          "local_notes": "Covers Ears, Protects face on 3/6, Gives Hard of Hearing",
+          "cost": "+10%",
+          "weight": "+10%"
+        },
+        {
+          "id": "f7IpH6u2t6t1X4rYz",
+          "name": "Nasal",
+          "reference": "LT112",
+          "local_notes": "Protects face on 1/6",
+          "cost": "+5%",
+          "weight": "+5%"
+        },
+        {
+          "id": "fNMXnDJjpwCxGQE_l",
+          "name": "Spectacles",
+          "reference": "LT112",
+          "local_notes": "Protects face on 1/6, No Peripheral Vision, Target eyes at -10",
+          "cost": "+5%",
+          "weight": "+5%"
+        },
+        {
+          "id": "fXLcKwMCxuKKZzwgk",
+          "name": "Visor",
+          "reference": "LT112",
+          "local_notes": "Protects face on 5/6. Hard of Hearing, No Peripheral Vision",
+          "cost": "+25%",
+          "weight": "+25%"
+        }
+      ]
+    },
+    {
+      "id": "FqGYip8J8RTvZnDm2",
+      "name": "Інші",
+      "children": [
+        {
+          "id": "fY9czX2U15AOoEFFp",
+          "name": "@Blunt or Sharp@ Hook",
+          "reference": "LTC2:14",
+          "weight_type": "to_base_weight",
+          "cost": "+25",
+          "weight": "+0 lb"
+        },
+        {
+          "id": "fRuO8PXoh-OrqxHdc",
+          "name": "Accuracy 1",
+          "reference": "DFA118",
+          "tags": [
+            "Magic",
+            "Weapons"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+5000",
+          "features": [
+            {
+              "type": "skill_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "f-0ynKYAMid3at4nv",
+          "name": "Accuracy 1",
+          "reference": "DFA118",
+          "local_notes": "+1 to hit",
+          "tags": [
+            "Magic",
+            "Weapons"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+25"
+        },
+        {
+          "id": "fPMDktiqxrUQLA78M",
+          "name": "Accuracy 2",
+          "reference": "DFE78",
+          "tags": [
+            "Magic",
+            "Weapons"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+20000",
+          "features": [
+            {
+              "type": "skill_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "id": "fsX5Kq6FLaOdmGz3o",
+          "name": "Accuracy 2",
+          "reference": "DFX78",
+          "local_notes": "+2 to hit",
+          "tags": [
+            "Magic",
+            "Weapons"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+100"
+        },
+        {
+          "id": "fL50itANukuw2px76",
+          "name": "Accuracy 3",
+          "reference": "DFE78",
+          "tags": [
+            "Magic",
+            "Weapons"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+100000",
+          "features": [
+            {
+              "type": "skill_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "amount": 3
+            }
+          ]
+        },
+        {
+          "id": "fijKzxhCR2qx04H8a",
+          "name": "Accuracy 3",
+          "reference": "DFX78",
+          "local_notes": "+3 to hit",
+          "tags": [
+            "Magic",
+            "Weapons"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+10000"
+        },
+        {
+          "id": "fHxHdQnWi2H3aosu9",
+          "name": "Alternate Grips",
+          "reference": "LTC2:19",
+          "weight_type": "to_base_weight",
+          "cost": "+20",
+          "weight": "+2 lb"
+        },
+        {
+          "id": "fjDZ7_hV5YeCenVMJ",
+          "name": "Armor-Piercer",
+          "reference": "LTC2:12",
+          "local_notes": "Add (2) to thr damage, change cut attack to cr, -1 imp damage; for arrows, swords, knives",
+          "cost_type": "to_base_cost",
+          "tech_level": "3",
+          "cost": "+3 CF"
+        },
+        {
+          "id": "f7xarLYZmtBOAmFHn",
+          "name": "Armor-Piercer",
+          "reference": "LTC2:12",
+          "local_notes": "Choose attack(s) to affect, -1 damage, (2) armor divisor; for all other weapons.",
+          "cost_type": "to_base_cost",
+          "tech_level": "3",
+          "cost": "+9 CF"
+        },
+        {
+          "id": "fqNw0Agf50giQc-OG",
+          "name": "Axe Head",
+          "reference": "LTC2:13",
+          "weight_type": "to_base_weight",
+          "cost": "+30",
+          "weight": "+1 lb"
+        },
+        {
+          "id": "fvAKJdWP8zXMfUPzt",
+          "name": "Balanced",
+          "reference": "LT59",
+          "cost_type": "to_base_cost",
+          "tech_level": "0",
+          "cost": "+4 CF",
+          "features": [
+            {
+              "type": "skill_bonus",
+              "selection_type": "this_weapon",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "fLEojuh0JfgdhK3zt",
+          "name": "Barbs",
+          "reference": "LTC2:14",
+          "cost": "+60"
+        },
+        {
+          "id": "ft8K_d9W_XvM85Eyd",
+          "name": "Basket Hilt",
+          "reference": "LTC2:15",
+          "cost_type": "to_base_cost",
+          "weight_type": "to_base_weight",
+          "cost": "+0.25 CF",
+          "weight": "+0.25 lb"
+        },
+        {
+          "id": "fJeBqqA6Zj6xbHkdP",
+          "name": "Blades, Large",
+          "reference": "LTC2:20",
+          "weight_type": "to_base_weight",
+          "cost": "+40",
+          "weight": "+1 lb"
+        },
+        {
+          "id": "fAKhN2WFNlIeSi963",
+          "name": "Blades, Long",
+          "reference": "LTC2:20",
+          "weight_type": "to_base_weight",
+          "cost": "+120",
+          "weight": "+1.5 lb"
+        },
+        {
+          "id": "fPs9ktF3qmR3p3pGK",
+          "name": "Blades, Small",
+          "reference": "LTC2:20",
+          "weight_type": "to_base_weight",
+          "cost": "+30",
+          "weight": "+0.5 lb"
+        },
+        {
+          "id": "fiZaPe3l8cN4PvjtF",
+          "name": "Blunt",
+          "reference": "LTC2:13",
+          "local_notes": "Damage becomes cr"
+        },
+        {
+          "id": "fZPvnDlO4ZEZWxfAh",
+          "name": "Bodkin Point",
+          "reference": "DFA105",
+          "local_notes": "Changes damage type to pi and adds armor divisor (2)",
+          "tags": [
+            "Weapons"
+          ]
+        },
+        {
+          "id": "fLVloaVgaj1aT7caS",
+          "name": "Bow-Harp",
+          "reference": "DFA106",
+          "local_notes": "Allows the bow to be used as a harp as well",
+          "tags": [
+            "Weapons"
+          ],
+          "cost_type": "to_base_cost",
+          "cost": "+5 CF",
+          "weight": "+1.5 lb"
+        },
+        {
+          "id": "f0aJ0mB2Jwj_mLM6c",
+          "name": "Butt Spike",
+          "reference": "LTC2:14",
+          "cost": "+20"
+        },
+        {
+          "id": "fAdPdWHirvWI6zJ_J",
+          "name": "Carrying Strap",
+          "reference": "LT36",
+          "local_notes": "For items 10 lbs or less",
+          "tech_level": "0",
+          "cost": "+1",
+          "weight": "+0.1 lb"
+        },
+        {
+          "id": "f2KFgC4A3AV9p_D9q",
+          "name": "Carrying Strap, Heavy",
+          "reference": "LT36",
+          "local_notes": "For items over 10 lbs",
+          "tech_level": "0",
+          "cost": "+5",
+          "weight": "+0.2 lb"
+        },
+        {
+          "id": "fhU3wBKNWBajmcNh3",
+          "name": "Chain",
+          "reference": "LTC2:14",
+          "weight_type": "to_base_weight",
+          "cost": "+20",
+          "weight": "+0.5 lb"
+        },
+        {
+          "id": "fCWeWbap0FCYGvJXc",
+          "name": "Cheap",
+          "reference": "LT59",
+          "cost_type": "to_base_cost",
+          "tech_level": "0",
+          "cost": "-0.6 CF"
+        },
+        {
+          "id": "fid6E8q9dgV80vxou",
+          "name": "Cheap Quality",
+          "reference": "B274",
+          "local_notes": "+2 to break, -1 Acc if thrown",
+          "cost_type": "to_base_cost",
+          "cost": "-0.6 CF"
+        },
+        {
+          "id": "fxYewzpoNkfRiCnGE",
+          "name": "Cheap Quality",
+          "reference": "B274",
+          "local_notes": "+2 to break, -1 Acc if thrown",
+          "cost_type": "to_base_cost",
+          "cost": "-0.8 CF"
+        },
+        {
+          "id": "fgwVxEk6rHs2DLO5u",
+          "name": "Cheap Quality",
+          "reference": "B274",
+          "local_notes": "+2 to break, -1 Acc if thrown",
+          "cost_type": "to_base_cost",
+          "cost": "x0.4"
+        },
+        {
+          "id": "fkF9bunT53OV04j84",
+          "name": "Cheap Quality",
+          "reference": "B274",
+          "local_notes": "+2 to break, -1 Acc if thrown",
+          "cost_type": "to_base_cost",
+          "cost": "x0.2"
+        },
+        {
+          "id": "fzw5U6lZRPKAKlGCp",
+          "name": "Climber’s",
+          "reference": "DFA106",
+          "tags": [
+            "Weapons"
+          ],
+          "cost_type": "to_base_cost",
+          "cost": "+4 CF",
+          "features": [
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Climbing"
+              },
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "fHFiMKbd09Z8ekhZT",
+          "name": "Conical Boss",
+          "reference": "LTC2:20",
+          "weight_type": "to_base_weight",
+          "cost": "+50",
+          "weight": "+3 lb"
+        },
+        {
+          "id": "fwoJzd6ZKZirml2fW",
+          "name": "Continual Light",
+          "reference": "DFA118",
+          "local_notes": "Emits light equal to a torch",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+8000"
+        },
+        {
+          "id": "f6GtQ62MA4oGIDP1Z",
+          "name": "Crossbow Sight",
+          "reference": "DFA113",
+          "local_notes": "Add +1 Acc (manually adjust)",
+          "tags": [
+            "Combat Accessories",
+            "Weapons"
+          ],
+          "cost_type": "to_final_base_cost",
+          "weight_type": "to_final_base_weight",
+          "cost": "+100",
+          "weight": "+1 lb"
+        },
+        {
+          "id": "foG3-GOHHOjEV2-8i",
+          "name": "Crossbow Sling",
+          "reference": "DFA113",
+          "local_notes": "Totes a loaded crossbow hands free; Free action to sling",
+          "tags": [
+            "Combat Accessories",
+            "Weapons"
+          ],
+          "cost_type": "to_final_base_cost",
+          "weight_type": "to_final_base_weight",
+          "cost": "+200",
+          "weight": "+2 lb"
+        },
+        {
+          "id": "f8fFvQCg8Bts9c0tv",
+          "name": "Cutting Point",
+          "reference": "DFA105",
+          "local_notes": "Changes damage type to cut",
+          "tags": [
+            "Weapons"
+          ]
+        },
+        {
+          "id": "fX1GrPn9NvWyyW84x",
+          "name": "Defending Shield 1",
+          "reference": "DFA118",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+10000",
+          "features": [
+            {
+              "type": "weapon_block_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "fd5AFeuz_Z3g5WQaC",
+          "name": "Defending Shield 2",
+          "reference": "DFX78",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+20000",
+          "features": [
+            {
+              "type": "weapon_block_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "id": "fQ2WrVfV574lotek0",
+          "name": "Defending Shield 3",
+          "reference": "DFX78",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+40000",
+          "features": [
+            {
+              "type": "weapon_block_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 3
+            }
+          ]
+        },
+        {
+          "id": "fM7X2k8ofYdljpg0r",
+          "name": "Defending Weapon 1",
+          "reference": "DFA118",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+10000",
+          "features": [
+            {
+              "type": "weapon_parry_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "fsxRVF2cVSGushZHK",
+          "name": "Defending Weapon 2",
+          "reference": "DFX78",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+20000",
+          "features": [
+            {
+              "type": "weapon_parry_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "id": "fYtzt6zcZx9ahXAkr",
+          "name": "Defending Weapon 3",
+          "reference": "DFX78",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+40000",
+          "features": [
+            {
+              "type": "weapon_parry_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 3
+            }
+          ]
+        },
+        {
+          "id": "fV4j6SFE1OPpYb_JG",
+          "name": "Deflect 1",
+          "reference": "DFA118",
+          "local_notes": "DB +1",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+300",
+          "features": [
+            {
+              "type": "conditional_modifier",
+              "situation": "to Dodge, Parry & Block against attacks to the arm",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "fKjTN9WbzlwG2gK2b",
+          "name": "Deflect 1",
+          "reference": "DFA118",
+          "local_notes": "DB +1",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+700",
+          "features": [
+            {
+              "type": "conditional_modifier",
+              "situation": "to Dodge, Parry & Block against attacks to the body",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "fGBeckpmMom0g_cSo",
+          "name": "Deflect 1",
+          "local_notes": "DB +1",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+100",
+          "features": [
+            {
+              "type": "conditional_modifier",
+              "situation": "to Dodge, Parry & Block against attacks to the hand",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "fhwGAHduRgft72DOc",
+          "name": "Deflect 1",
+          "reference": "DFA118",
+          "local_notes": "DB +1",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+200",
+          "features": [
+            {
+              "type": "conditional_modifier",
+              "situation": "to Dodge, Parry & Block against attacks to the head/foot",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "f3EIXtiJdP1neT9QH",
+          "name": "Deflect 1",
+          "reference": "DFA118",
+          "local_notes": "DB +1",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+500",
+          "features": [
+            {
+              "type": "conditional_modifier",
+              "situation": "to Dodge, Parry & Block against attacks to the legs",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "faBKAlVZ_-CFTlR3U",
+          "name": "Deflect 1",
+          "reference": "DFA118",
+          "local_notes": "+1 DB",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+2000",
+          "features": [
+            {
+              "type": "conditional_modifier",
+              "situation": "to Dodge, Parry & Block against attacks from the front or shield side",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "fqi0jxeMTT6XAyv2M",
+          "name": "Deflect 2",
+          "reference": "DFA118",
+          "local_notes": "DB +2",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+1500",
+          "features": [
+            {
+              "type": "conditional_modifier",
+              "situation": "to Dodge, Parry & Block against attacks to the arm",
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "id": "frqF_RK0Dh7TdVKwu",
+          "name": "Deflect 2",
+          "reference": "DFA118",
+          "local_notes": "DB +2",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+3500",
+          "features": [
+            {
+              "type": "conditional_modifier",
+              "situation": "to Dodge, Parry & Block against attacks to the body",
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "id": "fD8NIZocWKQxW5zN1",
+          "name": "Deflect 2",
+          "local_notes": "DB +2",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+500",
+          "features": [
+            {
+              "type": "conditional_modifier",
+              "situation": "to Dodge, Parry & Block against attacks to the hand",
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "id": "fYcDBYto0JfJZ0-zv",
+          "name": "Deflect 2",
+          "reference": "DFA118",
+          "local_notes": "DB +2",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+1000",
+          "features": [
+            {
+              "type": "conditional_modifier",
+              "situation": "to Dodge, Parry & Block against attacks to the head/foot",
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "id": "fCL8UElbrVqxdAksx",
+          "name": "Deflect 2",
+          "reference": "DFA118",
+          "local_notes": "DB +2",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+2500",
+          "features": [
+            {
+              "type": "conditional_modifier",
+              "situation": "to Dodge, Parry & Block against attacks to the legs",
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "id": "fApgXfnEL2R95b-sh",
+          "name": "Deflect 2",
+          "reference": "DFA118",
+          "local_notes": "+2 DB",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+10000",
+          "features": [
+            {
+              "type": "conditional_modifier",
+              "situation": "to Dodge, Parry & Block against attacks from the front or shield side",
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "id": "fP13zCgHH-fVJ-dwD",
+          "name": "Disarming Spikes",
+          "reference": "LTC2:20",
+          "weight_type": "to_base_weight",
+          "cost": "+30",
+          "weight": "+1 lb"
+        },
+        {
+          "id": "faKL3WCtNVsSIoDgr",
+          "name": "Dragonhide 1",
+          "reference": "DFA110",
+          "tags": [
+            "Armor"
+          ],
+          "cost_type": "to_base_cost",
+          "weight_type": "to_base_weight",
+          "cost": "+29 CF",
+          "weight": "x1.25",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "specialization": "fire",
+              "amount": 1
+            },
+            {
+              "type": "dr_bonus",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "fGOy8263aoOGWBOcP",
+          "name": "Dragonhide 2",
+          "reference": "DFA110",
+          "tags": [
+            "Armor"
+          ],
+          "cost_type": "to_base_cost",
+          "weight_type": "to_base_weight",
+          "cost": "+35 CF",
+          "weight": "x1.5",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "specialization": "fire",
+              "amount": 2
+            },
+            {
+              "type": "dr_bonus",
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "id": "fg0cBwrGuKN6b7Iia",
+          "name": "Dragonhide 3",
+          "reference": "DFA110",
+          "tags": [
+            "Armor"
+          ],
+          "cost_type": "to_base_cost",
+          "weight_type": "to_base_weight",
+          "cost": "+41 CF",
+          "weight": "x1.75",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "specialization": "fire",
+              "amount": 3
+            },
+            {
+              "type": "dr_bonus",
+              "amount": 3
+            }
+          ]
+        },
+        {
+          "id": "f0M0iljk2sB4ASWdw",
+          "name": "Dragonhide 4",
+          "reference": "DFA110",
+          "tags": [
+            "Armor"
+          ],
+          "cost_type": "to_base_cost",
+          "weight_type": "to_base_weight",
+          "cost": "+47 CF",
+          "weight": "x2",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "specialization": "fire",
+              "amount": 4
+            },
+            {
+              "type": "dr_bonus",
+              "amount": 4
+            }
+          ]
+        },
+        {
+          "id": "feXP3PW_NDeLkXBof",
+          "name": "Duplex Plate",
+          "reference": "LT110",
+          "local_notes": "+1 DR",
+          "cost_type": "to_base_cost",
+          "weight_type": "to_base_weight",
+          "tech_level": "4",
+          "cost": "+8 CF",
+          "weight": "x90%"
+        },
+        {
+          "id": "fKSfwy5GuIQZb7ceM",
+          "name": "Dwarven",
+          "reference": "DFA110",
+          "tags": [
+            "Armor"
+          ],
+          "cost_type": "to_base_cost",
+          "cost": "+4 CF",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "fqd7dWWlVkCkMdRni",
+          "name": "Elven",
+          "reference": "DFA110",
+          "cost_type": "to_base_cost",
+          "cost": "+3 CF",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "specialization": "crushing",
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "id": "fW1cg1rzAnOWzPLFA",
+          "name": "Elven",
+          "reference": "DFA106",
+          "local_notes": "Lets a bow shoot at +2 to ST for range and damage purposes without increasing its minimum ST (manually adjust Rated ST)",
+          "tags": [
+            "Weapons"
+          ],
+          "cost_type": "to_base_cost",
+          "cost": "+16 CF",
+          "features": [
+            {
+              "type": "weapon_min_st_bonus",
+              "selection_type": "weapons_with_required_skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Bow"
+              },
+              "amount": -2
+            }
+          ]
+        },
+        {
+          "id": "f3iFK2dyNz13swqmR",
+          "name": "Expert Tailoring",
+          "reference": "LT110",
+          "local_notes": "Gives opponents targeting you an additional -1 to target chinks in armor",
+          "cost_type": "to_base_cost",
+          "weight_type": "to_base_weight",
+          "tech_level": "1",
+          "cost": "+5 CF",
+          "weight": "x85%"
+        },
+        {
+          "id": "fN1wP0FxURl4RXkbD",
+          "name": "Falchion",
+          "reference": "LTC2:12",
+          "cost_type": "to_base_cost",
+          "cost": "+0.25 CF",
+          "weight": "+50%"
+        },
+        {
+          "id": "fZjgUBL-Z6emAywt0",
+          "name": "Fine",
+          "reference": "LT59",
+          "local_notes": "Fencing weapons, knives, swords, and missile weapons.",
+          "cost_type": "to_base_cost",
+          "tech_level": "0",
+          "cost": "+3 CF",
+          "features": [
+            {
+              "type": "weapon_bonus",
+              "selection_type": "this_weapon",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "f1TEVcc2DT36jqmJC",
+          "name": "Fine",
+          "reference": "LT59",
+          "local_notes": "Other cutting melee or thrown weapons.",
+          "cost_type": "to_base_cost",
+          "tech_level": "0",
+          "cost": "+9 CF",
+          "features": [
+            {
+              "type": "weapon_bonus",
+              "selection_type": "this_weapon",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "fShQPJy6w79iKcey-",
+          "name": "Fine",
+          "reference": "LT59",
+          "local_notes": "Projectiles, and crushing- or impaling-only melee or thrown weapons.",
+          "cost_type": "to_base_cost",
+          "tech_level": "0",
+          "cost": "+2 CF"
+        },
+        {
+          "id": "fM-Xttmq32rKhCP5-",
+          "name": "Fine Quality",
+          "reference": "BX345",
+          "reference_highlight": "Fine-quality Equipment",
+          "local_notes": "+2 to skill rolls",
+          "cost_type": "to_base_cost",
+          "cost": "+19 CF"
+        },
+        {
+          "id": "fqz_I1JweQtEYyh1q",
+          "name": "Fine Quality",
+          "reference": "B277",
+          "local_notes": "Increase 1/2D and Max range by 20%",
+          "cost_type": "to_base_cost",
+          "cost": "+3 CF"
+        },
+        {
+          "id": "f2ykegraClMykQ_Hh",
+          "name": "Fine Quality",
+          "reference": "B280",
+          "local_notes": "+1 to Malf",
+          "cost_type": "to_base_cost",
+          "cost": "+1 CF",
+          "features": [
+            {
+              "type": "weapon_acc_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "fk1n2w_fkgQM_dKko",
+          "name": "Fine Quality",
+          "reference": "B274",
+          "local_notes": "-1 to break; for non-blades that do only crushing or impaling damage",
+          "cost_type": "to_base_cost",
+          "cost": "+2 CF"
+        },
+        {
+          "id": "fXXIqyaZowE5GXZBa",
+          "name": "Fine Quality",
+          "reference": "B274",
+          "local_notes": "-1 to break; for non-blades that do cutting damage",
+          "cost_type": "to_base_cost",
+          "cost": "+9 CF",
+          "features": [
+            {
+              "type": "weapon_bonus",
+              "selection_type": "this_weapon",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "f2_qQ15-9aAr1WNdk",
+          "name": "Fine Quality",
+          "reference": "B274",
+          "local_notes": "-1 to break; for blades that do cutting and impaling damage",
+          "features": [
+            {
+              "type": "weapon_bonus",
+              "selection_type": "this_weapon",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "f4tD5POm9gfc50MDB",
+          "name": "Fine Quality",
+          "reference": "BX345",
+          "reference_highlight": "Fine-quality Equipment",
+          "local_notes": "+2 to skill rolls",
+          "cost_type": "to_base_cost",
+          "cost": "x20"
+        },
+        {
+          "id": "fEifiTqai-C6MUy_J",
+          "name": "Fine Quality",
+          "reference": "B277",
+          "local_notes": "Increase 1/2D and Max range by 20%",
+          "cost_type": "to_base_cost",
+          "cost": "x4"
+        },
+        {
+          "id": "fRzLDUVvrJgzxuIpr",
+          "name": "Fine Quality",
+          "reference": "B280",
+          "local_notes": "+1 to Malf",
+          "cost_type": "to_base_cost",
+          "cost": "x2",
+          "features": [
+            {
+              "type": "weapon_acc_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "f_x5k9Rk7x8Kw3uez",
+          "name": "Fine Quality",
+          "reference": "B274",
+          "local_notes": "-1 to break; for non-blades that do only crushing or impaling damage",
+          "cost_type": "to_base_cost",
+          "cost": "x3"
+        },
+        {
+          "id": "fE51uq3hN-U93mN2t",
+          "name": "Fine Quality",
+          "reference": "B274",
+          "local_notes": "-1 to break; for non-blades that do cutting damage",
+          "cost_type": "to_base_cost",
+          "cost": "x10",
+          "features": [
+            {
+              "type": "weapon_bonus",
+              "selection_type": "this_weapon",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "fMlJg-AoOMdtOJfhI",
+          "name": "Flaming",
+          "reference": "DFA105",
+          "local_notes": "Takes a ready maneuver to ignite before use; Must be fired within 3 seconds of ignition; -2 to hit; Inflicts additional 1 burn damage as follow-up",
+          "tags": [
+            "Weapons"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+2"
+        },
+        {
+          "id": "faWuXUNvk0QP402zx",
+          "name": "Flexible",
+          "reference": "LTC2:13",
+          "local_notes": "Crushing Damage at -2"
+        },
+        {
+          "id": "fSib0H0lhh7_7k47C",
+          "name": "Fluting",
+          "reference": "LT110",
+          "local_notes": "Plate, Scale, Lamellar",
+          "cost_type": "to_base_cost",
+          "weight_type": "to_base_weight",
+          "tech_level": "1",
+          "cost": "+4 CF",
+          "weight": "x90%"
+        },
+        {
+          "id": "fNx4foIyyuphnt9Ok",
+          "name": "Fortify 1",
+          "reference": "DFA118",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+150",
+          "weight": "+0 lb",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "fFJ0KqHZB4CTTgNNX",
+          "name": "Fortify 1",
+          "reference": "DFA118",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+350",
+          "weight": "+0 lb",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "f5v3_WVEZZf8T-Ms3",
+          "name": "Fortify 1",
+          "reference": "DFA118",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+50",
+          "weight": "+0 lb",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "f_kRv0Ak2wcwk3KzV",
+          "name": "Fortify 1",
+          "reference": "DFA118",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+100",
+          "weight": "+0 lb",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "focGsGvVskBVDkPlp",
+          "name": "Fortify 1",
+          "reference": "DFA118",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+250",
+          "weight": "+0 lb",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "fOICtz1UEBXVf8Wgd",
+          "name": "Fortify 2",
+          "reference": "DFA118",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+600",
+          "weight": "+0 lb",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "id": "foEgSkVcyX31Jpp_m",
+          "name": "Fortify 2",
+          "reference": "DFA118",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+1400",
+          "weight": "+0 lb",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "id": "fpbr1oPHDpCaXa4nb",
+          "name": "Fortify 2",
+          "reference": "DFA118",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+200",
+          "weight": "+0 lb",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "id": "fjPzjvSbvrfr7SW_L",
+          "name": "Fortify 2",
+          "reference": "DFA118",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+400",
+          "weight": "+0 lb",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "id": "f2wTP0HVwHaJJbb6F",
+          "name": "Fortify 2",
+          "reference": "DFA118",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+1000",
+          "weight": "+0 lb",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "id": "fMQMfoq-wPcIm5N2s",
+          "name": "Fortify 3",
+          "reference": "DFX79",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+2400",
+          "weight": "+0 lb",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "amount": 3
+            }
+          ]
+        },
+        {
+          "id": "fjsKR5IhJ4IMKNStk",
+          "name": "Fortify 3",
+          "reference": "DFX79",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+5600",
+          "weight": "+0 lb",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "amount": 3
+            }
+          ]
+        },
+        {
+          "id": "fSdsmvH6r27G4rmBE",
+          "name": "Fortify 3",
+          "reference": "DFX79",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+800",
+          "weight": "+0 lb",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "amount": 3
+            }
+          ]
+        },
+        {
+          "id": "fUHvR9yNM-rkFqeIJ",
+          "name": "Fortify 3",
+          "reference": "DFX79",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+1600",
+          "weight": "+0 lb",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "amount": 3
+            }
+          ]
+        },
+        {
+          "id": "f1df00MbxMRl3NetC",
+          "name": "Fortify 3",
+          "reference": "DFX79",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+4000",
+          "weight": "+0 lb",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "amount": 3
+            }
+          ]
+        },
+        {
+          "id": "f450oL5lV7KSUHnkA",
+          "name": "Fortify 4",
+          "reference": "DFX79",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+9000",
+          "weight": "+0 lb",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "amount": 4
+            }
+          ]
+        },
+        {
+          "id": "fPT92q0fEr7N4qWJU",
+          "name": "Fortify 4",
+          "reference": "DFX79",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+21000",
+          "weight": "+0 lb",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "amount": 4
+            }
+          ]
+        },
+        {
+          "id": "fmUWYpaB_HF2SJKXH",
+          "name": "Fortify 4",
+          "reference": "DFX79",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+3000",
+          "weight": "+0 lb",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "amount": 4
+            }
+          ]
+        },
+        {
+          "id": "fSzv6vkCt-559LcEW",
+          "name": "Fortify 4",
+          "reference": "DFX79",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+6000",
+          "weight": "+0 lb",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "amount": 4
+            }
+          ]
+        },
+        {
+          "id": "fjC3aEhC-x4Fii91L",
+          "name": "Fortify 4",
+          "reference": "DFX79",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+15000",
+          "weight": "+0 lb",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "amount": 4
+            }
+          ]
+        },
+        {
+          "id": "fy0NOTeWkG4Tkv9Gr",
+          "name": "Fortify 5",
+          "reference": "DFX79",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+24000",
+          "weight": "+0 lb",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "amount": 5
+            }
+          ]
+        },
+        {
+          "id": "f5iDgDLEfpzeQdlgu",
+          "name": "Fortify 5",
+          "reference": "DFX79",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+56000",
+          "weight": "+0 lb",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "amount": 5
+            }
+          ]
+        },
+        {
+          "id": "ft1wRVoppMB-FKWqh",
+          "name": "Fortify 5",
+          "reference": "DFX79",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+8000",
+          "weight": "+0 lb",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "amount": 5
+            }
+          ]
+        },
+        {
+          "id": "f7PsDywBwkONT6Gqb",
+          "name": "Fortify 5",
+          "reference": "DFX79",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+16000",
+          "weight": "+0 lb",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "amount": 5
+            }
+          ]
+        },
+        {
+          "id": "fTAO6DB_JxD7yb_TV",
+          "name": "Fortify 5",
+          "reference": "DFX79",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+40000",
+          "weight": "+0 lb",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "amount": 5
+            }
+          ]
+        },
+        {
+          "id": "f-LXh1b4SS7Nj_gFG",
+          "name": "Front Only",
+          "reference": "DFA109",
+          "cost_type": "to_base_cost",
+          "weight_type": "to_base_weight",
+          "cost": "x0.5",
+          "weight": "x0.5"
+        },
+        {
+          "id": "fXEWchscERw3-Q7cd",
+          "name": "Full Size Spearhead",
+          "reference": "LTC2:15",
+          "weight_type": "to_base_weight",
+          "cost": "+30",
+          "weight": "+1 lb"
+        },
+        {
+          "id": "fcVJQQzl-hrk2YlaR",
+          "name": "Giant-Spider Silk",
+          "reference": "DFA110",
+          "local_notes": "Allows this armor to be worn under other armor without -1 to DX for layering",
+          "tags": [
+            "Armor"
+          ],
+          "cost_type": "to_base_cost",
+          "weight_type": "to_base_weight",
+          "cost": "+99 CF",
+          "weight": "+0 lb",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "fxnJIKexM1zgc4CE9",
+          "name": "Good Quality",
+          "reference": "BX345",
+          "reference_highlight": "Good-quality Equipment",
+          "local_notes": "+1 to skill rolls",
+          "cost_type": "to_base_cost",
+          "cost": "+4 CF"
+        },
+        {
+          "id": "fqpUff_ag-wweWbOF",
+          "name": "Good Quality",
+          "reference": "B274",
+          "cost_type": "to_base_cost",
+          "cost": "-0.6 CF"
+        },
+        {
+          "id": "fWDTSOFmvHGQhhZMW",
+          "name": "Good Quality",
+          "reference": "BX345",
+          "reference_highlight": "Good-quality Equipment",
+          "local_notes": "+1 to skill rolls",
+          "cost_type": "to_base_cost",
+          "cost": "x5"
+        },
+        {
+          "id": "fQqSvePAjeTEE_DbS",
+          "name": "Good Quality",
+          "reference": "B274",
+          "cost_type": "to_base_cost",
+          "cost": "x0.4"
+        },
+        {
+          "id": "fFVxLut0ncrZnqmb5",
+          "name": "Hammer Head",
+          "reference": "LTC2:14",
+          "weight_type": "to_base_weight",
+          "cost": "+25",
+          "weight": "+0.5 lb"
+        },
+        {
+          "id": "fT1EsNq-DTghFYuC9",
+          "name": "Hardened Steel",
+          "reference": "LT110",
+          "local_notes": "+1 DR",
+          "cost_type": "to_base_cost",
+          "tech_level": "4",
+          "cost": "+4 CF"
+        },
+        {
+          "id": "fQ7JuvG3eApZDF5xa",
+          "name": "Heavy Blunt",
+          "reference": "LTC2:13",
+          "local_notes": "Recalculate ST on new Weight",
+          "cost": "x0.2",
+          "weight": "+100%"
+        },
+        {
+          "id": "ftaThT4rLH_MZTdAd",
+          "name": "Hilt",
+          "reference": "LTC2:15",
+          "cost_type": "to_base_cost",
+          "weight_type": "to_base_weight",
+          "cost": "+0.25 CF",
+          "weight": "+0.25 lb"
+        },
+        {
+          "id": "fH6u4jgLq1qkwX6vX",
+          "name": "Hobnails",
+          "reference": "DFA111",
+          "local_notes": "Cancels the -2 to attack and -1 to defend (but not the movement penalties) for Bad Footing",
+          "tags": [
+            "Armor",
+            "Combat Accessories"
+          ],
+          "cost": "+25",
+          "weight": "+1 lb",
+          "features": [
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Stealth"
+              },
+              "amount": -1
+            }
+          ]
+        },
+        {
+          "id": "fhtHW4UH8zQEoHt9F",
+          "name": "Improvised Equipment",
+          "reference": "BX345",
+          "local_notes": "-5 for technological skills, -2 for other skills"
+        },
+        {
+          "id": "fhiVWS9Dz9NnqeiZB",
+          "name": "Kusari, Four-Yard",
+          "reference": "LTC2:14",
+          "weight_type": "to_base_weight",
+          "cost": "+80",
+          "weight": "+5 lb"
+        },
+        {
+          "id": "fK7aKYjfLUqF-GrIa",
+          "name": "Kusari, Two-Yard",
+          "reference": "LTC2:14",
+          "weight_type": "to_base_weight",
+          "cost": "+40",
+          "weight": "+2.5 lb"
+        },
+        {
+          "id": "foCNOZokucAvTGEO6",
+          "name": "Lacks @Flanges, Spikes, or End Caps@",
+          "reference": "LTC2:14",
+          "weight_type": "to_base_weight",
+          "cost": "-5",
+          "weight": "-1 lb"
+        },
+        {
+          "id": "fEtW4YtwPuAZ_BvG7",
+          "name": "Lacks Hilt",
+          "reference": "LTC2:15",
+          "cost_type": "to_base_cost",
+          "weight_type": "to_base_weight",
+          "cost": "-0.25 CF",
+          "weight": "-0.25 lb"
+        },
+        {
+          "id": "fYd8Q9xl-sWxtojD9",
+          "name": "Lance Cutout",
+          "reference": "LTC2:20",
+          "weight_type": "to_base_weight",
+          "cost": "+30",
+          "weight": "+0 lb"
+        },
+        {
+          "id": "ftv92fc0-SUNx2Rq7",
+          "name": "Lantern Hook",
+          "reference": "LTC2:20",
+          "weight_type": "to_base_weight",
+          "cost": "+20",
+          "weight": "+0.5 lb"
+        },
+        {
+          "id": "fCTJV2qKFNpAS2Nbb",
+          "name": "Lighten 1",
+          "reference": "DFA118",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+300",
+          "weight": "-25%"
+        },
+        {
+          "id": "fscGIk41SjFaVZgjg",
+          "name": "Lighten 1",
+          "reference": "DFA118",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+700",
+          "weight": "-25%"
+        },
+        {
+          "id": "fktAmQkkp4VzVqYwL",
+          "name": "Lighten 1",
+          "reference": "DFA118",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+100",
+          "weight": "-25%"
+        },
+        {
+          "id": "fTm3EuGJy19q0dU4f",
+          "name": "Lighten 1",
+          "reference": "DFA118",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+200",
+          "weight": "-25%"
+        },
+        {
+          "id": "fvUypHVe66YDYlK9Q",
+          "name": "Lighten 1",
+          "reference": "DFA118",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+500",
+          "weight": "-25%"
+        },
+        {
+          "id": "fxfPgbJy3OgRu6kGH",
+          "name": "Lighten 1",
+          "reference": "DFA118",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+2000",
+          "weight": "-25%"
+        },
+        {
+          "id": "fdb4XHzpnYPrcks59",
+          "name": "Lighten 2",
+          "reference": "DFA118",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+1500",
+          "weight": "-50%"
+        },
+        {
+          "id": "f0ty3xran8gRh_mml",
+          "name": "Lighten 2",
+          "reference": "DFA118",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+3500",
+          "weight": "-50%"
+        },
+        {
+          "id": "fRCXZ_tJupIRiVwnF",
+          "name": "Lighten 2",
+          "reference": "DFA118",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+500",
+          "weight": "-50%"
+        },
+        {
+          "id": "ff6K4lSWvfiqw8RZ5",
+          "name": "Lighten 2",
+          "reference": "DFA118",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+1000",
+          "weight": "-50%"
+        },
+        {
+          "id": "fUeq7rxZkROmQYHpi",
+          "name": "Lighten 2",
+          "reference": "DFA118",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+2500",
+          "weight": "-50%"
+        },
+        {
+          "id": "f82zwxeFF5t-1M0-Q",
+          "name": "Lighten 2",
+          "reference": "DFA118",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+10000",
+          "weight": "-50%"
+        },
+        {
+          "id": "f7WhC8s_ZfFwYiog3",
+          "name": "Long Handle",
+          "reference": "LTC2:13",
+          "local_notes": "Polearms",
+          "cost_type": "to_base_cost",
+          "cost": "+0.33 CF",
+          "weight": "+33%"
+        },
+        {
+          "id": "fU2V2SJa6aNaD1ajA",
+          "name": "Long Handle",
+          "reference": "LTC2:13",
+          "local_notes": "Axes; maces; picks.",
+          "cost_type": "to_base_cost",
+          "cost": "+0.5 CF",
+          "weight": "+50%"
+        },
+        {
+          "id": "fwUE_I-x2hNeTJv4z",
+          "name": "Long Spike Boss",
+          "reference": "LTC2:20",
+          "weight_type": "to_base_weight",
+          "cost": "+50",
+          "weight": "+3 lb"
+        },
+        {
+          "id": "f6yF4kX29xKdezk4D",
+          "name": "Masterful Tailoring",
+          "reference": "LT110",
+          "local_notes": "Gives opponents targeting you an additional -1 to target chinks in armor",
+          "cost_type": "to_base_cost",
+          "weight_type": "to_base_weight",
+          "tech_level": "1",
+          "cost": "+29 CF",
+          "weight": "x70%"
+        },
+        {
+          "id": "fHx2o9ixsleqw1kjk",
+          "name": "Meteoric",
+          "reference": "DFA110",
+          "local_notes": "Immune to magic (see DFA106)",
+          "cost_type": "to_base_cost",
+          "cost": "+19 CF"
+        },
+        {
+          "id": "fO-XEpkYShflW_ggi",
+          "name": "Meteoric",
+          "reference": "DFA107",
+          "local_notes": "Fireproof; Immune to magic",
+          "tags": [
+            "Shields"
+          ],
+          "cost_type": "to_base_cost",
+          "weight_type": "to_base_weight",
+          "cost": "+99 CF",
+          "weight": "x2",
+          "features": [
+            {
+              "type": "weapon_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Shield Rush"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 1
+            },
+            {
+              "type": "weapon_bonus",
+              "selection_type": "this_weapon",
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Shield Bash"
+              },
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "fF4yanguK5dHumZca",
+          "name": "Mirrored",
+          "reference": "DFA107",
+          "local_notes": "Target of a reflected gaze gets +3 to resist",
+          "tags": [
+            "Shields"
+          ],
+          "cost_type": "to_base_cost",
+          "cost": "+2 CF"
+        },
+        {
+          "id": "fr9GzD49rtKniF9K_",
+          "name": "Mirrored",
+          "reference": "DFA107",
+          "local_notes": "Target of a reflected gaze gets +3 to resist",
+          "tags": [
+            "Shields"
+          ],
+          "cost_type": "to_base_cost",
+          "cost": "+6 CF"
+        },
+        {
+          "id": "f2EzT9ls75ywNRwSG",
+          "name": "No Boss",
+          "reference": "LTC2:20",
+          "weight_type": "to_base_weight",
+          "cost": "-25",
+          "weight": "-2 lb"
+        },
+        {
+          "id": "f06Q-IsE9Rjb9kyOJ",
+          "name": "No Guige",
+          "reference": "LTC2:20",
+          "weight_type": "to_base_weight",
+          "cost": "-10",
+          "weight": "-1 lb"
+        },
+        {
+          "id": "FUPvfltrxn_gk540x",
+          "name": "Note",
+          "local_notes": "Both Cost Factor and Multiplicative Modifiers for equipment are provided here. Kromm recommends using Cost Factor which was introduced in Low-Tech, rather than the multiplicative cost modifiers. But some GMs may wish to use multiplicative."
+        },
+        {
+          "id": "fbj2O3Kjx4PDwJXuA",
+          "name": "Orichalcum",
+          "reference": "DFA110",
+          "tags": [
+            "Armor"
+          ],
+          "cost_type": "to_base_cost",
+          "weight_type": "to_base_weight",
+          "cost": "+29 CF",
+          "weight": "x1/3"
+        },
+        {
+          "id": "fnQcjLb068O2wG66P",
+          "name": "Orichalcum",
+          "reference": "DFA107",
+          "local_notes": "Fireproof; +2 to odds of breakage of non-Orichalcum weapons parrying a Shield Bash or Shield Rush",
+          "tags": [
+            "Shields"
+          ],
+          "cost_type": "to_base_cost",
+          "weight_type": "to_base_weight",
+          "cost": "+149 CF",
+          "weight": "x2/3"
+        },
+        {
+          "id": "fdofEWlOONgIlRMNA",
+          "name": "Ornate 1",
+          "reference": "DFA107",
+          "tags": [
+            "Armor",
+            "General",
+            "Shields",
+            "Weapons"
+          ],
+          "cost_type": "to_base_cost",
+          "cost": "+1 CF",
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from buyers and gullible hirelings",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "fvB8sQ3Y59BnRsghZ",
+          "name": "Ornate 2",
+          "reference": "DFA107",
+          "tags": [
+            "Armor",
+            "General",
+            "Shields",
+            "Weapons"
+          ],
+          "cost_type": "to_base_cost",
+          "cost": "+4 CF",
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from buyers and gullible hirelings",
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "id": "fcfcoCNFtaB6eX9UH",
+          "name": "Ornate 3",
+          "reference": "DFA107",
+          "tags": [
+            "Armor",
+            "General",
+            "Shields",
+            "Weapons"
+          ],
+          "cost_type": "to_base_cost",
+          "cost": "+9 CF",
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from buyers and gullible hirelings",
+              "amount": 3
+            }
+          ]
+        },
+        {
+          "id": "ffueaDfsoVSyK8kMZ",
+          "name": "Padded",
+          "reference": "LTC2:13",
+          "cost": "x0.05"
+        },
+        {
+          "id": "fUWIO2fHkRFMyC2r1",
+          "name": "Partial Basket Hilt",
+          "reference": "LTC2:15",
+          "cost_type": "to_base_cost",
+          "cost": "+0.25 CF"
+        },
+        {
+          "id": "ffhbneSAYwTCRQNuY",
+          "name": "Penetrating Weapon 10",
+          "reference": "DFX79",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+150000",
+          "features": [
+            {
+              "type": "weapon_dr_divisor_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 9
+            }
+          ]
+        },
+        {
+          "id": "f76v9dEUnDJMbCj16",
+          "name": "Penetrating Weapon 10",
+          "reference": "DFX79",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+300000",
+          "features": [
+            {
+              "type": "weapon_dr_divisor_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 9
+            }
+          ]
+        },
+        {
+          "id": "fU5LtdVL5VJ_fZ37-",
+          "name": "Penetrating Weapon 10",
+          "reference": "DFX79",
+          "local_notes": "Armor Divisor (10)",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+15000"
+        },
+        {
+          "id": "fYxxGeUrsptGj7HH6",
+          "name": "Penetrating Weapon 2",
+          "reference": "DFA118",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+5000",
+          "features": [
+            {
+              "type": "weapon_dr_divisor_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "f73mSKAZu7zgGi43-",
+          "name": "Penetrating Weapon 2",
+          "reference": "DFA118",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+10000",
+          "features": [
+            {
+              "type": "weapon_dr_divisor_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "fI8-KQZHVMx5aiTHG",
+          "name": "Penetrating Weapon 2",
+          "reference": "DFA118",
+          "local_notes": "Armor Divisor (2)",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+25"
+        },
+        {
+          "id": "fjoclfn6GDT0gvf4K",
+          "name": "Penetrating Weapon 3",
+          "reference": "DFX79",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+15000",
+          "features": [
+            {
+              "type": "weapon_dr_divisor_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "id": "f0of5NN497TLGcv33",
+          "name": "Penetrating Weapon 3",
+          "reference": "DFX79",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+30000",
+          "features": [
+            {
+              "type": "weapon_dr_divisor_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "id": "fXso_qbUCpFjcT5mW",
+          "name": "Penetrating Weapon 3",
+          "reference": "DFX79",
+          "local_notes": "Armor Divisor (3)",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+75"
+        },
+        {
+          "id": "fwR2CcQBEJm6fqPzj",
+          "name": "Penetrating Weapon 5",
+          "reference": "DFX79",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+50000",
+          "features": [
+            {
+              "type": "weapon_dr_divisor_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 4
+            }
+          ]
+        },
+        {
+          "id": "fFYkVh13fG2HnE0IL",
+          "name": "Penetrating Weapon 5",
+          "reference": "DFX79",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+100000",
+          "features": [
+            {
+              "type": "weapon_dr_divisor_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 4
+            }
+          ]
+        },
+        {
+          "id": "frN6IjuEdUe3-wwdg",
+          "name": "Penetrating Weapon 5",
+          "reference": "DFX79",
+          "local_notes": "Armor Divisor (5)",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+5000"
+        },
+        {
+          "id": "fyNsBfx9AnQ1WEylW",
+          "name": "Penetrating Weapon ∞",
+          "reference": "DFX79",
+          "local_notes": "Ignores DR",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+500000"
+        },
+        {
+          "id": "fxQMCwEcOm3fmP9eW",
+          "name": "Penetrating Weapon ∞",
+          "reference": "DFX79",
+          "local_notes": "Ignores DR",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+1000000"
+        },
+        {
+          "id": "fAcPz405oOiHG11DU",
+          "name": "Penetrating Weapon ∞",
+          "reference": "DFX79",
+          "local_notes": "Ignores DR",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+50000"
+        },
+        {
+          "id": "fJuh4CXyvx-qFMnmB",
+          "name": "Perforations",
+          "reference": "LT112",
+          "local_notes": "For helme that cover the ears. Reduces Hard of Hearing and Chink targetting penalty by 2 ",
+          "cost_type": "to_base_cost",
+          "cost": "+0.2 CF"
+        },
+        {
+          "id": "fIUzc_qiTqXwzeKLi",
+          "name": "Pick",
+          "reference": "LTC2:14",
+          "weight_type": "to_base_weight",
+          "cost": "+50",
+          "weight": "+0.5 lb"
+        },
+        {
+          "id": "fpn1mAkSiZADSmUia",
+          "name": "Poorly Balanced",
+          "reference": "LT59",
+          "cost_type": "to_base_cost",
+          "tech_level": "0",
+          "cost": "-0.6 CF",
+          "features": [
+            {
+              "type": "skill_bonus",
+              "selection_type": "this_weapon",
+              "amount": -1
+            }
+          ]
+        },
+        {
+          "id": "fNNai5YGXt0xgWn4t",
+          "name": "Prongs",
+          "reference": "LTC2:15",
+          "weight_type": "to_base_weight",
+          "cost": "+50",
+          "weight": "+0.5 lb"
+        },
+        {
+          "id": "f3L3JTu-zw2ln7c_b",
+          "name": "Puissance 1",
+          "reference": "DFA118",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+5000",
+          "features": [
+            {
+              "type": "weapon_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "feh6rKU9YKSx0J_tG",
+          "name": "Puissance 1",
+          "reference": "DFA118",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+10000",
+          "features": [
+            {
+              "type": "weapon_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "fR_p4J9NG5DldLacM",
+          "name": "Puissance 1",
+          "reference": "DFA118",
+          "local_notes": "+1 to damage",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+25"
+        },
+        {
+          "id": "fOkdGpiLwqvvKaF-6",
+          "name": "Puissance 2",
+          "reference": "DFX79",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+20000",
+          "features": [
+            {
+              "type": "weapon_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "id": "flKpw6dBPya-FlMWo",
+          "name": "Puissance 2",
+          "reference": "DFX79",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+40000",
+          "features": [
+            {
+              "type": "weapon_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "id": "fMMZSXQ8VU4cn8h4A",
+          "name": "Puissance 2",
+          "reference": "DFX79",
+          "local_notes": "+2 to damage",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+100"
+        },
+        {
+          "id": "fmtUU1HzlHbo5PkNN",
+          "name": "Puissance 3",
+          "reference": "DFX79",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+100000",
+          "features": [
+            {
+              "type": "weapon_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 3
+            }
+          ]
+        },
+        {
+          "id": "febu_bm7JDU18i0LI",
+          "name": "Puissance 3",
+          "reference": "DFX79",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+200000",
+          "features": [
+            {
+              "type": "weapon_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 3
+            }
+          ]
+        },
+        {
+          "id": "fYm7kLhGPDfLqyM18",
+          "name": "Puissance 3",
+          "reference": "DFX79",
+          "local_notes": "+3 to damage",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+10000"
+        },
+        {
+          "id": "f-SdjxNMpFmqdczOR",
+          "name": "Rim Blade",
+          "reference": "LTC2:20",
+          "cost_type": "to_base_cost",
+          "cost": "+0.5 CF"
+        },
+        {
+          "id": "fzUWFvP5qKXPlDTrw",
+          "name": "Shatterproof",
+          "reference": "DFA118",
+          "tags": [
+            "Magic"
+          ],
+          "cost_type": "to_final_cost",
+          "cost": "+8000"
+        },
+        {
+          "id": "fh3kmRSCTQuZlYFHZ",
+          "name": "Shield Lectern",
+          "reference": "DFA113",
+          "tags": [
+            "Combat Accessories",
+            "Shields"
+          ],
+          "cost_type": "to_final_cost",
+          "weight_type": "to_final_weight",
+          "cost": "+50",
+          "weight": "+2 lb"
+        },
+        {
+          "id": "frkkmsaCmm5Kc3o5i",
+          "name": "Short Handle",
+          "reference": "LTC2:13",
+          "local_notes": "Polearms with Reach 3+",
+          "cost": "-20",
+          "weight": "-2 lb"
+        },
+        {
+          "id": "fEtgyOHwwlbqEqmU9",
+          "name": "Sickle",
+          "reference": "LTC2:15",
+          "weight_type": "to_base_weight",
+          "cost": "+30",
+          "weight": "+0.5 lb"
+        },
+        {
+          "id": "f0CVMD64ZIOqJgr1s",
+          "name": "Silver",
+          "reference": "B275",
+          "local_notes": "+2 to break",
+          "cost_type": "to_base_cost",
+          "cost": "+19 CF"
+        },
+        {
+          "id": "fpmvvUmEDrI2dLAA_",
+          "name": "Silver",
+          "reference": "B275",
+          "local_notes": "+2 to break",
+          "cost_type": "to_base_cost",
+          "cost": "x20"
+        },
+        {
+          "id": "fDpxiZO1O6B1MNMR3",
+          "name": "Silver Bullets",
+          "reference": "B275",
+          "cost_type": "to_base_cost",
+          "cost": "+49 CF"
+        },
+        {
+          "id": "f_687rb3g25UavYhK",
+          "name": "Silver Bullets",
+          "reference": "B275",
+          "cost_type": "to_base_cost",
+          "cost": "x50"
+        },
+        {
+          "id": "f43ftTL-b1YmS-9pe",
+          "name": "Silver Coated",
+          "reference": "LT59",
+          "cost_type": "to_base_cost",
+          "tech_level": "0",
+          "cost": "+2 CF"
+        },
+        {
+          "id": "fSMYlEYbd43_QDXQk",
+          "name": "Silver Coating",
+          "reference": "DFA106",
+          "local_notes": "Penetration wound modifiers drop a level: x2 becomes x1.5, x3 becomes x2, and x4 becomes x3",
+          "tags": [
+            "Weapons"
+          ],
+          "cost_type": "to_base_cost",
+          "cost": "+2 CF"
+        },
+        {
+          "id": "fui_Kj2OpABQURox0",
+          "name": "Silver-coated",
+          "reference": "B275",
+          "local_notes": "Reduced wounding multiplier to vulnerable targets: x2 becomes x1.5, x3 becomes x2, x4 becomes x3",
+          "cost_type": "to_base_cost",
+          "cost": "+2 CF"
+        },
+        {
+          "id": "fxhAKhfM8QNQICmE7",
+          "name": "Silver-coated",
+          "reference": "B275",
+          "local_notes": "Reduced wounding multiplier to vulnerable targets: x2 becomes x1.5, x3 becomes x2, x4 becomes x3",
+          "cost_type": "to_base_cost",
+          "cost": "x3"
+        },
+        {
+          "id": "fUHBoftlmGspC1zcV",
+          "name": "SM +1",
+          "reference": "LTC2:21",
+          "cost_type": "to_final_cost",
+          "weight_type": "to_final_base_weight",
+          "cost": "x2.25",
+          "weight": "x2.25"
+        },
+        {
+          "id": "fuPZ_-RdUZ7dgXV0u",
+          "name": "SM +2",
+          "reference": "LTC2:21",
+          "cost_type": "to_final_cost",
+          "weight_type": "to_final_base_weight",
+          "cost": "x6.25",
+          "weight": "x6.25"
+        },
+        {
+          "id": "fLuE1ueAM85AI_pbr",
+          "name": "SM +3",
+          "reference": "LTC2:21",
+          "cost_type": "to_final_cost",
+          "weight_type": "to_final_base_weight",
+          "cost": "x12.25",
+          "weight": "x12.25"
+        },
+        {
+          "id": "fMLGQei-v4Uca9Hox",
+          "name": "SM +4",
+          "reference": "LTC2:21",
+          "cost_type": "to_final_cost",
+          "weight_type": "to_final_base_weight",
+          "cost": "x25",
+          "weight": "x25"
+        },
+        {
+          "id": "fblnnaFVVVuZE3StM",
+          "name": "SM +5",
+          "reference": "LTC2:21",
+          "cost_type": "to_final_cost",
+          "weight_type": "to_final_base_weight",
+          "cost": "x56.25",
+          "weight": "x56.25"
+        },
+        {
+          "id": "fFhU97BRqM-dVkZto",
+          "name": "SM +6",
+          "reference": "LTC2:21",
+          "cost_type": "to_final_cost",
+          "weight_type": "to_final_base_weight",
+          "cost": "x100",
+          "weight": "x100"
+        },
+        {
+          "id": "f4l5junXLGMgYv_gJ",
+          "name": "SM -1",
+          "reference": "LTC2:21",
+          "cost_type": "to_final_cost",
+          "weight_type": "to_final_base_weight",
+          "cost": "x0.64",
+          "weight": "x0.64"
+        },
+        {
+          "id": "f0vvWVO8aCkllJKRh",
+          "name": "SM -2",
+          "reference": "LTC2:21",
+          "cost_type": "to_final_cost",
+          "weight_type": "to_final_base_weight",
+          "cost": "x0.25",
+          "weight": "x0.25"
+        },
+        {
+          "id": "ffcqUa8L9IxRXUGzB",
+          "name": "SM -3",
+          "reference": "LTC2:21",
+          "cost_type": "to_final_cost",
+          "weight_type": "to_final_base_weight",
+          "cost": "x0.16",
+          "weight": "x0.16"
+        },
+        {
+          "id": "fZjPP3MugiLsGixSd",
+          "name": "SM -4",
+          "reference": "LTC2:21",
+          "cost_type": "to_final_cost",
+          "weight_type": "to_final_base_weight",
+          "cost": "x0.09",
+          "weight": "x0.09"
+        },
+        {
+          "id": "fQCzqbA1XiSL62-AR",
+          "name": "SM -5",
+          "reference": "LTC2:21",
+          "cost_type": "to_final_cost",
+          "weight_type": "to_final_base_weight",
+          "cost": "x0.04",
+          "weight": "x0.04"
+        },
+        {
+          "id": "fNgPUAFLQZx0-jCKy",
+          "name": "SM -6",
+          "reference": "LTC2:21",
+          "cost_type": "to_final_cost",
+          "weight_type": "to_final_base_weight",
+          "cost": "x0.01",
+          "weight": "x0.01"
+        },
+        {
+          "id": "f6Tm5DOlKwGXVHmuL",
+          "name": "SM+1 wielder reach bonus",
+          "reference": "BX402",
+          "reference_highlight": "Size Modifier and Reach",
+          "local_notes": "<script>\nvar errs = [];\nif (self.attachedTo && self.attachedTo.findWeapons(true)) {\n  for (const weapon of self.attachedTo.findWeapons(true)) {\n    if (weapon.reach != \"C,1\") { // we don't get pre-modifier reach, and C becomes C,1\n      errs.push(`Melee Attack ${weapon.usage} has reach other than C`)\n    }\n  }\n}\nif (errs.length) {\n  `\n> [!CAUTION]\n> * ${errs.join(\"\\n> * \")}\n\n  `\n} else {\n  \"\"\n}\n</script>",
+          "features": [
+            {
+              "type": "weapon_max_reach_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "fXFq-0Dz0ybzkRo34",
+          "name": "SM+10 wielder reach bonus",
+          "reference": "BX402",
+          "reference_highlight": "Size Modifier and Reach",
+          "features": [
+            {
+              "type": "weapon_max_reach_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 30
+            }
+          ]
+        },
+        {
+          "id": "fVf0pzSbS56Wji6vI",
+          "name": "SM+2 wielder reach bonus",
+          "reference": "BX402",
+          "reference_highlight": "Size Modifier and Reach",
+          "features": [
+            {
+              "type": "weapon_max_reach_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "fFYTXluK47qrZBIXO",
+          "name": "SM+3 wielder reach bonus",
+          "reference": "BX402",
+          "reference_highlight": "Size Modifier and Reach",
+          "features": [
+            {
+              "type": "weapon_max_reach_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "id": "fIFqRUUFEdBp2GFGC",
+          "name": "SM+4 wielder reach bonus",
+          "reference": "BX402",
+          "reference_highlight": "Size Modifier and Reach",
+          "features": [
+            {
+              "type": "weapon_max_reach_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 3
+            }
+          ]
+        },
+        {
+          "id": "fN4DBpta7qome7qf8",
+          "name": "SM+5 wielder reach bonus",
+          "reference": "BX402",
+          "reference_highlight": "Size Modifier and Reach",
+          "features": [
+            {
+              "type": "weapon_max_reach_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 5
+            }
+          ]
+        },
+        {
+          "id": "fQfZ0og8lmRw-QEgb",
+          "name": "SM+6 wielder reach bonus",
+          "reference": "BX402",
+          "reference_highlight": "Size Modifier and Reach",
+          "features": [
+            {
+              "type": "weapon_max_reach_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 7
+            }
+          ]
+        },
+        {
+          "id": "f7DFQhbQL1xCHmcjk",
+          "name": "SM+7 wielder reach bonus",
+          "reference": "BX402",
+          "reference_highlight": "Size Modifier and Reach",
+          "features": [
+            {
+              "type": "weapon_max_reach_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 10
+            }
+          ]
+        },
+        {
+          "id": "fTlbhe7TcLOKm4Xyo",
+          "name": "SM+8 wielder reach bonus",
+          "reference": "BX402",
+          "reference_highlight": "Size Modifier and Reach",
+          "features": [
+            {
+              "type": "weapon_max_reach_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 15
+            }
+          ]
+        },
+        {
+          "id": "f8asm5E9hj1QX2TgT",
+          "name": "SM+9 wielder reach bonus",
+          "reference": "BX402",
+          "reference_highlight": "Size Modifier and Reach",
+          "features": [
+            {
+              "type": "weapon_max_reach_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 20
+            }
+          ]
+        },
+        {
+          "id": "fj2xffFbOVgwfqSB1",
+          "name": "Small Spearhead",
+          "reference": "LTC2:15",
+          "weight_type": "to_base_weight",
+          "cost": "+20",
+          "weight": "+2.5 lb"
+        },
+        {
+          "id": "fIOnR8BEBGp2OIg3m",
+          "name": "Spike",
+          "reference": "B273, DFA107",
+          "tags": [
+            "Shields"
+          ],
+          "cost": "+20",
+          "weight": "+5 lb",
+          "features": [
+            {
+              "type": "weapon_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "fvs_kTz9VkheeVHiC",
+          "name": "Spiked",
+          "reference": "DFA110",
+          "local_notes": "Every turn, roll DX-4 to stab each enemy in close combat with you as a free action; success deals 1d-2 imp damage; In addition, anyone who strikes such armor with an unarmed attack takes this damage to the attacking body part — and if the attack is a bite, grapple, or anything under Slams, Tramples, and Overruns (DFX40), the attacker suffers 4 points of damage",
+          "tags": [
+            "Armor"
+          ],
+          "cost_type": "to_base_cost",
+          "cost": "+2 CF"
+        },
+        {
+          "id": "fu3AJVK5-noviOpOa",
+          "name": "Thieves’",
+          "reference": "DFA110",
+          "local_notes": "Blackened; May not be Ornate; After adding this to your armor, edit the armor and enable the \"Ignore weight for skills\" checkbox",
+          "tags": [
+            "Armor"
+          ],
+          "cost_type": "to_base_cost",
+          "cost": "+3 CF"
+        },
+        {
+          "id": "fJZ7LP6LLT501urPP",
+          "name": "Throwable",
+          "reference": "LTC2:13",
+          "local_notes": "Axes; knives; sticks.",
+          "cost": "+10"
+        },
+        {
+          "id": "fQ_4FVeIdA6JruF7o",
+          "name": "Throwable",
+          "reference": "LTC2:13",
+          "local_notes": "Swords",
+          "cost_type": "to_base_cost",
+          "cost": "+1 CF"
+        },
+        {
+          "id": "fAqfvxWp6FV7GU-tE",
+          "name": "Throwable",
+          "reference": "LTC2:13",
+          "local_notes": "Any other weapon",
+          "cost_type": "to_base_cost",
+          "cost": "+9 CF"
+        },
+        {
+          "id": "fX34ahF9LTf6bclFF",
+          "name": "Ultra-Light",
+          "reference": "LTC2:13",
+          "cost": "x0.05",
+          "weight": "-40%"
+        },
+        {
+          "id": "f1Tcl7qBo1qHAjP7S",
+          "name": "Very Fine",
+          "reference": "LT59",
+          "local_notes": "Crushing-only melee and thrown weapons:.",
+          "cost_type": "to_base_cost",
+          "tech_level": "0",
+          "cost": "+14 CF"
+        },
+        {
+          "id": "fDxbGzAA1h1O4JdLd",
+          "name": "Very Fine",
+          "reference": "LT59",
+          "local_notes": "Fencing weapons, knives, and swords.",
+          "cost_type": "to_base_cost",
+          "tech_level": "0",
+          "cost": "+19 CF",
+          "features": [
+            {
+              "type": "weapon_bonus",
+              "selection_type": "this_weapon",
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "id": "fLFfWGy2UWR4zd9KZ",
+          "name": "Very Fine",
+          "reference": "LT59",
+          "local_notes": "Other melee or thrown weapons, and projectiles.",
+          "cost_type": "to_base_cost",
+          "tech_level": "0",
+          "cost": "+49 CF",
+          "features": [
+            {
+              "type": "weapon_bonus",
+              "selection_type": "this_weapon",
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "id": "foPcI_urpS9RX7HfO",
+          "name": "Very Fine Quality",
+          "reference": "B280",
+          "local_notes": "+1 to Malf",
+          "cost_type": "to_base_cost",
+          "cost": "+4 CF",
+          "features": [
+            {
+              "type": "weapon_acc_bonus",
+              "selection_type": "this_weapon",
+              "name": {
+                "compare": "is"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "id": "fGxdv2oPYjjFGjwGn",
+          "name": "Very Fine Quality",
+          "reference": "B274",
+          "local_notes": "-2 to break; for fencing weapons and swords only",
+          "cost_type": "to_base_cost",
+          "cost": "+19 CF",
+          "features": [
+            {
+              "type": "weapon_bonus",
+              "selection_type": "this_weapon",
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "id": "f4kxSBRLeTJPPilc2",
+          "name": "Very Fine Quality",
+          "reference": "B274",
+          "local_notes": "-2 to break; +2 to cutting and impaling damage; for fencing weapons and swords only",
+          "cost_type": "to_base_cost",
+          "cost": "+3 CF",
+          "features": [
+            {
+              "type": "weapon_bonus",
+              "selection_type": "this_weapon",
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "id": "f2uSOWNfy_NMmdhI0",
+          "name": "Very Fine Quality",
+          "reference": "B280",
+          "local_notes": "+1 to Malf",
+          "cost_type": "to_base_cost",
+          "cost": "x5",
+          "features": [
+            {
+              "type": "weapon_acc_bonus",
+              "selection_type": "weapons_with_required_skill",
+              "name": {
+                "compare": "is"
+              },
+              "level": {
+                "compare": "at_least"
+              },
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "id": "f2gquTUSB6d60QMLW",
+          "name": "Very Fine Quality",
+          "reference": "B274",
+          "local_notes": "-2 to break; for fencing weapons and swords only",
+          "cost_type": "to_base_cost",
+          "cost": "x20",
+          "features": [
+            {
+              "type": "weapon_bonus",
+              "selection_type": "this_weapon",
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "id": "fA2KH6cDv-ygR4kgL",
+          "name": "Very Fine Quality",
+          "reference": "B274",
+          "local_notes": "-2 to break; +2 to cutting and impaling damage; for fencing weapons and swords only",
+          "cost_type": "to_base_cost",
+          "cost": "x4",
+          "features": [
+            {
+              "type": "weapon_bonus",
+              "selection_type": "this_weapon",
+              "amount": 2
+            }
+          ]
+        },
+        {
+          "id": "foTBfpq_5oG_uX3B7",
+          "name": "Weapon damage modifiers included where applicable",
+          "local_notes": "You may need to change the modifiers directly if a weapon deals crush and cut."
+        },
+        {
+          "id": "fdrDKkBbarRI07G2-",
+          "name": "Wooden",
+          "reference": "LTC2:13",
+          "cost": "x0.1"
+        }
+      ]
+    }
+  ]
+}

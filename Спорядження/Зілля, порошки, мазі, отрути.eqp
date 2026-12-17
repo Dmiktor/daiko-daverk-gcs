@@ -1,0 +1,3385 @@
+{
+  "file_type": "equipment_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "etaGMr_lMTu8gD8ab",
+      "description": "Acid",
+      "reference": "DFA114",
+      "local_notes": "3d min to eat through a mundane lock",
+      "tags": [
+        "Chemicals",
+        "Concoctions",
+        "Grenade"
+      ],
+      "base_value": "10",
+      "base_weight": "1 lb",
+      "weapons": [
+        {
+          "id": "WB9dz9TYfSKem9Bgn",
+          "sv": 1,
+          "damage": {
+            "type": "cor",
+            "base": "1d-3"
+          },
+          "usage": "Grenade",
+          "range": "x2",
+          "bulk": "-2",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Throwing"
+              }
+            },
+            {
+              "type": "dx",
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Dropping"
+              },
+              "modifier": -4
+            }
+          ]
+        }
+      ],
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "e0fMp5yK9gMI8o3Iu",
+      "description": "Agility Potion",
+      "reference": "DFA116",
+      "local_notes": "+1d DX for 1 hour",
+      "tags": [
+        "Drinkable",
+        "Magic Items",
+        "Potions"
+      ],
+      "base_value": "700",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "egIBal4qqTHlzyLQc",
+      "description": "Alchemical Antidote",
+      "reference": "DFA116",
+      "local_notes": "Negates all Potions currently affecting drinker",
+      "tags": [
+        "Drinkable",
+        "Magic Items",
+        "Potions"
+      ],
+      "base_value": "400",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ePIhspDuY1R9tDGbe",
+      "description": "Alchemist’s Fire",
+      "reference": "DFA115",
+      "local_notes": "Burns for 30 seconds",
+      "tags": [
+        "Chemicals",
+        "Concoctions",
+        "Grenade"
+      ],
+      "base_value": "100",
+      "base_weight": "1 lb",
+      "weapons": [
+        {
+          "id": "WCEyZdcnswCXbOP8i",
+          "sv": 1,
+          "damage": {
+            "type": "burn",
+            "base": "1d",
+            "armor_divisor": 5
+          },
+          "usage": "Grenade (Direct Hit)",
+          "usage_notes": "Sticks to target and does listed damage every turn until target drops & rolls, jumps into water, etc.",
+          "range": "x2",
+          "bulk": "-2",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Throwing"
+              }
+            },
+            {
+              "type": "dx",
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Dropping"
+              },
+              "modifier": -4
+            }
+          ]
+        },
+        {
+          "id": "W5HAQ4AWddqAQ9Fod",
+          "sv": 1,
+          "damage": {
+            "type": "burn",
+            "base": "1d",
+            "armor_divisor": 5,
+            "modifier_per_die": -1
+          },
+          "usage": "Grenade (Area)",
+          "usage_notes": "Covers a 2 yard radius",
+          "range": "x2",
+          "bulk": "-2",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Throwing"
+              }
+            },
+            {
+              "type": "dx",
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Dropping"
+              },
+              "modifier": -4
+            }
+          ]
+        }
+      ],
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "ey3QQlDjqxqu_2wLC",
+      "description": "Alkahest",
+      "reference": "DFA116",
+      "local_notes": "Universal solvent; Bypasses DR; Dissolves any metal lock in 1d minutes",
+      "tags": [
+        "Grenade",
+        "Magic Items",
+        "Potions"
+      ],
+      "base_value": "1650",
+      "base_weight": "1 lb",
+      "weapons": [
+        {
+          "id": "WY62s8qQm8El-QX9u",
+          "sv": 1,
+          "damage": {
+            "type": "cor",
+            "base": "1d"
+          },
+          "usage": "Grenade",
+          "range": "x2",
+          "bulk": "-2",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Throwing"
+              }
+            },
+            {
+              "type": "dx",
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Dropping"
+              },
+              "modifier": -4
+            }
+          ]
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "e2Dckb9dticAa0xF3",
+      "description": "Anti-Toxin",
+      "reference": "DFA115",
+      "local_notes": "Completely halts effects of @Name of poison or venom@ after 1d minutes",
+      "tags": [
+        "Concoctions",
+        "Drinkable",
+        "Natural Preparations"
+      ],
+      "base_value": "20",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eG9JOmgC_LW6wM4Iq",
+      "description": "Balm of Regeneration",
+      "reference": "DFA116",
+      "local_notes": "Heals 2 HP at the cost of 1 FP every second until the user reaches either full HP or 0 FP",
+      "tags": [
+        "Concoctions",
+        "Drinkable",
+        "Magic Items",
+        "Salve"
+      ],
+      "base_value": "900",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eQBBrAGMs0E6mZzLn",
+      "description": "Belladonna",
+      "reference": "LT128",
+      "tech_level": "0",
+      "legality_class": "1",
+      "tags": [
+        "Poison"
+      ],
+      "base_value": "8",
+      "quantity": 1
+    },
+    {
+      "id": "e4gvw9akR-Bjc111n",
+      "description": "Bladeblack",
+      "reference": "DFA116",
+      "local_notes": "Immediate HT-5 roll or suffer 6d injury",
+      "tags": [
+        "Concoctions",
+        "Poisons",
+        "Utility"
+      ],
+      "base_value": "1000",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eQ0CzkMDOM0PNR9fj",
+      "description": "Blinding Powder",
+      "reference": "DFA116",
+      "tags": [
+        "Chemicals",
+        "Concoctions",
+        "Grenade"
+      ],
+      "base_value": "300",
+      "base_weight": "1 lb",
+      "weapons": [
+        {
+          "id": "Wjytfe-L9FP_oJF-q",
+          "sv": 1,
+          "damage": {
+            "type": "Special"
+          },
+          "usage": "Grenade",
+          "usage_notes": "2 yard radius; Living creatures must make immediate HT-2 roll or be blind for 1d minutes; Washing out the eyes with water for 5 seconds ends this effect",
+          "range": "x2",
+          "bulk": "-2",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Throwing"
+              }
+            },
+            {
+              "type": "dx",
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Dropping"
+              },
+              "modifier": -4
+            }
+          ]
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "e6qrzyWtiVVCWvxic",
+      "description": "Cantharides",
+      "reference": "LT129",
+      "tech_level": "0",
+      "legality_class": "1",
+      "tags": [
+        "Poison"
+      ],
+      "base_value": "14",
+      "quantity": 1
+    },
+    {
+      "id": "esNDocyU0aj5dxnC1",
+      "description": "Curare",
+      "reference": "LT129",
+      "tech_level": "0",
+      "legality_class": "1",
+      "tags": [
+        "Poison"
+      ],
+      "base_value": "50",
+      "quantity": 1
+    },
+    {
+      "id": "epI7ewJ7Bi8zk_tt_",
+      "description": "Death Potion",
+      "reference": "DFA116",
+      "tags": [
+        "Grenade",
+        "Magic Items",
+        "Potions"
+      ],
+      "base_value": "1000",
+      "base_weight": "1 lb",
+      "weapons": [
+        {
+          "id": "WmRp-7b7xJU6d9C9h",
+          "sv": 1,
+          "damage": {
+            "type": "Special"
+          },
+          "usage": "Grenade",
+          "usage_notes": "2 yard radius; Breathing creatures take 4d damage, or only 2d with a successful HT roll",
+          "range": "x2",
+          "bulk": "-2",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Throwing"
+              }
+            },
+            {
+              "type": "dx",
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Dropping"
+              },
+              "modifier": -4
+            }
+          ]
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "evkulIh0ePc2bZSDE",
+      "description": "Deathcap Mushroom",
+      "reference": "LT129",
+      "tech_level": "0",
+      "legality_class": "0",
+      "tags": [
+        "Poison"
+      ],
+      "base_value": "25",
+      "quantity": 1
+    },
+    {
+      "id": "eVMHClQTM_TevZtaK",
+      "description": "Demon’s Brew",
+      "reference": "DFA116",
+      "tags": [
+        "Concoctions",
+        "Grenade",
+        "Poisons"
+      ],
+      "base_value": "500",
+      "base_weight": "1 lb",
+      "weapons": [
+        {
+          "id": "WBTFcNm-NPjIcbrYX",
+          "sv": 1,
+          "damage": {
+            "type": "Special"
+          },
+          "usage": "Grenade",
+          "usage_notes": "2 yard radius; Breathing creatures take 2d damage, or only 1d on successful HT roll",
+          "range": "x2",
+          "bulk": "-2",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Throwing"
+              }
+            },
+            {
+              "type": "dx",
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Dropping"
+              },
+              "modifier": -4
+            }
+          ]
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "e25C1fp8UUDyRCAIM",
+      "description": "Fire Resistance Potion",
+      "reference": "DFA116",
+      "local_notes": "Immunity to fire damage for 1d hours",
+      "tags": [
+        "Drinkable",
+        "Magic Items",
+        "Potions"
+      ],
+      "base_value": "500",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e3VORJ8NuLu0CMspW",
+      "description": "Flight Potion",
+      "reference": "DFA116",
+      "local_notes": "Gives Flight at Move 10 for 1 hour",
+      "tags": [
+        "Drinkable",
+        "Magic Items",
+        "Potions"
+      ],
+      "base_value": "3000",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e23VuWdptaMWGPcdA",
+      "description": "Garlic",
+      "reference": "DFA115",
+      "local_notes": "Reputedly repels vampires",
+      "tags": [
+        "Bundle",
+        "Concoctions",
+        "Natural Preparations"
+      ],
+      "base_value": "5",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eeHiYJU7cd3mAK0uK",
+      "description": "Glow Vial",
+      "reference": "DFA115",
+      "local_notes": "Drop separate pill into vial to create light in 2 yard radius for 12 hours; Includes lanyard",
+      "tags": [
+        "Chemicals",
+        "Concoctions",
+        "Utility"
+      ],
+      "base_value": "30",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ezLJf_5u3yW7_piPv",
+      "description": "Glue",
+      "reference": "DFA115",
+      "tags": [
+        "Chemicals",
+        "Concoctions",
+        "Grenade"
+      ],
+      "base_value": "60",
+      "base_weight": "1 lb",
+      "weapons": [
+        {
+          "id": "WFu4M1pht_biWVl7_",
+          "sv": 1,
+          "damage": {
+            "type": "Special"
+          },
+          "usage": "Grenade (Direct Hit)",
+          "usage_notes": "Roll vs ST to pull items from belts, pouches, quivers, or scabbards, or to drop or throw anything; Mail and Plate armor stiffen up: -2 to DX; Takes 30 minutes to chip off",
+          "range": "x2",
+          "bulk": "-2",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Throwing"
+              }
+            },
+            {
+              "type": "dx",
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Dropping"
+              },
+              "modifier": -4
+            }
+          ]
+        },
+        {
+          "id": "WbRZG4BNOAc4mGtgs",
+          "sv": 1,
+          "damage": {
+            "type": "Special"
+          },
+          "usage": "Grenade (Area)",
+          "usage_notes": "Leaves 2 yard sticky spot for 30 seconds; crossing each hex costs +1 Move",
+          "range": "x2",
+          "bulk": "-2",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Throwing"
+              }
+            },
+            {
+              "type": "dx",
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Dropping"
+              },
+              "modifier": -4
+            }
+          ]
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "eHUVkIueWnG4wF3Q3",
+      "description": "Greek Fire",
+      "reference": "LT84",
+      "local_notes": "Per pint; treat as Molotov Cocktail (p. B411)",
+      "tech_level": "3",
+      "tags": [
+        "Incendiaries"
+      ],
+      "base_value": "10",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eBXc2cPkJTEEKwLSE",
+      "description": "Healing Potion, Greater",
+      "reference": "DFA116",
+      "local_notes": "Heals 4d HP",
+      "tags": [
+        "Drinkable",
+        "Magic Items",
+        "Potions"
+      ],
+      "base_value": "1000",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ezqQJyzz2bYLwAexT",
+      "description": "Healing Potion, Major",
+      "reference": "DFA116",
+      "local_notes": "Heals 2d HP",
+      "tags": [
+        "Drinkable",
+        "Magic Items",
+        "Potions"
+      ],
+      "base_value": "350",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eG8NGeaHCdmslfy8X",
+      "description": "Healing Potion, Minor",
+      "reference": "DFA116",
+      "local_notes": "Heals 1d HP",
+      "tags": [
+        "Drinkable",
+        "Magic Items",
+        "Potions"
+      ],
+      "base_value": "120",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eO5pb-acqpGUfj77b",
+      "description": "Hemlock",
+      "reference": "LT129",
+      "tech_level": "0",
+      "legality_class": "1",
+      "tags": [
+        "Poison"
+      ],
+      "base_value": "5",
+      "quantity": 1
+    },
+    {
+      "id": "eo-emdiufvmm42DUU",
+      "description": "Incendiaries, Early Mixtures",
+      "reference": "LT84",
+      "local_notes": "Per pint; splash causes 1 point of burning per second; doused area does 1d-1 per second; is flammable (see Making Things Burn, p. B433)",
+      "tech_level": "2",
+      "tags": [
+        "Incendiaries"
+      ],
+      "base_value": "1",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eVe-cq7kYfOSCnoVe",
+      "description": "Invisibility Potion",
+      "reference": "DFA116",
+      "local_notes": "Grants Invisibility for 1dx10 minutes, or until the user attacks or casts a spell",
+      "tags": [
+        "Drinkable",
+        "Magic Items",
+        "Potions"
+      ],
+      "base_value": "2250",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eOtmif_KX7SVv1JvY",
+      "description": "Invulnerability Potion",
+      "reference": "DFA116",
+      "local_notes": "+3 DR to all hit locations for 1d+1 hours",
+      "tags": [
+        "Drinkable",
+        "Magic Items",
+        "Potions"
+      ],
+      "base_value": "2100",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ewCM6rxakvgyzYtJI",
+      "description": "Lacquer",
+      "reference": "LT129",
+      "tech_level": "1",
+      "legality_class": "3",
+      "tags": [
+        "Poison"
+      ],
+      "base_value": "2",
+      "quantity": 1
+    },
+    {
+      "id": "esM56dQGTBIEtWndq",
+      "description": "Lime Powder",
+      "reference": "LT130",
+      "tech_level": "1",
+      "legality_class": "3",
+      "tags": [
+        "Poison"
+      ],
+      "base_value": "1",
+      "quantity": 1
+    },
+    {
+      "id": "eISgBxrX1CXoClkk3",
+      "description": "Liquid Ice",
+      "reference": "DFA116",
+      "tags": [
+        "Grenade",
+        "Magic Items",
+        "Potions"
+      ],
+      "base_value": "250",
+      "base_weight": "1 lb",
+      "weapons": [
+        {
+          "id": "Wew4q53aijJpac7NI",
+          "sv": 1,
+          "damage": {
+            "type": "burn (cold)",
+            "base": "2d",
+            "armor_divisor": 5
+          },
+          "usage": "Grenade",
+          "range": "x2",
+          "bulk": "-2",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Throwing"
+              }
+            },
+            {
+              "type": "dx",
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Dropping"
+              },
+              "modifier": -4
+            }
+          ]
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "eJlxdvG2nw67SAndF",
+      "description": "Magebane",
+      "reference": "DFA116",
+      "tags": [
+        "Grenade",
+        "Magic Items",
+        "Potions"
+      ],
+      "base_value": "1400",
+      "base_weight": "1 lb",
+      "weapons": [
+        {
+          "id": "WMlEjNYMbnNs0qtub",
+          "sv": 1,
+          "damage": {
+            "type": "Special"
+          },
+          "usage": "Grenade",
+          "usage_notes": "2 yard radius; Breathing creatures can't cast Arcane spells for 1 hour",
+          "range": "x2",
+          "bulk": "-2",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Throwing"
+              }
+            },
+            {
+              "type": "dx",
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Dropping"
+              },
+              "modifier": -4
+            }
+          ]
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "eHFTciWF8Sr_Xhn0j",
+      "description": "Magic Resistance Potion",
+      "reference": "DFA116",
+      "local_notes": "Grants Magic Resistance 5 for 1 hour",
+      "tags": [
+        "Drinkable",
+        "Magic Items",
+        "Potions"
+      ],
+      "base_value": "1600",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eJFCvQ5zcWa-xIJBj",
+      "description": "Monkshood",
+      "reference": "LT129",
+      "tech_level": "0",
+      "legality_class": "1",
+      "tags": [
+        "Poison"
+      ],
+      "base_value": "6",
+      "quantity": 1
+    },
+    {
+      "id": "eXvWAs_xdw2C7l9bz",
+      "description": "Monster Drool",
+      "reference": "DFA116",
+      "local_notes": "Immediate HT roll or take 2 damage",
+      "tags": [
+        "Concoctions",
+        "Poisons",
+        "Utility"
+      ],
+      "base_value": "20",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e1TcIQCIH81rqzQsL",
+      "description": "Naphtha",
+      "reference": "LT84",
+      "local_notes": "Per pint; Highly Flammable (see Making Things Burn, p. B433) and lasts for 10D seconds; treat as oil (p. B288)",
+      "tech_level": "3",
+      "tags": [
+        "Incendiaries"
+      ],
+      "base_value": "2",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eROZKlRetDbRRkkoj",
+      "description": "Ointment: Aging",
+      "reference": "M214",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "825",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "esVn_sotO0hrurbV4",
+      "description": "Ointment: Alchemical Antidote",
+      "reference": "M217",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "400",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e8f8TX0mefqImBpwp",
+      "description": "Ointment: Attractiveness",
+      "reference": "M216",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "600",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eBqJ7CtlafJcKu5id",
+      "description": "Ointment: Awakening",
+      "reference": "M217",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "500",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e-N4cXXAFPs859fxL",
+      "description": "Ointment: Battle",
+      "reference": "M214",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "350",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eROJaF9oboXpVBJTN",
+      "description": "Ointment: Beast-Speech",
+      "reference": "M213",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "850",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eN0GyKgOyBGbMZo1s",
+      "description": "Ointment: Bird Control",
+      "reference": "M213",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "550",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "elpoESC6bjdMmjNTD",
+      "description": "Ointment: Charisma",
+      "reference": "M218",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "350",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eRES3RbSInPWl4iZ-",
+      "description": "Ointment: Craftsmanship",
+      "reference": "M219",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "1100",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ek1bimlVaVM0fmZbX",
+      "description": "Ointment: Death",
+      "reference": "M215",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "500",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eXQ2afaEH14XhycoP",
+      "description": "Ointment: Endurance",
+      "reference": "M214",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "1400",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "er71bws0s7TLZJwQD",
+      "description": "Ointment: Eternal Rest",
+      "reference": "M217",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "4100",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eKlLfhYyzEZ6RN6iH",
+      "description": "Ointment: Fear",
+      "reference": "M215",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "225",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eX7cXGTuYSotdAy51",
+      "description": "Ointment: Fertility",
+      "reference": "M217",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "6000",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e-FzpLvZhKaKX14NW",
+      "description": "Ointment: Fetching and Carrying",
+      "reference": "M214",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "300",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ewk0JRki9jcpytjEs",
+      "description": "Ointment: Fire Risistance",
+      "reference": "M216",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "500",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e_CpW2G5XQ7R-i8XV",
+      "description": "Ointment: Flight",
+      "reference": "M216",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "3000",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eRo1HVRXw6khp6Rcx",
+      "description": "Ointment: Foolishness",
+      "reference": "M215",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "500",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eZb5P2UjWorJgFKRm",
+      "description": "Ointment: Foresight",
+      "reference": "M218",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "2000",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "epYRJHNko88hg6l61",
+      "description": "Ointment: Friendship",
+      "reference": "M219",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "550",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e6_REUQ_jy3eS87IC",
+      "description": "Ointment: Fustration",
+      "reference": "M215",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "650",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eeDJVLe2W8iZjSxf4",
+      "description": "Ointment: Gullibility",
+      "reference": "M219",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "500",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ezb1SztoU5Xsugph0",
+      "description": "Ointment: Hatred",
+      "reference": "M215",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "300",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ejIO75GDX1LOcKIc9",
+      "description": "Ointment: Healing",
+      "reference": "M217",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "120",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e4NwJ7_c4mwplDmdK",
+      "description": "Ointment: Hearing",
+      "reference": "M219",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "300",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eb49mCA5jq0uB7bjW",
+      "description": "Ointment: Horsemanship",
+      "reference": "M214",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "250",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "elZFfN-INj6B2KVvY",
+      "description": "Ointment: Invisibility",
+      "reference": "M216",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "3000",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eYAU59E-bd9F3yEiD",
+      "description": "Ointment: Invulnerability",
+      "reference": "M214",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "2100",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e5lICzFdSXtP7sWsw",
+      "description": "Ointment: Jealousy",
+      "reference": "M215",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "400",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e68psLZnpJaiKUQca",
+      "description": "Ointment: Keen Sight",
+      "reference": "M219",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "400",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eDphVziPcjIuC8Laa",
+      "description": "Ointment: Leadership",
+      "reference": "M214",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "1650",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eKnVsLTJF-8EOM5MS",
+      "description": "Ointment: Lecherousness",
+      "reference": "M215",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "500",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ef7Zr1F4L14kxOlUz",
+      "description": "Ointment: Long Slumber",
+      "reference": "M217",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "9000",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e0E7lOOSqYTl6Thil",
+      "description": "Ointment: Luck",
+      "reference": "M216",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "1300",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eovGVnyHidSBeDXv1",
+      "description": "Ointment: Madness",
+      "reference": "M215",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "200",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "efJXM-CmGQy9ojxrR",
+      "description": "Ointment: Magic Resistance",
+      "reference": "M216",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "1600",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eBuos0flNYAimU4xQ",
+      "description": "Ointment: Memory",
+      "reference": "M219",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "1500",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eJvydfBZPVkgDRxG1",
+      "description": "Ointment: Music",
+      "reference": "M219",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "300",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ewbiItAStLmyZ1yKF",
+      "description": "Ointment: Odium",
+      "reference": "M215",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "1000",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eGdPDqVo_wWd5QZrK",
+      "description": "Ointment: Pain Resistance",
+      "reference": "M216",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "600",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eM54cy76ioxh7LjYI",
+      "description": "Ointment: Reanimation",
+      "reference": "M217",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "4100",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "egWnGot-3AQOzhswl",
+      "description": "Ointment: Regeneration",
+      "reference": "M218",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "5000",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ea3N8rslMEvfF6nO6",
+      "description": "Ointment: Self-Love",
+      "reference": "M215",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "750",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e0-oeyrVIz23zVJ5n",
+      "description": "Ointment: Sleep",
+      "reference": "M218",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "120",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "esF5WeQtpq5wBoX2V",
+      "description": "Ointment: Speed",
+      "reference": "M214",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "550",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eVKfNMNuVmXLEPo1O",
+      "description": "Ointment: Stealth",
+      "reference": "M214",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "500",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eHNuYnFGJ8A06-2Ia",
+      "description": "Ointment: Strength",
+      "reference": "M214",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "250",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e9pxfCGrc-D5BgB0u",
+      "description": "Ointment: Tranquility",
+      "reference": "M218",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "500",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eI74m8JDXd9W_xZBb",
+      "description": "Ointment: Transformation",
+      "reference": "M216",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "3000",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e4gtl5bOGYeUQxag9",
+      "description": "Ointment: True Sight",
+      "reference": "M216",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "550",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e1TbzqDu44qwMG__7",
+      "description": "Ointment: Truth",
+      "reference": "M219",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "1100",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eRnjzmvU-WsFUbTdH",
+      "description": "Ointment: Unluckiness",
+      "reference": "M215",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "1600",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eaUG4fIZCAHGxmgTg",
+      "description": "Ointment: Water-Walking",
+      "reference": "M216",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "700",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ePFwhW5x58Q2QcwC8",
+      "description": "Ointment: Weakness",
+      "reference": "M215",
+      "tags": [
+        "Ointment"
+      ],
+      "base_value": "400",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e0cpjzuAk3Wvp4s8C",
+      "description": "Oozing Doom",
+      "reference": "DFA116",
+      "tags": [
+        "Concoctions",
+        "Grenade",
+        "Poisons"
+      ],
+      "base_value": "100",
+      "base_weight": "1 lb",
+      "weapons": [
+        {
+          "id": "W6KEX_5aIOkKZXeFa",
+          "sv": 1,
+          "damage": {
+            "type": "Special"
+          },
+          "usage": "Grenade",
+          "usage_notes": "Penetrates armor in DR seconds — living victims then take 2d damage, or 1d with a successful HT roll",
+          "range": "x2",
+          "bulk": "-2",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Throwing"
+              }
+            },
+            {
+              "type": "dx",
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Dropping"
+              },
+              "modifier": -4
+            }
+          ]
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "eU30oVe38GCJt_rhz",
+      "description": "Paralytic Slime",
+      "reference": "DFA116",
+      "local_notes": "Living victims make an immediate HT-2 roll or be paralyzed for 2dx10 minutes",
+      "tags": [
+        "Concoctions",
+        "Poisons",
+        "Utility"
+      ],
+      "base_value": "500",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eAEfg4Y7yBVBRYsrd",
+      "description": "Pastille: Aging",
+      "reference": "M214",
+      "tags": [
+        "Pastille"
+      ],
+      "base_value": "1650",
+      "base_weight": "0.075 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eEQTkOzsg7EUCvZ2R",
+      "description": "Pastille: Awakening",
+      "reference": "M217",
+      "tags": [
+        "Pastille"
+      ],
+      "base_value": "1000",
+      "base_weight": "0.075 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eT9zFrOyGsVmnqyfY",
+      "description": "Pastille: Craftsmanship",
+      "reference": "M219",
+      "tags": [
+        "Pastille"
+      ],
+      "base_value": "2200",
+      "base_weight": "0.075 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eTln64YcmjxHgstVF",
+      "description": "Pastille: Death",
+      "reference": "M215",
+      "tags": [
+        "Pastille"
+      ],
+      "base_value": "1000",
+      "base_weight": "0.075 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eEsqgTV3z64aKWM6q",
+      "description": "Pastille: Dragonslaying",
+      "reference": "M213",
+      "tags": [
+        "Pastille"
+      ],
+      "base_value": "2600",
+      "base_weight": "0.075 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ees0hSgc2bAOodDjB",
+      "description": "Pastille: Endurance",
+      "reference": "M214",
+      "tags": [
+        "Pastille"
+      ],
+      "base_value": "2800",
+      "base_weight": "0.075 lb",
+      "quantity": 1
+    },
+    {
+      "id": "egH4fy-VXUtlJ7sdi",
+      "description": "Pastille: Fear",
+      "reference": "M215",
+      "tags": [
+        "Pastille"
+      ],
+      "base_value": "450",
+      "base_weight": "0.075 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eP1FzIuxyv8rtUXje",
+      "description": "Pastille: Fetching and Carrying",
+      "reference": "M214",
+      "tags": [
+        "Pastille"
+      ],
+      "base_value": "600",
+      "base_weight": "0.075 lb",
+      "quantity": 1
+    },
+    {
+      "id": "evvS7C0j6_J32fpGv",
+      "description": "Pastille: Foolishness",
+      "reference": "M215",
+      "tags": [
+        "Pastille"
+      ],
+      "base_value": "1000",
+      "base_weight": "0.075 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e5vz3ASdEBc6Aqj5v",
+      "description": "Pastille: Foresight",
+      "reference": "M218",
+      "tags": [
+        "Pastille"
+      ],
+      "base_value": "4000",
+      "base_weight": "0.075 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ejrVyfqsZEnt0ydKS",
+      "description": "Pastille: Friendship",
+      "reference": "M219",
+      "tags": [
+        "Pastille"
+      ],
+      "base_value": "1100",
+      "base_weight": "0.075 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eoTj-nUkx457KoNck",
+      "description": "Pastille: Fustration",
+      "reference": "M215",
+      "tags": [
+        "Pastille"
+      ],
+      "base_value": "1300",
+      "base_weight": "0.075 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eVoyYwUpNxg6IDIkV",
+      "description": "Pastille: Hatred",
+      "reference": "M215",
+      "tags": [
+        "Pastille"
+      ],
+      "base_value": "600",
+      "base_weight": "0.075 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ethDb7NSgHfj8H7i_",
+      "description": "Pastille: Jealousy",
+      "reference": "M215",
+      "tags": [
+        "Pastille"
+      ],
+      "base_value": "800",
+      "base_weight": "0.075 lb",
+      "quantity": 1
+    },
+    {
+      "id": "elyWY9NuYfsU8tJjv",
+      "description": "Pastille: Leadership",
+      "reference": "M214",
+      "tags": [
+        "Pastille"
+      ],
+      "base_value": "3300",
+      "base_weight": "0.075 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eYzCegvYXq2JXIC7-",
+      "description": "Pastille: Lecherousness",
+      "reference": "M215",
+      "tags": [
+        "Pastille"
+      ],
+      "base_value": "1000",
+      "base_weight": "0.075 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eR02a_7Sz93tdCri4",
+      "description": "Pastille: Long Slumber",
+      "reference": "M217",
+      "tags": [
+        "Pastille"
+      ],
+      "base_value": "18000",
+      "base_weight": "0.075 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eRzmUwY7pOnqIEKmY",
+      "description": "Pastille: Luck",
+      "reference": "M216",
+      "tags": [
+        "Pastille"
+      ],
+      "base_value": "2600",
+      "base_weight": "0.075 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eYAZA2vbqtzM35wot",
+      "description": "Pastille: Madness",
+      "reference": "M215",
+      "tags": [
+        "Pastille"
+      ],
+      "base_value": "400",
+      "base_weight": "0.075 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ezgyDJKp9KClGynJA",
+      "description": "Pastille: Magic Resistance",
+      "reference": "M216",
+      "tags": [
+        "Pastille"
+      ],
+      "base_value": "3200",
+      "base_weight": "0.075 lb",
+      "quantity": 1
+    },
+    {
+      "id": "erPJZontdwIybIV1C",
+      "description": "Pastille: Memory",
+      "reference": "M219",
+      "tags": [
+        "Pastille"
+      ],
+      "base_value": "3000",
+      "base_weight": "0.075 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eDzuMJitIfJSTtG9Z",
+      "description": "Pastille: Music",
+      "reference": "M219",
+      "tags": [
+        "Pastille"
+      ],
+      "base_value": "600",
+      "base_weight": "0.075 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eQDkrjTVXDVM3ftik",
+      "description": "Pastille: Odium",
+      "reference": "M215",
+      "tags": [
+        "Pastille"
+      ],
+      "base_value": "2000",
+      "base_weight": "0.075 lb",
+      "quantity": 1
+    },
+    {
+      "id": "etJMVYk0hSLfKzwQr",
+      "description": "Pastille: Self-Love",
+      "reference": "M215",
+      "tags": [
+        "Pastille"
+      ],
+      "base_value": "1500",
+      "base_weight": "0.075 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eT-vfu6vaSPmwGwa6",
+      "description": "Pastille: Sleep",
+      "reference": "M218",
+      "tags": [
+        "Pastille"
+      ],
+      "base_value": "240",
+      "base_weight": "0.075 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eIbRDvOivsNHHf99G",
+      "description": "Pastille: Stealth",
+      "reference": "M214",
+      "tags": [
+        "Pastille"
+      ],
+      "base_value": "1000",
+      "base_weight": "0.075 lb",
+      "quantity": 1
+    },
+    {
+      "id": "enJgaeXfYB5d_rVpq",
+      "description": "Pastille: Tranquility",
+      "reference": "M218",
+      "tags": [
+        "Pastille"
+      ],
+      "base_value": "1000",
+      "base_weight": "0.075 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eebWJ6QnanokD2l4d",
+      "description": "Pastille: Truth",
+      "reference": "M219",
+      "tags": [
+        "Pastille"
+      ],
+      "base_value": "2200",
+      "base_weight": "0.075 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eIZ_Nk2st5y9tSMBu",
+      "description": "Pastille: Weakness",
+      "reference": "M215",
+      "tags": [
+        "Pastille"
+      ],
+      "base_value": "800",
+      "base_weight": "0.075 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eb4-LO7UGPrqNO6mr",
+      "description": "Paut",
+      "reference": "DFA116",
+      "local_notes": "Restores 4 FP depleted for magic",
+      "tags": [
+        "Drinkable",
+        "Magic Items",
+        "Potions"
+      ],
+      "base_value": "135",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e5NqokLIWU0XPvXWA",
+      "description": "Perception Potion",
+      "reference": "DFA116",
+      "local_notes": "Gives +6 to Sense rolls for 3dx5 minutes",
+      "tags": [
+        "Drinkable",
+        "Magic Items",
+        "Potions"
+      ],
+      "base_value": "700",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "euSww2lnq1K5sUbl3",
+      "description": "Potion: Aging",
+      "reference": "M214",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "825",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eshIXYBo9Bnly9d_M",
+      "description": "Potion: Alchemical Antidote",
+      "reference": "M217",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "400",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e3W1OuhCPc0Q0qQWo",
+      "description": "Potion: Attractiveness",
+      "reference": "M216",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "600",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eDVeXEIS3Ylnwup9T",
+      "description": "Potion: Awakening",
+      "reference": "M217",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "500",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eKRusRcWRqTzQjea-",
+      "description": "Potion: Battle",
+      "reference": "M214",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "350",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "epx7hAzrNEy9g0-Et",
+      "description": "Potion: Beast-Speech",
+      "reference": "M213",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "850",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ekll_Mr3yockNJE8L",
+      "description": "Potion: Bird Control",
+      "reference": "M213",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "550",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eWoEVZt8mCHxMkaBS",
+      "description": "Potion: Charisma",
+      "reference": "M218",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "350",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e6KiivMEUKemK22OX",
+      "description": "Potion: Craftsmanship",
+      "reference": "M219",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "1100",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eJ_odR7u5Xt55FNqF",
+      "description": "Potion: Death",
+      "reference": "M215",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "500",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eCApzxX5LvrGtQukd",
+      "description": "Potion: Endurance",
+      "reference": "M214",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "1400",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ePO1UmvP3DyfPgj0N",
+      "description": "Potion: Eternal Rest",
+      "reference": "M217",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "4100",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ee1Yn7wgkut_4n1VZ",
+      "description": "Potion: Fear",
+      "reference": "M215",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "225",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e-VkZ3zW2x5_8T4aR",
+      "description": "Potion: Fertility",
+      "reference": "M217",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "6000",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eetN6p1doG2QgidNA",
+      "description": "Potion: Fetching and Carrying",
+      "reference": "M214",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "300",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e_JbEJY61nRTMOtev",
+      "description": "Potion: Fire Risistance",
+      "reference": "M216",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "500",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eN1F3YzVbCU3o_X0_",
+      "description": "Potion: Flight",
+      "reference": "M216",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "3000",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eQzf8cU48mcII3tv9",
+      "description": "Potion: Foolishness",
+      "reference": "M215",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "500",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eYSVGBvPm4AnU1M6u",
+      "description": "Potion: Foresight",
+      "reference": "M218",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "2000",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "enCfV5RWJDMuC3pbC",
+      "description": "Potion: Forgetfulness",
+      "reference": "M219",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "700",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eQSZvPUAS8hRkR1b-",
+      "description": "Potion: Friendship",
+      "reference": "M219",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "550",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eaJOz8VwjAEeaHo7l",
+      "description": "Potion: Fustration",
+      "reference": "M215",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "650",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e6uj2oW16qTg3HV2M",
+      "description": "Potion: Gambling",
+      "reference": "M216",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "900",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eep5PhQfW58ehKNWD",
+      "description": "Potion: Gullibility",
+      "reference": "M219",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "500",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eKyRIdyKdE43ltwOX",
+      "description": "Potion: Hardheartedness",
+      "reference": "M218",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "500",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "enVvaNqetxHbQNpOI",
+      "description": "Potion: Hatred",
+      "reference": "M215",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "300",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eSBEyTmjGFREcrQ-7",
+      "description": "Potion: Healing",
+      "reference": "M217",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "120",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ebAVe1rpx5-hDgmf1",
+      "description": "Potion: Health",
+      "reference": "M217",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "750",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ePkUHCVhwqCWJJu2F",
+      "description": "Potion: Hybridization",
+      "reference": "M217",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "2250",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "exnUI9Mws7elYbh2B",
+      "description": "Potion: Invisibility",
+      "reference": "M216",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "3000",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e5-QwrwgY4-U972xo",
+      "description": "Potion: Invulnerability",
+      "reference": "M214",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "2100",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "epIh9UeeHYSrH_YNQ",
+      "description": "Potion: Jealousy",
+      "reference": "M215",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "400",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e2ayzrNAm5ifjEt1V",
+      "description": "Potion: Leadership",
+      "reference": "M214",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "1650",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eYKFcnRjZulCIEN7Z",
+      "description": "Potion: Lecherousness",
+      "reference": "M215",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "500",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ekg8CaJTUo4siGH1D",
+      "description": "Potion: Lichdom",
+      "reference": "M160",
+      "tags": [
+        "Potion"
+      ],
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ee87pipBVEPwtc5Ft",
+      "description": "Potion: Long Slumber",
+      "reference": "M217",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "9000",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eaj3GeNnSxYQW0nx7",
+      "description": "Potion: Luck",
+      "reference": "M216",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "1300",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "esYDoK6NUDylk-0LP",
+      "description": "Potion: Madness",
+      "reference": "M215",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "200",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e-xqvAazE3mdeM1iY",
+      "description": "Potion: Magic Resistance",
+      "reference": "M216",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "1600",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eHCYtV_EVtQ_xpIbs",
+      "description": "Potion: Memory",
+      "reference": "M219",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "1500",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eWTOCshsiHR22uG6X",
+      "description": "Potion: Music",
+      "reference": "M219",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "300",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "em_qldeelnMRjCnpq",
+      "description": "Potion: Odium",
+      "reference": "M215",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "1000",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e7dWea5v3esfhbUEr",
+      "description": "Potion: Pain Resistance",
+      "reference": "M216",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "600",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eoM4aVP0I_qzmWdVW",
+      "description": "Potion: Resurrection",
+      "reference": "M218",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "25000",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e4dh54qLKxjKFuwKm",
+      "description": "Potion: Self-Love",
+      "reference": "M215",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "750",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ee_P_UCWqVR__c2kF",
+      "description": "Potion: Sleep",
+      "reference": "M218",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "120",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eCaj3sGnPowy15m7J",
+      "description": "Potion: Speed",
+      "reference": "M214",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "550",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e-j9o-lSb8Fw6hGzY",
+      "description": "Potion: Stealth",
+      "reference": "M214",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "500",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "epE_Y-6lWks_SDEuV",
+      "description": "Potion: Strength",
+      "reference": "M214",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "250",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eG02vL158svCeUOKH",
+      "description": "Potion: Tranquility",
+      "reference": "M218",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "500",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "enP0MIxx1BOl8mPF7",
+      "description": "Potion: Transformation",
+      "reference": "M216",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "3000",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eBhNgd7PkKen7MdzK",
+      "description": "Potion: True Sight",
+      "reference": "M216",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "550",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eKlWsZFdZsBsHQm-E",
+      "description": "Potion: Truth",
+      "reference": "M219",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "1100",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "etkR-xKMVBKmjP0Rs",
+      "description": "Potion: Universal Antidote",
+      "reference": "M219",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "750",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eytjvM7D4lu5C75_J",
+      "description": "Potion: Unluckiness",
+      "reference": "M215",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "1600",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "el1pyqnW5VPeBNDoI",
+      "description": "Potion: Water Breathing",
+      "reference": "M216",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "600",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eXHHomUShkN4auNZm",
+      "description": "Potion: Water-Walking",
+      "reference": "M216",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "700",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e83tIsTucFcWASQ-m",
+      "description": "Potion: Weakness",
+      "reference": "M215",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "400",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "erIecMkIpFWA1LNQP",
+      "description": "Potion: Wisdom",
+      "reference": "M219",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "1500",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "erf2Is8zsmjqeKBYm",
+      "description": "Potion: Youth",
+      "reference": "M218",
+      "tags": [
+        "Potion"
+      ],
+      "base_value": "25000",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eAK8ozF4MNRThfVbY",
+      "description": "Powder: Aging",
+      "reference": "M214",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "825",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e1Ee5IoSNP1-2S9Gh",
+      "description": "Powder: Alchemical Antidote",
+      "reference": "M217",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "400",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ev-OsW2INXFlbAYA4",
+      "description": "Powder: Attractiveness",
+      "reference": "M216",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "600",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eL5Q7tZ_1Pjy-hviQ",
+      "description": "Powder: Awakening",
+      "reference": "M217",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "500",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ef7Dty3vBUdLnsHND",
+      "description": "Powder: Battle",
+      "reference": "M214",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "350",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "enalYTJUjFdJ4izLX",
+      "description": "Powder: Beast-Speech",
+      "reference": "M213",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "850",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eKTT4M8pGZoZ94Gkx",
+      "description": "Powder: Bird Control",
+      "reference": "M213",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "550",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eRW1M4hEny39cowq0",
+      "description": "Powder: Charisma",
+      "reference": "M218",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "350",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ePdf_r3mgdKMaVgCC",
+      "description": "Powder: Craftsmanship",
+      "reference": "M219",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "1100",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eaTpZ0rjKBUg769bu",
+      "description": "Powder: Death",
+      "reference": "M215",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "500",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ejj2rfUx-xP1IcrRk",
+      "description": "Powder: Drunkenness",
+      "reference": "M219",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "130",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "equLs0W5Xxvhhn9oK",
+      "description": "Powder: Endurance",
+      "reference": "M214",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "1400",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e9oAy2GIU9Kz-a0ia",
+      "description": "Powder: Fear",
+      "reference": "M215",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "225",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e2eEOXmYLGhzhAt3t",
+      "description": "Powder: Fertility",
+      "reference": "M217",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "6000",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eJU_f7i7fOXqCgY7T",
+      "description": "Powder: Fetching and Carrying",
+      "reference": "M214",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "300",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "en6hly_p8a5IWqWpw",
+      "description": "Powder: Fire Risistance",
+      "reference": "M216",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "500",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eVE44EV7p--P1BMU0",
+      "description": "Powder: Flight",
+      "reference": "M216",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "3000",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "em6q6_MJ_iM2iTtZY",
+      "description": "Powder: Foolishness",
+      "reference": "M215",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "500",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eu0QTdIjYO6XXkDH3",
+      "description": "Powder: Foresight",
+      "reference": "M218",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "2000",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eRrS0aiN54xgapvox",
+      "description": "Powder: Friendship",
+      "reference": "M219",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "550",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eZoQ-LyuVPHSkWNCg",
+      "description": "Powder: Fustration",
+      "reference": "M215",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "650",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "evYv_rSm5mvUzgS_4",
+      "description": "Powder: Gambling",
+      "reference": "M216",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "900",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "egW6tBicj4rbd8kyt",
+      "description": "Powder: Gullibility",
+      "reference": "M219",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "500",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eD6YKcCrIcL1x1CyW",
+      "description": "Powder: Hatred",
+      "reference": "M215",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "300",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eUT_OJZZil1T3ryCt",
+      "description": "Powder: Healing",
+      "reference": "M217",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "120",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "edf1ySbRjzl0pEowd",
+      "description": "Powder: Hybridization",
+      "reference": "M217",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "2250",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eEeIRKA2_9hSEPF1O",
+      "description": "Powder: Invulnerability",
+      "reference": "M214",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "2100",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eY6ye5CWjyCGeKGXV",
+      "description": "Powder: Jealousy",
+      "reference": "M215",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "400",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "epGuwldO-igE4VZBP",
+      "description": "Powder: Leadership",
+      "reference": "M214",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "1650",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eat-OYAJ-G8W_YPrZ",
+      "description": "Powder: Lecherousness",
+      "reference": "M215",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "500",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eNqx4y-8m3eMz2k5p",
+      "description": "Powder: Long Slumber",
+      "reference": "M217",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "9000",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ew9HZ5UnFFLN-ItE2",
+      "description": "Powder: Luck",
+      "reference": "M216",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "1300",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eMcxN7kjMOWkhYi4t",
+      "description": "Powder: Madness",
+      "reference": "M215",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "200",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "evlEowd0mZDjBpOdw",
+      "description": "Powder: Magic Resistance",
+      "reference": "M216",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "1600",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e47GypBmWv2nqf9Xx",
+      "description": "Powder: Memory",
+      "reference": "M219",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "1500",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eu4oupUlzK58Jk3wE",
+      "description": "Powder: Music",
+      "reference": "M219",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "300",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eD7EZXWtiAka5Zotl",
+      "description": "Powder: Odium",
+      "reference": "M215",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "1000",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eftci2BYttU36GZim",
+      "description": "Powder: Pain Resistance",
+      "reference": "M216",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "600",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eoS7o5fQ8IUgJdU3N",
+      "description": "Powder: Self-Love",
+      "reference": "M215",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "750",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eOgs8J6qEoW5lTmV7",
+      "description": "Powder: Sleep",
+      "reference": "M218",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "120",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eaAB81RKFOV0PDliU",
+      "description": "Powder: Speed",
+      "reference": "M214",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "550",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e1PoFk2pPn65gUKZr",
+      "description": "Powder: Stealth",
+      "reference": "M214",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "500",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "epbR9-ojWD-QXcXl4",
+      "description": "Powder: Strength",
+      "reference": "M214",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "250",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e646D8z79U2CYJ124",
+      "description": "Powder: Tranquility",
+      "reference": "M218",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "500",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eGubqPPIxNGtb9r_0",
+      "description": "Powder: Transformation",
+      "reference": "M216",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "3000",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ezmzGMRZlx46KBsz-",
+      "description": "Powder: True Sight",
+      "reference": "M216",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "550",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eoj9AnKzFhF6-BqlM",
+      "description": "Powder: Truth",
+      "reference": "M219",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "1100",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eIGVhfPdrE1IKC7l0",
+      "description": "Powder: Universal Antidote",
+      "reference": "M219",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "750",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "edYX_XsgY74Sp4cdQ",
+      "description": "Powder: Unluckiness",
+      "reference": "M215",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "1600",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "er3Dizeu3-USVai5Q",
+      "description": "Powder: Water-Walking",
+      "reference": "M216",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "700",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "egk_WA9ZKOuCWzIcz",
+      "description": "Powder: Weakness",
+      "reference": "M215",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "400",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eV50gL93cJmm7bfcR",
+      "description": "Powder: Wisdom",
+      "reference": "M219",
+      "tags": [
+        "Powder"
+      ],
+      "base_value": "1500",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eH3lR6LuqqXQhA2lQ",
+      "description": "Quick Match",
+      "reference": "LT84",
+      "local_notes": "per yard; burns at 4 yards per minute",
+      "tech_level": "4",
+      "tags": [
+        "Incendiaries"
+      ],
+      "base_value": "2",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "euMzxvXRFsVHE41ui",
+      "description": "Saltpeter",
+      "reference": "LT84",
+      "tech_level": "3",
+      "tags": [
+        "Incendiaries"
+      ],
+      "base_value": "5",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e9QDt6_8CR8VNaEh4",
+      "description": "Sleep Potion",
+      "reference": "DFA116",
+      "tags": [
+        "Grenade",
+        "Magic Items",
+        "Potions"
+      ],
+      "base_value": "500",
+      "base_weight": "1 lb",
+      "weapons": [
+        {
+          "id": "WvRS_YZNYv7rS3dW7",
+          "sv": 1,
+          "damage": {
+            "type": "Special"
+          },
+          "usage": "Grenade",
+          "usage_notes": "2 yard radius; Living beings who breathe must roll HT-4 or sleep for (16-HT) hours",
+          "range": "x2",
+          "bulk": "-2",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Throwing"
+              }
+            },
+            {
+              "type": "dx",
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Dropping"
+              },
+              "modifier": -4
+            }
+          ]
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "e2lj-pHVJUhf3bk83",
+      "description": "Slow Match",
+      "reference": "LT84",
+      "local_notes": "per yard; burns at 1\" per 15 minutes",
+      "tech_level": "4",
+      "tags": [
+        "Incendiaries"
+      ],
+      "base_value": "2",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "erouts5LDjz2uMJBz",
+      "description": "Speed Potion",
+      "reference": "DFA116",
+      "local_notes": "Gives +1 to Basic Speed and Move per dose, up to +3, for 3dx4 minutes",
+      "tags": [
+        "Drinkable",
+        "Magic Items",
+        "Potions"
+      ],
+      "base_value": "550",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ewOYgv_chD5qREEgH",
+      "description": "Strength Potion",
+      "reference": "DFA116",
+      "local_notes": "Gives +1d ST (but no extra HP) for 1 hour",
+      "tags": [
+        "Drinkable",
+        "Magic Items",
+        "Potions"
+      ],
+      "base_value": "250",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eAvKDB2tKbqoo7J7e",
+      "description": "Thieves’ Oil",
+      "reference": "DFA116",
+      "local_notes": "Gives +5 to all rolls to escape bonds, squeeze through openings, and break free; Lasts 1d hours",
+      "tags": [
+        "Magic Items",
+        "Potions",
+        "Utility"
+      ],
+      "base_value": "700",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e9D3RI-zTcDac88d-",
+      "description": "True Water",
+      "reference": "DFA117",
+      "local_notes": "Purifies up to 100 gallons of water in a manmade container",
+      "tags": [
+        "Magic Items",
+        "Potions",
+        "Utility"
+      ],
+      "base_value": "750",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "elF2WspPsDcc-HX-a",
+      "description": "Universal Antidote",
+      "reference": "DFA117",
+      "local_notes": "Instantly cures all poisons affecting the drinker",
+      "tags": [
+        "Drinkable",
+        "Magic Items",
+        "Potions"
+      ],
+      "base_value": "750",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e8oY2RKQDZNI6dTAt",
+      "description": "Viper Venom",
+      "reference": "LT129",
+      "tech_level": "0",
+      "legality_class": "0",
+      "tags": [
+        "Poison"
+      ],
+      "base_value": "10",
+      "quantity": 1
+    },
+    {
+      "id": "e6cIWGqUiSGM_b_Wq",
+      "description": "Visibility Dust",
+      "reference": "DFA115",
+      "tags": [
+        "Chemicals",
+        "Concoctions",
+        "Grenade"
+      ],
+      "base_value": "50",
+      "base_weight": "1 lb",
+      "weapons": [
+        {
+          "id": "WSLHJPws3lNh10Q_i",
+          "sv": 1,
+          "damage": {
+            "type": "Special"
+          },
+          "usage": "Grenade",
+          "usage_notes": "2 yard radius; Invisible entities become partially visible: attacks on them are only at -3 and defenses against them have no penalty until they rinse it off",
+          "range": "x2",
+          "bulk": "-2",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Throwing"
+              }
+            },
+            {
+              "type": "dx",
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Dropping"
+              },
+              "modifier": -4
+            }
+          ]
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "eThuYLTRhXJkY5fdS",
+      "description": "Weakness Potion",
+      "reference": "DFA117",
+      "tags": [
+        "Grenade",
+        "Magic Items",
+        "Potions"
+      ],
+      "base_value": "800",
+      "base_weight": "1 lb",
+      "weapons": [
+        {
+          "id": "WgHkoSZpdUypgHrED",
+          "sv": 1,
+          "damage": {
+            "type": "Special"
+          },
+          "usage": "Grenade",
+          "usage_notes": "2 yard radius; Living beings who breathe have -3 ST per dose (up to -12 ST) for 1d minutes",
+          "range": "x2",
+          "bulk": "-2",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Throwing"
+              }
+            },
+            {
+              "type": "dx",
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Dropping"
+              },
+              "modifier": -4
+            }
+          ]
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "e2tyEanjqeDFYv38R",
+      "description": "Wisdom Potion",
+      "reference": "DFA117",
+      "local_notes": "Gives +1 IQ for 1 hour",
+      "tags": [
+        "Drinkable",
+        "Magic Items",
+        "Potions"
+      ],
+      "base_value": "1500",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eq3RjepHiMgQRleeY",
+      "description": "Wolfsbane",
+      "reference": "DFA115",
+      "local_notes": "Bundle. Reputedly repels lycanthropes",
+      "tags": [
+        "Concoctions",
+        "Natural Preparations"
+      ],
+      "base_value": "5",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    }
+  ]
+}

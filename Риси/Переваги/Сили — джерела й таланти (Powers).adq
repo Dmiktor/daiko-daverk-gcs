@@ -1,0 +1,3068 @@
+{
+  "file_type": "trait_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "TS5aUTOh1AXHxzJlb",
+      "name": "Air",
+      "reference": "P121",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mb-EiDLJDpWuHjCNa",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Divine",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mNwF18SPAqWnk5Dp8",
+          "name": "Power modifier",
+          "reference": "P27",
+          "local_notes": "Elemental",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "my9J880pQuhadgCQm",
+          "name": "Power Modifier",
+          "reference": "P27",
+          "local_notes": "Magical",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "m5-njrehzFY5oePFi",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Spirit",
+          "cost_adj": "-25%",
+          "disabled": true
+        },
+        {
+          "id": "mb-1oSyA5JVvn5uQy",
+          "name": "Power Modifier",
+          "reference": "P29",
+          "local_notes": "Super",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tMV2KkCqbuAQ97Cvt",
+      "name": "Air Talent",
+      "reference": "P121",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power"
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "TmXPDjM0mzGWmwlQ9",
+      "name": "Animal Control",
+      "reference": "P121",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mG_tNPCJjtQCJqGC1",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Divine",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mXpiVKSTitSJjX9n4",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Nature",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "maqbHytsXT8WFM8sW",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Psionic",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mMFV279v5rw_i7rae",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Spirit",
+          "cost_adj": "-25%",
+          "disabled": true
+        },
+        {
+          "id": "mI0spbkmU_Ka6t2ai",
+          "name": "Power Modifier",
+          "reference": "P29",
+          "local_notes": "Super",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "t5ora0m8yUcZSz_sP",
+      "name": "Animal Control Talent",
+      "reference": "P121",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power"
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "TsoCu7zs8nlzLKfUe",
+      "name": "Anti-Magic",
+      "reference": "P121",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mBC0VrlrUwHmgovzJ",
+          "name": "Power Modifier",
+          "reference": "P122",
+          "local_notes": "Anti-Magic",
+          "disabled": true
+        },
+        {
+          "id": "mFifVu3sHkPKefq75",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Divine",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mbv96lGQ0__kLAABg",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Spirit",
+          "cost_adj": "-25%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tyXlhUYmGzzHC-QHp",
+      "name": "Anti-Magic Talent",
+      "reference": "P121",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power"
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "TmJxfbJriBw_urzdj",
+      "name": "Anti-Super",
+      "reference": "P122",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "m-A4Z48LQtginQ_8v",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Biological",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mt0vfsgArcbrp6K5e",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Divine",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mDolehE3l5aG2Ao_k",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Nature",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mXh9d3At_yhRaa6qb",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Psionic",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mwmavx7zQKX6wI18c",
+          "name": "Anti-Super",
+          "reference": "P122",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tEJ4rMDSU9pjnF8R_",
+      "name": "Anti-Super Talent",
+      "reference": "P122",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power"
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "TgskB9C75Z3TXLlLt",
+      "name": "Antipsi",
+      "reference": "P122",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mAP-6EySG1ZW2Dn54",
+          "name": "Power Modifier",
+          "reference": "P122",
+          "local_notes": "Antipsi",
+          "disabled": true
+        },
+        {
+          "id": "mkJXSBtb3fr0JW19J",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Biological",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mFfKat81XexdtEF9u",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Chi",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mr-HxYMnzV9Gqj3cd",
+          "name": "Power Modifier",
+          "reference": "P29",
+          "local_notes": "Super",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tiLeANt3pj1t5NFvy",
+      "name": "Antipsi Talent",
+      "reference": "P122",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power"
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tmHkC9fEw172caIff",
+      "name": "Armor of Faith",
+      "reference": "MH1:43",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "mrRiqbhvGuMjgTvpw",
+          "name": "Limited",
+          "reference": "MH1:43",
+          "local_notes": "Half-Strength except against evil undead or spirit beings",
+          "cost_adj": "-30%"
+        },
+        {
+          "id": "mHJW25tjgI57Z9CDy",
+          "name": "Force Field",
+          "reference": "B47",
+          "cost_adj": "20%"
+        },
+        {
+          "id": "mb_BUEGMkKnf8MZyr",
+          "name": "No signature",
+          "cost_adj": "20%"
+        },
+        {
+          "id": "moUrO9aEGEP7G1D-R",
+          "name": "Mysticism",
+          "reference": "MH1:43",
+          "local_notes": "Must live by a strict moral code",
+          "cost_adj": "-10%"
+        }
+      ],
+      "points_per_level": 5,
+      "features": [
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "eye"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "skull"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "face"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "neck"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "torso"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "vitals"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "groin"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "arm"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "hand"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "leg"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "foot"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "tail"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "wing"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "fin"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "brain"
+          ],
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "T76pw0B1P2rB8Snp5",
+      "name": "Astral Projection",
+      "reference": "P122",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "m9NByUdCSdgGhMxMN",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Divine",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "m0p9hhzOSiHE_SHGm",
+          "name": "Power Modifier",
+          "reference": "P27",
+          "local_notes": "Magical",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mI8UZW3S2R1kh5ZL-",
+          "name": "Power Modifier",
+          "reference": "P27",
+          "local_notes": "Moral",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "m-KZdFTBQ3bQQtN2m",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Psionic",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mpXDlbmr3yA2CISrq",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Spirit",
+          "cost_adj": "-25%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tdO6vpmPBebucKpsz",
+      "name": "Astral Projection Talent",
+      "reference": "P123",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power"
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tLfANPLRrpN5MoSPx",
+      "name": "Bardic Talent",
+      "reference": "DFA17",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Musical Instrument"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 14
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Singing"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 14
+            }
+          }
+        ]
+      },
+      "points_per_level": 10,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "musical composition"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "musical instrument"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "singing"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "spell_bonus",
+          "match": "power_source_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Arcane"
+          },
+          "tags": {
+            "compare": "contains",
+            "qualifier": "Bardic"
+          },
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "T8TEenmtjClt4FGJu",
+      "name": "Bioenergy",
+      "reference": "P123",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mRGHCNdJ-pr1OPYaP",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Biological",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mroXRB5aMxHxkw7j8",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Chi",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "m8qYAzieIB17qfZ5t",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Psionic",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mD3kUR4fp5KDZZD2K",
+          "name": "Power Modifier",
+          "reference": "P29",
+          "local_notes": "Super",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "t3eAyZqizsPRFINQv",
+      "name": "Bioenergy Talent",
+      "reference": "P123",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power"
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "T939S29kvomVQbeYp",
+      "name": "Body Alteration",
+      "reference": "P123",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "m_gfSesk5Wh-Wx-jf",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Biological",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "ml74aEHL7Wu5P8VcT",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Divine",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mTrzZ1ILwzfrCnE-8",
+          "name": "Power Modifier",
+          "reference": "P27",
+          "local_notes": "Magical",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mXbQW9rJ3_Fr36koO",
+          "name": "Power Modifier",
+          "reference": "P29",
+          "local_notes": "Super",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tsPhT8Xpra9Pkr22V",
+      "name": "Body Alteration Talent",
+      "reference": "P123",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power"
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "TAqRmDl5-k4Fz-FAv",
+      "name": "Body Control",
+      "reference": "P123",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mobzEOvd-zxlLhKZf",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Biological",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mp2S_sNZTIbzPmNfv",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Chi",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mUqYOgMiP_IJ8HDUq",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Psionic",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mFJy5zbJ_-ed2Xfug",
+          "name": "Power Modifier",
+          "reference": "P29",
+          "local_notes": "Super",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "t6KIG2zZB9hVWWTPL",
+      "name": "Body Control Talent",
+      "reference": "P123",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power"
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "TIxUw4CXt-HTSYU4c",
+      "name": "Chaos",
+      "reference": "P124",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mc_iw-GJlsDfz4Lrp",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Divine",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "m0ZrQwGODNOgZaPfM",
+          "name": "Power Modifier",
+          "reference": "P27",
+          "local_notes": "Moral",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mwaX8UR7lDcVt3-rU",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Spirit",
+          "cost_adj": "-25%",
+          "disabled": true
+        },
+        {
+          "id": "mzndvxvzzZy0jowy0",
+          "name": "Power Modifier",
+          "reference": "P29",
+          "local_notes": "Super",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tBpomVOSsvEGQs4jP",
+      "name": "Chaos Talent",
+      "reference": "P124",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power"
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "t--cn36ddrqZimHxS",
+      "name": "Chi Talent",
+      "reference": "DFA30",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Disciplines of Faith (Chi Rituals)"
+            }
+          }
+        ]
+      },
+      "points_per_level": 15,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Autohypnosis"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Blind Fighting"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Body Control "
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Breaking Blow"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Breath Control"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Esoteric Medicine"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Flying Leap"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Immovable Stance"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Invisibility Art"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Kiai"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Light Walk"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Mental Strength"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Mind Block"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Parry Missile-Weapons"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Power Blow"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Pressure Points"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Pressure Secrets"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Push"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Throwing Art"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Zen Archery"
+          },
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "TADDLrui6fYDh21XK",
+      "name": "Cold/Ice",
+      "reference": "P124",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mzZisZGG_GtUt7uog",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Divine",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "ml_waq090jHbt2trm",
+          "name": "Power modifier",
+          "reference": "P27",
+          "local_notes": "Elemental",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mM-liK8w97yhV8-IX",
+          "name": "Power Modifier",
+          "reference": "P29",
+          "local_notes": "Super",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "taV3Vz_w2JGF1H4v3",
+      "name": "Cold/Ice Talent",
+      "reference": "P124",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power"
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "T_AZ2bsEQHCetuDsZ",
+      "name": "Cosmic",
+      "reference": "P124",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mJGdDlrywuuCzCgQK",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Cosmic",
+          "cost_adj": "50%"
+        }
+      ]
+    },
+    {
+      "id": "tiW02h6hep3Km94Wo",
+      "name": "Cosmic Talent",
+      "reference": "P125",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power"
+      ],
+      "points_per_level": 15,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "T_0GPubWgvZTIoWej",
+      "name": "Darkness",
+      "reference": "P125",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mSdGIdkSGFQnxUsUJ",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Divine",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mGARRGy-7Nf_SxKpk",
+          "name": "Power modifier",
+          "reference": "P27",
+          "local_notes": "Elemental",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "m-VMh5n72Z5YKq7IV",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Spirit",
+          "cost_adj": "-25%",
+          "disabled": true
+        },
+        {
+          "id": "mUm8K4Sj8MTYu1zVN",
+          "name": "Power Modifier",
+          "reference": "P29",
+          "local_notes": "Super",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tGZEzVWxnZC7Vxlb9",
+      "name": "Darkness Talent",
+      "reference": "P125",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power"
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "TCaRw1J9nuWwpvSsq",
+      "name": "Death",
+      "reference": "P125",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "m5Zagtq4TqDexLjMK",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Divine",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mcE9cKJNeBeIkC4nR",
+          "name": "Power Modifier",
+          "reference": "P27",
+          "local_notes": "Magical",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mDi7Oy-ksBJyGreko",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Spirit",
+          "cost_adj": "-25%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tbDLdkORC95RamzvF",
+      "name": "Death Talent",
+      "reference": "P125",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power"
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "T0W5onhRlq5l_RmsY",
+      "name": "Dimensional Travel",
+      "reference": "P125",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mF_yOIH1v1SRyCoR6",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Divine",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mGU8-DkbxJn5X-prx",
+          "name": "Power Modifier",
+          "reference": "P27",
+          "local_notes": "Magical",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mdBG2961yXnO2_j-c",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Psionic",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "m0pFT6l7oURA4TMrS",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Spirit",
+          "cost_adj": "-25%",
+          "disabled": true
+        },
+        {
+          "id": "miVHzQRxw09UpVjvX",
+          "name": "Power Modifier",
+          "reference": "P29",
+          "local_notes": "Super",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tGnRt1gOKjlnk0qGG",
+      "name": "Dimensional Travel Talent",
+      "reference": "P125",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power"
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "TiqQ-dQMhx-PXzf0b",
+      "name": "Earth",
+      "reference": "P126",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mcEW1mh8Gyic6If_x",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Divine",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "m1Ei6_oyNv1WD-NmZ",
+          "name": "Power modifier",
+          "reference": "P27",
+          "local_notes": "Elemental",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mRLbkguml6MQzE4DA",
+          "name": "Power Modifier",
+          "reference": "P27",
+          "local_notes": "Magical",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mMaiAv30I72E4_-Yq",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Spirit",
+          "cost_adj": "-25%",
+          "disabled": true
+        },
+        {
+          "id": "mhdqmy9NWIbOB0ZsX",
+          "name": "Power Modifier",
+          "reference": "P29",
+          "local_notes": "Super",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tof0nByqCFhkZ45E3",
+      "name": "Earth Talent",
+      "reference": "P127",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power"
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "TLG2PCpDil2bZHnJ6",
+      "name": "Electricity",
+      "reference": "P126",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mYdVZqtjKHOEZv471",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Divine",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mcEp8BpG1ToiTw3E-",
+          "name": "Power modifier",
+          "reference": "P27",
+          "local_notes": "Elemental",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mn_65Q7jXNx_qlrdu",
+          "name": "Power Modifier",
+          "reference": "P29",
+          "local_notes": "Super",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tiYFV8aGpnbRTxeaJ",
+      "name": "Electricity Talent",
+      "reference": "P126",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power"
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "TnUYzUAi1uFDErVv0",
+      "name": "Electrokinesis",
+      "reference": "P126",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mv1ROiccZ_2KgGHRf",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Psionic",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mlH6MN5weO7iI911R",
+          "name": "Power Modifier",
+          "reference": "P29",
+          "local_notes": "Super",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tDWSvAcpMQd6SWTjv",
+      "name": "Electrokinesis Talent",
+      "reference": "P123",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power"
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "TJaM2L0In0aJQKcRV",
+      "name": "ESP",
+      "reference": "P127",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mfeDNXMy82SnpqJs3",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Chi",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mECCRqU87SqzeJqLb",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Divine",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mNG8rmZMjVCQKeJkg",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Psionic",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "m2FZ7cEe7zrU3LxyH",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Spirit",
+          "cost_adj": "-25%",
+          "disabled": true
+        },
+        {
+          "id": "mluK4OI8Gq12YqnFg",
+          "name": "Power Modifier",
+          "reference": "P29",
+          "local_notes": "Super",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tVyNuN_VbVOLF3NGr",
+      "name": "ESP Talent",
+      "reference": "P127",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power"
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "TKAhpQLBbRHkbgTG0",
+      "name": "Evil",
+      "reference": "P127",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mxey9qyabKe5QWi1i",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Divine",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mu8R30o6cTnp0DJYq",
+          "name": "Power Modifier",
+          "reference": "P27",
+          "local_notes": "Magical",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mZJxscGBFseTv5Kzi",
+          "name": "Power Modifier",
+          "reference": "P27",
+          "local_notes": "Moral",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mYdKDW2eZUCP6JAyz",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Spirit",
+          "cost_adj": "-25%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tSXp1WgfVyqYP-P29",
+      "name": "Evil Talent",
+      "reference": "P127",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power"
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tL2Umx4HNoxxvAIKu",
+      "name": "Eyes of the Dead (Mind Probe)",
+      "reference": "MH1:43",
+      "local_notes": "Time penalty replaces Quick Contest",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "me_GT9uEziUz33HAQ",
+          "name": "Mysticism",
+          "local_notes": "Must live by a strict moral code",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mYQ1-_CQQW6kzWhmO",
+          "name": "Cosmic: works on the dead",
+          "cost_adj": "50%"
+        },
+        {
+          "id": "mMXzDui4WNta-yOta",
+          "name": "Only for last sight before death",
+          "cost_adj": "-40%"
+        }
+      ],
+      "base_points": 20
+    },
+    {
+      "id": "taUGyVEx6i18Qyozc",
+      "name": "Force Construct Talent",
+      "reference": "P127",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power"
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "TNiQCB2HR35AaWS_2",
+      "name": "Force Constructs",
+      "reference": "P127",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mL8C5q-pWlKwrCO5j",
+          "name": "Power Modifier",
+          "reference": "P27",
+          "local_notes": "Magical",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mimLuTGveyDfZQwUS",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Psionic",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mAQMJndc9pkKJdxBE",
+          "name": "Power Modifier",
+          "reference": "P29",
+          "local_notes": "Super",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tKqfsBzWJABVJm0km",
+      "name": "Ghost Weapon",
+      "reference": "MH1:43",
+      "local_notes": "You can attack malevolent spirits as though physical",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "mC0rng3Y-KqywN0lk",
+          "name": "Mysticism",
+          "local_notes": "Must live by strict moral code",
+          "cost_adj": "-10%"
+        }
+      ],
+      "base_points": 15
+    },
+    {
+      "id": "Tb3o753CVYyDw8RLV",
+      "name": "Good",
+      "reference": "P128",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mWVv8jyRzAngzV803",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Divine",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mXMbTsC-0dwLpY4TR",
+          "name": "Power Modifier",
+          "reference": "P27",
+          "local_notes": "Magical",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mA2a1Bk19Q9wApQ2J",
+          "name": "Power Modifier",
+          "reference": "P27",
+          "local_notes": "Moral",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mP6VqWPD5u_uz0fi_",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Spirit",
+          "cost_adj": "-25%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tTJtlDrzzd86LXpGf",
+      "name": "Good Talent",
+      "reference": "P127",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power"
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "TyhUimXkAHPdRhWYg",
+      "name": "Gravity",
+      "reference": "P128",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mhX7lc1Od_YvjvJrd",
+          "name": "Power modifier",
+          "reference": "P27",
+          "local_notes": "Elemental",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "myGWd8i_oCxImET0S",
+          "name": "Power Modifier",
+          "reference": "P29",
+          "local_notes": "Super",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "t9BNlWrYR7UHlcvLk",
+      "name": "Gravity Talent",
+      "reference": "P127",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power"
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "Tcl42GqW9M6doc2ni",
+      "name": "Heat/Fire",
+      "reference": "P129",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mUcaAbUCnzDqkoJOh",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Divine",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mJmk2T8WxYZ3ogq8F",
+          "name": "Power modifier",
+          "reference": "P27",
+          "local_notes": "Elemental",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "meTMCOzq3J0n0s89r",
+          "name": "Power Modifier",
+          "reference": "P27",
+          "local_notes": "Magical",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "miaGuhdqDVj0bYiYm",
+          "name": "Power Modifier",
+          "reference": "P27",
+          "local_notes": "Moral",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mheSzGQQeVcdXAVra",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Psionic",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mODCIspcSPQnmvSN9",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Spirit",
+          "cost_adj": "-25%",
+          "disabled": true
+        },
+        {
+          "id": "mp9F93yDLbzTmtH0D",
+          "name": "Power Modifier",
+          "reference": "P29",
+          "local_notes": "Super",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tOQR7i1F5A2VsfP3D",
+      "name": "Heroic Feats (Blessed)",
+      "reference": "MH1:43",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "mN9QE-IkX9bAOv5V9",
+          "name": "Mysticism",
+          "local_notes": "Must live by strict moral code",
+          "cost_adj": "-10%"
+        }
+      ],
+      "base_points": 10
+    },
+    {
+      "id": "TFsDgbnFhJi9_1Xwt",
+      "name": "Illusion",
+      "reference": "P129",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mPYqENIawW4RMXhxr",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Divine",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "m5NrN6IAcw1YIpOkK",
+          "name": "Power Modifier",
+          "reference": "P27",
+          "local_notes": "Magical",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mxOQL6sjvJHLzIWH1",
+          "name": "Power Modifier",
+          "reference": "P27",
+          "local_notes": "Moral",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mI_v7DRnPQ43Z9w8A",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Psionic",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "m6ftYBcIhUARVY7di",
+          "name": "Power Modifier",
+          "reference": "P29",
+          "local_notes": "Super",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tBsRGOBb00S4bI1-_",
+      "name": "Lay on Hands (Healing)",
+      "reference": "MH1:43",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "m882ob3beb_iezbIk",
+          "name": "Faith Healing",
+          "reference": "B59",
+          "cost_adj": "20%"
+        },
+        {
+          "id": "mCldsZ4dKyToz8U8N",
+          "name": "Affects Self",
+          "reference": "P51",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mR87Wk0nsPRX8CjvQ",
+          "name": "Mysticism",
+          "local_notes": "Must live by strict moral code",
+          "cost_adj": "-10%"
+        }
+      ],
+      "base_points": 30
+    },
+    {
+      "id": "T52a4Uf_a56feMBTd",
+      "name": "Life",
+      "reference": "P130",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mIjCMe8TRwOfQxa7R",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Divine",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "m-393KoGDdWH4JvZo",
+          "name": "Power Modifier",
+          "reference": "P27",
+          "local_notes": "Magical",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mT1Jjz_tcn8DavHbF",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Nature",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mhRGjaecwrNJuNncw",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Spirit",
+          "cost_adj": "-25%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "Tg4KyAAWNMi93ZDgI",
+      "name": "Light",
+      "reference": "P130",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mIaBO4S6Glleji3pF",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Divine",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mXeTZGboQNcol_qqx",
+          "name": "Power modifier",
+          "reference": "P27",
+          "local_notes": "Elemental",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mi0H4j_10Mm3cJo6k",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Psionic",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "myqY--Ni4N9xZeAV2",
+          "name": "Power Modifier",
+          "reference": "P29",
+          "local_notes": "Super",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "TavimhxZxJNXBZ4dc",
+      "name": "Machine Telepathy",
+      "reference": "P130",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mQb_BIDKSZm72yOjZ",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Psionic",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mAmtePvZcl3wR9HXR",
+          "name": "Power Modifier",
+          "reference": "P29",
+          "local_notes": "Super",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "THhsVj6gt26PlteYV",
+      "name": "Magic",
+      "reference": "P131",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mhPAk3LZplwIZEQzx",
+          "name": "Power Modifier",
+          "reference": "P27",
+          "local_notes": "Magical",
+          "cost_adj": "-10%"
+        }
+      ]
+    },
+    {
+      "id": "TQ-8oxbyyVciMo5tc",
+      "name": "Magnetism",
+      "reference": "P131",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mjBv6JQVYTvKNJqz9",
+          "name": "Power modifier",
+          "reference": "P27",
+          "local_notes": "Elemental",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mNPdit1ZylBhFCI6-",
+          "name": "Power Modifier",
+          "reference": "P29",
+          "local_notes": "Super",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "TUiUl0eizCd-QYPyh",
+      "name": "Matter Control",
+      "reference": "P131",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "ma5QKpVUcZXdYQT3k",
+          "name": "Power Modifier",
+          "reference": "P29",
+          "local_notes": "Super",
+          "cost_adj": "-10%"
+        }
+      ]
+    },
+    {
+      "id": "tvUFw0LhV4BqNIR6t",
+      "name": "Mystic Coincidence (Serendipity)",
+      "reference": "MH1:43",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "mJBMAVtofQr6hbSzm",
+          "name": "Aid will never violate god's/spirit's tenets",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mSolWh1pKuzag5E8C",
+          "name": "Mysticism",
+          "local_notes": "Must live by strict moral code",
+          "cost_adj": "-10%"
+        }
+      ],
+      "points_per_level": 15,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "TBmRHoxzd2NgsXwSI",
+      "name": "Order",
+      "reference": "P132",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mKVlLwrSj0qZJgxKS",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Divine",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "m91w2t5SVe_nnRiT0",
+          "name": "Power Modifier",
+          "reference": "P27",
+          "local_notes": "Moral",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mRFZEavzqt6wKVA_t",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Spirit",
+          "cost_adj": "-25%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "TLak1uS_6bvvBIXIE",
+      "name": "Plant Control",
+      "reference": "P132",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mbApwU_TQLkSaU3ns",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Divine",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mynkqbLkbp_83p80g",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Nature",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mDDyNFKZ2grweiVyj",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Psionic",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mcqTJIBPeESQziQxW",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Spirit",
+          "cost_adj": "-25%",
+          "disabled": true
+        },
+        {
+          "id": "mhjr1qw9bZy78hMTD",
+          "name": "Power Modifier",
+          "reference": "P29",
+          "local_notes": "Super",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "TXFiSZTyXQQqRHPwo",
+      "name": "Power",
+      "reference": "P7",
+      "local_notes": "To be tooled to a new power",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mb1pmCf01KhAlvxhr",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Biological",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mZM347Dsce9oix-1p",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Chi",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mm6AgQxVrNpMBFA9k",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Cosmic",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "m75ndyfjj1X_xT6sJ",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Divine",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mGXeSab3OvgR0Qn0X",
+          "name": "Power modifier",
+          "reference": "P27",
+          "local_notes": "Elemental",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mGAdRVJ_t22Ptc2rN",
+          "name": "Power Modifier",
+          "reference": "P27",
+          "local_notes": "Magical",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mhNGkuwEGPNhmRYnV",
+          "name": "Power Modifier",
+          "reference": "P27",
+          "local_notes": "Moral",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "m5rQKIB5KoK6yzi8R",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Nature",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mGNNQrzfkKLvWgRE-",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Psionic",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mzGP6ZqZ3wq5HdHHT",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Spirit",
+          "cost_adj": "-25%",
+          "disabled": true
+        },
+        {
+          "id": "m7NoDNPFbHKMmWfdd",
+          "name": "Power Modifier",
+          "reference": "P29",
+          "local_notes": "Super",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "m1ygJQ1x4SAya9jzw",
+          "name": "Power Modifier",
+          "reference": "SU34",
+          "local_notes": "Electronic",
+          "cost_adj": "-30%",
+          "disabled": true
+        },
+        {
+          "id": "migC_ip5Jdw1nmfvp",
+          "name": "Power Modifier",
+          "reference": "SU34",
+          "local_notes": "Mechanical",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mq_HMUDHjzjgnldDN",
+          "name": "Power Modifier",
+          "reference": "SU34",
+          "local_notes": "Mutant",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "myJc4gZYlM_CIK09i",
+          "name": "Power Modifier",
+          "reference": "SU34",
+          "local_notes": "Nanotech",
+          "cost_adj": "-15%",
+          "disabled": true
+        },
+        {
+          "id": "mXxxsqh0JuALdCd-Z",
+          "name": "Power Modifier",
+          "reference": "SU34",
+          "local_notes": "Savant",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mlKWDqXibqkdbh0CW",
+          "name": "Power Modifier",
+          "reference": "SU34",
+          "local_notes": "Superscience",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tH9VqEI5Gqh85IrfV",
+      "name": "Power Talent",
+      "reference": "PSI18",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power"
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "t1wiDC7DSCDytE942",
+      "name": "Prayer (Patron)",
+      "reference": "MH1:44",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "mpEMoZZpsSUbxPI3d",
+          "name": "@Who: Ultra-powerful entity@",
+          "reference": "B72",
+          "cost_adj": "20"
+        },
+        {
+          "id": "mikgKX24jBoavQeGL",
+          "name": "Appears fairly often",
+          "reference": "B36",
+          "local_notes": "9-",
+          "cost_adj": "x1",
+          "disabled": true
+        },
+        {
+          "id": "mZBEP0sWJS9CeiiXJ",
+          "name": "Appears quite rarely",
+          "reference": "B36",
+          "local_notes": "6-",
+          "cost_adj": "x0.5",
+          "disabled": true
+        },
+        {
+          "id": "mHSdKmp_EtjH_TL7_",
+          "name": "Highly Accessible",
+          "reference": "B73",
+          "cost_adj": "50%"
+        },
+        {
+          "id": "m_ZmcwvLDx1b6BPPJ",
+          "name": "Special Abilities",
+          "cost_adj": "100%"
+        },
+        {
+          "id": "mXPBtdLzd0A0qNZhq",
+          "name": "Mysticism",
+          "local_notes": "Must live by strict moral code",
+          "cost_adj": "-10%"
+        }
+      ]
+    },
+    {
+      "id": "TGkPie-4k2wAKi2O7",
+      "name": "Probability Alteration",
+      "reference": "P132",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mYAkL4VttU5vronn2",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Divine",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mJwcd9mRJghVF9SdD",
+          "name": "Power Modifier",
+          "reference": "P27",
+          "local_notes": "Magical",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mj9dn8ZSTDcUpTBA1",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Psionic",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "m_igO_Dkk1O3ntXxt",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Spirit",
+          "cost_adj": "-25%",
+          "disabled": true
+        },
+        {
+          "id": "mBqysT1S3UKdGLpHx",
+          "name": "Power Modifier",
+          "reference": "P29",
+          "local_notes": "Super",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "T03ET06V55WEwH-Vg",
+      "name": "Psychokinesis",
+      "reference": "P133",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "m2vv0u8IywRJWfFma",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Divine",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mWQsEsaGA1FTGuV7Q",
+          "name": "Power Modifier",
+          "reference": "P27",
+          "local_notes": "Magical",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mwaA8a9IJaep74vpV",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Psionic",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mjIZFgFpQ3-WKD2q9",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Spirit",
+          "cost_adj": "-25%",
+          "disabled": true
+        },
+        {
+          "id": "mz1Lh12fBBx-D9ur1",
+          "name": "Power Modifier",
+          "reference": "P29",
+          "local_notes": "Super",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "TksTyPC9hyM62xxw7",
+      "name": "Radiation",
+      "reference": "P133",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mcybZN48YEAbKSMR4",
+          "name": "Power modifier",
+          "reference": "P27",
+          "local_notes": "Elemental",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mAFrn7Cs7kHMdCABN",
+          "name": "Power Modifier",
+          "reference": "P29",
+          "local_notes": "Super",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tUPdvJhK6fw3eQlwq",
+      "name": "Shock and Awe (Terror)",
+      "reference": "MH1:44",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "mUYhAtofEBQQKFqOF",
+          "name": "Mysticism",
+          "local_notes": "Must live by strict moral code",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "m3wH7VriWCUujHc_A",
+          "name": "Takes recharge, One hour",
+          "cost_adj": "-30%"
+        },
+        {
+          "id": "mi7JgJaIdN6GV2AaY",
+          "name": "-4 to Fright Checks",
+          "cost_adj": "40",
+          "disabled": true
+        }
+      ],
+      "base_points": 30
+    },
+    {
+      "id": "T9Bwr5QhF81O00kRQ",
+      "name": "Sound/Vibration",
+      "reference": "P133",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "m6vzpVMDDr6bzkF4B",
+          "name": "Power modifier",
+          "reference": "P27",
+          "local_notes": "Elemental",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mrCPhg9fNd07969mI",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Psionic",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mCgYWnAI7zg3CEShl",
+          "name": "Power Modifier",
+          "reference": "P29",
+          "local_notes": "Super",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tOGktBe1Yq7xi8MXl",
+      "name": "Spirit Channeling",
+      "reference": "MH1:44",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "mC-DwKQj8wRK5DOUk",
+          "name": "Aware",
+          "reference": "P43",
+          "cost_adj": "50%"
+        },
+        {
+          "id": "mDhtRTYwxSgYdhrGK",
+          "name": "Mysticism",
+          "local_notes": "Must live by a strict moral code",
+          "cost_adj": "-10%"
+        }
+      ],
+      "base_points": 10
+    },
+    {
+      "id": "tN3Jll3arw5f_y2Tl",
+      "name": "Spirit Communication (Medium)",
+      "reference": "MH1:44",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "mejnHZBXwWUl4mV85",
+          "name": "Manifestation",
+          "reference": "P60",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mP6t73ajajeqqzCKb",
+          "name": "Visual",
+          "reference": "P60",
+          "cost_adj": "50%"
+        },
+        {
+          "id": "mZ2hWDpxDLiNEL8nq",
+          "name": "Mysticism",
+          "local_notes": "Must live by strict moral code",
+          "cost_adj": "-10%"
+        }
+      ],
+      "base_points": 10
+    },
+    {
+      "id": "TJnkIlJv8hlc4sgok",
+      "name": "Spirit Control",
+      "reference": "P134",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mvKkDJK6uv1VKBUg3",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Divine",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mzqVg1RVULBsx39Ez",
+          "name": "Power Modifier",
+          "reference": "P27",
+          "local_notes": "Magical",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mC86Y697CbwuR5M9Y",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Spirit",
+          "cost_adj": "-25%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tu47sqwEtxnHcyANp",
+      "name": "Supernatural Sense (Detect)",
+      "reference": "MH1:44",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "mgyUhyA7YBImYBn4c",
+          "name": "Supernatural Beings",
+          "reference": "B48",
+          "cost_adj": "20"
+        },
+        {
+          "id": "mM1TdJqt0Jv1AUaAE",
+          "name": "Vague",
+          "reference": "B48",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mOVQ9SGYQQgt9suzf",
+          "name": "Mysticism",
+          "local_notes": "Must live by strict moral code",
+          "cost_adj": "-10%"
+        }
+      ]
+    },
+    {
+      "id": "TaoRM6Wbhg6_FVIMz",
+      "name": "Telepathy",
+      "reference": "P134",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mfP1tS7TDWpo16SRn",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Biological",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "m1h2uxZZQA41jnOxJ",
+          "name": "Power Modifier",
+          "reference": "P27",
+          "local_notes": "Magical",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "m3UR5xHAYyb7D-iI4",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Psionic",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mJPupDEXFxrRsWMpy",
+          "name": "Power Modifier",
+          "reference": "P29",
+          "local_notes": "Super",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "TumvJJ-omlz9JEsjI",
+      "name": "Teleportation",
+      "reference": "P134",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mgZflN7OS_JiNMppg",
+          "name": "Power Modifier",
+          "reference": "P27",
+          "local_notes": "Magical",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mkRMwCrKH_C_cv5Ok",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Psionic",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mJmMXoI_2-FVQTSlW",
+          "name": "Power Modifier",
+          "reference": "P29",
+          "local_notes": "Super",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "TJqw6KwXC_yOwgW3a",
+      "name": "Time Mastery",
+      "reference": "P135",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mRpon5-syE-Qx7ThF",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Divine",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "m2C2HBMFifqwJWwyH",
+          "name": "Power Modifier",
+          "reference": "P27",
+          "local_notes": "Magical",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mS7D5zQGrGuX1zvJH",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Spirit",
+          "cost_adj": "-25%",
+          "disabled": true
+        },
+        {
+          "id": "mnLP05nQz7mbkfp1E",
+          "name": "Power Modifier",
+          "reference": "P29",
+          "local_notes": "Super",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tyhNpuwrN9U6_6QQW",
+      "name": "Turn Evil (True Faith)",
+      "reference": "MH1:44",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Power",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "mP8rlJ2yJ-O6ev6o0",
+          "name": "Turning",
+          "reference": "P84",
+          "cost_adj": "65%"
+        },
+        {
+          "id": "mJnnJ7sZxhgSW9Tpz",
+          "name": "Mysticism",
+          "local_notes": "Must live by strict moral code",
+          "cost_adj": "-10%"
+        }
+      ],
+      "base_points": 15
+    },
+    {
+      "id": "TBN-TbOjj1gK9c0Ts",
+      "name": "Vampirism",
+      "reference": "P135",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mfQ7fnJovsy9QReE-",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Biological",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mza_DEKrUee__ynrc",
+          "name": "Power Modifier",
+          "reference": "P27",
+          "local_notes": "Magical",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "m9uPYQBrkVlY4b1FN",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Psionic",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mL_EdLL_5B_1-yMo8",
+          "name": "Power Modifier",
+          "reference": "P29",
+          "local_notes": "Super",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "T2AlUc9GN3bYUmpvy",
+      "name": "Water",
+      "reference": "P135",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mjSoXaAK0ghdMlRa4",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Divine",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "m02BYSew36f-8FF63",
+          "name": "Power modifier",
+          "reference": "P27",
+          "local_notes": "Elemental",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mfDmMJ6dvBylH3Q_o",
+          "name": "Power Modifier",
+          "reference": "P27",
+          "local_notes": "Magical",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mGEpWWhDx6ZY_KrbM",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Spirit",
+          "cost_adj": "-25%",
+          "disabled": true
+        },
+        {
+          "id": "mcdMSYDf4XKv-WIb_",
+          "name": "Power Modifier",
+          "reference": "P29",
+          "local_notes": "Super",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "T3Uoh1TVEqV-PySWb",
+      "name": "Weather Control",
+      "reference": "P136",
+      "tags": [
+        "Advantage",
+        "Power"
+      ],
+      "modifiers": [
+        {
+          "id": "mP5zNFz4Liqvlf_-n",
+          "name": "Power Modifier",
+          "reference": "P26",
+          "local_notes": "Divine",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "m04pOqCWqiAOplOQ1",
+          "name": "Power Modifier",
+          "reference": "P27",
+          "local_notes": "Magical",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mafulNVjpR91azXM_",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Nature",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "m4tx6VZEdRImmnhNC",
+          "name": "Power Modifier",
+          "reference": "P28",
+          "local_notes": "Spirit",
+          "cost_adj": "-25%",
+          "disabled": true
+        },
+        {
+          "id": "mInzOjArMJ_jIE28q",
+          "name": "Power Modifier",
+          "reference": "P29",
+          "local_notes": "Super",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ]
+    }
+  ]
+}

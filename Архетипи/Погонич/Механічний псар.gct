@@ -1,0 +1,1095 @@
+{
+  "file_type": "template",
+  "version": 5,
+  "id": "BCPZXLU1sidnovYou",
+  "traits": [
+    {
+      "id": "TNWEB7FeI6rRhPxNz",
+      "name": "Механічний псар",
+      "local_notes": "Архетип ролі «Погонич», 70 очок і вади на −20. Механік, що запускає механічних звірів: псів, птахів, а хто багатий — бронзового бика. Звірі вірні, бо так зроблені, а живуть доти, доки в гаманці є пил.\n\nЯк граєш. Твої звірі роблять те, чого не може ніхто з команди: беруть слід, стережуть двері, кидаються на вартового, розвідують згори. Вони завжди з тобою — без кидка появи. Але кожен їсть пил: птах — унцію на 8 годин, пес — на годину, бик — на кілька хвилин. Слабке місце — вузол: його треба охолоджувати, і без повітря звір глухне. Зламаного звіра виносиш із бою й лагодиш (Mechanic), бо вузол дорогий. Engineer — перебудувати звіра під задачу.\n\nФішка. Звірі на вибір: двоє псів, бронзовий бик або пес із двома птахами. Модулі (клинок на спину, очі, що бачать тепло, броня…) ставиш на аркуш звіра в межах його бюджету.\n\nНабір: нижче, близько 630 совранів; решту докупи зі стартових грошей. У GCS ціни зі знаком $ — це совран.\n\nНа вільні очки: ще звірі, ще модулі, Gadgeteer, Engineer, Talent (Artificer).",
+      "children": [
+        {
+          "id": "t0m85BGPOKFXmKeEg",
+          "name": "Increased Intelligence",
+          "reference": "B15",
+          "tags": [
+            "Advantage",
+            "Attribute",
+            "Mental"
+          ],
+          "points_per_level": 20,
+          "features": [
+            {
+              "type": "attribute_bonus",
+              "attribute": "iq",
+              "amount": 1,
+              "per_level": true
+            }
+          ],
+          "can_level": true,
+          "levels": 1,
+          "local_notes": "IQ 11."
+        },
+        {
+          "id": "tfJtlN7DLv-FbdUzi",
+          "name": "Increased Will",
+          "reference": "B16",
+          "tags": [
+            "Advantage",
+            "Attribute",
+            "Mental"
+          ],
+          "points_per_level": 5,
+          "features": [
+            {
+              "type": "attribute_bonus",
+              "attribute": "will",
+              "amount": 1,
+              "per_level": true
+            }
+          ],
+          "can_level": true,
+          "levels": 1,
+          "local_notes": "Will +1."
+        },
+        {
+          "id": "tmyF0VokhwQcKTR07",
+          "name": "Gizmo",
+          "reference": "B57,MA45",
+          "tags": [
+            "Advantage",
+            "Mental"
+          ],
+          "points_per_level": 5,
+          "can_level": true,
+          "levels": 1,
+          "local_notes": "Раз за сесію: дрібниця, яка могла в тебе бути, — запчастина, свисток, мастило (Х 57)."
+        },
+        {
+          "id": "Tl94DjIAkkEkoWTdh",
+          "name": "Механічні звірі: вибери одне (20 очок)",
+          "local_notes": "Звір на вузлі К'янто: вірний, бо так зроблений (Minion, Х 38). Аркуш — шаблон «Аркуші/Механічні звірі», модулі — список «Модулі механічних звірів» або сторінка «Конструктори». Живе на пилу; зламаний не зникає — його виносять і лагодять (Mechanic).",
+          "template_picker": {
+            "type": "count",
+            "qualifier": {
+              "compare": "is",
+              "qualifier": 1
+            }
+          },
+          "children": [
+            {
+              "id": "TEtBxUGX8FQ05D-5C",
+              "name": "Двоє псів",
+              "local_notes": "Беруть слід, стережуть, кидаються. Модулі: по 20 очок на пса.",
+              "children": [
+                {
+                  "id": "thvaL3HylpBivx3HS",
+                  "name": "Ally (механічний пес)",
+                  "local_notes": "Перший пес. Звір на вузлі К'янто: вірний, бо так зроблений (Minion, Х 38). Аркуш — шаблон «Аркуші/Механічні звірі», модулі — список «Модулі механічних звірів» або сторінка «Конструктори». Живе на пилу; зламаний не зникає — його виносять і лагодять (Mechanic). Ally до 50% твоїх очок. Постійно (×4): кидка появи немає, він завжди з тобою (Х 36). Ціна: 2 × 4 = 8 (Х 36–38).",
+                  "tags": [
+                    "Advantage",
+                    "Social"
+                  ],
+                  "reference": "B36",
+                  "base_points": 8
+                },
+                {
+                  "id": "tPhgJLjnQ_P8tJdOr",
+                  "name": "Ally (механічний пес)",
+                  "local_notes": "Другий пес. Ally до 50% твоїх очок. Постійно (×4): кидка появи немає, він завжди з тобою (Х 36). Ціна: 2 × 4 = 8 (Х 36–38).",
+                  "tags": [
+                    "Advantage",
+                    "Social"
+                  ],
+                  "reference": "B36",
+                  "base_points": 8
+                },
+                {
+                  "id": "tlkNfrfu1npf0o3o7",
+                  "name": "Signature Gear (свисток-пульт і запчастини)",
+                  "local_notes": "Свисток, яким кличеш звірів, і ящик запчастин. Кожне очко — речі до 500 совранів (Х 85).",
+                  "tags": [
+                    "Advantage",
+                    "Social"
+                  ],
+                  "reference": "B85",
+                  "base_points": 4
+                }
+              ]
+            },
+            {
+              "id": "TazDYefRDXwu0LimH",
+              "name": "Бронзовий бик",
+              "local_notes": "Зносить стіни й людей. Приносиш вимкненим. Модулі: до 30 очок.",
+              "children": [
+                {
+                  "id": "tf0eq8dhYMnwFYMg8",
+                  "name": "Ally (бронзовий бик)",
+                  "local_notes": "Бик на вузлі. Звір на вузлі К'янто: вірний, бо так зроблений (Minion, Х 38). Аркуш — шаблон «Аркуші/Механічні звірі», модулі — список «Модулі механічних звірів» або сторінка «Конструктори». Живе на пилу; зламаний не зникає — його виносять і лагодять (Mechanic). Ally до 100% твоїх очок. Постійно (×4): кидка появи немає, він завжди з тобою (Х 36). Ціна: 5 × 4 = 20 (Х 36–38).",
+                  "tags": [
+                    "Advantage",
+                    "Social"
+                  ],
+                  "reference": "B36",
+                  "base_points": 20
+                }
+              ]
+            },
+            {
+              "id": "TU99fr0q_9vUzOBt-",
+              "name": "Пес і двоє птахів",
+              "local_notes": "Птахи дивляться згори, пес робить решту. Модулі: пес 20, птах 10.",
+              "children": [
+                {
+                  "id": "tE9vwORh2HbPk69H1",
+                  "name": "Ally (механічний пес)",
+                  "local_notes": "Звір на вузлі К'янто: вірний, бо так зроблений (Minion, Х 38). Аркуш — шаблон «Аркуші/Механічні звірі», модулі — список «Модулі механічних звірів» або сторінка «Конструктори». Живе на пилу; зламаний не зникає — його виносять і лагодять (Mechanic). Ally до 50% твоїх очок. Постійно (×4): кидка появи немає, він завжди з тобою (Х 36). Ціна: 2 × 4 = 8 (Х 36–38).",
+                  "tags": [
+                    "Advantage",
+                    "Social"
+                  ],
+                  "reference": "B36",
+                  "base_points": 8
+                },
+                {
+                  "id": "tgpO4S5_eo7ttNy53",
+                  "name": "Ally (механічний птах)",
+                  "local_notes": "Перший птах. Ally до 25% твоїх очок. Постійно (×4): кидка появи немає, він завжди з тобою (Х 36). Ціна: 1 × 4 = 4 (Х 36–38).",
+                  "tags": [
+                    "Advantage",
+                    "Social"
+                  ],
+                  "reference": "B36",
+                  "base_points": 4
+                },
+                {
+                  "id": "tZrbqe593QWQoRE0m",
+                  "name": "Ally (механічний птах)",
+                  "local_notes": "Другий птах. Ally до 25% твоїх очок. Постійно (×4): кидка появи немає, він завжди з тобою (Х 36). Ціна: 1 × 4 = 4 (Х 36–38).",
+                  "tags": [
+                    "Advantage",
+                    "Social"
+                  ],
+                  "reference": "B36",
+                  "base_points": 4
+                },
+                {
+                  "id": "t2YTWtjEvtp_JMLqO",
+                  "name": "Signature Gear (свисток-пульт і запчастини)",
+                  "local_notes": "Свисток, яким кличеш звірів, і ящик запчастин. Кожне очко — речі до 500 совранів (Х 85).",
+                  "tags": [
+                    "Advantage",
+                    "Social"
+                  ],
+                  "reference": "B85",
+                  "base_points": 4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "TI5OlysTJkllK69DU",
+          "name": "Вади: вибери на −20 очок",
+          "local_notes": "Познач варіанти на суму рівно −20. Число самоконтролю (CR) 12: коли вада спрацьовує, кидаєш 3d; 12 чи менше — втримався (приблизно 3 рази з 4), більше — піддався (Х 120). Можна не кидати й піддатися одразу — це добрий відіграш. Як працює кожна вада — у її примітці.",
+          "template_picker": {
+            "type": "points",
+            "qualifier": {
+              "compare": "is",
+              "qualifier": -20
+            }
+          },
+          "children": [
+            {
+              "id": "tCTt6D8dyNOyjwSFC",
+              "name": "Code of Honor (Professional)",
+              "reference": "B127",
+              "local_notes": "Кодекс підрядника: не здає замовника, тримає слово за контрактом, не бере двох замовлень одне проти одного. Без кидка: ти просто так чиниш, навіть ризикуючи собою. Порушиш — у місті підуть чутки, а ГМ має право вважати це поганим відіграшем (Х 127).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "base_points": -5
+            },
+            {
+              "id": "tLhE0Ah2TGMGa6nPg",
+              "name": "Sense of Duty",
+              "reference": "B153",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "modifiers": [
+                {
+                  "id": "mN3tPuZGZm8mwi9KW",
+                  "name": "Friends and Companions",
+                  "reference": "B153",
+                  "cost_adj": "-5"
+                },
+                {
+                  "id": "mbr7pPB30gKMZpQ5E",
+                  "name": "@Small Group@",
+                  "reference": "B153",
+                  "cost_adj": "-5",
+                  "disabled": true
+                },
+                {
+                  "id": "mhMD3j6FgWf8JY8B4",
+                  "name": "@Individual@",
+                  "reference": "B153",
+                  "cost_adj": "-2",
+                  "disabled": true
+                },
+                {
+                  "id": "mjHwk-rrfXc2KwzIO",
+                  "name": "@Large Group@",
+                  "reference": "B153",
+                  "cost_adj": "-10",
+                  "disabled": true
+                },
+                {
+                  "id": "m6dg_3lGwoc0b1oUa",
+                  "name": "@Entire Race@",
+                  "reference": "B153",
+                  "cost_adj": "-15",
+                  "disabled": true
+                },
+                {
+                  "id": "m1VJiezrp_wG_1Gwx",
+                  "name": "Every Living Being",
+                  "reference": "B153",
+                  "cost_adj": "-20",
+                  "disabled": true
+                }
+              ],
+              "local_notes": "Своя команда: не кине своїх на справі. Без кидка: ти не зрадиш своїх, не кинеш їх у біді й не даси їм страждати, якщо можеш допомогти (Х 153)."
+            },
+            {
+              "id": "tLqXvA7PA1XJ7DB9H",
+              "name": "Overconfidence",
+              "reference": "B148",
+              "local_notes": "Певен, що впорається з чим завгодно. Кидок самоконтролю, коли ГМ вважає, що ти обережничаєш не за характером. Провал — дієш так, ніби впораєшся. Молоді й наївні реагують на тебе +2, досвідчені — −2 (Х 148).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -5,
+              "features": [
+                {
+                  "type": "reaction_bonus",
+                  "situation": "from young or naive individuals who believe you are as good as you say you are",
+                  "amount": 2
+                },
+                {
+                  "type": "reaction_bonus",
+                  "situation": "from experienced NPCs",
+                  "amount": -2
+                }
+              ]
+            },
+            {
+              "id": "tSFjkgy16KTKVv-dD",
+              "name": "Enemy (@Хто@)",
+              "local_notes": "Дім чи банда, яким ти зірвав справу. Пам'ятають. Перед кожною сесією ГМ кидає 3d: на 6 чи менше ворог з'являється й заважає (Х 135). Ціна: середня група (−20), з'являється на 6 чи менше (×½) = −10.",
+              "tags": [
+                "Disadvantage",
+                "Social"
+              ],
+              "reference": "B135",
+              "base_points": -10
+            },
+            {
+              "id": "tvPxebl3tU_qucUPf",
+              "name": "Secret (@Таємниця@) — Serious Embarrassment",
+              "local_notes": "Ганебна таємниця: дізнаються — сміятимуться й перестануть наймати. Перед кожною сесією ГМ кидає 3d: на 6 чи менше таємниця загрожує вийти назовні — шантаж, свідок, доказ; у тебе є шанс її зам'яти. Якщо таємниця розкрилася, вона перетворюється на інші вади вдвічі дорожчі: ворога, лиху славу, тавро (Х 152).",
+              "tags": [
+                "Disadvantage",
+                "Social"
+              ],
+              "reference": "B152",
+              "base_points": -5
+            },
+            {
+              "id": "tFgk6Q9DFZOgZFxUK",
+              "name": "Secret (@Таємниця@) — Utter Rejection",
+              "local_notes": "Таємниця, через яку від тебе відвернуться всі: працював на Наглядачів, здав своїх, порушив угоду дому. Перед кожною сесією ГМ кидає 3d: на 6 чи менше таємниця загрожує вийти назовні — шантаж, свідок, доказ; у тебе є шанс її зам'яти. Якщо таємниця розкрилася, вона перетворюється на інші вади вдвічі дорожчі: ворога, лиху славу, тавро (Х 152).",
+              "tags": [
+                "Disadvantage",
+                "Social"
+              ],
+              "reference": "B152",
+              "base_points": -10
+            },
+            {
+              "id": "tYV65aPWVm4RxdIAR",
+              "name": "Compulsive Behaviour (майструвати)",
+              "reference": "B128",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -5,
+              "local_notes": "Не може пройти повз зламану річ. Хоча б годину на день порпаєшся з механізмом. Побачив зламану чи цікаву річ, а час невідповідний, — кидок самоконтролю; провал — сідаєш розбирати. Понад добу без майстерні — поводишся як із Bad Temper (Х 128)."
+            },
+            {
+              "id": "tVspHta6ridqL3Q9i",
+              "name": "Loner",
+              "reference": "B142",
+              "local_notes": "Працює сам, у команді важко. Кидок самоконтролю, коли хтось стирчить поруч чи зазирає через плече. Провал — зриваєшся на ньому, як при Bad Temper (Х 142).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr_adj": "reaction_penalty",
+              "cr": 12,
+              "base_points": -5
+            },
+            {
+              "id": "tCut4QubRT-UAVBXI",
+              "name": "Paranoia",
+              "reference": "B148",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "base_points": -10,
+              "features": [
+                {
+                  "type": "reaction_bonus",
+                  "situation": "from others",
+                  "amount": -2
+                },
+                {
+                  "type": "reaction_bonus",
+                  "situation": "toward any stranger and any “legitimate” reaction penalty (e.g., for an unfriendly race or nationality) is doubled",
+                  "amount": -4
+                }
+              ],
+              "local_notes": "Нікому не вірить. Без кидка: нікому не віриш, окрім старих друзів, і за ними теж наглядаєш. Більшість реагує на тебе −2 (Х 148)."
+            },
+            {
+              "id": "tJkIpL-8saR1QuRoO",
+              "name": "Stubbornness",
+              "reference": "B157",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "base_points": -5,
+              "features": [
+                {
+                  "type": "reaction_bonus",
+                  "situation": "from others",
+                  "amount": -1
+                }
+              ],
+              "local_notes": "Не поступається в суперечці. Без кидка: завжди хочеш по-своєму, друзям доводиться вмовляти тебе навіть на розумні плани. Довколишні реагують −1 (Х 157)."
+            },
+            {
+              "id": "tHOB-U5dWNn6jVIvd",
+              "name": "Curious",
+              "reference": "B129",
+              "local_notes": "Пхає носа, куди не просять. Кидок самоконтролю, коли бачиш цікаву річ чи ситуацію. Провал — лізеш розбиратися, навіть якщо це небезпечно (Х 129).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -5
+            },
+            {
+              "id": "tepw6vbrowZw-yVV6",
+              "name": "Oblivious",
+              "reference": "B146",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "base_points": -5,
+              "features": [
+                {
+                  "type": "skill_bonus",
+                  "selection_type": "skills_with_name",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "diplomacy"
+                  },
+                  "amount": -1
+                },
+                {
+                  "type": "skill_bonus",
+                  "selection_type": "skills_with_name",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "fast-talk"
+                  },
+                  "amount": -1
+                },
+                {
+                  "type": "skill_bonus",
+                  "selection_type": "skills_with_name",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "intimidation"
+                  },
+                  "amount": -1
+                },
+                {
+                  "type": "skill_bonus",
+                  "selection_type": "skills_with_name",
+                  "name": {
+                    "compare": "starts_with",
+                    "qualifier": "savoir-faire"
+                  },
+                  "amount": -1
+                },
+                {
+                  "type": "skill_bonus",
+                  "selection_type": "skills_with_name",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "sex appeal"
+                  },
+                  "amount": -1
+                },
+                {
+                  "type": "skill_bonus",
+                  "selection_type": "skills_with_name",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "streetwise"
+                  },
+                  "amount": -1
+                },
+                {
+                  "type": "reaction_bonus",
+                  "situation": "to resist Influence skills: Diplomacy, Fast-Talk, Intimidation, Savoir-Faire, Sex Appeal, and Streetwise",
+                  "amount": -1
+                }
+              ],
+              "local_notes": "Не помічає натяків і чужих почуттів. Без кидка: розумієш почуття, але не мотиви. −1 до навичок впливу й до опору їм: Diplomacy, Fast-Talk, Intimidation, Savoir-Faire, Sex Appeal, Streetwise (Х 146)."
+            },
+            {
+              "id": "tlp3vQkhMzlNk8U2D",
+              "name": "Workaholic",
+              "reference": "B162",
+              "tags": [
+                "Disadvantage",
+                "Physical"
+              ],
+              "base_points": -5,
+              "local_notes": "Працює, доки інші сплять. Без кидка: працюєш щонайменше в півтора раза довше, ніж зазвичай, і часто недосипаєш. Спершу поважають (+1 до реакції), потім втомлюються від тебе (−1…−2) (Х 162)."
+            },
+            {
+              "id": "tTEtpFjn-Ny02ubjJ",
+              "name": "Secret (@Таємниця@) — Imprisonment",
+              "local_notes": "Таємниця, за яку саджають: ховаєш у себе людей, яких шукають доми чи варта. Перед кожною сесією ГМ кидає 3d: на 6 чи менше таємниця загрожує вийти назовні — шантаж, свідок, доказ; у тебе є шанс її зам'яти. Якщо таємниця розкрилася, вона перетворюється на інші вади вдвічі дорожчі: ворога, лиху славу, тавро (Х 152).",
+              "tags": [
+                "Disadvantage",
+                "Social"
+              ],
+              "reference": "B152",
+              "base_points": -20
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "SWplTubAzrI_44JCR",
+      "name": "Механічний псар",
+      "local_notes": "Механічний псар",
+      "children": [
+        {
+          "id": "sDqG7OEfVoQZLNKAf",
+          "name": "Mechanic",
+          "reference": "B207",
+          "tags": [
+            "Maintenance",
+            "Repair"
+          ],
+          "specialization": "Механічні звірі",
+          "difficulty": "iq/a",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Engineer"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Механічні звірі"
+              },
+              "modifier": -4
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Machinist"
+              },
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Mechanic"
+              },
+              "modifier": -4
+            }
+          ],
+          "tech_level": "",
+          "points": 8,
+          "local_notes": "Лагодити своїх звірів."
+        },
+        {
+          "id": "sUHRAqVk4A-SD52JE",
+          "name": "Engineer",
+          "reference": "B190",
+          "tags": [
+            "Design",
+            "Engineer",
+            "Invention"
+          ],
+          "specialization": "Механічні звірі",
+          "difficulty": "iq/h",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Armoury"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Heavy Weapons"
+              },
+              "modifier": -6
+            }
+          ],
+          "prereqs": {
+            "type": "prereq_list",
+            "all": true,
+            "when_tl": {
+              "compare": "at_least",
+              "qualifier": 5
+            },
+            "prereqs": [
+              {
+                "type": "skill_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "mathematics"
+                },
+                "specialization": {
+                  "compare": "is",
+                  "qualifier": "applied"
+                }
+              }
+            ]
+          },
+          "tech_level": "",
+          "points": 4,
+          "local_notes": "Перебудувати звіра під задачу."
+        },
+        {
+          "id": "s2dpAXeegJCaqO5Bi",
+          "name": "Machinist",
+          "reference": "B206",
+          "tags": [
+            "Maintenance",
+            "Repair"
+          ],
+          "difficulty": "iq/a",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Mechanic"
+              },
+              "modifier": -5
+            }
+          ],
+          "tech_level": "",
+          "points": 2,
+          "local_notes": "Виточити деталь."
+        },
+        {
+          "id": "sDu8ZnaKxNumD8N0c",
+          "name": "Scrounging",
+          "reference": "B218",
+          "tags": [
+            "Criminal",
+            "Street"
+          ],
+          "difficulty": "per/e",
+          "defaults": [
+            {
+              "type": "per",
+              "modifier": -4
+            }
+          ],
+          "points": 2,
+          "local_notes": "Знайти деталь будь-де."
+        },
+        {
+          "id": "sDxHqLM4Ly5YkeTjr",
+          "name": "Tracking",
+          "reference": "B226",
+          "tags": [
+            "Exploration",
+            "Outdoor"
+          ],
+          "difficulty": "per/a",
+          "defaults": [
+            {
+              "type": "per",
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Naturalist"
+              },
+              "modifier": -5
+            }
+          ],
+          "points": 2,
+          "local_notes": "Прочитати, що знайшов пес."
+        },
+        {
+          "id": "S7oR75xUgr-lDAp-1",
+          "name": "Зброя самозахисту: вибери одну (2 очки)",
+          "local_notes": "Не твоє ремесло, але без неї на справу не ходять.",
+          "template_picker": {
+            "type": "count",
+            "qualifier": {
+              "compare": "is",
+              "qualifier": 1
+            }
+          },
+          "children": [
+            {
+              "id": "sfHrJWVs1eFw66-i2",
+              "name": "Knife",
+              "reference": "B208",
+              "tags": [
+                "Combat",
+                "Melee Combat",
+                "Weapon"
+              ],
+              "difficulty": "dx/e",
+              "defaults": [
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Force Sword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Main-Gauche"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Shortsword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "dx",
+                  "modifier": -4
+                }
+              ],
+              "points": 2,
+              "local_notes": "Ніж."
+            },
+            {
+              "id": "s3uoF_6_4FEFaYqyF",
+              "name": "Staff",
+              "reference": "B208",
+              "tags": [
+                "Combat",
+                "Melee Combat",
+                "Weapon"
+              ],
+              "difficulty": "dx/a",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -5
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Polearm"
+                  },
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Spear"
+                  },
+                  "modifier": -2
+                }
+              ],
+              "points": 2,
+              "local_notes": "Палиця чи ціпок."
+            },
+            {
+              "id": "sME_KP6DB2Uk66VZj",
+              "name": "Smallsword",
+              "reference": "B208",
+              "tags": [
+                "Combat",
+                "Melee Combat",
+                "Weapon"
+              ],
+              "difficulty": "dx/a",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -5
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Shortsword"
+                  },
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Main-Gauche"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Rapier"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Saber"
+                  },
+                  "modifier": -3
+                }
+              ],
+              "points": 2,
+              "local_notes": "Легкий клинок, як у знаті."
+            },
+            {
+              "id": "suI5sq6z9IOAvm5VS",
+              "name": "Crossbow",
+              "reference": "B186",
+              "tags": [
+                "Combat",
+                "Ranged Combat",
+                "Weapon"
+              ],
+              "difficulty": "dx/e",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                }
+              ],
+              "points": 2,
+              "local_notes": "Арбалет."
+            },
+            {
+              "id": "sta7MkW_I5STrD-2W",
+              "name": "Вогнепальна зброя",
+              "reference": "B179,B205",
+              "tags": [
+                "Combat",
+                "Ranged Combat",
+                "Weapon"
+              ],
+              "difficulty": "dx/e",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Вогнепальна зброя"
+                  },
+                  "specialization": {
+                    "compare": "is",
+                    "qualifier": "Вогнемет"
+                  },
+                  "modifier": -4
+                }
+              ],
+              "points": 2,
+              "local_notes": "Вогняний пістоль ДаЯлтів. Зброя за підпискою: без угоди з майстернею ДаЯлтів пістоля в тебе немає.",
+              "specialization": "Пістоль"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    {
+      "id": "EsP9dClCT25v1UqWW",
+      "description": "Набір: Механічний псар",
+      "reference": "Дайко-Даверк",
+      "quantity": 1,
+      "local_notes": "Стартовий набір архетипу, близько 630 совранів.",
+      "children": [
+        {
+          "id": "eCZLQfcwU3d6ruWVq",
+          "description": "Сумка інструментів механіка",
+          "reference": "Дайко-Даверк",
+          "tech_level": "4",
+          "tags": [
+            "Дайко-Даверк"
+          ],
+          "base_value": "150",
+          "base_weight": "10 lb",
+          "quantity": 1,
+          "local_notes": "Ключі, викрутки, мастило, запасні шестерні."
+        },
+        {
+          "id": "esKEZqJYeIxklrlHh",
+          "description": "Малий ніж",
+          "reference": "B272",
+          "tech_level": "0",
+          "tags": [
+            "Melee Weapon",
+            "Missile Weapon"
+          ],
+          "base_value": "30",
+          "base_weight": "0.5 lb",
+          "weapons": [
+            {
+              "id": "W1R4jEMar_cezgrlt",
+              "sv": 1,
+              "damage": {
+                "type": "cut",
+                "st": "sw",
+                "base": "-3"
+              },
+              "strength": "5",
+              "usage": "Swung",
+              "reach": "C,1",
+              "parry": "-1",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Knife"
+                  }
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Force Sword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Main-Gauche"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Shortsword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Sword!"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "WEpVE-HARI-avXebR",
+              "sv": 1,
+              "damage": {
+                "type": "imp",
+                "st": "thr",
+                "base": "-1"
+              },
+              "strength": "5",
+              "usage": "Thrust",
+              "reach": "C",
+              "parry": "-1",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Knife"
+                  }
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Force Sword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Main-Gauche"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Shortsword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Sword!"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "WBLoYHmxYdCDGW0IY",
+              "sv": 1,
+              "damage": {
+                "type": "imp",
+                "st": "thr",
+                "base": "-1"
+              },
+              "strength": "5",
+              "usage": "Thrown",
+              "range": "x0.5/x1",
+              "rate_of_fire": "1",
+              "shots": "T",
+              "bulk": "-1",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Thrown Weapon"
+                  },
+                  "specialization": {
+                    "compare": "is",
+                    "qualifier": "Knife"
+                  }
+                }
+              ]
+            }
+          ],
+          "quantity": 1
+        },
+        {
+          "id": "ev9ZE5hV1Rqy5Uap5",
+          "description": "Шкіряна куртка",
+          "reference": "B283",
+          "tech_level": "1",
+          "tags": [
+            "Body Armor"
+          ],
+          "base_value": "50",
+          "base_weight": "4 lb",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "locations": [
+                "arm",
+                "torso",
+                "vitals"
+              ],
+              "amount": 1
+            }
+          ],
+          "quantity": 1
+        },
+        {
+          "id": "ekzFeyWK2RmAFRbJ3",
+          "description": "Зоряний пил (унція)",
+          "reference": "Дайко-Даверк",
+          "tech_level": "4",
+          "tags": [
+            "Механічні звірі"
+          ],
+          "base_value": "200",
+          "base_weight": "0.0625 lb",
+          "quantity": 2,
+          "local_notes": "Пес — година роботи, птах — 8 годин, бик — кілька хвилин."
+        }
+      ]
+    }
+  ]
+}

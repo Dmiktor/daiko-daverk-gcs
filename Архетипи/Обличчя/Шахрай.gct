@@ -1,0 +1,1300 @@
+{
+  "file_type": "template",
+  "version": 5,
+  "id": "Bvpsez1OjtO6zbnrF",
+  "traits": [
+    {
+      "id": "TGI4O0aclz8aW6R2T",
+      "name": "Шахрай",
+      "local_notes": "Архетип ролі «Обличчя», 70 очок і вади на −20. Бреше швидко й весело, грає в кості, обчищає кишені. У кожній таверні нижніх ярусів у нього є борг, а в кожній другій — друг.\n\nЯк граєш. Ти заходиш у розмову, як Тінь у вікно. Fast-Talk — швидко, Acting — тримати легенду, Detect Lies — помітити, що дурять тебе. Talent (Smooth Operator) дає +1 до всіх цих кидків. Gambling і Sleight of Hand — заробити на гравцях або відволікти. Вулична мережа знає, хто куди пішов і хто кому винен.\n\nФішка. Язик без кісток: Talent (Smooth Operator) і Voice — +1 і +2 до розмовних навичок — та вулична мережа. І одна фішка на вибір: чарівність, чужі голоси або обличчя, якому вірять.\n\nНабір: нижче, близько 110 совранів; решту докупи зі стартових грошей. У GCS ціни зі знаком $ — це совран.\n\nНа вільні очки: Luck, Serendipity, Sex Appeal, Filch, ще Charisma.",
+      "children": [
+        {
+          "id": "tvRGNaaKsmz7N8hTY",
+          "name": "Increased Intelligence",
+          "reference": "B15",
+          "tags": [
+            "Advantage",
+            "Attribute",
+            "Mental"
+          ],
+          "points_per_level": 20,
+          "features": [
+            {
+              "type": "attribute_bonus",
+              "attribute": "iq",
+              "amount": 1,
+              "per_level": true
+            }
+          ],
+          "can_level": true,
+          "levels": 1,
+          "local_notes": "IQ 11."
+        },
+        {
+          "id": "tpneyVa9s_aRCSgHV",
+          "name": "Talent (Smooth Operator)",
+          "reference": "B90,PU3:15",
+          "tags": [
+            "Advantage",
+            "Mental",
+            "Talent"
+          ],
+          "modifiers": [
+            {
+              "id": "mkfNzFpkz3LPd54vf",
+              "name": "Alternate Benefit",
+              "local_notes": "Bonus to resist covered skills",
+              "disabled": true
+            },
+            {
+              "id": "m2t_-y1cuWGltQvof",
+              "name": "Alternative Cost",
+              "cost_adj": "-2",
+              "affects": "levels_only",
+              "disabled": true
+            }
+          ],
+          "points_per_level": 15,
+          "features": [
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Acting"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Carousing"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Detect Lies"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Diplomacy"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Fast-Talk"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Intimidation"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Leadership"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Panhandling"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Politics"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Public Speaking"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Savoir-Faire"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Sex Appeal"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Streetwise"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "reaction_bonus",
+              "situation": "from con artists, politicians, salesmen, etc. – but only if you aren’t trying to manipulate them.",
+              "amount": 1,
+              "per_level": true
+            }
+          ],
+          "can_level": true,
+          "levels": 1,
+          "local_notes": "+1 до Acting, Carousing, Detect Lies, Diplomacy, Fast-Talk, Leadership та ще кількох."
+        },
+        {
+          "id": "tTm9YCflDpmqMwz_i",
+          "name": "Voice",
+          "reference": "B97",
+          "tags": [
+            "Advantage",
+            "Physical"
+          ],
+          "base_points": 10,
+          "features": [
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "diplomacy"
+              },
+              "amount": 2
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "fast-talk"
+              },
+              "amount": 2
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "starts_with",
+                "qualifier": "mimicry"
+              },
+              "amount": 2
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "performance"
+              },
+              "amount": 2
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "politics"
+              },
+              "amount": 2
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "public speaking"
+              },
+              "amount": 2
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "sex appeal"
+              },
+              "amount": 2
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "singing"
+              },
+              "amount": 2
+            },
+            {
+              "type": "reaction_bonus",
+              "situation": "from others who can hear your voice",
+              "amount": 2
+            }
+          ],
+          "local_notes": "Гарний голос: +2 до Diplomacy, Fast-Talk, Sex Appeal та ще кількох (Х 97)."
+        },
+        {
+          "id": "tVv-wfzmcAINDw3Qb",
+          "name": "Contact Group (вулична мережа)",
+          "local_notes": "Хлопчаки, перекупки, рикші: скажуть, хто куди пішов. Навичка 12, з'являються на 9 чи менше, надійні не завжди. Ціна: 1 × 5 за групу = 5.",
+          "tags": [
+            "Advantage",
+            "Social"
+          ],
+          "reference": "B44",
+          "base_points": 5
+        },
+        {
+          "id": "TGQzdoScltEaPVcQs",
+          "name": "Фішка шахрая: вибери одне (10 очок)",
+          "local_notes": "Чим ти береш.",
+          "template_picker": {
+            "type": "count",
+            "qualifier": {
+              "compare": "is",
+              "qualifier": 1
+            }
+          },
+          "children": [
+            {
+              "id": "TyKqnEtNzVkHxCor1",
+              "name": "Чарівність",
+              "local_notes": "Люди тягнуться.",
+              "children": [
+                {
+                  "id": "tgBzUnYA5RD9_D8Ay",
+                  "name": "Charisma",
+                  "reference": "B41",
+                  "tags": [
+                    "Advantage",
+                    "Mental"
+                  ],
+                  "points_per_level": 5,
+                  "features": [
+                    {
+                      "type": "skill_bonus",
+                      "selection_type": "skills_with_name",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "fortune-telling"
+                      },
+                      "amount": 1,
+                      "per_level": true
+                    },
+                    {
+                      "type": "skill_bonus",
+                      "selection_type": "skills_with_name",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "leadership"
+                      },
+                      "amount": 1,
+                      "per_level": true
+                    },
+                    {
+                      "type": "skill_bonus",
+                      "selection_type": "skills_with_name",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "panhandling"
+                      },
+                      "amount": 1,
+                      "per_level": true
+                    },
+                    {
+                      "type": "skill_bonus",
+                      "selection_type": "skills_with_name",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "public speaking"
+                      },
+                      "amount": 1,
+                      "per_level": true
+                    },
+                    {
+                      "type": "reaction_bonus",
+                      "situation": "from sapient being with whom you actively interact (converse, lecture, etc.)",
+                      "amount": 1,
+                      "per_level": true
+                    },
+                    {
+                      "type": "reaction_bonus",
+                      "situation": "to Influence rolls",
+                      "amount": 1,
+                      "per_level": true
+                    }
+                  ],
+                  "can_level": true,
+                  "levels": 2,
+                  "local_notes": "+2 до реакції й впливу (Х 41)."
+                }
+              ]
+            },
+            {
+              "id": "TTMn2r2YBaD-6OdvB",
+              "name": "Чужі голоси",
+              "local_notes": "Говориш будь-чиїм голосом.",
+              "children": [
+                {
+                  "id": "tLw-PMSfXUf6yMDBi",
+                  "name": "Mimicry",
+                  "reference": "B68,P60",
+                  "tags": [
+                    "Advantage",
+                    "Exotic",
+                    "Mental"
+                  ],
+                  "modifiers": [
+                    {
+                      "id": "mz3_wOdoGAwGPdFu7",
+                      "name": "Voice Library",
+                      "reference": "P61",
+                      "cost_adj": "50%",
+                      "disabled": true
+                    }
+                  ],
+                  "base_points": 10,
+                  "local_notes": "Підробляєш голоси (Х 68)."
+                }
+              ]
+            },
+            {
+              "id": "TBxMN0vkzC-Y9bvWn",
+              "name": "Обличчя, якому вірять",
+              "local_notes": "Свій хлопець.",
+              "children": [
+                {
+                  "id": "t81p0fvnfts2Nt4lb",
+                  "name": "Appearance (Attractive)",
+                  "local_notes": "Привабливий: +1 до реакції тих, хто тебе бачить (Х 21).",
+                  "tags": [
+                    "Advantage",
+                    "Physical"
+                  ],
+                  "reference": "B21",
+                  "base_points": 4
+                },
+                {
+                  "id": "t-Dwjfbovq0gZPFbP",
+                  "name": "Honest Face",
+                  "reference": "B101",
+                  "tags": [
+                    "Perk",
+                    "Physical"
+                  ],
+                  "base_points": 1,
+                  "features": [
+                    {
+                      "type": "conditional_modifier",
+                      "situation": "to trained Acting skill for the sole purpose of \"acting innocent\"",
+                      "amount": 1
+                    }
+                  ],
+                  "local_notes": "Тобі вірять на слово (Х 101)."
+                },
+                {
+                  "id": "tklt-ULQv0dtkMV84",
+                  "name": "Charisma",
+                  "reference": "B41",
+                  "tags": [
+                    "Advantage",
+                    "Mental"
+                  ],
+                  "points_per_level": 5,
+                  "features": [
+                    {
+                      "type": "skill_bonus",
+                      "selection_type": "skills_with_name",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "fortune-telling"
+                      },
+                      "amount": 1,
+                      "per_level": true
+                    },
+                    {
+                      "type": "skill_bonus",
+                      "selection_type": "skills_with_name",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "leadership"
+                      },
+                      "amount": 1,
+                      "per_level": true
+                    },
+                    {
+                      "type": "skill_bonus",
+                      "selection_type": "skills_with_name",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "panhandling"
+                      },
+                      "amount": 1,
+                      "per_level": true
+                    },
+                    {
+                      "type": "skill_bonus",
+                      "selection_type": "skills_with_name",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "public speaking"
+                      },
+                      "amount": 1,
+                      "per_level": true
+                    },
+                    {
+                      "type": "reaction_bonus",
+                      "situation": "from sapient being with whom you actively interact (converse, lecture, etc.)",
+                      "amount": 1,
+                      "per_level": true
+                    },
+                    {
+                      "type": "reaction_bonus",
+                      "situation": "to Influence rolls",
+                      "amount": 1,
+                      "per_level": true
+                    }
+                  ],
+                  "can_level": true,
+                  "levels": 1,
+                  "local_notes": "+1 до реакції й впливу (Х 41)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "T-wYWOPmhDYfj4T7o",
+          "name": "Вади: вибери на −20 очок",
+          "local_notes": "Познач варіанти на суму рівно −20. Число самоконтролю (CR) 12: коли вада спрацьовує, кидаєш 3d; 12 чи менше — втримався (приблизно 3 рази з 4), більше — піддався (Х 120). Можна не кидати й піддатися одразу — це добрий відіграш. Як працює кожна вада — у її примітці.",
+          "template_picker": {
+            "type": "points",
+            "qualifier": {
+              "compare": "is",
+              "qualifier": -20
+            }
+          },
+          "children": [
+            {
+              "id": "t0_Q2gfKlR720HVv-",
+              "name": "Code of Honor (Professional)",
+              "reference": "B127",
+              "local_notes": "Кодекс підрядника: не здає замовника, тримає слово за контрактом, не бере двох замовлень одне проти одного. Без кидка: ти просто так чиниш, навіть ризикуючи собою. Порушиш — у місті підуть чутки, а ГМ має право вважати це поганим відіграшем (Х 127).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "base_points": -5
+            },
+            {
+              "id": "tiTKf7jFpcnmx5CFC",
+              "name": "Sense of Duty",
+              "reference": "B153",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "modifiers": [
+                {
+                  "id": "mk2Kk_oMFyS8qpx0g",
+                  "name": "Friends and Companions",
+                  "reference": "B153",
+                  "cost_adj": "-5"
+                },
+                {
+                  "id": "moqPazObucw1W0uVR",
+                  "name": "@Small Group@",
+                  "reference": "B153",
+                  "cost_adj": "-5",
+                  "disabled": true
+                },
+                {
+                  "id": "mZFnZQFwnhJahlRGM",
+                  "name": "@Individual@",
+                  "reference": "B153",
+                  "cost_adj": "-2",
+                  "disabled": true
+                },
+                {
+                  "id": "m_j4iStiz8DgUatuf",
+                  "name": "@Large Group@",
+                  "reference": "B153",
+                  "cost_adj": "-10",
+                  "disabled": true
+                },
+                {
+                  "id": "mL5Y-L-ELsJVvmJ0E",
+                  "name": "@Entire Race@",
+                  "reference": "B153",
+                  "cost_adj": "-15",
+                  "disabled": true
+                },
+                {
+                  "id": "m5Rpc1L0cKvqNwAks",
+                  "name": "Every Living Being",
+                  "reference": "B153",
+                  "cost_adj": "-20",
+                  "disabled": true
+                }
+              ],
+              "local_notes": "Своя команда: не кине своїх на справі. Без кидка: ти не зрадиш своїх, не кинеш їх у біді й не даси їм страждати, якщо можеш допомогти (Х 153)."
+            },
+            {
+              "id": "tsNRdJ5-bqZVNLdtz",
+              "name": "Overconfidence",
+              "reference": "B148",
+              "local_notes": "Певен, що впорається з чим завгодно. Кидок самоконтролю, коли ГМ вважає, що ти обережничаєш не за характером. Провал — дієш так, ніби впораєшся. Молоді й наївні реагують на тебе +2, досвідчені — −2 (Х 148).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -5,
+              "features": [
+                {
+                  "type": "reaction_bonus",
+                  "situation": "from young or naive individuals who believe you are as good as you say you are",
+                  "amount": 2
+                },
+                {
+                  "type": "reaction_bonus",
+                  "situation": "from experienced NPCs",
+                  "amount": -2
+                }
+              ]
+            },
+            {
+              "id": "tgU_7JpwtGzDTrtUX",
+              "name": "Enemy (@Хто@)",
+              "local_notes": "Дім чи банда, яким ти зірвав справу. Пам'ятають. Перед кожною сесією ГМ кидає 3d: на 6 чи менше ворог з'являється й заважає (Х 135). Ціна: середня група (−20), з'являється на 6 чи менше (×½) = −10.",
+              "tags": [
+                "Disadvantage",
+                "Social"
+              ],
+              "reference": "B135",
+              "base_points": -10
+            },
+            {
+              "id": "tUJi7rC5AFWlNluw5",
+              "name": "Secret (@Таємниця@) — Serious Embarrassment",
+              "local_notes": "Ганебна таємниця: дізнаються — сміятимуться й перестануть наймати. Перед кожною сесією ГМ кидає 3d: на 6 чи менше таємниця загрожує вийти назовні — шантаж, свідок, доказ; у тебе є шанс її зам'яти. Якщо таємниця розкрилася, вона перетворюється на інші вади вдвічі дорожчі: ворога, лиху славу, тавро (Х 152).",
+              "tags": [
+                "Disadvantage",
+                "Social"
+              ],
+              "reference": "B152",
+              "base_points": -5
+            },
+            {
+              "id": "tInDw_Ub46d5PofLA",
+              "name": "Secret (@Таємниця@) — Utter Rejection",
+              "local_notes": "Таємниця, через яку від тебе відвернуться всі: працював на Наглядачів, здав своїх, порушив угоду дому. Перед кожною сесією ГМ кидає 3d: на 6 чи менше таємниця загрожує вийти назовні — шантаж, свідок, доказ; у тебе є шанс її зам'яти. Якщо таємниця розкрилася, вона перетворюється на інші вади вдвічі дорожчі: ворога, лиху славу, тавро (Х 152).",
+              "tags": [
+                "Disadvantage",
+                "Social"
+              ],
+              "reference": "B152",
+              "base_points": -10
+            },
+            {
+              "id": "t046PdmrT3BZ4_ZHK",
+              "name": "Compulsive Lying",
+              "reference": "B128",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -15,
+              "local_notes": "Бреше навіть тоді, коли не треба. Брешеш постійно, для красного слівця: про справи, рід, багатство. Сказати чисту правду — кидок самоконтролю; провал — брешеш, хоч би чим це скінчилося (Х 128)."
+            },
+            {
+              "id": "tQyOgvNGEKbFKOu6d",
+              "name": "Compulsive Gambling",
+              "reference": "B128",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -5,
+              "local_notes": "Гравець. Не пропускаєш жодної гри й ставки, а якщо гри немає — затіваєш сам. Утриматися — кидок самоконтролю (Х 128)."
+            },
+            {
+              "id": "tb8LhjDlXEgTPK05j",
+              "name": "Trickster",
+              "reference": "B159",
+              "local_notes": "Дурити небезпечних людей — це весело. Щодня кидок самоконтролю. Провал — мусиш розіграти небезпечну ціль: вправного бійця, чудовисько, цілу групу. Утримався — завтра кидок з −1, і так, доки не зірвешся (Х 159).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -15
+            },
+            {
+              "id": "tv_TpYNKWXdCYqM8O",
+              "name": "Greed",
+              "reference": "B137",
+              "local_notes": "Гроші вирішують усе. Кидок самоконтролю щоразу, коли на кону гроші: плата за чесну роботу, здобич, крадене чи просто принада. Провал — робиш усе, щоб їх отримати. Вороги можуть ловити тебе на цьому (Х 137).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -15
+            },
+            {
+              "id": "tM4_Nld-uQTVIldeu",
+              "name": "Lecherousness",
+              "reference": "B142",
+              "local_notes": "Не може пройти повз гарне обличчя. Кидок самоконтролю за будь-якого не мимобіжного спілкування з привабливою людиною (−5, якщо вона вродлива; −10, якщо дуже вродлива). Провал — заграєш щосили (Х 142).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -15
+            },
+            {
+              "id": "tDtSnb6F7F3bUua3m",
+              "name": "Selfish",
+              "reference": "B153",
+              "local_notes": "Себе любить найбільше. Кидок самоконтролю, коли тебе явно обійшли чи зачепили. Провал — зриваєшся на кривдникові, як при Bad Temper (Х 153).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -5,
+              "features": [
+                {
+                  "type": "reaction_bonus",
+                  "situation": "from others when your Selfishness surfaces",
+                  "amount": -3
+                }
+              ]
+            },
+            {
+              "id": "ta0uXNFiTGgWFgdi7",
+              "name": "Impulsiveness",
+              "reference": "B139",
+              "local_notes": "Спершу робить, потім думає. Кидок самоконтролю, коли розумніше почекати й подумати. Провал — дієш одразу (Х 139).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -10
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "SGa-WDVsUg7ApAREW",
+      "name": "Шахрай",
+      "local_notes": "Шахрай",
+      "children": [
+        {
+          "id": "sZ7FGSKEUlO_DvHje",
+          "name": "Acting",
+          "reference": "B174",
+          "tags": [
+            "Social",
+            "Spy"
+          ],
+          "difficulty": "iq/a",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Performance"
+              },
+              "modifier": -2
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Public Speaking"
+              },
+              "modifier": -5
+            }
+          ],
+          "points": 4,
+          "local_notes": "Грати роль, тримати обличчя."
+        },
+        {
+          "id": "siG2tubtlcZM2aeqT",
+          "name": "Gambling",
+          "reference": "B197",
+          "tags": [
+            "Criminal",
+            "Social",
+            "Street"
+          ],
+          "difficulty": "iq/a",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Mathematics"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Statistics"
+              },
+              "modifier": -5
+            }
+          ],
+          "points": 2,
+          "local_notes": "Кості й карти."
+        },
+        {
+          "id": "sRkHQMOrxuyKIjor1",
+          "name": "Sleight of Hand",
+          "reference": "B221",
+          "tags": [
+            "Arts",
+            "Criminal",
+            "Entertainment",
+            "Street"
+          ],
+          "difficulty": "dx/h",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Filch"
+              },
+              "modifier": -5
+            }
+          ],
+          "points": 2,
+          "local_notes": "Карта в рукаві, монета за вухом."
+        },
+        {
+          "id": "S7z1cA8YS4iClsiHD",
+          "name": "Зброя самозахисту: вибери одну (2 очки)",
+          "local_notes": "Не твоє ремесло, але без неї на справу не ходять.",
+          "template_picker": {
+            "type": "count",
+            "qualifier": {
+              "compare": "is",
+              "qualifier": 1
+            }
+          },
+          "children": [
+            {
+              "id": "sPVIIJnVXqErbA55Z",
+              "name": "Knife",
+              "reference": "B208",
+              "tags": [
+                "Combat",
+                "Melee Combat",
+                "Weapon"
+              ],
+              "difficulty": "dx/e",
+              "defaults": [
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Force Sword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Main-Gauche"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Shortsword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "dx",
+                  "modifier": -4
+                }
+              ],
+              "points": 2,
+              "local_notes": "Ніж."
+            },
+            {
+              "id": "sXJhhTRdPT67kfDIt",
+              "name": "Staff",
+              "reference": "B208",
+              "tags": [
+                "Combat",
+                "Melee Combat",
+                "Weapon"
+              ],
+              "difficulty": "dx/a",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -5
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Polearm"
+                  },
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Spear"
+                  },
+                  "modifier": -2
+                }
+              ],
+              "points": 2,
+              "local_notes": "Палиця чи ціпок."
+            },
+            {
+              "id": "sQ4aWfv8lG0z3JjT_",
+              "name": "Smallsword",
+              "reference": "B208",
+              "tags": [
+                "Combat",
+                "Melee Combat",
+                "Weapon"
+              ],
+              "difficulty": "dx/a",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -5
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Shortsword"
+                  },
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Main-Gauche"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Rapier"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Saber"
+                  },
+                  "modifier": -3
+                }
+              ],
+              "points": 2,
+              "local_notes": "Легкий клинок, як у знаті."
+            },
+            {
+              "id": "sE2u5XrBbB3Y2TiGf",
+              "name": "Crossbow",
+              "reference": "B186",
+              "tags": [
+                "Combat",
+                "Ranged Combat",
+                "Weapon"
+              ],
+              "difficulty": "dx/e",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                }
+              ],
+              "points": 2,
+              "local_notes": "Арбалет."
+            },
+            {
+              "id": "saUu6CLvymWsbR6Bj",
+              "name": "Вогнепальна зброя",
+              "reference": "B179,B205",
+              "tags": [
+                "Combat",
+                "Ranged Combat",
+                "Weapon"
+              ],
+              "difficulty": "dx/e",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Вогнепальна зброя"
+                  },
+                  "specialization": {
+                    "compare": "is",
+                    "qualifier": "Вогнемет"
+                  },
+                  "modifier": -4
+                }
+              ],
+              "points": 2,
+              "local_notes": "Вогняний пістоль ДаЯлтів. Зброя за підпискою: без угоди з майстернею ДаЯлтів пістоля в тебе немає.",
+              "specialization": "Пістоль"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    {
+      "id": "E1SOWbvlUdg2pvDes",
+      "description": "Набір: Шахрай",
+      "reference": "Дайко-Даверк",
+      "quantity": 1,
+      "local_notes": "Стартовий набір архетипу, близько 110 совранів.",
+      "children": [
+        {
+          "id": "eEeYExayAFpxrKn3l",
+          "description": "Кості й колода",
+          "reference": "Дайко-Даверк",
+          "tech_level": "4",
+          "tags": [
+            "Дайко-Даверк"
+          ],
+          "base_value": "10",
+          "base_weight": "0.2 lb",
+          "quantity": 1,
+          "local_notes": "Чесні й не дуже."
+        },
+        {
+          "id": "eo-adQLTFNzaCepHK",
+          "description": "Пристойний одяг",
+          "reference": "B266",
+          "tags": [
+            "Clothing"
+          ],
+          "base_value": "60",
+          "base_weight": "2 lb",
+          "quantity": 1,
+          "equipped": true
+        },
+        {
+          "id": "e_zfK1XEXrKDdXYvp",
+          "description": "Малий ніж",
+          "reference": "B272",
+          "tech_level": "0",
+          "tags": [
+            "Melee Weapon",
+            "Missile Weapon"
+          ],
+          "base_value": "30",
+          "base_weight": "0.5 lb",
+          "weapons": [
+            {
+              "id": "WMCCHi8eyn3XLrvFj",
+              "sv": 1,
+              "damage": {
+                "type": "cut",
+                "st": "sw",
+                "base": "-3"
+              },
+              "strength": "5",
+              "usage": "Swung",
+              "reach": "C,1",
+              "parry": "-1",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Knife"
+                  }
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Force Sword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Main-Gauche"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Shortsword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Sword!"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "WTm-D4CNwCmu3kLgE",
+              "sv": 1,
+              "damage": {
+                "type": "imp",
+                "st": "thr",
+                "base": "-1"
+              },
+              "strength": "5",
+              "usage": "Thrust",
+              "reach": "C",
+              "parry": "-1",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Knife"
+                  }
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Force Sword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Main-Gauche"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Shortsword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Sword!"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "WFMf9TAp8QbO-ZSnw",
+              "sv": 1,
+              "damage": {
+                "type": "imp",
+                "st": "thr",
+                "base": "-1"
+              },
+              "strength": "5",
+              "usage": "Thrown",
+              "range": "x0.5/x1",
+              "rate_of_fire": "1",
+              "shots": "T",
+              "bulk": "-1",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Thrown Weapon"
+                  },
+                  "specialization": {
+                    "compare": "is",
+                    "qualifier": "Knife"
+                  }
+                }
+              ]
+            }
+          ],
+          "quantity": 1
+        },
+        {
+          "id": "eh8HS6SdiZqWUbZ0e",
+          "description": "Гаманець",
+          "reference": "B288",
+          "tech_level": "1",
+          "tags": [
+            "Camping and Survival Gear"
+          ],
+          "base_value": "10",
+          "base_weight": "0.2 lb",
+          "prereqs": {
+            "type": "prereq_list",
+            "all": true,
+            "prereqs": [
+              {
+                "type": "contained_weight_prereq",
+                "has": true,
+                "qualifier": {
+                  "compare": "at_most",
+                  "qualifier": "1 lb"
+                }
+              }
+            ]
+          },
+          "quantity": 1
+        }
+      ]
+    }
+  ]
+}

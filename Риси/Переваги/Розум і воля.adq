@@ -1,0 +1,433 @@
+{
+  "file_type": "trait_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "t_1yEKbdbuoVXPwy7",
+      "name": "Animal Empathy",
+      "reference": "B40,P48",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mAoSFPxHAi64S-OKQ",
+          "name": "Remote",
+          "reference": "P48",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mUR2RspwUrBZQ31Ik",
+          "name": "Specialized",
+          "reference": "B87",
+          "local_notes": "All aquatic animals",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "mg-NNtvfRKLUWj8mM",
+          "name": "Specialized",
+          "reference": "B87",
+          "local_notes": "All land animals",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "mQmjlHC-4rYZrOjJs",
+          "name": "Specialized",
+          "reference": "B87",
+          "local_notes": "@One class: Mammals, Birds, etc.@",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "my_MyLp_6plkF1s5-",
+          "name": "Specialized",
+          "reference": "B87",
+          "local_notes": "@One family: Felines, Parrots, etc.@",
+          "cost_adj": "-60%",
+          "disabled": true
+        },
+        {
+          "id": "mviV5D3NSJnUtapFF",
+          "name": "Specialized",
+          "reference": "B87",
+          "local_notes": "@One species: House Cats, Macaws, etc.@",
+          "cost_adj": "-80%",
+          "disabled": true
+        }
+      ],
+      "base_points": 5
+    },
+    {
+      "id": "t37N94BSnv3To2TOj",
+      "name": "Common Sense",
+      "reference": "B43,P45",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mGu0LPixH94BC4eYj",
+          "name": "Concious",
+          "reference": "P45",
+          "cost_adj": "50%",
+          "disabled": true
+        }
+      ],
+      "base_points": 10
+    },
+    {
+      "id": "t_6IT4jYh89z3toDa",
+      "name": "Eidetic Memory",
+      "reference": "B51",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "my2_jtxQOeKtSJYHD",
+          "name": "Photographic",
+          "reference": "B51",
+          "cost_adj": "5",
+          "disabled": true
+        }
+      ],
+      "base_points": 5
+    },
+    {
+      "id": "tl7Tp3mlGCB1bgvyy",
+      "name": "Empathy",
+      "reference": "B51,P48",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mWx9BkCINuLueae0q",
+          "name": "Remote",
+          "reference": "P48",
+          "cost_adj": "50%",
+          "disabled": true
+        }
+      ],
+      "base_points": 15,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "detect lies"
+          },
+          "amount": 3
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "fortune-telling"
+          },
+          "amount": 3
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "psychology"
+          },
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "id": "tQK7B33oi_u5SPOha",
+      "name": "Empathy (Sensitive)",
+      "reference": "B51",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mOtffapSia795acVO",
+          "name": "Remote",
+          "reference": "P48",
+          "cost_adj": "50%",
+          "disabled": true
+        }
+      ],
+      "base_points": 5,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "detect lies"
+          },
+          "amount": 1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "fortune-telling"
+          },
+          "amount": 1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "psychology"
+          },
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "tiUXvuhljJvh6D97M",
+      "name": "Fearlessness",
+      "reference": "B55,MA44",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Fearfulness"
+            }
+          }
+        ]
+      },
+      "points_per_level": 2,
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "fright_check",
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "t61NI8xlM-5mkhY6P",
+      "name": "Gadgeteer",
+      "reference": "B57",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mF2kwWwTKVIST1fTU",
+          "name": "Quick",
+          "reference": "B57",
+          "cost_adj": "25",
+          "disabled": true
+        }
+      ],
+      "base_points": 25
+    },
+    {
+      "id": "tK_VTFzsyzuXX_ert",
+      "name": "Gizmo",
+      "reference": "B57,MA45",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "twRFfqZXopJ0hItlF",
+      "name": "Indomitable",
+      "reference": "B60",
+      "local_notes": "Impossible to influence through ordinary words or actions",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "base_points": 15
+    },
+    {
+      "id": "toGltcFWhkhFnlnUd",
+      "name": "Intuition",
+      "reference": "B63,P56",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mDSF3eIHxJx_Jd4LA",
+          "name": "Inspired",
+          "reference": "P56",
+          "cost_adj": "100%",
+          "disabled": true
+        }
+      ],
+      "base_points": 15
+    },
+    {
+      "id": "tPqO8fSTwSbMmy6rE",
+      "name": "Lightning Calculator",
+      "reference": "B66",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mBIZ4cSD_QLjoJ4qr",
+          "name": "Intuitive Mathematician",
+          "reference": "B66",
+          "cost_adj": "3",
+          "disabled": true
+        }
+      ],
+      "base_points": 2
+    },
+    {
+      "id": "th0CQE4781Y6P28se",
+      "name": "Photographic Memory",
+      "reference": "DFA48",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "base_points": 10
+    },
+    {
+      "id": "tjbV2LRxmlCilLp8F",
+      "name": "Plant Empathy",
+      "reference": "B75,P48",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mBTaL3ceDW8Wpolqz",
+          "name": "Remote",
+          "reference": "P48",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mcA1eROISExcGcekg",
+          "name": "Specialized",
+          "reference": "P77",
+          "local_notes": "All terrestrial plants",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "mfGsbagciY4XzeQ6z",
+          "name": "Specialized",
+          "reference": "P77",
+          "local_notes": "All aquatic plants",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "mvz7uZ2BZLyxJHwGa",
+          "name": "Specialized",
+          "reference": "P77",
+          "local_notes": "@Large Subset: Herbs, Trees@",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "m31VGDmqy6rxUM27E",
+          "name": "Specialized",
+          "reference": "P77",
+          "local_notes": "@Small Subset: Evergreens, Medicinals@",
+          "cost_adj": "-60%",
+          "disabled": true
+        }
+      ],
+      "base_points": 5
+    },
+    {
+      "id": "tFDR8Oni-siQWT5yV",
+      "name": "Single-Minded",
+      "reference": "B85",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "base_points": 5,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to rolls for any lengthy mental task you concentrate on to the exclusion of other activities, if the GM feels such focus would be beneficial",
+          "amount": 3
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "to all rolls to notice interruptions while obsessed with a task",
+          "amount": -5
+        }
+      ]
+    },
+    {
+      "id": "tfj6Ryq0wM1j6GTDp",
+      "name": "Unfazeable",
+      "reference": "B95",
+      "local_notes": "Exempt from fright checks. Reaction modifiers do not affect you.",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mZ-fag4Ofpy88z8Bz",
+          "name": "Familiar Horrors",
+          "reference": "H20",
+          "cost_adj": "-50%",
+          "disabled": true
+        }
+      ],
+      "base_points": 15
+    },
+    {
+      "id": "tsmXWd-V51AieQ12F",
+      "name": "Versatile",
+      "reference": "B96",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "base_points": 5,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "on any task that requires creativity or invention, including most rolls against Artist skill and all Engineer rolls for new inventions",
+          "amount": 1
+        }
+      ]
+    }
+  ]
+}

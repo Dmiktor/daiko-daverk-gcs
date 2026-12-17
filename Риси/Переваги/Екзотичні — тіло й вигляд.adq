@@ -1,0 +1,1125 @@
+{
+  "file_type": "trait_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "tVYYAMEv8KhY8cVIT",
+      "name": "Alternate Form (@Form@)",
+      "reference": "B83",
+      "local_notes": "<script>entity.exists ? \"\" : \"Set levels equal to how much more the form costs than your base form, if it's your most expensive form\"</script>",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "msEXFP9jELg27IiPT",
+          "name": "Only one alternate form",
+          "reference": "B84",
+          "reference_highlight": "If you have a single Alternate Form",
+          "cost_adj": "-10%",
+          "affects": "levels_only",
+          "disabled": true
+        },
+        {
+          "id": "muxMYupCwGFB21Xp1",
+          "name": "Cosmetic",
+          "reference": "B84",
+          "cost_adj": "-50%",
+          "affects": "base_only",
+          "disabled": true
+        },
+        {
+          "id": "mAr0qq386RQbPlSNv",
+          "name": "Absorptive Change",
+          "reference": "P75",
+          "local_notes": "@Level of Absorptive Change. 1 None, 2, Light, 3, Medium, 4, Heavy, 5, Extra Heavy@",
+          "cost_adj": "5%",
+          "affects": "base_only",
+          "levels": 1,
+          "disabled": true
+        },
+        {
+          "id": "mshJXNFpg_FizyhzH",
+          "name": "Active Change",
+          "reference": "P75",
+          "cost_adj": "20%",
+          "affects": "base_only",
+          "disabled": true
+        },
+        {
+          "id": "mgrkrTx8Dx5ujKaf8",
+          "name": "Non-Reciprocal Damage",
+          "reference": "P75",
+          "cost_adj": "50%",
+          "affects": "base_only",
+          "disabled": true
+        },
+        {
+          "id": "msWbGUTtVDRig8tTh",
+          "name": "Once On, Stays On",
+          "reference": "P75",
+          "cost_adj": "50%",
+          "affects": "base_only",
+          "disabled": true
+        },
+        {
+          "id": "mucylWenfRO2VROin",
+          "name": "Reciprocal Rest",
+          "reference": "P75",
+          "cost_adj": "30%",
+          "affects": "base_only",
+          "disabled": true
+        },
+        {
+          "id": "mOVZdM9iL_xKD-UgG",
+          "name": "Projected Form",
+          "reference": "P75",
+          "cost_adj": "-50%",
+          "affects": "base_only",
+          "disabled": true
+        },
+        {
+          "id": "mwh6cdHnH7kKJvliE",
+          "name": "Takes Extra Time",
+          "reference": "B115",
+          "cost_adj": "-10%",
+          "affects": "base_only",
+          "levels": 1,
+          "disabled": true
+        }
+      ],
+      "base_points": 15,
+      "points_per_level": 1,
+      "can_level": true
+    },
+    {
+      "id": "tdJ1VhBILMesLAyLM",
+      "name": "Arm DX",
+      "reference": "B40",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mkc0i_Ij7XnrkXl7N",
+          "name": "Only one arm",
+          "reference": "B40",
+          "local_notes": "@Which@",
+          "cost_adj": "-4",
+          "affects": "levels_only",
+          "disabled": true
+        },
+        {
+          "id": "m08QKjdzuC8_qgHvE",
+          "name": "No fine manipulators",
+          "reference": "B145",
+          "cost_adj": "-40%",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 16,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tDEMhvRxSyy13QTVY",
+      "name": "Arm ST",
+      "reference": "B40",
+      "local_notes": "Only applies to efforts to lift, throw, or attack with those arms or hands. If a task requires multiple hands and they don't have the same ST, use the average ST.",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "m3ZZjcsxFbG0Rn9Fa",
+          "name": "No fine manipulators",
+          "reference": "B145",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "ml7psvlicCvTd26G8",
+          "name": "Only one arm",
+          "reference": "B40",
+          "local_notes": "@Which@",
+          "cost_adj": "-2",
+          "affects": "levels_only",
+          "disabled": true
+        },
+        {
+          "id": "mGpnygmmmMlCfCBqD",
+          "name": "Three arms",
+          "reference": "B40",
+          "cost_adj": "3",
+          "affects": "levels_only",
+          "disabled": true
+        },
+        {
+          "id": "mx3xS9JeU6MbqayUv",
+          "name": "Size",
+          "cost_adj": "-10%",
+          "levels": 1,
+          "disabled": true
+        }
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "t9tVOo1Y8Rvp1Pr_e",
+      "name": "Chameleon",
+      "reference": "B41,P43",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mtZjgWlhC5h9ETXex",
+          "name": "Extended",
+          "reference": "B41",
+          "local_notes": "@Sense@",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "mw_gP32i_j3PUGJtn",
+          "name": "Always On",
+          "reference": "B41",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mAGoIHcy1O2Na43sD",
+          "name": "Controllable",
+          "reference": "P43",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "mPu2m_I1eJPjexxID",
+          "name": "Dynamic",
+          "reference": "P43",
+          "cost_adj": "40%",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tvFoA9LBRjw9k3uNZ",
+      "name": "Duplication",
+      "reference": "B50,P48",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "muO0SNujNgLKdMOIE",
+          "name": "Duplicated Gear",
+          "reference": "B51",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "m4gGmJZN8ZvpWyq7l",
+          "name": "No Sympathetic Injury",
+          "reference": "B51",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "mXmdMyQMVY4UA1N5k",
+          "name": "Digital",
+          "reference": "B51",
+          "cost_adj": "-60%",
+          "disabled": true
+        },
+        {
+          "id": "mubfY0HJNW-d1B1_e",
+          "name": "Shared Resources",
+          "reference": "B51",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "mXWAhbvhJT5Xexl6r",
+          "name": "Construct",
+          "reference": "P48",
+          "cost_adj": "60%",
+          "disabled": true
+        },
+        {
+          "id": "mH4mwLa3vVyQ-9ryz",
+          "name": "Sequential",
+          "reference": "P48",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "mlozSTIrVol47kFuy",
+          "name": "Multiplication",
+          "reference": "SU26",
+          "cost_adj": "20%",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 35,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tjwqLmTWFfK0hVlsO",
+      "name": "Extra Arm",
+      "reference": "B53",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "m3Heveinx1g7mxyaO",
+          "name": "Extra-Flexible",
+          "reference": "B53",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "maswWucIj1IInrySE",
+          "name": "Long",
+          "reference": "B53",
+          "cost_adj": "100%",
+          "levels": 1,
+          "disabled": true
+        },
+        {
+          "id": "mJiFFTxlB0RHS41nV",
+          "name": "Foot Manipulators",
+          "reference": "B53",
+          "cost_adj": "-30%",
+          "disabled": true
+        },
+        {
+          "id": "mlOsgoq5FPmlIroKV",
+          "name": "No Physical Attack",
+          "reference": "B53",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mXFUnWFXlwdnmeCQe",
+          "name": "Short",
+          "reference": "B53",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mHDNAIB8kYZLx5lO6",
+          "name": "Weak",
+          "reference": "B53",
+          "local_notes": "Half body ST",
+          "cost_adj": "-25%",
+          "disabled": true
+        },
+        {
+          "id": "mBnuqpPh2G2w5tkyG",
+          "name": "Weak",
+          "reference": "B53",
+          "local_notes": "Quarter body ST",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mb3zUFBQm9XAdm5NE",
+          "name": "Weapon Mount",
+          "reference": "B53",
+          "cost_adj": "-80%",
+          "disabled": true
+        },
+        {
+          "id": "mW4koiCTlr5r2-dHn",
+          "name": "No Grasping Hand",
+          "reference": "MATG28",
+          "cost_adj": "-40%",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 10,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tFpkKOdUWECka0m0B",
+      "name": "Extra Head",
+      "reference": "B54",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mMnE3Hhn9n9epoQun",
+          "name": "Extraneous",
+          "reference": "B54",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mPTSpYtw8h9dYUTjB",
+          "name": "Long",
+          "reference": "FUR12",
+          "reference_highlight": "the Long modifier",
+          "cost_adj": "+20%",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 15,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tMe529UYliNqxNzaK",
+      "name": "Extra Legs",
+      "reference": "B54",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "m-A5xDshGK01waEMw",
+          "name": "@3 or 4@",
+          "reference": "B54",
+          "cost_adj": "5",
+          "disabled": true
+        },
+        {
+          "id": "mBSt5viBAH9u4LGZF",
+          "name": "@5 or 6@",
+          "reference": "B55",
+          "cost_adj": "10",
+          "disabled": true
+        },
+        {
+          "id": "mHPxaZ3kixqHIpO_P",
+          "name": "@7+@",
+          "reference": "B55",
+          "cost_adj": "15",
+          "disabled": true
+        },
+        {
+          "id": "mlZcy-xo-ZZSFDbZB",
+          "name": "Long",
+          "reference": "B55",
+          "cost_adj": "100%",
+          "levels": 1,
+          "disabled": true
+        },
+        {
+          "id": "myPGmKU1Dm29m1NYn",
+          "name": "Cannot Kick",
+          "reference": "B55",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mcgVVfWVD7lj5U24d",
+          "name": "Extra Flexible",
+          "reference": "MATG27",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "m9HCRtRC8cTf2aeJL",
+          "name": "Prehensile Feet",
+          "reference": "MATG28",
+          "cost_adj": "20%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tW45GKCVdMQknNlT-",
+      "name": "Extra Mouth",
+      "reference": "B55",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tMi_v3d9VVpXQqOxT",
+      "name": "Gills",
+      "reference": "DFM11",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "m6SvAOQ3Wv3WqBk9J",
+          "name": "Suffocates out of Water",
+          "reference": "DFM11",
+          "cost_adj": "-10",
+          "disabled": true
+        }
+      ],
+      "base_points": 10
+    },
+    {
+      "id": "tFXiVXaEAKTsvL9O9",
+      "name": "Growth",
+      "reference": "B58,P50",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mx9_Tywhs8TBsZiqV",
+          "name": "Cosmetic",
+          "reference": "FUR31, B84",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "m113muSo_23kC5NC7",
+          "name": "Maximum Size Only",
+          "reference": "B58",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 10,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tLkIztB095ASwaQmW",
+      "name": "Hermaphromorph",
+      "reference": "B59",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": 5
+    },
+    {
+      "id": "tJESg9NRZx8By-W-U",
+      "name": "Invisibility",
+      "reference": "B63,P56",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "miHIGMDYUNH96Zubz",
+          "name": "Affects Machines",
+          "reference": "B63",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mMcDlDDewMzBhiExl",
+          "name": "Can Carry Objects",
+          "reference": "B63",
+          "local_notes": "Up to No Encumbrance",
+          "cost_adj": "10%",
+          "disabled": true
+        },
+        {
+          "id": "mkqdA1t8DP1Py3asR",
+          "name": "Can Carry Objects",
+          "reference": "B63",
+          "local_notes": "Up to Light Encumbrance",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "m21AbnV8hQyzClqUo",
+          "name": "Can Carry Objects",
+          "reference": "B63",
+          "local_notes": "Up to Medium Encumbrance",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "m4TaKon5xNu0Vqzag",
+          "name": "Can Carry Objects",
+          "reference": "B63",
+          "local_notes": "Up to Heavy Encumbrance",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mCwJDoSI0zyADwJ_q",
+          "name": "Extended",
+          "reference": "B63",
+          "local_notes": "@Type@",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "mdhMxXhz-jj2WcnUT",
+          "name": "Switchable",
+          "reference": "B63",
+          "cost_adj": "10%",
+          "disabled": true
+        },
+        {
+          "id": "mlgkAAayyRSeKlao4",
+          "name": "Usually On",
+          "reference": "B63",
+          "local_notes": "Turning visible costs 1 FP per second",
+          "cost_adj": "5%",
+          "disabled": true
+        },
+        {
+          "id": "mgzys3e1queHPVA9w",
+          "name": "Machines Only",
+          "reference": "B63",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mjgiYBfiuJz6HQEe7",
+          "name": "Substantial Only",
+          "reference": "B63",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mm8OOcQIbwIkJ8BxI",
+          "name": "Visible Reflection",
+          "reference": "B63",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "m2TABNet9I_-Vwsl5",
+          "name": "Visible Shadow",
+          "reference": "B63",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mcRQLX5zkNBaD3n5E",
+          "name": "Fringe",
+          "reference": "P56",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ],
+      "base_points": 40
+    },
+    {
+      "id": "tAM4iTQRoVRIroW-D",
+      "name": "Mimicry",
+      "reference": "B68,P60",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mW48x4xlgJhYJL-Uf",
+          "name": "Voice Library",
+          "reference": "P61",
+          "cost_adj": "50%",
+          "disabled": true
+        }
+      ],
+      "base_points": 10
+    },
+    {
+      "id": "tIH7setnowyXvMSZF",
+      "name": "Morph",
+      "reference": "B84",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mMbs5ysmkTLERAEIT",
+          "name": "Unlimited",
+          "reference": "B85",
+          "cost_adj": "50%",
+          "affects": "base_only",
+          "disabled": true
+        },
+        {
+          "id": "mYHGfWlWfv0yMxP6a",
+          "name": "Cosmetic",
+          "reference": "B85",
+          "cost_adj": "-50%",
+          "affects": "base_only",
+          "disabled": true
+        },
+        {
+          "id": "mWS2Ve_7wNpWi0jzD",
+          "name": "Retains Shape",
+          "reference": "B85",
+          "cost_adj": "-20%",
+          "affects": "base_only",
+          "disabled": true
+        },
+        {
+          "id": "m4633oPktYWtZ5yG8",
+          "name": "Mass Conservation",
+          "reference": "B85",
+          "cost_adj": "-20%",
+          "affects": "base_only",
+          "disabled": true
+        },
+        {
+          "id": "mMLW2XwQ3SH5KXLtJ",
+          "name": "Active Change",
+          "reference": "P75",
+          "cost_adj": "20%",
+          "affects": "base_only",
+          "disabled": true
+        },
+        {
+          "id": "mZvaJe508aebEqL-T",
+          "name": "Improvised Forms",
+          "reference": "P75",
+          "cost_adj": "100%",
+          "affects": "base_only",
+          "disabled": true
+        },
+        {
+          "id": "mdQ0mBdelu9aSk6CV",
+          "name": "Cosmic (For Improvised Forms)",
+          "reference": "P75",
+          "cost_adj": "50%",
+          "affects": "base_only",
+          "disabled": true
+        },
+        {
+          "id": "mbMcr6cXWBx9-kPce",
+          "name": "No Memorization Required",
+          "reference": "P75",
+          "cost_adj": "50%",
+          "affects": "base_only",
+          "disabled": true
+        },
+        {
+          "id": "mOJoH6ODk0RXdleJ0",
+          "name": "Cannot Memorize Forms",
+          "reference": "P75",
+          "cost_adj": "-50%",
+          "affects": "base_only",
+          "disabled": true
+        },
+        {
+          "id": "mQNj7URxM3Aiosf3w",
+          "name": "Flawed",
+          "reference": "P75",
+          "cost_adj": "-10%",
+          "affects": "base_only",
+          "disabled": true
+        },
+        {
+          "id": "mgrfFnorlKOqXydCt",
+          "name": "Unliving Forms Only",
+          "reference": "P75",
+          "affects": "base_only",
+          "disabled": true
+        }
+      ],
+      "base_points": 100,
+      "points_per_level": 1,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tggb_NZ6amvehkoov",
+      "name": "Payload",
+      "reference": "B74",
+      "local_notes": "<script>\nif(entity.exists) {\n  measure.formatWeight(\n    self.level * entity.encumbrance.basicLift / 10,\n    entity.displayWeightUnits,\n  )\n} else {\n  \"Payload will be calculated when added to a character sheet\"\n}\n</script>",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mLySMFGAcmjQKddwe",
+          "name": "Exposed",
+          "reference": "B74",
+          "cost_adj": "-50%",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 1,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tn6VkQlV4J3-LoFSE",
+      "name": "Shadow Form",
+      "reference": "B83,P73",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mCa5Bu8Z5vky2dD02",
+          "name": "Can Carry Objects",
+          "reference": "B83",
+          "local_notes": "Up to No Encumbrance",
+          "cost_adj": "10%",
+          "disabled": true
+        },
+        {
+          "id": "mCSyeYQtTPnMZMRxp",
+          "name": "Can Carry Objects",
+          "reference": "B83",
+          "local_notes": "Up to Light Encumbrance",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "mv7_rrndRpOHnCjTC",
+          "name": "Can Carry Objects",
+          "reference": "B83",
+          "local_notes": "Up to Medium Encumbrance",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mQL4KdmTlAABG8zhT",
+          "name": "Can Carry Objects",
+          "reference": "B83",
+          "local_notes": "Up to Heavy Encumbrance",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mNxcAqsME4G8B_U79",
+          "name": "3-D Movement",
+          "reference": "P74",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "mdEorrPMEOvHm47GZ",
+          "name": "Light Insensitive",
+          "reference": "P74",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "m4KTGnz7s9Kd-d1cZ",
+          "name": "Finite Thickness",
+          "reference": "P74",
+          "cost_adj": "-50%",
+          "disabled": true
+        }
+      ],
+      "base_points": 50
+    },
+    {
+      "id": "tAIzXPSvl2Lsw6Nmn",
+      "name": "Shapeshifting",
+      "reference": "B83,P74",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "msuf1f16tlyjnTA_5",
+          "name": "Cannot Memorize Forms",
+          "reference": "H18",
+          "local_notes": "Only for Morph.",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mBxl9Kx5oe4NXum8w",
+          "name": "Flawed",
+          "reference": "H18",
+          "local_notes": "Only for Morph. Flawed is mutually incompatible with Cosmetic.",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "m-mQUk1aqbeQkcSZt",
+          "name": "Needs Sample",
+          "reference": "H18",
+          "local_notes": "Only for Morph. You must touch the target.",
+          "cost_adj": "-5%",
+          "disabled": true
+        },
+        {
+          "id": "m4hRzOEcnEtVmhBp3",
+          "name": "Needs Sample",
+          "reference": "H18",
+          "local_notes": "Only for Morph. You must obtain a drop of blood, hair sample, etc. from the target.",
+          "cost_adj": "-15%",
+          "disabled": true
+        },
+        {
+          "id": "mOL_oO_xhwhmFWwXx",
+          "name": "Needs Sample",
+          "reference": "H18",
+          "local_notes": "Only for Morph. You must eat the entire target.",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "m5R5fGW1qJJP-USw_",
+          "name": "Projected Form",
+          "reference": "H19",
+          "local_notes": " Only for Alternate Form.",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "m-EGNMKrJw2yhXGvP",
+          "name": "Skinbound",
+          "reference": "H19",
+          "local_notes": "Only for Alternate Form.",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tQ5-he5i96arw3-q0",
+      "name": "Shrinking",
+      "reference": "B85,P75",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mEr2b0wj5YrWtKPFD",
+          "name": "Affects Others",
+          "reference": "B85",
+          "local_notes": "One other person",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mrcIdELr2PHhawTsP",
+          "name": "Affects Others",
+          "reference": "B85",
+          "local_notes": "Two other people",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mejE7EpqxuTMdtUvt",
+          "name": "Affects Others",
+          "reference": "B85",
+          "local_notes": "Three other people",
+          "cost_adj": "150%",
+          "disabled": true
+        },
+        {
+          "id": "m-1piqXzRECrayhTj",
+          "name": "Affects Others",
+          "reference": "B85",
+          "local_notes": "Four other people",
+          "cost_adj": "200%",
+          "disabled": true
+        },
+        {
+          "id": "mbU3faE2j34w1mxTN",
+          "name": "Can Carry Objects",
+          "reference": "B85",
+          "local_notes": "Up to No Encumbrance",
+          "cost_adj": "10%",
+          "disabled": true
+        },
+        {
+          "id": "mxyv2ExqjlpT0EShw",
+          "name": "Can Carry Objects",
+          "reference": "B85",
+          "local_notes": "Up to Light Encumbrance",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "mLn-r7hgW3xKyPShO",
+          "name": "Can Carry Objects",
+          "reference": "B85",
+          "local_notes": "Up to Medium Encumbrance",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mEFZPJb9VgiA1ouXT",
+          "name": "Can Carry Objects",
+          "reference": "B85",
+          "local_notes": "Up to Heavy Encumbrance",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "m0oZJdTY5EDF1qEz1",
+          "name": "Cosmetic",
+          "reference": "FUR31, B84",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mDJ1pSgC2oHWWAN_a",
+          "name": "Full Damage",
+          "reference": "B85",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "m2nJHJVuTJfnSYYGq",
+          "name": "Full DR",
+          "reference": "B85",
+          "cost_adj": "30%",
+          "disabled": true
+        },
+        {
+          "id": "m7cH14coTzz2N0iKx",
+          "name": "Full HP",
+          "reference": "B85",
+          "cost_adj": "30%",
+          "disabled": true
+        },
+        {
+          "id": "mUBNKamzwS4XvdWsG",
+          "name": "Full Move",
+          "reference": "B85",
+          "cost_adj": "30%",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "t-VDL6dPlvSjBGqGD",
+      "name": "Silence",
+      "reference": "B85,P76",
+      "local_notes": "Bonuses help only when hearing is the only sense that can be used to detect you.",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mThzIW93fbSDnl4OU",
+          "name": "Dynamic",
+          "reference": "P76",
+          "cost_adj": "40%",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 5,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to Stealth when you are perfectly motionless",
+          "amount": 2,
+          "per_level": true
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "to Stealth if moving (even in armor, etc.)",
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tGWYrsFvqAW_xeMPZ",
+      "name": "Stretching",
+      "reference": "B88,P78",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "m9mE-i7P-JHZv7Dou",
+          "name": "Force Extension",
+          "reference": "P78",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mmzZysyk7rHqE-pjZ",
+          "name": "Limited",
+          "reference": "P78",
+          "local_notes": "Arms Only",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "ml07BkcYc7JIj5cr4",
+          "name": "Limited",
+          "reference": "P78",
+          "local_notes": "Legs Only",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "m9TSr4Uw21G5HX2yt",
+          "name": "Limited",
+          "reference": "P78",
+          "local_notes": "@Single Limb@",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "mA-ZldTVrRPDwjvOn",
+          "name": "Limited",
+          "reference": "P78",
+          "local_notes": "Neck Only",
+          "cost_adj": "-50%",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 6,
+      "can_level": true,
+      "levels": 1
+    }
+  ]
+}

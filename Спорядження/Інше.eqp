@@ -1,0 +1,376 @@
+{
+  "file_type": "equipment_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "e99aHeYEBn_gtiohU",
+      "description": "Air Bladder",
+      "reference": "LT143",
+      "tech_level": "2",
+      "tags": [
+        "Diving Gear"
+      ],
+      "base_value": "15",
+      "base_weight": "2.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "epshVe9cvprzWeLvY",
+      "description": "Breathing Tube",
+      "reference": "LT143",
+      "tech_level": "1",
+      "tags": [
+        "Diving Gear"
+      ],
+      "base_value": "5",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e6feXkisp2hb_3d57",
+      "description": "Candle, Beeswax",
+      "reference": "LT33",
+      "local_notes": "Burns for 12 hours. Reduced smell and smoke. May be used to wax bowstring.",
+      "tech_level": "2",
+      "tags": [
+        "Fire",
+        "Lighting"
+      ],
+      "base_value": "9",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "edsB_jpfYTuOvsOBt",
+      "description": "Copper Farthing",
+      "reference": "B264",
+      "tech_level": "1",
+      "tags": [
+        "Money: GURPS Standard Medieval Coins"
+      ],
+      "base_value": "1",
+      "base_weight": "0.008 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ea73MU3f1kApPOrll",
+      "description": "Cord/Thread (1/64\") @Plant@ Fibre (1 lb.)",
+      "reference": "LT23",
+      "local_notes": "Supports 0.44 lbs. static load. Length 4551 yds.",
+      "tech_level": "0",
+      "tags": [
+        "Sewing",
+        "Weaving"
+      ],
+      "base_value": "1",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ezhJmjHkYRNL0Bv6i",
+      "description": "Cord/Thread (1/64\") @Plant@ Fibre (1 oz.)",
+      "reference": "LT23",
+      "local_notes": "Supports 0.44 lbs. static load. Length 284 yds.",
+      "tech_level": "0",
+      "tags": [
+        "Sewing",
+        "Weaving"
+      ],
+      "base_value": "0.07",
+      "base_weight": "0.0625 lb",
+      "quantity": 1
+    },
+    {
+      "id": "elHkKEvpB-EQ05j2D",
+      "description": "Distilled Liquors, per pint",
+      "reference": "LT36",
+      "tech_level": "3",
+      "tags": [
+        "Food and Drink"
+      ],
+      "base_value": "20",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eD916Fve4uI5rnBnf",
+      "description": "Diving Boat",
+      "reference": "LT143",
+      "tech_level": "4",
+      "tags": [
+        "Underwater Vehicle"
+      ],
+      "base_value": "40000",
+      "base_weight": "16,000 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eoTKifsPjSFQ8bEa9",
+      "description": "Diving Stone",
+      "reference": "LT143",
+      "tech_level": "0",
+      "tags": [
+        "Diving Gear"
+      ],
+      "base_value": "5",
+      "base_weight": "15 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e5C8-7ii1ZUeC-hZi",
+      "description": "Drum",
+      "reference": "B288",
+      "local_notes": "Audible for several miles",
+      "tech_level": "0",
+      "tags": [
+        "Communications and Information Gear"
+      ],
+      "base_value": "40",
+      "base_weight": "2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ekgqhaKqgw9TshVST",
+      "description": "Fermented Beverages, per gallon",
+      "reference": "LT36",
+      "tech_level": "1",
+      "tags": [
+        "Food and Drink"
+      ],
+      "base_value": "5",
+      "base_weight": "8 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ew6diOVMtF4QxMkw5",
+      "description": "File @Purpose@",
+      "reference": "LT30",
+      "local_notes": "Various lengths and patterns.  Material removal and edge finishing.  Specify one of Metalworking or Woodworking.  Includes rasps.",
+      "tech_level": "2",
+      "tags": [
+        "Armoury",
+        "Carpentry",
+        "Smith"
+      ],
+      "base_value": "45",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e9286QGiA9joSZkWc",
+      "description": "Gold Coin",
+      "reference": "B264",
+      "tech_level": "1",
+      "tags": [
+        "Money: GURPS Standard Medieval Coins"
+      ],
+      "base_value": "80",
+      "base_weight": "0.004 lb",
+      "quantity": 1
+    },
+    {
+      "id": "EqdmLTX26GyPGf-6Z",
+      "description": "Hip Quiver",
+      "reference": "B289",
+      "local_notes": "Holds 20 arrows or bolts",
+      "tech_level": "0",
+      "tags": [
+        "Weapon and Combat Accessories"
+      ],
+      "base_value": "15",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eZe4t23tpJhPwtX8N",
+      "description": "Housebreaker's Kit",
+      "reference": "LT126",
+      "tech_level": "2",
+      "tags": [
+        "Craftsman Kits"
+      ],
+      "base_value": "255",
+      "base_weight": "16 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ER-17cB3HmjIUTwEh",
+      "description": "Lanyard, Leather",
+      "reference": "B289",
+      "local_notes": "Lets you retrieve a dropped weapon on a DX roll. Each attempt requires a Ready maneuver. Can be cut: -6 to hit, DR 2, HP 2.",
+      "tech_level": "0",
+      "tags": [
+        "Weapon and Combat Accessories"
+      ],
+      "base_value": "1",
+      "quantity": 1
+    },
+    {
+      "id": "evsevbSQCUPWa-3ba",
+      "description": "Lockpicks",
+      "reference": "B289",
+      "local_notes": "Basic equipment for Lockpicking skill",
+      "tech_level": "3",
+      "tags": [
+        "Law-Enforcement",
+        "Spy Gear",
+        "Thief"
+      ],
+      "base_value": "50",
+      "quantity": 1
+    },
+    {
+      "id": "ea1-I-EIgKk7JhH6I",
+      "description": "Paper",
+      "reference": "DFA112",
+      "local_notes": "Single sheet",
+      "tags": [
+        "Scholarly Gear",
+        "Writing Equipment"
+      ],
+      "base_value": "1",
+      "base_weight": "0.05 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e3UxoxP8lx5VUJIAe",
+      "description": "Scribe’s Kit",
+      "reference": "DFA112",
+      "tags": [
+        "Writing Equipment"
+      ],
+      "base_value": "50",
+      "base_weight": "2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "Ehc102YXXIXCcb6bd",
+      "description": "Shoulder Quiver",
+      "reference": "B289",
+      "local_notes": "Holds 12 arrows or bolts",
+      "tech_level": "0",
+      "tags": [
+        "Weapon and Combat Accessories"
+      ],
+      "base_value": "10",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eG6Q0xfxcRLoAQyfW",
+      "description": "Shovel (Metal Blade)",
+      "reference": "LT30,B350",
+      "local_notes": "1 x Base digging time",
+      "tech_level": "1",
+      "tags": [
+        "Cultivation",
+        "Mining"
+      ],
+      "base_value": "25",
+      "base_weight": "6 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eIgMUI_Ojv96KFozx",
+      "description": "Shovel (Metal Edged Wooden Blade)",
+      "reference": "LT30,B350",
+      "local_notes": "1.5 x Base digging time",
+      "tech_level": "1",
+      "tags": [
+        "Cultivation",
+        "Mining"
+      ],
+      "base_value": "18",
+      "base_weight": "5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eSZH0wE1XtADS0CtV",
+      "description": "Shovel (Wooden Blade)",
+      "reference": "LT30,B350",
+      "local_notes": "2 x Base digging time",
+      "tech_level": "1",
+      "tags": [
+        "Cultivation",
+        "Mining"
+      ],
+      "base_value": "12",
+      "base_weight": "4 lb",
+      "quantity": 1
+    },
+    {
+      "id": "esZt8Ae4AyWmoBDjJ",
+      "description": "Silver Coin",
+      "reference": "B264",
+      "tech_level": "1",
+      "tags": [
+        "Money: GURPS Standard Medieval Coins"
+      ],
+      "base_value": "4",
+      "base_weight": "0.004 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e800Pxi_MQZhHaahj",
+      "description": "Silver Nitrate",
+      "reference": "H53",
+      "local_notes": "1 pint",
+      "tech_level": "3",
+      "legality_class": "4",
+      "base_value": "175",
+      "base_weight": "1",
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "eIG78UjC2IsiRKr6f",
+      "description": "Surveyor's Kit",
+      "reference": "LT43",
+      "tech_level": "2",
+      "tags": [
+        "Craftsman Kits"
+      ],
+      "base_value": "245",
+      "base_weight": "40 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e4loS4WUbbhUa4NTB",
+      "description": "Telescope",
+      "reference": "B289",
+      "local_notes": "Gives (TL-3) levels of Telescopic Vision.",
+      "tech_level": "4",
+      "tags": [
+        "Optics and Sensors"
+      ],
+      "base_value": "500",
+      "base_weight": "6 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eHJVpp9wcskh4LJld",
+      "description": "Torture Kit",
+      "reference": "LT131",
+      "tech_level": "2",
+      "tags": [
+        "Craftsman Kits"
+      ],
+      "base_value": "150",
+      "base_weight": "8 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eBoTu8sqbIdmi9jZ6",
+      "description": "Wax Tablet",
+      "reference": "B289",
+      "local_notes": "For writing; erasable",
+      "tech_level": "1",
+      "tags": [
+        "Communications and Information Gear"
+      ],
+      "base_value": "10",
+      "base_weight": "2 lb",
+      "quantity": 1
+    }
+  ]
+}

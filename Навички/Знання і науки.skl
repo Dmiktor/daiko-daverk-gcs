@@ -1,0 +1,2885 @@
+{
+  "file_type": "skill_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "sWsxjBOKjGLVCw6b0",
+      "name": "Anthropology",
+      "reference": "B175",
+      "tags": [
+        "Humanities",
+        "Social Sciences"
+      ],
+      "specialization": "@Species@",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Paleontology"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Paleoanthropology"
+          },
+          "modifier": -2
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Sociology"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "szi6ptdA06Qx9i0xm",
+      "name": "Archaeology",
+      "reference": "B176",
+      "tags": [
+        "Humanities",
+        "Social Sciences"
+      ],
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sM5Ku7p7ScDGJ-0ft",
+      "name": "Area Knowledge",
+      "reference": "B176",
+      "local_notes": "General nature of its settlements and towns, political allegiances, leaders, and most citizens of Status 5+",
+      "tags": [
+        "Everyman",
+        "Knowledge"
+      ],
+      "specialization": "@Barony, County, Duchy, or Small Nation@",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Specialty@"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sDDNoKfsOsVgFifuT",
+      "name": "Area Knowledge",
+      "reference": "B176",
+      "local_notes": "General nature of its settlements and towns, political allegiances, leaders, and most citizens of Status 5+",
+      "tags": [
+        "Everyman",
+        "Knowledge"
+      ],
+      "specialization": "@Barony, County, Duchy, or Small Nation@; Lived there",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Specialty@"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "szXUIiXXJvM34JvOR",
+      "name": "Area Knowledge",
+      "reference": "B176",
+      "local_notes": "All important businesses, streets, citizens, leaders, etc.",
+      "tags": [
+        "Everyman",
+        "Knowledge"
+      ],
+      "specialization": "@City@",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Specialty@"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sXX58EgFdCnfWWCKw",
+      "name": "Area Knowledge",
+      "reference": "B176",
+      "local_notes": "All important businesses, streets, citizens, leaders, etc.",
+      "tags": [
+        "Everyman",
+        "Knowledge"
+      ],
+      "specialization": "@City@; Lived there",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Specialty@"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "ss81QwPxHJZSVjUXd",
+      "name": "Area Knowledge",
+      "reference": "B176",
+      "local_notes": "Location of the capitals of interplanetary states and the homeworlds of major races; general awareness of all major races; knowledge of individuals of Status 8; general understanding of relations between interplanetary states",
+      "tags": [
+        "Everyman",
+        "Knowledge"
+      ],
+      "specialization": "@Galaxy@",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Specialty@"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sxTyyNY4CxUSg2lCm",
+      "name": "Area Knowledge",
+      "reference": "B176",
+      "local_notes": "Location of the capitals of interplanetary states and the homeworlds of major races; general awareness of all major races; knowledge of individuals of Status 8; general understanding of relations between interplanetary states",
+      "tags": [
+        "Everyman",
+        "Knowledge"
+      ],
+      "specialization": "@Galaxy@; Lived there",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Specialty@"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sj02cTD-EVhxxac2p",
+      "name": "Area Knowledge",
+      "reference": "B176",
+      "local_notes": "Location of major planets; familiarity with all known races (but not necessarily expertise); knowledge of people of Status 7+; general understanding of the economic and political situation",
+      "tags": [
+        "Everyman",
+        "Knowledge"
+      ],
+      "specialization": "@Interplanetary State@",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Specialty@"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sdPd5lR69VahpuQ_5",
+      "name": "Area Knowledge",
+      "reference": "B176",
+      "local_notes": "Location of major planets; familiarity with all known races (but not necessarily expertise); knowledge of people of Status 7+; general understanding of the economic and political situation",
+      "tags": [
+        "Everyman",
+        "Knowledge"
+      ],
+      "specialization": "@Interplanetary State@; Lived there",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Specialty@"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "s7EeKkrBT1SxSc7HX",
+      "name": "Area Knowledge",
+      "reference": "B176",
+      "local_notes": "Location of its major cities and important sites; awareness of its major customs, ethnic groups, and languages (but not necessarily expertise); names of folk of Status 6+; and a general understanding of the economic and political situation",
+      "tags": [
+        "Everyman",
+        "Knowledge"
+      ],
+      "specialization": "@Large Nation@",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Specialty@"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "smtk-kzDVpF8QFbbE",
+      "name": "Area Knowledge",
+      "reference": "B176",
+      "local_notes": "Location of its major cities and important sites; awareness of its major customs, ethnic groups, and languages (but not necessarily expertise); names of folk of Status 6+; and a general understanding of the economic and political situation",
+      "tags": [
+        "Everyman",
+        "Knowledge"
+      ],
+      "specialization": "@Large Nation@; Lived there",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Specialty@"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sdYhhKjGE6ntaqFYs",
+      "name": "Area Knowledge",
+      "reference": "B176",
+      "local_notes": "Location of its major cities and important sites; awareness of its major customs, ethnic groups, and languages (but not necessarily expertise); names of folk of Status 7+; and a general understanding of the economic and political situation",
+      "tags": [
+        "Everyman",
+        "Knowledge"
+      ],
+      "specialization": "@Planet@",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Specialty@"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "s3cNZ8PhoqJM8ARRq",
+      "name": "Area Knowledge",
+      "reference": "B176",
+      "local_notes": "Location of its major cities and important sites; awareness of its major customs, ethnic groups, and languages (but not necessarily expertise); names of folk of Status 7+; and a general understanding of the economic and political situation",
+      "tags": [
+        "Everyman",
+        "Knowledge"
+      ],
+      "specialization": "@Planet@; Lived there",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Specialty@"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sppAE3XGF3lzp2ffY",
+      "name": "Area Knowledge",
+      "reference": "B176",
+      "local_notes": "The inhabitants, trails, streams, hiding places, ambush sites, flora, and fauna of a few hundred acres",
+      "tags": [
+        "Everyman",
+        "Knowledge"
+      ],
+      "specialization": "@Rural Area@",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Specialty@"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sGl2l1E9lJBE7uwsm",
+      "name": "Area Knowledge",
+      "reference": "B176",
+      "local_notes": "The inhabitants, trails, streams, hiding places, ambush sites, flora, and fauna of a few hundred acres",
+      "tags": [
+        "Everyman",
+        "Knowledge"
+      ],
+      "specialization": "@Rural Area@; Lived there",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Specialty@"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sLuciZW1UgAs-HAkw",
+      "name": "Area Knowledge",
+      "reference": "B176",
+      "tags": [
+        "Everyman",
+        "Knowledge"
+      ],
+      "specialization": "@Specialty@",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Specialty@"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "ssio9kWclqohnABkd",
+      "name": "Area Knowledge",
+      "reference": "B176",
+      "local_notes": "The residents and buildings of a few city blocks",
+      "tags": [
+        "Everyman",
+        "Knowledge"
+      ],
+      "specialization": "@Urban Neighborhood@",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Specialty@"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sJAa62anYVtm1TFLA",
+      "name": "Area Knowledge",
+      "reference": "B176",
+      "local_notes": "The residents and buildings of a few city blocks",
+      "tags": [
+        "Everyman",
+        "Knowledge"
+      ],
+      "specialization": "@Urban Neighborhood@; Lived there",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Specialty@"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sWpPm-C5u61ZP2aWs",
+      "name": "Area Knowledge",
+      "reference": "B176",
+      "local_notes": "All important citizens and businesses, and most unimportant ones; all public buildings and most houses",
+      "tags": [
+        "Everyman",
+        "Knowledge"
+      ],
+      "specialization": "@Village or Town@",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Specialty@"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sgEx3mbGL0nqgwZUg",
+      "name": "Area Knowledge",
+      "reference": "B176",
+      "local_notes": "All important citizens and businesses, and most unimportant ones; all public buildings and most houses",
+      "tags": [
+        "Everyman",
+        "Knowledge"
+      ],
+      "specialization": "@Village or Town@; Lived there",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Specialty@"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sDs_fPZ85rV56-iCf",
+      "name": "Astronomy",
+      "reference": "B179",
+      "tags": [
+        "Natural Science"
+      ],
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "mathematics"
+            },
+            "specialization": {
+              "compare": "is",
+              "qualifier": "applied"
+            }
+          }
+        ]
+      },
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "snVz0dITNQOYfa8jO",
+      "name": "Chemistry",
+      "reference": "B183",
+      "tags": [
+        "Natural Science"
+      ],
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Chemistry"
+          },
+          "modifier": -2
+        },
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Alchemy"
+          },
+          "modifier": -3
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "s1rUGj8GPtcovQ4s8",
+      "name": "Expert Skill",
+      "reference": "F135",
+      "tags": [
+        "Knowledge",
+        "Scholarly"
+      ],
+      "specialization": "@Field of expertise@",
+      "difficulty": "iq/h",
+      "points": 1
+    },
+    {
+      "id": "smpfE6elAImwcFULQ",
+      "name": "Expert Skill",
+      "reference": "F135",
+      "tags": [
+        "Knowledge",
+        "Scholarly"
+      ],
+      "specialization": "Bardic Lore",
+      "difficulty": "iq/h",
+      "points": 1
+    },
+    {
+      "id": "sfwbGXNnaNBK8rWUX",
+      "name": "Expert Skill",
+      "reference": "B193,MA56",
+      "tags": [
+        "Knowledge",
+        "Scholarly"
+      ],
+      "specialization": "Conspiracy Theory",
+      "difficulty": "iq/h",
+      "points": 1
+    },
+    {
+      "id": "sa7TDIaNP8M5MRrQM",
+      "name": "Expert Skill",
+      "reference": "B193,MA56",
+      "tags": [
+        "Humanities",
+        "Knowledge",
+        "Scholarly",
+        "Social Sciences"
+      ],
+      "specialization": "Egyptology",
+      "difficulty": "iq/h",
+      "points": 1
+    },
+    {
+      "id": "sThIs0kZqSDCvAMxL",
+      "name": "Expert Skill",
+      "reference": "B193,MA56",
+      "tags": [
+        "Knowledge",
+        "Scholarly"
+      ],
+      "specialization": "Hoplology",
+      "difficulty": "dx/h",
+      "points": 1
+    },
+    {
+      "id": "sU4JIpiEjORqMWkfs",
+      "name": "Expert Skill",
+      "reference": "B193,MA56",
+      "tags": [
+        "Knowledge",
+        "Natural Science",
+        "Scholarly"
+      ],
+      "specialization": "Hydrology",
+      "difficulty": "iq/h",
+      "points": 1
+    },
+    {
+      "id": "seQATY3Arzpz8d-Ya",
+      "name": "Expert Skill",
+      "reference": "B193,MA56",
+      "tags": [
+        "Knowledge",
+        "Natural Science",
+        "Scholarly"
+      ],
+      "specialization": "Natural Philosophy",
+      "difficulty": "iq/h",
+      "points": 1
+    },
+    {
+      "id": "sOmemqXp8znAx_TPY",
+      "name": "Expert Skill",
+      "reference": "B193,MA56",
+      "tags": [
+        "Humanities",
+        "Knowledge",
+        "Scholarly",
+        "Social Sciences"
+      ],
+      "specialization": "Political Science",
+      "difficulty": "iq/h",
+      "points": 1
+    },
+    {
+      "id": "skURjUxZenAGZz-tZ",
+      "name": "Expert Skill",
+      "reference": "B193,MA56",
+      "tags": [
+        "Humanities",
+        "Knowledge",
+        "Scholarly",
+        "Social Sciences"
+      ],
+      "specialization": "Thanatology",
+      "difficulty": "iq/h",
+      "points": 1
+    },
+    {
+      "id": "seDiU39KP9B8oDSsS",
+      "name": "Expert Skill",
+      "reference": "B193,MA56",
+      "tags": [
+        "Humanities",
+        "Knowledge",
+        "Scholarly",
+        "Social Sciences"
+      ],
+      "specialization": "Xenology",
+      "difficulty": "iq/h",
+      "points": 1
+    },
+    {
+      "id": "sLX-NcLN7TlhLgWU3",
+      "name": "Games",
+      "reference": "B197,MA57",
+      "tags": [
+        "Knowledge"
+      ],
+      "specialization": "@Specialty@",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "soPRDckFAYWc_dI2U",
+      "name": "Geography",
+      "reference": "B198",
+      "tags": [
+        "Humanities",
+        "Social Sciences"
+      ],
+      "specialization": "Physical, @Planet class@",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geology"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Earthlike"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Meteorology"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Earthlike"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sJdmd4c9DkSuleNJR",
+      "name": "Geography",
+      "reference": "B198",
+      "tags": [
+        "Humanities",
+        "Social Sciences"
+      ],
+      "specialization": "Physical, Earthlike",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geology"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Earthlike"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Meteorology"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Earthlike"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sfNIVvUta1lOup0ik",
+      "name": "Geography",
+      "reference": "B198",
+      "tags": [
+        "Humanities",
+        "Social Sciences"
+      ],
+      "specialization": "Physical, Gas Giants",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geology"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Gas Giants"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Meteorology"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Gas Giants"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sGiBb53wQKFTGhMMo",
+      "name": "Geography",
+      "reference": "B198",
+      "tags": [
+        "Humanities",
+        "Social Sciences"
+      ],
+      "specialization": "Physical, Hostile Terrestrial",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geology"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Hostile Terrestrial"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Meteorology"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Hostile Terrestrial"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sqnLqy9wNVuN_Oibj",
+      "name": "Geography",
+      "reference": "B198",
+      "tags": [
+        "Humanities",
+        "Social Sciences"
+      ],
+      "specialization": "Physical, Ice Dwarfs",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geology"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Ice Dwarfs"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Meteorology"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Ice Dwarfs"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "syrkMD9LxRvWXvkZo",
+      "name": "Geography",
+      "reference": "B198",
+      "tags": [
+        "Humanities",
+        "Social Sciences"
+      ],
+      "specialization": "Physical, Ice Worlds",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geology"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Ice Worlds"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Meteorology"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Ice Worlds"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sVaPQXk4DU8CLbJoR",
+      "name": "Geography",
+      "reference": "B198",
+      "tags": [
+        "Humanities",
+        "Social Sciences"
+      ],
+      "specialization": "Physical, Rock Worlds",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geology"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Rock Worlds"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Meteorology"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Rock Worlds"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "s3OvycAUuUk_p_Eiq",
+      "name": "Geography",
+      "reference": "B198",
+      "tags": [
+        "Humanities",
+        "Social Sciences"
+      ],
+      "specialization": "Political",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Economics"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "se8vQRAT2w72ZwVMj",
+      "name": "Geography",
+      "reference": "B198",
+      "tags": [
+        "Humanities",
+        "Social Sciences"
+      ],
+      "specialization": "Regional",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Area Knowledge"
+          },
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "snQP2vgtv5P31CRi2",
+      "name": "Geology",
+      "reference": "B198",
+      "tags": [
+        "Natural Science"
+      ],
+      "specialization": "@Planet class@",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Physical, Earthlike"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Prospecting"
+          },
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "s0s-6q_BmXMD9Kd8a",
+      "name": "Geology",
+      "reference": "B198",
+      "tags": [
+        "Natural Science"
+      ],
+      "specialization": "Earthlike",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Physical, Earthlike"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Prospecting"
+          },
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sRzgQ78hnG0qugSs_",
+      "name": "Geology",
+      "reference": "B198",
+      "tags": [
+        "Natural Science"
+      ],
+      "specialization": "Gas Giants",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Physical, Gas Giants"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Prospecting"
+          },
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sFvqwvILJkUglUgZ3",
+      "name": "Geology",
+      "reference": "B198",
+      "tags": [
+        "Natural Science"
+      ],
+      "specialization": "Hostile Terrestrial",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Physical, Hostile Terrestrial"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Prospecting"
+          },
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "s05Ykw5V2chgKXxhk",
+      "name": "Geology",
+      "reference": "B198",
+      "tags": [
+        "Natural Science"
+      ],
+      "specialization": "Ice Dwarfs",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Physical, Ice Dwarfs"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Prospecting"
+          },
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sCIu1V_BKwXtv2_l2",
+      "name": "Geology",
+      "reference": "B198",
+      "tags": [
+        "Natural Science"
+      ],
+      "specialization": "Ice Worlds",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Physical, Ice Worlds"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Prospecting"
+          },
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "shqtjHy12z_WKxYix",
+      "name": "Geology",
+      "reference": "B198",
+      "tags": [
+        "Natural Science"
+      ],
+      "specialization": "Rock Worlds",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geography"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Physical, Rock Worlds"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Prospecting"
+          },
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sbOcueEC_yTdbIYsl",
+      "name": "Hidden Lore",
+      "reference": "B199,MA57",
+      "tags": [
+        "Knowledge"
+      ],
+      "specialization": "@Subject@",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "skxCzAa99pH5zXdcg",
+      "name": "Hidden Lore",
+      "reference": "B199",
+      "tags": [
+        "Knowledge"
+      ],
+      "specialization": "Angels",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "sq09DZ6Q0zTj_wtbL",
+      "name": "Hidden Lore",
+      "reference": "B199,MA57",
+      "tags": [
+        "Knowledge"
+      ],
+      "specialization": "Conspiracies",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "sAhsfUkoWGsmVwqfT",
+      "name": "Hidden Lore",
+      "reference": "B199",
+      "tags": [
+        "Knowledge"
+      ],
+      "specialization": "Cryptozoology",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "s72_KmuzzsdMpCA4E",
+      "name": "Hidden Lore",
+      "reference": "B199",
+      "tags": [
+        "Knowledge"
+      ],
+      "specialization": "Demons",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "sSgHVGn47xWoQ126a",
+      "name": "Hidden Lore",
+      "reference": "DFA78",
+      "tags": [
+        "Knowledge"
+      ],
+      "specialization": "Divine Servitors",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "szt7fUwuMWva7UELQ",
+      "name": "Hidden Lore",
+      "reference": "B199,MA57",
+      "tags": [
+        "Knowledge"
+      ],
+      "specialization": "Earth",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "sA9w7V_1H9kXRN3eH",
+      "name": "Hidden Lore",
+      "reference": "DFA78",
+      "tags": [
+        "Knowledge"
+      ],
+      "specialization": "Elder Things",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "sBigN9zbUiM3MXwZs",
+      "name": "Hidden Lore",
+      "reference": "DFA78",
+      "tags": [
+        "Knowledge"
+      ],
+      "specialization": "Elementals",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "sY6lx_wfApv5xMDx_",
+      "name": "Hidden Lore",
+      "reference": "DFA78",
+      "tags": [
+        "Knowledge"
+      ],
+      "specialization": "Faeries",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "s_PvSDAqOcUcFBnlc",
+      "name": "Hidden Lore",
+      "reference": "B199",
+      "tags": [
+        "Knowledge"
+      ],
+      "specialization": "Free Spirits",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "sFlHqCYPeskcRBYce",
+      "name": "Hidden Lore",
+      "reference": "DFA78",
+      "tags": [
+        "Knowledge"
+      ],
+      "specialization": "Lost Civilizations",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "s24y-l3VDeCCY5M7-",
+      "name": "Hidden Lore",
+      "reference": "B199",
+      "tags": [
+        "Knowledge"
+      ],
+      "specialization": "Lycanthropes",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "sa0Psm-qqa7_7zVn5",
+      "name": "Hidden Lore",
+      "reference": "DFA78",
+      "tags": [
+        "Knowledge"
+      ],
+      "specialization": "Magic Items",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "s-rR5BqJU8O5NZ4hG",
+      "name": "Hidden Lore",
+      "reference": "DFA78",
+      "tags": [
+        "Knowledge"
+      ],
+      "specialization": "Magical Writings",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "sjuzmD69iR-AIoMcZ",
+      "name": "Hidden Lore",
+      "reference": "B199",
+      "tags": [
+        "Knowledge"
+      ],
+      "specialization": "Mummies",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "sdLHQjN7_LDcKVIzb",
+      "name": "Hidden Lore",
+      "reference": "DFA78",
+      "tags": [
+        "Knowledge"
+      ],
+      "specialization": "Nature Spirits",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "sdz821H5dHwMnGGlj",
+      "name": "Hidden Lore",
+      "reference": "B199",
+      "tags": [
+        "Knowledge"
+      ],
+      "specialization": "Restless Undead",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "sh82YoO3BXQ6JKips",
+      "name": "Hidden Lore",
+      "reference": "B199",
+      "tags": [
+        "Knowledge"
+      ],
+      "specialization": "Sacred Places",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "sEQOlX-OFGg1XDFLw",
+      "name": "Hidden Lore",
+      "reference": "DFA78",
+      "tags": [
+        "Knowledge"
+      ],
+      "specialization": "Spirits",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "sQuBK8EL5uenzLM0x",
+      "name": "Hidden Lore",
+      "reference": "DFA78",
+      "tags": [
+        "Knowledge"
+      ],
+      "specialization": "Undead",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "s6zUWLUM9kv3ryI4j",
+      "name": "Hidden Lore",
+      "reference": "B199",
+      "tags": [
+        "Knowledge"
+      ],
+      "specialization": "Vampires",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "spQ3IxoQH3CSf88vT",
+      "name": "History",
+      "reference": "B200",
+      "tags": [
+        "Humanities",
+        "Social Sciences"
+      ],
+      "specialization": "@Specialty@",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sb_2FgdlPUN4r_4DV",
+      "name": "Hobby Skill",
+      "reference": "B200,MA57",
+      "tags": [
+        "Knowledge"
+      ],
+      "specialization": "@Mental Hobby@",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "szPAo4nOyb_ypHQef",
+      "name": "Hobby Skill",
+      "reference": "B200,MA57",
+      "tags": [
+        "Knowledge"
+      ],
+      "specialization": "@Physical Hobby@",
+      "difficulty": "dx/e",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sFcvNBrobu4VAQncD",
+      "name": "Linguistics",
+      "reference": "B205",
+      "tags": [
+        "Humanities",
+        "Social Sciences"
+      ],
+      "difficulty": "iq/h",
+      "points": 1
+    },
+    {
+      "id": "sEr2SeuMpwTUxLo8P",
+      "name": "Literature",
+      "reference": "B205",
+      "tags": [
+        "Humanities",
+        "Scholarly",
+        "Social Sciences"
+      ],
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Literature"
+          },
+          "modifier": -2
+        },
+        {
+          "type": "iq",
+          "modifier": -6
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sVV-a7vdFRLXmTo26",
+      "name": "Mathematics",
+      "reference": "B207",
+      "tags": [
+        "Natural Science"
+      ],
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        }
+      ],
+      "optional_specialization": "Pure: @Optional specialty@",
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "seg9aqp_MGdIpnXKE",
+      "name": "Mathematics",
+      "reference": "B207",
+      "tags": [
+        "Natural Science"
+      ],
+      "specialization": "@Specialization@",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Physics"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Engineer"
+          },
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "s8AQ0IE9Ctk3lbowj",
+      "name": "Mathematics",
+      "reference": "B207",
+      "tags": [
+        "Natural Science"
+      ],
+      "specialization": "Applied",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Physics"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Engineer"
+          },
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sMBslZYnW6wUTOpsg",
+      "name": "Mathematics",
+      "reference": "B207",
+      "tags": [
+        "Natural Science"
+      ],
+      "specialization": "Cryptology",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Cryptography"
+          },
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sNZEyKahkXmmgQSkC",
+      "name": "Mathematics",
+      "reference": "B207",
+      "tags": [
+        "Natural Science"
+      ],
+      "specialization": "Pure",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sRl5wvxVE5LGKueXL",
+      "name": "Mathematics",
+      "reference": "B207",
+      "tags": [
+        "Natural Science"
+      ],
+      "specialization": "Statistics",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sau2FcSgxDag5sp1v",
+      "name": "Metallurgy",
+      "reference": "B209",
+      "tags": [
+        "Natural Science"
+      ],
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Chemistry"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Jeweler"
+          },
+          "modifier": -8
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Smith"
+          },
+          "modifier": -8
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "szGkzErOC5tEnoJJM",
+      "name": "Meteorology",
+      "reference": "B209",
+      "tags": [
+        "Natural Science"
+      ],
+      "specialization": "@Planet type@",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sHtpg7ZBH1WfgsvU5",
+      "name": "Meteorology",
+      "reference": "B209",
+      "tags": [
+        "Natural Science"
+      ],
+      "specialization": "Earthlike",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "s5YjbcbgXXKs_aGcX",
+      "name": "Meteorology",
+      "reference": "B209",
+      "tags": [
+        "Natural Science"
+      ],
+      "specialization": "Gas Giants",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sDttz7REd8UiTQes6",
+      "name": "Meteorology",
+      "reference": "B209",
+      "tags": [
+        "Natural Science"
+      ],
+      "specialization": "Hostile Terrestrial",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sK2eIYUxxnl1Ltt8L",
+      "name": "Meteorology",
+      "reference": "B209",
+      "tags": [
+        "Natural Science"
+      ],
+      "specialization": "Ice Dwarfs",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sUh9iQ0o9PlN6jJgd",
+      "name": "Meteorology",
+      "reference": "B209",
+      "tags": [
+        "Natural Science"
+      ],
+      "specialization": "Ice Worlds",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "swKLeSWd0j92UXIp-",
+      "name": "Meteorology",
+      "reference": "B209",
+      "tags": [
+        "Natural Science"
+      ],
+      "specialization": "Rock Worlds",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sZcxa58z1dxCnS-pr",
+      "name": "Paleontology",
+      "reference": "B212",
+      "tags": [
+        "Humanities",
+        "Natural Science",
+        "Social Sciences"
+      ],
+      "specialization": "@Specialization@",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Biology"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Paleontology"
+          },
+          "modifier": -2
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sC_MricTK58bZPUr4",
+      "name": "Paleontology",
+      "reference": "B212",
+      "tags": [
+        "Humanities",
+        "Natural Science",
+        "Social Sciences"
+      ],
+      "specialization": "Micropaleontology",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Biology"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Paleontology"
+          },
+          "modifier": -2
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sSrf45_FfsBFJFE7y",
+      "name": "Paleontology",
+      "reference": "B212",
+      "tags": [
+        "Humanities",
+        "Natural Science",
+        "Social Sciences"
+      ],
+      "specialization": "Paleoanthropology",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Biology"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Paleontology"
+          },
+          "modifier": -2
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Anthropology"
+          },
+          "modifier": -2
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sEGE2sS_wIXRfqptz",
+      "name": "Paleontology",
+      "reference": "B212",
+      "tags": [
+        "Humanities",
+        "Natural Science",
+        "Social Sciences"
+      ],
+      "specialization": "Paleozoology",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Biology"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Paleontology"
+          },
+          "modifier": -2
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "s4w7M_lMC2KOY_a17",
+      "name": "Philosophy",
+      "reference": "B213",
+      "tags": [
+        "Humanities",
+        "Social Sciences"
+      ],
+      "specialization": "@Specialty@",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sOEXvj1i7MnDhl351",
+      "name": "Physics",
+      "reference": "B213",
+      "tags": [
+        "Natural Science"
+      ],
+      "difficulty": "iq/vh",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Physics"
+          },
+          "modifier": -2,
+          "when_tl": {
+            "compare": "at_least",
+            "qualifier": 6
+          }
+        },
+        {
+          "type": "iq",
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "when_tl": {
+          "compare": "at_least",
+          "qualifier": 5
+        },
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "mathematics"
+            },
+            "specialization": {
+              "compare": "is",
+              "qualifier": "applied"
+            }
+          }
+        ]
+      },
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sfQI-2kJkI0NksMmG",
+      "name": "Physics",
+      "reference": "B213",
+      "tags": [
+        "Natural Science"
+      ],
+      "specialization": "Paraphysics",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "mathematics"
+            },
+            "specialization": {
+              "compare": "is",
+              "qualifier": "applied"
+            }
+          }
+        ]
+      },
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sFAyLlvdv4hFb8Qqu",
+      "name": "Professional Skill",
+      "reference": "B215",
+      "tags": [
+        "Knowledge"
+      ],
+      "specialization": "@Mental Skill@",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sVgCnCqIL-Ehpuj8q",
+      "name": "Professional Skill",
+      "reference": "B215",
+      "tags": [
+        "Knowledge"
+      ],
+      "specialization": "@Physical Skill@",
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sYnKILIlLLLEzSC61",
+      "name": "Psychology",
+      "reference": "B216",
+      "tags": [
+        "Humanities",
+        "Social Sciences"
+      ],
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Sociology"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "s3fXHzcxGxqbswd_O",
+      "name": "Psychology",
+      "reference": "DFA86",
+      "tags": [
+        "Humanities",
+        "Social Sciences"
+      ],
+      "specialization": "@Specialty@",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Sociology"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sDRX0PeNxRSheIHUP",
+      "name": "Psychology",
+      "reference": "DFA86",
+      "tags": [
+        "Humanities",
+        "Social Sciences"
+      ],
+      "specialization": "Constructs",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Sociology"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "s5pszu-hy_jJupb-Y",
+      "name": "Psychology",
+      "reference": "DFA86",
+      "tags": [
+        "Humanities",
+        "Social Sciences"
+      ],
+      "specialization": "Demons",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Sociology"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sidIdw49Oxixsqrc2",
+      "name": "Psychology",
+      "reference": "DFA86",
+      "tags": [
+        "Humanities",
+        "Social Sciences"
+      ],
+      "specialization": "Elementals",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Sociology"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "ss3VffnMM2tsvpgDC",
+      "name": "Psychology",
+      "reference": "DFA86",
+      "tags": [
+        "Humanities",
+        "Social Sciences"
+      ],
+      "specialization": "Faeries",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Sociology"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sA5VcvSTdXdet1Pg8",
+      "name": "Psychology",
+      "reference": "DFA86",
+      "tags": [
+        "Humanities",
+        "Social Sciences"
+      ],
+      "specialization": "Undead",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Sociology"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "swEhg2MVLjh9wtS7-",
+      "name": "Sociology",
+      "reference": "B221",
+      "tags": [
+        "Humanities",
+        "Social Sciences"
+      ],
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Anthropology"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Psychology"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "s5XYjSrwVjywPz50d",
+      "name": "Speed-Reading",
+      "reference": "B222",
+      "tags": [
+        "Scholarly"
+      ],
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "sOrt2Y9Q3_jnpDT5_",
+      "name": "Theology",
+      "reference": "DFA91",
+      "tags": [
+        "Humanities",
+        "Social Sciences"
+      ],
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Religious Ritual"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sYq_v8QBt2yfeKaDy",
+      "name": "Theology",
+      "reference": "B226",
+      "tags": [
+        "Humanities",
+        "Social Sciences"
+      ],
+      "specialization": "@Specialty@",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Religious Ritual"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Specialty@"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "soMVe2Lm9o0LGlOeb",
+      "name": "Theology",
+      "reference": "B226",
+      "tags": [
+        "Humanities",
+        "Social Sciences"
+      ],
+      "specialization": "Abrahamic",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Religious Ritual"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Specialty@"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sw2DRvJUWvFyFmYom",
+      "name": "Theology",
+      "reference": "DFA91",
+      "tags": [
+        "Humanities",
+        "Social Sciences"
+      ],
+      "specialization": "Druidic",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Religious Ritual"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Druidic"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sxc0zHuESLnvcriNj",
+      "name": "Theology",
+      "reference": "B226",
+      "tags": [
+        "Humanities",
+        "Social Sciences"
+      ],
+      "specialization": "Shamanic",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Religious Ritual"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Specialty@"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "s4fw4hiw_B7uCQbRi",
+      "name": "Theology",
+      "reference": "B226",
+      "tags": [
+        "Humanities",
+        "Social Sciences"
+      ],
+      "specialization": "Shamanic OR Voodoo",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Religious Ritual"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Specialty@"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "seR-0aAZWTevxlxOT",
+      "name": "Theology",
+      "reference": "B226",
+      "tags": [
+        "Humanities",
+        "Social Sciences"
+      ],
+      "specialization": "Voodoo",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Religious Ritual"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Specialty@"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sPoq-XPH2ZgihN7y2",
+      "name": "Writing",
+      "reference": "B228",
+      "tags": [
+        "Arts",
+        "Entertainment",
+        "Scholarly"
+      ],
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    }
+  ]
+}

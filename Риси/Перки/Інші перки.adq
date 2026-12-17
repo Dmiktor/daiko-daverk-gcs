@@ -1,0 +1,668 @@
+{
+  "file_type": "trait_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "tweMOrcc0Uf29l3_j",
+      "name": "@Mental Perk@",
+      "reference": "B100, PU2:12",
+      "reference_highlight": "Perks",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t_ky9SM5JnY2u7w5p",
+      "name": "@Physical Perk@",
+      "reference": "B100, PU2:13",
+      "reference_highlight": "Perks",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tx6rD1aPk_yyUqUzn",
+      "name": "@Skill@ based on @Stat@",
+      "reference": "PU2:15",
+      "tags": [
+        "Mental",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tmeabzjeXiq5zgl3W",
+      "name": "@Supernatural Perk@",
+      "reference": "B100, PU2:19",
+      "reference_highlight": "Perks",
+      "tags": [
+        "Perk",
+        "Supernatural"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tBQaWOH42JNh0-EWg",
+      "name": "Accessory (Lockpicks)",
+      "reference": "PU2:10",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Divine Favor"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 10
+            }
+          }
+        ]
+      },
+      "base_points": 1
+    },
+    {
+      "id": "tRrBUt13AeD5owgG3",
+      "name": "Alcohol Tolerance",
+      "reference": "B100",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "on all HT rolls related to drinking",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "id": "tIjdRechBEbffHgZE",
+      "name": "Autotrance",
+      "reference": "B101",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tGGvay9N-9JAzitps",
+      "name": "Background Knowledge (@Background@)",
+      "reference": "PU2:16",
+      "tags": [
+        "Mental",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "taxKpdUGDq3d6u2Wl",
+      "name": "Body Discipline",
+      "reference": "TCEP16",
+      "local_notes": "@DX based skill@",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "twrT6TmKuCoKyi-dh",
+      "name": "Brave",
+      "reference": "MH1:25",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tVJPTLVovz3RkafL5",
+      "name": "Call of the Wild",
+      "reference": "PU2:12",
+      "tags": [
+        "Cinematic",
+        "Mental",
+        "Perk"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Animal Empathy"
+            }
+          }
+        ]
+      },
+      "base_points": 1
+    },
+    {
+      "id": "tvr6Fnp5wEns7XIDS",
+      "name": "Controllable Disadvantage (@Disadvantage@)",
+      "reference": "PU2:12",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t0p8ojGXfPxSKPrNn",
+      "name": "Convincing Nod",
+      "reference": "PU2:15",
+      "local_notes": "Non-Verbal Fast-Talk",
+      "tags": [
+        "Mental",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tsgcunIlCG4g6ijeN",
+      "name": "Cowpoker",
+      "reference": "ACT3:15",
+      "local_notes": "Must wear pointy-toed boots. Unarmed skill bonuses apply.",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1,
+      "weapons": [
+        {
+          "id": "w561eQYtVFag014e9",
+          "sv": 1,
+          "damage": {
+            "type": "pi",
+            "st": "thr",
+            "base": "-1"
+          },
+          "usage": "Cowpoke",
+          "reach": "C,1",
+          "defaults": [
+            {
+              "type": "dx"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tLx5OIIfzI1FuvdCa",
+      "name": "Curls Up (able to see)",
+      "reference": "FUR13",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t2op9VgUucF4l1WCN",
+      "name": "Curls Up (eyes covered)",
+      "reference": "FUR13",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tRHoiomTNlIHWi9eV",
+      "name": "Dabbler",
+      "reference": "PU2:16",
+      "local_notes": "@Up to 8 Skills@",
+      "tags": [
+        "Mental",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t_Us92ngj-H6Y67Kp",
+      "name": "Deep Sleeper",
+      "reference": "B101",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tjyDD06vZsx5oz0Xy",
+      "name": "Efficient (@Skill@)",
+      "reference": "PU2:16",
+      "tags": [
+        "Mental",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "thVjTGG4LgGnKTvLJ",
+      "name": "Efficient (Lockpicking)",
+      "reference": "PU2:16",
+      "tags": [
+        "Mental",
+        "Perk",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Divine Favor"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 10
+            }
+          }
+        ]
+      },
+      "base_points": 1
+    },
+    {
+      "id": "tNjyEZuAICFwyh1eY",
+      "name": "Equipment Bond (@Gear@)",
+      "reference": "MH1:25",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t_ZmdPIKIC2KMoTAX",
+      "name": "Eye for Distance",
+      "reference": "PU2:13",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t6lG3KqnylZjzK4o5",
+      "name": "Focused (@Task@)",
+      "reference": "PU2:13",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tArzExwR5JPARIPiv",
+      "name": "Good with @Animal@",
+      "reference": "PU2:13",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t0Rum1n8L9S_zx-9f",
+      "name": "Good with @Social Group@",
+      "reference": "PU2:13",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tkqJ1UQrrFQibQEIW",
+      "name": "Hands Free (@Skill@)",
+      "reference": "PU2:16",
+      "tags": [
+        "Mental",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t36ErVI7Y_lZLFnVp",
+      "name": "Headhunter",
+      "reference": "PU2:13",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tv1x33dY-tGb3IFoW",
+      "name": "High-Heeled Hurt",
+      "reference": "PU2:7,ACT3:15",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "High-Heeled Heroine"
+            }
+          }
+        ]
+      },
+      "base_points": 1
+    },
+    {
+      "id": "tQQ-TfLBUa0lrwut2",
+      "name": "Hyper-Specialization (@Skill@; @Specialty@)",
+      "reference": "PU2:16",
+      "local_notes": "+5 to specialty",
+      "tags": [
+        "Mental",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tQn8hirnAXbFYDv2z",
+      "name": "Intuitive Repairman (@Item@)",
+      "reference": "PU2:9",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tkdE09Sf0GPwPm6CW",
+      "name": "Job Hunter",
+      "reference": "PU2:13",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tmngnMq-SXnJUxuly",
+      "name": "Natural Pockets",
+      "reference": "PU2:14",
+      "local_notes": "@Details@",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tRb5tKxCXdATH4W2m",
+      "name": "No Hangover",
+      "reference": "B101",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t8NXeLO677v-htcd-",
+      "name": "No Nuisance Rolls (@Task@)",
+      "reference": "PU2:16",
+      "tags": [
+        "Cinematic",
+        "Mental",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tZzbxdwphShnBm--8",
+      "name": "One-Task Wonder (@Task@)",
+      "reference": "PU2:17",
+      "tags": [
+        "Mental",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tF_dkK5IpFEtK5IWS",
+      "name": "Patience of Job",
+      "reference": "PU2:13",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tuERV4Ob_4BrBfMCV",
+      "name": "Resistant to @Specific Poison@",
+      "reference": "PU2:14",
+      "local_notes": "+3 to resist",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tnRpeWx5xdL1wFcAo",
+      "name": "Rest in Pieces",
+      "reference": "DFA27",
+      "tags": [
+        "Mental",
+        "Perk",
+        "Supernatural"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t2CSw1uE8MF-ZZkY5",
+      "name": "Retraction",
+      "reference": "FUR13",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tkXtSUxtNoNK7HFXm",
+      "name": "Robust (@Sense@)",
+      "reference": "PU2:14",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tsUcHEtKPhl1aqWRD",
+      "name": "Rule of 15",
+      "reference": "PU2:13",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t0rVPBQ76xvsu1Ykx",
+      "name": "Sartorial Integrity",
+      "reference": "PU2:14",
+      "tags": [
+        "Cinematic",
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tEd5JGNEYEtXwgRT9",
+      "name": "Sea Legs",
+      "reference": "PU2:14",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tNcGxefKbl2DHG-cs",
+      "name": "Shtick",
+      "reference": "B101,HT250,MA51",
+      "tags": [
+        "Mental",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t_FMn2dnGXJkr-0ke",
+      "name": "Shtick (@Shtick@)",
+      "reference": "B101,HT250,MA51",
+      "tags": [
+        "Mental",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t1WGViltQj0dPKEXm",
+      "name": "Swinging",
+      "reference": "PU2:16",
+      "tags": [
+        "Cinematic",
+        "Mental",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t-SZnfquJ6rPg17xg",
+      "name": "Transporter (@Vehicle Skill@)",
+      "reference": "PU2:16",
+      "local_notes": "No rolls for some vehicle tasks.",
+      "tags": [
+        "Cinematic",
+        "Mental",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tedDlRfuWZMiBVZ_C",
+      "name": "Unusual Posture (@Task and Posture@)",
+      "reference": "PU2:17",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tWyvhiQPyFwNV1CWV",
+      "name": "Urban Jungle Gym",
+      "reference": "ACT3:15",
+      "local_notes": "When not in combat, \"urban\" obstacles require no skill rolls and have no effect on Move.",
+      "tags": [
+        "Perk"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Climbing"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 16
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Acrobatics"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 16
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Jumping"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 16
+            }
+          }
+        ]
+      },
+      "base_points": 1
+    },
+    {
+      "id": "thUWLPz_Im80ZG4rO",
+      "name": "Waterproofing",
+      "reference": "FUR13",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    }
+  ]
+}

@@ -1,0 +1,935 @@
+{
+  "file_type": "trait_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "tMg4AyI7gPl9wcJTG",
+      "name": "Bad Reputation",
+      "reference": "B26,MA54",
+      "tags": [
+        "Disadvantage",
+        "Social"
+      ],
+      "modifiers": [
+        {
+          "id": "mamJucOZXwYH5_dCM",
+          "name": "People Affected",
+          "reference": "B27",
+          "local_notes": "Almost everyone",
+          "cost_adj": "x1",
+          "disabled": true
+        },
+        {
+          "id": "mzCNyEQQEwcdIxs0h",
+          "name": "People Affected",
+          "reference": "B27",
+          "local_notes": "Almost everyone except @large class of people@",
+          "cost_adj": "x2/3",
+          "disabled": true
+        },
+        {
+          "id": "mz3WA4SScHqVE-jlm",
+          "name": "People Affected",
+          "reference": "B27",
+          "local_notes": "@Large class of people@",
+          "cost_adj": "x0.5",
+          "disabled": true
+        },
+        {
+          "id": "mB_OyEE2lJgirDIz4",
+          "name": "People Affected",
+          "reference": "B27",
+          "local_notes": "@Small class of people@",
+          "cost_adj": "x1/3",
+          "disabled": true
+        },
+        {
+          "id": "meGqSZJmN_TXz6ypI",
+          "name": "Recognized all the time",
+          "reference": "B28",
+          "cost_adj": "x1",
+          "disabled": true
+        },
+        {
+          "id": "mFCg3WKClKgKmjPGZ",
+          "name": "Recognized sometimes",
+          "reference": "B28",
+          "local_notes": "10-",
+          "cost_adj": "x0.5",
+          "disabled": true
+        },
+        {
+          "id": "mVphhi3mnJA7gwiUi",
+          "name": "Recognized occasionally",
+          "reference": "B28",
+          "local_notes": "7-",
+          "cost_adj": "x1/3",
+          "disabled": true
+        }
+      ],
+      "points_per_level": -5,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from others aware of your reputation",
+          "amount": -1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tH3DGRZCnSMUzT5Sn",
+      "name": "Dead Broke",
+      "reference": "B25, L8, DFA67, DW33",
+      "local_notes": "Starting wealth is 0",
+      "tags": [
+        "Disadvantage",
+        "Social",
+        "Wealth"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Average Wealth"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Poor"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Struggling"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Comfortable Wealth"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Wealthy"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Very Wealthy"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Filthy Rich"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Multimillionaire"
+            }
+          }
+        ]
+      },
+      "base_points": -25
+    },
+    {
+      "id": "tQa_RxUwoI7s5UYvm",
+      "name": "Low Status",
+      "reference": "B28, L8, DW37",
+      "local_notes": "@Description@",
+      "tags": [
+        "Disadvantage",
+        "Social"
+      ],
+      "points_per_level": -5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tpdQa5-kb1Z-rTWNf",
+      "name": "Low TL",
+      "reference": "B22",
+      "tags": [
+        "Disadvantage",
+        "Social"
+      ],
+      "points_per_level": -5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "txPaGyI_wBLT0yNY1",
+      "name": "Poor",
+      "reference": "B25, L8, DFA67, DW33",
+      "local_notes": "Starting wealth is 1/5 normal",
+      "tags": [
+        "Disadvantage",
+        "Social",
+        "Wealth"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Average Wealth"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Dead Broke"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Struggling"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Comfortable Wealth"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Wealthy"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Very Wealthy"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Filthy Rich"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Multimillionaire"
+            }
+          }
+        ]
+      },
+      "base_points": -15
+    },
+    {
+      "id": "tbl_IwyZwfUEt2l3a",
+      "name": "Reputation (\"Not a team player\")",
+      "reference": "MYST110",
+      "tags": [
+        "Disadvantage",
+        "Social"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Intolerance (Non-cops)"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Code of Honor (Police)"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mbqqy0au1ik4oKmQx",
+          "name": "People Affected",
+          "reference": "B27",
+          "local_notes": "Police",
+          "cost_adj": "x0.5"
+        }
+      ],
+      "points_per_level": -5,
+      "round_down": true,
+      "can_level": true,
+      "levels": 2
+    },
+    {
+      "id": "t21pfB2Pzy5XUfhpv",
+      "name": "Reputation (@Signature Move allowing Defense Roll@)",
+      "reference": "MA54,B26",
+      "tags": [
+        "Disadvantage",
+        "Social"
+      ],
+      "modifiers": [
+        {
+          "id": "m2v2H3auTa2WcAYGr",
+          "name": "People Affected",
+          "reference": "B27",
+          "local_notes": "Foes in Combat",
+          "cost_adj": "x0.33"
+        },
+        {
+          "id": "M8pr6SO3rnTP1hZdR",
+          "name": "Recognition",
+          "children": [
+            {
+              "id": "mxZ1V9e3TvBDzBlio",
+              "name": "Recognized all the time",
+              "reference": "B28",
+              "cost_adj": "x1",
+              "disabled": true
+            },
+            {
+              "id": "m08isB097JNCmr9v9",
+              "name": "Recognized sometimes",
+              "reference": "B28",
+              "local_notes": "10-",
+              "cost_adj": "x0.5",
+              "disabled": true
+            },
+            {
+              "id": "mKhFX751-LafTL7-m",
+              "name": "Recognized occasionally",
+              "reference": "B28",
+              "local_notes": "7-",
+              "cost_adj": "x0.33",
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "points_per_level": -5,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "opponent's defense roll against @Signature Move allowing Defense Roll@ when recognized.",
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tcOncKKs-vBp2DFSV",
+      "name": "Reputation (@Signature Move as a Quick Contest@)",
+      "reference": "MA54,B26",
+      "tags": [
+        "Disadvantage",
+        "Social"
+      ],
+      "modifiers": [
+        {
+          "id": "mUZwn82nmfhEYJtnj",
+          "name": "People Affected",
+          "reference": "B27",
+          "local_notes": "Foes in Combat",
+          "cost_adj": "x0.33"
+        },
+        {
+          "id": "MALS_lIlMjCYX-t8-",
+          "name": "Recognition",
+          "children": [
+            {
+              "id": "mgcF3sBDcW5NP-cqs",
+              "name": "Recognized all the time",
+              "reference": "B28",
+              "cost_adj": "x1",
+              "disabled": true
+            },
+            {
+              "id": "mv146kHl_H2d8sinK",
+              "name": "Recognized sometimes",
+              "reference": "B28",
+              "local_notes": "10-",
+              "cost_adj": "x0.5",
+              "disabled": true
+            },
+            {
+              "id": "mRNgUH92Gl_0HJpAE",
+              "name": "Recognized occasionally",
+              "reference": "B28",
+              "local_notes": "7-",
+              "cost_adj": "x0.33",
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "points_per_level": -5,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "on quick contests for @Signature Move as a Quick Contest@ when recognized.",
+          "amount": -1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tJq2bneuUZN0P07vo",
+      "name": "Social Stigma (@Stigma@)",
+      "reference": "B155",
+      "tags": [
+        "Disadvantage",
+        "Social"
+      ],
+      "modifiers": [
+        {
+          "id": "ms5EKg8vtT0-PYLtn",
+          "name": "Obvious from your appearance, dress or manner",
+          "use_level_from_trait": true,
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from anyone who sees you",
+              "amount": -1,
+              "per_level": true
+            }
+          ],
+          "disabled": true
+        },
+        {
+          "id": "mUf-HLOUSnvDLzQOw",
+          "name": "Obvious from your speech",
+          "use_level_from_trait": true,
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from anyone who hears you speak",
+              "amount": -1,
+              "per_level": true
+            }
+          ],
+          "disabled": true
+        },
+        {
+          "id": "m1z8UqJcRxiFwjD1W",
+          "name": "Easily learned by anyone who cares to check up on you",
+          "use_level_from_trait": true,
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from anyone who cares to check up on you",
+              "amount": -1,
+              "per_level": true
+            }
+          ],
+          "disabled": true
+        },
+        {
+          "id": "mZ4muai5vcOrGaQYb",
+          "name": "Public Denouncement",
+          "use_level_from_trait": true,
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from everryone you meet",
+              "amount": -1,
+              "per_level": true
+            }
+          ],
+          "disabled": true
+        }
+      ],
+      "points_per_level": -5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tLTDNly8_3rtJYF-L",
+      "name": "Social Stigma (Barbarian)",
+      "reference": "B186",
+      "local_notes": "-2 Reaction from others; +2 Reaction by Barbarians",
+      "tags": [
+        "Disadvantage",
+        "Social"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "tjFW4ENSi3i44aJ1F",
+      "name": "Social Stigma (Criminal Record)",
+      "reference": "B155",
+      "tags": [
+        "Disadvantage",
+        "Social"
+      ],
+      "base_points": -5,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from non-criminals who learn of your Criminal Record. Police, judges, vigilantes, and other law-and-order types react at -2",
+          "amount": -1
+        }
+      ]
+    },
+    {
+      "id": "t-akG0ZOjSFBGlCBc",
+      "name": "Social Stigma (Dead)",
+      "reference": "F133",
+      "local_notes": "-4 Reaction",
+      "tags": [
+        "Disadvantage",
+        "Social"
+      ],
+      "base_points": -20
+    },
+    {
+      "id": "trqJN_BbtvU_gtnZY",
+      "name": "Social Stigma (Disowned)",
+      "reference": "DFA66",
+      "tags": [
+        "Disadvantage",
+        "Social"
+      ],
+      "base_points": -5,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from others, -2 if in the lands of your kinfolk",
+          "amount": -1
+        }
+      ]
+    },
+    {
+      "id": "tyuAnt_47p5YsLrIj",
+      "name": "Social Stigma (Disowned, Non-heir)",
+      "reference": "B155",
+      "tags": [
+        "Disadvantage",
+        "Social"
+      ],
+      "base_points": -5,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from others",
+          "amount": -1
+        }
+      ]
+    },
+    {
+      "id": "tLsdbforH4-FvWC5g",
+      "name": "Social Stigma (Disowned, Outcast)",
+      "reference": "B155",
+      "tags": [
+        "Disadvantage",
+        "Social"
+      ],
+      "base_points": -10,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from others",
+          "amount": -2
+        }
+      ]
+    },
+    {
+      "id": "tKhIvhZFWI4o6qJGW",
+      "name": "Social Stigma (Excommunicated)",
+      "reference": "B155",
+      "tags": [
+        "Disadvantage",
+        "Social"
+      ],
+      "base_points": -5,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from others following your faith",
+          "amount": -3
+        }
+      ]
+    },
+    {
+      "id": "tFCHprC_pfpDlsSz-",
+      "name": "Social Stigma (Freak)",
+      "reference": "SU32",
+      "local_notes": "-2 Reaction",
+      "tags": [
+        "Disadvantage",
+        "Social"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "tsd-uqyfgn4sQPObr",
+      "name": "Social Stigma (Half-Breed)",
+      "reference": "DFA66",
+      "tags": [
+        "Disadvantage",
+        "Social"
+      ],
+      "base_points": -5,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from members of your parent races",
+          "amount": -1
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "to social skill rolls concerning members of your parent races",
+          "amount": -2
+        }
+      ]
+    },
+    {
+      "id": "tApdlznHjUJTJ_zGm",
+      "name": "Social Stigma (Ignorant; @Skill@)",
+      "reference": "B155",
+      "tags": [
+        "Disadvantage",
+        "Social"
+      ],
+      "base_points": -5,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@Skill@"
+          },
+          "amount": -1
+        },
+        {
+          "type": "reaction_bonus",
+          "situation": "from others",
+          "amount": -1
+        }
+      ]
+    },
+    {
+      "id": "t9ArQSbCVo7zB2c7O",
+      "name": "Social Stigma (Known Criminal)",
+      "reference": "B186",
+      "local_notes": "-1 Reaction, -2 for cops & judges after public denouncement or visible sign",
+      "tags": [
+        "Disadvantage",
+        "Social"
+      ],
+      "base_points": -5
+    },
+    {
+      "id": "tzYVbfpy95KBjA0j_",
+      "name": "Social Stigma (Minor)",
+      "reference": "B155",
+      "local_notes": "You are underage by your culture’s standards. You must buy off this trait when you reach “legal age” (usually 18) for your time and place.",
+      "tags": [
+        "Disadvantage",
+        "Social"
+      ],
+      "base_points": -5,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from others whenever you try to deal with them as an adult; they might like you, but they do not fully respect you",
+          "amount": -2
+        }
+      ]
+    },
+    {
+      "id": "tkUt9AprqKXz3CETR",
+      "name": "Social Stigma (Minority Group)",
+      "reference": "B155",
+      "local_notes": "You are a member of a minority that the dominant culture around you regards as “barbarians” or “inferior.”",
+      "tags": [
+        "Disadvantage",
+        "Social"
+      ],
+      "base_points": -10,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from others except your own kind",
+          "amount": -2
+        },
+        {
+          "type": "reaction_bonus",
+          "situation": "from others of your own kind in an area, profession, or situation where your minority is especially rare",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "id": "tL-5sNnJNGg5LBAuF",
+      "name": "Social Stigma (Monster)",
+      "reference": "B155",
+      "tags": [
+        "Disadvantage",
+        "Social"
+      ],
+      "base_points": -15,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "intimidation"
+          },
+          "amount": 1
+        },
+        {
+          "type": "reaction_bonus",
+          "situation": "from others",
+          "amount": -3
+        }
+      ]
+    },
+    {
+      "id": "tE5kQYcHCUj3Vjerd",
+      "name": "Social Stigma (Perceived as an Animal)",
+      "reference": "B186",
+      "local_notes": "No intellectual respect; killing you is not a crime",
+      "tags": [
+        "Disadvantage",
+        "Social"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "tAbZoT1q9TopZfkr-",
+      "name": "Social Stigma (Savage)",
+      "reference": "DFA66",
+      "local_notes": "6 or less chance on 3d to be denied entry to town",
+      "tags": [
+        "Disadvantage",
+        "Social"
+      ],
+      "base_points": -10,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from everyone except members of your kind",
+          "amount": -2
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "to social skill rolls concerning anyone but your kind",
+          "amount": -4
+        }
+      ]
+    },
+    {
+      "id": "teWz3T_Hl99A0DpBn",
+      "name": "Social Stigma (Second-Class Citizen)",
+      "reference": "B155",
+      "local_notes": "You belong to a group that receives fewer rights and privileges than “full citizens.”",
+      "tags": [
+        "Disadvantage",
+        "Social"
+      ],
+      "base_points": -5,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from others except those of your own kind",
+          "amount": -1
+        }
+      ]
+    },
+    {
+      "id": "tUBoLxocKBS7X0E0-",
+      "name": "Social Stigma (Subjugated)",
+      "reference": "B155",
+      "tags": [
+        "Disadvantage",
+        "Social"
+      ],
+      "base_points": -20,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from others",
+          "amount": -1
+        }
+      ]
+    },
+    {
+      "id": "tRg_hdwx7uiSi_u_D",
+      "name": "Social Stigma (Uneducated)",
+      "reference": "B156",
+      "tags": [
+        "Disadvantage",
+        "Social"
+      ],
+      "base_points": -5,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from others",
+          "amount": -1
+        }
+      ]
+    },
+    {
+      "id": "tuLhibApMxhW-YIwH",
+      "name": "Social Stigma (Valuable Property)",
+      "reference": "B156",
+      "tags": [
+        "Disadvantage",
+        "Social"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "tF8JaRm1yXfcN9q5R",
+      "name": "Social Stigma (Vermin)",
+      "reference": "F133",
+      "local_notes": "-3 Reaction",
+      "tags": [
+        "Disadvantage",
+        "Social"
+      ],
+      "base_points": -15
+    },
+    {
+      "id": "tdvGSDf9AVkzSnVJ3",
+      "name": "Struggling",
+      "reference": "B25, L8, DFA67, DW33",
+      "local_notes": "Starting wealth is ½ normal",
+      "tags": [
+        "Disadvantage",
+        "Social",
+        "Wealth"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Average Wealth"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Dead Broke"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Poor"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Comfortable Wealth"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Wealthy"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Very Wealthy"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Filthy Rich"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Multimillionaire"
+            }
+          }
+        ]
+      },
+      "base_points": -10
+    }
+  ]
+}

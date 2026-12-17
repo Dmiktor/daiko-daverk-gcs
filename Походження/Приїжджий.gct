@@ -1,0 +1,268 @@
+{
+  "file_type": "template",
+  "version": 5,
+  "id": "BwcRg_JZyhsghLyNU",
+  "traits": [
+    {
+      "id": "TBbFYjSNCNJ9ZTNmy",
+      "name": "Приїжджий",
+      "local_notes": "Походження, 10 очок. Прибув із-за моря чи з Саловести. Місто тебе ще не прийняло, а ти його ще не зрозумів; до техніки К'янто −2, бо незнайома. Якщо навичка звідси вже є в ролі чи архетипі, GCS покаже її двічі: залиш один рядок і додай очки до нього.",
+      "children": [
+        {
+          "id": "t8B5EAuGwQ5Lm1adg",
+          "name": "Cultural Familiarity (@Culture@)",
+          "reference": "B23",
+          "local_notes": "Знаєш звичаї Дайко-Даверка, хоч ти й не звідси (Х 23).",
+          "tags": [
+            "Advantage",
+            "Mental"
+          ],
+          "modifiers": [
+            {
+              "id": "mf0Q6HZuFt1pYASd9",
+              "name": "Alien",
+              "cost_adj": "1",
+              "disabled": true
+            },
+            {
+              "id": "mTgz6zi9MsquomXod",
+              "name": "Native",
+              "cost_adj": "-1",
+              "disabled": true
+            }
+          ],
+          "base_points": 1
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "SqLPZDXaCZsVeT4v2",
+      "name": "Приїжджий",
+      "local_notes": "Приїжджий",
+      "children": [
+        {
+          "id": "sQ2vo7uSKHPSkexHp",
+          "name": "Area Knowledge",
+          "reference": "B176",
+          "local_notes": "Батьківщина.",
+          "tags": [
+            "Everyman",
+            "Knowledge"
+          ],
+          "specialization": "Батьківщина",
+          "difficulty": "iq/e",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Geography"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "@Specialty@"
+              },
+              "modifier": -3
+            }
+          ],
+          "points": 2
+        },
+        {
+          "id": "staKyIFrJpXiUbGi7",
+          "name": "Hiking",
+          "reference": "B200",
+          "tags": [
+            "Athletic",
+            "Exploration",
+            "Outdoor"
+          ],
+          "difficulty": "ht/a",
+          "defaults": [
+            {
+              "type": "ht",
+              "modifier": -5
+            }
+          ],
+          "points": 2,
+          "local_notes": "Довгий шлях."
+        },
+        {
+          "id": "ssD2hTyKbyXfRI8c4",
+          "name": "Survival",
+          "reference": "B223",
+          "tags": [
+            "Exploration",
+            "Outdoor"
+          ],
+          "specialization": "Батьківщина",
+          "difficulty": "per/a",
+          "defaults": [
+            {
+              "type": "per",
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Naturalist"
+              },
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Survival"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Arctic"
+              },
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Survival"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Desert"
+              },
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Survival"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Island/Beach"
+              },
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Survival"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Jungle"
+              },
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Survival"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Mountain"
+              },
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Survival"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Plains"
+              },
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Survival"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Swamplands"
+              },
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Survival"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Woodlands"
+              },
+              "modifier": -3
+            }
+          ],
+          "points": 2,
+          "local_notes": "Дорога."
+        },
+        {
+          "id": "sQ9QfxgDH2Hk191Xe",
+          "name": "Seamanship",
+          "reference": "B185",
+          "tags": [
+            "Vehicle"
+          ],
+          "difficulty": "iq/e",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -4
+            }
+          ],
+          "tech_level": "",
+          "points": 2,
+          "local_notes": "Прибув морем: корабельна справа."
+        },
+        {
+          "id": "sFSX5Pn7gBlMQlft9",
+          "name": "Knot-Tying",
+          "reference": "B203,MA58",
+          "tags": [
+            "Everyman"
+          ],
+          "difficulty": "dx/e",
+          "defaults": [
+            {
+              "type": "dx",
+              "modifier": -4
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Climbing"
+              },
+              "modifier": -4
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Seamanship"
+              },
+              "modifier": -4
+            }
+          ],
+          "points": 1,
+          "local_notes": "Морські вузли."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "file_type": "template",
+  "version": 5,
+  "id": "Bzii_GnDjT74HidLx",
+  "skills": [
+    {
+      "id": "S3y7iMVftrdDeCdt5",
+      "name": "Костоправ",
+      "local_notes": "Роль «Костоправ», 20 очок: тримає команду на ногах; знає ліки, отрути й те, від чого вмирають.\n\nРоль — це ремесло, за яке тобі платять. Хто ти такий — каже архетип (папка «Архетипи/Костоправ», 70 очок і вади на −20): фішка, вибір, вади, стартовий набір. Звідки ти — походження (папка «Походження», 10 очок).\n\nНа справі. У GURPS рана — це надовго: шок, кровотеча, HP повертаються днями, а лікар у верхніх ярусах бере стільки, скільки ти не заробиш за справу. Ти латаєш своїх задешево. У бою — First Aid: перев'язати й повернути трохи HP (К 424). Після бою — Physician для важких ран і пошестей Вайхі. Diagnosis — від чого помер свідок і чим отруєний клієнт. Pharmacy — ліки, сонне зілля для вартового, протиотрута.",
+      "children": [
+        {
+          "id": "sD5GUzHPwuORoY9XH",
+          "name": "First Aid",
+          "reference": "B195",
+          "tags": [
+            "Everyman",
+            "Medical"
+          ],
+          "difficulty": "iq/e",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -4
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Esoteric Medicine"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Physician"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Veterinary"
+              },
+              "modifier": -4
+            }
+          ],
+          "tech_level": "",
+          "points": 4,
+          "local_notes": "Перев'язати, зупинити кров, повернути трохи HP (К 424)."
+        },
+        {
+          "id": "sJvr3uqr8f2CVyJq7",
+          "name": "Physician",
+          "reference": "B213",
+          "tags": [
+            "Medical"
+          ],
+          "difficulty": "iq/h",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -7
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "First Aid"
+              },
+              "modifier": -11
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Veterinary"
+              },
+              "modifier": -5
+            }
+          ],
+          "tech_level": "",
+          "points": 8,
+          "local_notes": "Лікувати хвороби й важкі рани."
+        },
+        {
+          "id": "sPhbyGoiQBxbMNjV7",
+          "name": "Diagnosis",
+          "reference": "B187",
+          "tags": [
+            "Medical"
+          ],
+          "difficulty": "iq/h",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -6
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "First Aid"
+              },
+              "modifier": -8
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Physician"
+              },
+              "modifier": -4
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Veterinary"
+              },
+              "modifier": -5
+            }
+          ],
+          "tech_level": "",
+          "points": 4,
+          "local_notes": "Зрозуміти, чим хворий чи від чого помер."
+        },
+        {
+          "id": "s9PEdqYyPZQJSMPx5",
+          "name": "Pharmacy",
+          "reference": "B213",
+          "tags": [
+            "Design",
+            "Invention",
+            "Medical",
+            "Plant"
+          ],
+          "specialization": "Herbal",
+          "difficulty": "iq/h",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -6
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Biology"
+              },
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Herb Lore"
+              },
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Naturalist"
+              },
+              "modifier": -5
+            }
+          ],
+          "prereqs": {
+            "type": "prereq_list",
+            "all": true,
+            "prereqs": [
+              {
+                "type": "skill_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "naturalist"
+                }
+              }
+            ]
+          },
+          "tech_level": "",
+          "points": 4,
+          "local_notes": "Ліки й зілля з трав."
+        }
+      ]
+    }
+  ]
+}

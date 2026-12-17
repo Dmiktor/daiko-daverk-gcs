@@ -1,0 +1,1520 @@
+{
+  "file_type": "equipment_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "e6b9iEHNzwDTdHXPt",
+      "description": "Alchemist’s Matches",
+      "reference": "DFA112",
+      "local_notes": "Starts fires in just one second; Waterproof tin; May set fire to a pack if dropped (1 on 1d)",
+      "tags": [
+        "Camping and Survival Gear",
+        "Special Orders"
+      ],
+      "base_value": "15",
+      "base_weight": "0.25 lb",
+      "max_uses": 50,
+      "quantity": 1
+    },
+    {
+      "id": "EV8SRUMeMEb2Y01TR",
+      "description": "Backpack, Frame",
+      "reference": "B288",
+      "tech_level": "1",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "100",
+      "base_weight": "10 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "100 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EJfeoYds-dkkXXkce",
+      "description": "Backpack, Small",
+      "reference": "B288",
+      "tech_level": "1",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "60",
+      "base_weight": "3 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "40 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "ejB5Ymz04g2pl15EW",
+      "description": "Blanket",
+      "reference": "B288",
+      "tech_level": "1",
+      "tags": [
+        "Survival"
+      ],
+      "base_value": "20",
+      "base_weight": "4 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eL2fihX6uQmZKoK2e",
+      "description": "Blanket",
+      "reference": "DFA111",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "20",
+      "base_weight": "4 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eooCUHcYOkmAf4F5X",
+      "description": "Block and Tackle",
+      "reference": "DFA112",
+      "local_notes": "Lifts up to 32 x BL at a rate of 1' per second",
+      "tags": [
+        "Camping and Survival Gear",
+        "Special Orders"
+      ],
+      "base_value": "200",
+      "base_weight": "10 lb",
+      "quantity": 1
+    },
+    {
+      "id": "EzvG81x-ywRzhbsg1",
+      "description": "Bottle, Ceramic",
+      "reference": "B288",
+      "tech_level": "1",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "3",
+      "base_weight": "1 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "2 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EiVN7Jy_cbBNuV4bY",
+      "description": "Bull’s-Eye Lantern",
+      "reference": "DFA114",
+      "local_notes": "Shuttered lantern with lens throws a 10 yard beam; Requires a hand; Burns for 6 hours on 1 pint of oil",
+      "tags": [
+        "Light Sources",
+        "Optics",
+        "Special Orders"
+      ],
+      "base_value": "100",
+      "base_weight": "2 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_quantity_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": 1
+            }
+          },
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "1 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "efh3HDGDyZCfdX8eX",
+      "description": "Burning Glass/TL2",
+      "reference": "LT35",
+      "local_notes": "Useable only in clear sunlight",
+      "tech_level": "2",
+      "tags": [
+        "Fire",
+        "Survival"
+      ],
+      "base_value": "40",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eMsZ82wozNHJ7klGU",
+      "description": "Burning Glass/TL3",
+      "reference": "LT35",
+      "local_notes": "Useable only in clear sunlight",
+      "tech_level": "3",
+      "tags": [
+        "Fire",
+        "Survival"
+      ],
+      "base_value": "20",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eKwPnOOljoerJ2j8E",
+      "description": "Candle, Beeswax",
+      "reference": "DFA111",
+      "local_notes": "Lasts 24 hours; Sufficient to read by",
+      "tags": [
+        "Light Sources"
+      ],
+      "base_value": "5",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eH4WhJlalmGbpecB_",
+      "description": "Candle, Tallow",
+      "reference": "B288",
+      "local_notes": "Lasts 12 hours",
+      "tech_level": "1",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "5",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ecP7ESh0YbII994nv",
+      "description": "Candle, Tallow",
+      "reference": "DFA111",
+      "local_notes": "Lasts 12 hours; Sufficient to read by; May attract monsters",
+      "tags": [
+        "Light Sources"
+      ],
+      "base_value": "0.5",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eOHVhxgwJ10z7oQ0h",
+      "description": "Chi Rations",
+      "reference": "DFA111",
+      "local_notes": "One meal",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "4",
+      "base_weight": "0.5 lb",
+      "vtt_notes": "Chi Abilities, DFA30, \"you must pay double for rations\"",
+      "quantity": 1
+    },
+    {
+      "id": "e5VpNv_RFkcbtXiFA",
+      "description": "Climbing Gear",
+      "reference": "B288",
+      "local_notes": "Hammer, spikes, carabiners",
+      "tech_level": "2",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "20",
+      "base_weight": "4 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eHpmFdWfH4EKst-FV",
+      "description": "Climbing Pole",
+      "reference": "LT125",
+      "tech_level": "1",
+      "tags": [
+        "Climbing Gear"
+      ],
+      "base_value": "80",
+      "base_weight": "5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eJjfMKp8ZwmazY49B",
+      "description": "Climbing Spikes, set of four",
+      "reference": "LT125",
+      "tech_level": "2",
+      "tags": [
+        "Climbing Gear"
+      ],
+      "base_value": "150",
+      "base_weight": "2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ej8UWJ9xwfN7VldgB",
+      "description": "Common Grain (@Grain@)",
+      "local_notes": "Urban price; discount by 50% at farm",
+      "tech_level": "0",
+      "tags": [
+        "Food",
+        "Survival"
+      ],
+      "base_value": "1",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e1j6SpQvzE5lQB1wZ",
+      "description": "Compass",
+      "reference": "DFA112",
+      "local_notes": "Basic equipment for Navigation",
+      "tags": [
+        "Camping and Survival Gear",
+        "Special Orders"
+      ],
+      "base_value": "50",
+      "base_weight": "5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ea9k-DB2E3mAwysem",
+      "description": "Cord, 3/16\", 10 yards",
+      "reference": "B288",
+      "local_notes": "Supports 90 lbs.",
+      "tech_level": "0",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "1",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eiH_v7YPRc44VOAUu",
+      "description": "Cord, 3/16\", 20 yards",
+      "reference": "B288",
+      "local_notes": "Supports 90 lbs.",
+      "tech_level": "0",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "2",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e_6m51LULIOCaPQ_c",
+      "description": "Cord/Bowstring (1/4\") @Plant@ Fibre (10 Yards)",
+      "reference": "LT23",
+      "local_notes": "Supports 112.5 lbs. static load",
+      "tech_level": "0",
+      "tags": [
+        "Survival"
+      ],
+      "base_value": "1.25",
+      "base_weight": "0.58 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eNfRrcBgNQX9thNIE",
+      "description": "Cord/Bowstring (1/8\") @Plant@ Fibre (10 Yards)",
+      "reference": "LT23",
+      "local_notes": "Supports 28.12 lbs. static load",
+      "tech_level": "0",
+      "tags": [
+        "Survival"
+      ],
+      "base_value": "0.32",
+      "base_weight": "0.14 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eIbR1m-DsiaGpzZ98",
+      "description": "Cord/Bowstring (3/16\") @Plant@ Fibre (10 Yards)",
+      "reference": "LT23",
+      "local_notes": "Supports 62.2 lbs. static load",
+      "tech_level": "0",
+      "tags": [
+        "Survival"
+      ],
+      "base_value": "0.71",
+      "base_weight": "0.32 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e2_fzDVPt3KioLyb3",
+      "description": "Cord/Bowstring (3/32\") @Plant@ Fibre (10 Yards)",
+      "reference": "LT23",
+      "local_notes": "Supports 15.8 lbs. static load",
+      "tech_level": "0",
+      "tags": [
+        "Survival"
+      ],
+      "base_value": "0.18",
+      "base_weight": "0.08 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e46ggZxMobvNnVoC_",
+      "description": "Cord/Bowstring (5/16\") @Plant@ Fibre (10 Yards)",
+      "reference": "LT23",
+      "local_notes": "Supports 175.7 lbs. static load",
+      "tech_level": "0",
+      "tags": [
+        "Survival"
+      ],
+      "base_value": "1.96",
+      "base_weight": "0.88 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eigBns2dAQAnoAkLx",
+      "description": "Cord/Bowstring (5/32\") @Plant@ Fibre (10 Yards)",
+      "reference": "LT23",
+      "local_notes": "Supports 43.9 lbs. static load",
+      "tech_level": "0",
+      "tags": [
+        "Survival"
+      ],
+      "base_value": "0.49",
+      "base_weight": "0.22 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eiZwezEV1Du5b4fy2",
+      "description": "Cord/Rope (1\") @Plant@ Fibre (10 Yards)",
+      "reference": "LT23",
+      "local_notes": "Supports 1800 lbs. static load",
+      "tech_level": "0",
+      "tags": [
+        "Survival"
+      ],
+      "base_value": "20",
+      "base_weight": "9 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eIVaDeqJVz68P5ia8",
+      "description": "Cord/Rope (1\") Silk (10 Yards)",
+      "reference": "LT23",
+      "local_notes": "Supports 5000 lbs. static load",
+      "tech_level": "1",
+      "tags": [
+        "Survival"
+      ],
+      "base_value": "100",
+      "base_weight": "5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "enP2GoP2A5uKeE9yl",
+      "description": "Cord/Rope (1/2\") @Plant@ Fibre (10 Yards)",
+      "reference": "LT23",
+      "local_notes": "Supports 450 lbs. static load",
+      "tech_level": "0",
+      "tags": [
+        "Survival"
+      ],
+      "base_value": "5",
+      "base_weight": "2.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eIuPgxKEEo_dP5K93",
+      "description": "Cord/Rope (1/2\") Silk (10 Yards)",
+      "reference": "LT23",
+      "local_notes": "Supports1250 lbs. static load",
+      "tech_level": "1",
+      "tags": [
+        "Survival"
+      ],
+      "base_value": "25",
+      "base_weight": "1.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e24Ljo6gOzIWSXayQ",
+      "description": "Cord/Rope (1/4\") Silk (10 Yards)",
+      "reference": "LT23",
+      "local_notes": "Supports 312.5 lbs. static load",
+      "tech_level": "1",
+      "tags": [
+        "Survival"
+      ],
+      "base_value": "6.25",
+      "base_weight": "0.31 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eKRYX5dY24wyXu6XU",
+      "description": "Cord/Rope (3/4\") @Plant@ Fibre (10 Yards)",
+      "reference": "LT23",
+      "local_notes": "Supports 1012.5 lbs. static load",
+      "tech_level": "0",
+      "tags": [
+        "Survival"
+      ],
+      "base_value": "11.25",
+      "base_weight": "5.06 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e9coOLYbFPQPuMdgh",
+      "description": "Cord/Rope (3/4\") Silk (10 Yards)",
+      "reference": "LT23",
+      "local_notes": "Supports 2812.5 lbs. static load",
+      "tech_level": "1",
+      "tags": [
+        "Survival"
+      ],
+      "base_value": "56.25",
+      "base_weight": "2.81 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ey6ABlc6c0Dgb4Zl2",
+      "description": "Cord/Rope (3/8\") @Plant@ Fibre (10 Yards)",
+      "reference": "LT23",
+      "local_notes": "Supports 253.1 lbs. static load",
+      "tech_level": "0",
+      "tags": [
+        "Survival"
+      ],
+      "base_value": "2.82",
+      "base_weight": "1.27 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eAPTFkH_To-a0W_c9",
+      "description": "Cord/Rope (5/8\") @Plant@ Fibre (10 Yards)",
+      "reference": "LT23",
+      "local_notes": "Supports 703.1 lbs. static load",
+      "tech_level": "0",
+      "tags": [
+        "Survival"
+      ],
+      "base_value": "7.82",
+      "base_weight": "3.52 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eP01Iw7jLtXXohHh6",
+      "description": "Cord/Rope (7/8\") @Plant@ Fibre (10 Yards)",
+      "reference": "LT23",
+      "local_notes": "Supports 1378.1 lbs. static load",
+      "tech_level": "0",
+      "tags": [
+        "Survival"
+      ],
+      "base_value": "15.32",
+      "base_weight": "6.89 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eGohp-_BXKvtO2PyY",
+      "description": "Cord/Thread (1/16\") @Plant@ Fibre (1 lb.)",
+      "reference": "LT23",
+      "local_notes": "Supports 7 lbs. static load 284 yds.",
+      "tech_level": "0",
+      "tags": [
+        "Survival"
+      ],
+      "base_value": "2.5",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ecuDOmFbLVo0FSnx_",
+      "description": "Cord/Thread (1/16\") @Plant@ Fibre (1 oz.)",
+      "reference": "LT23",
+      "local_notes": "Supports 7 lbs. static load 17.75 yds.",
+      "tech_level": "0",
+      "tags": [
+        "Survival"
+      ],
+      "base_value": "0.16",
+      "base_weight": "0.0625 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ew9qbwh9Obwr48fl8",
+      "description": "Cord/Thread (1/32\") @Plant@ Fibre (1 lb.)",
+      "reference": "LT23",
+      "local_notes": "Supports 1.75 lbs. static load, 1137 yds.",
+      "tech_level": "0",
+      "tags": [
+        "Sewing",
+        "Survival",
+        "Weaving"
+      ],
+      "base_value": "2.23",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e8t7rh8EDRErcO0H2",
+      "description": "Cord/Thread (1/32\") @Plant@ Fibre (1oz.)",
+      "reference": "LT23",
+      "local_notes": "Supports 1.75 lbs. static load, 71 yds.",
+      "tech_level": "0",
+      "tags": [
+        "Sewing",
+        "Survival",
+        "Weaving"
+      ],
+      "base_value": "0.14",
+      "base_weight": "0.0625 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eK7Z6nkuTxTq5X6Jj",
+      "description": "Cord/Thread (1/32\") Silk (1 lb.)",
+      "reference": "LT23",
+      "local_notes": "Supports 4.88 lbs. static load (2048 yds.)",
+      "tech_level": "1",
+      "tags": [
+        "Survival"
+      ],
+      "base_value": "1.25",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eXwCaTbKoWe-uEn8q",
+      "description": "Cord/Thread (1/32\") Silk (1 oz.)",
+      "reference": "LT23",
+      "local_notes": "Supports 4.88 lbs. static load (128 yds.)",
+      "tech_level": "1",
+      "tags": [
+        "Survival"
+      ],
+      "base_value": "1.25",
+      "base_weight": "0.0625 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eim4m2J1Zn5gu_OPs",
+      "description": "Cord/Thread (1/32\") Silk (102.4 Yards)",
+      "reference": "LT23",
+      "local_notes": "Supports 4.88 lbs. static load",
+      "tech_level": "1",
+      "tags": [
+        "Survival"
+      ],
+      "base_value": "1",
+      "base_weight": "0.05 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e_IsZxkoVeYnNg5mS",
+      "description": "Cord/Thread (1/64\") Silk (1 lb.)",
+      "reference": "LT23",
+      "local_notes": "Supports 1.22 lbs. static load (8210 yds.)",
+      "tech_level": "1",
+      "tags": [
+        "Survival"
+      ],
+      "base_value": "20",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eZzuNYChtynOZ0oGD",
+      "description": "Cord/Thread (1/64\") Silk (1 oz.)",
+      "reference": "LT23",
+      "local_notes": "Supports 1.22 lbs. static load (513.125 yds.)",
+      "tech_level": "1",
+      "tags": [
+        "Survival"
+      ],
+      "base_value": "1.25",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e-RU1xGjPTAd91kxo",
+      "description": "Cord/Thread (1/64\") Silk (410 Yards)",
+      "reference": "LT23",
+      "local_notes": "Supports 1.22 lbs. static load",
+      "tech_level": "1",
+      "tags": [
+        "Survival"
+      ],
+      "base_value": "1",
+      "base_weight": "0.05 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e8Tx5fvF12A_mLeQ9",
+      "description": "Digging Sticks",
+      "reference": "LT36",
+      "local_notes": "0.75\"-1.5\" diameter by 1' long",
+      "tech_level": "0",
+      "tags": [
+        "Survival"
+      ],
+      "base_value": "1",
+      "base_weight": "1.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e4Os7YiFXZFFKX7ux",
+      "description": "Dwarven Rations",
+      "reference": "DFA113",
+      "tags": [
+        "Camping and Survival Gear",
+        "Special Orders"
+      ],
+      "base_value": "5",
+      "base_weight": "1 lb",
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to all HT rolls against poison as long as you've had a steady diet of Dwarven Rations for a month or longer",
+          "amount": 3
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "eATJadzDTV1Y_22lD",
+      "description": "Elven Rations",
+      "reference": "DFA113",
+      "local_notes": "3 meals each",
+      "tags": [
+        "Camping and Survival Gear",
+        "Special Orders"
+      ],
+      "base_value": "15",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e3O1TYncoAkPYOAgy",
+      "description": "Fire Bow",
+      "reference": "LT35",
+      "local_notes": "Base fire starting time 2 minutes",
+      "tech_level": "0",
+      "tags": [
+        "Fire",
+        "Survival"
+      ],
+      "base_value": "5",
+      "base_weight": "0.75 lb",
+      "quantity": 1
+    },
+    {
+      "id": "emhyrckne-ZTIc1Xy",
+      "description": "Fire Piston",
+      "reference": "LT35",
+      "local_notes": "Base fire starting time 30 seconds",
+      "tech_level": "2",
+      "tags": [
+        "Fire",
+        "Survival"
+      ],
+      "base_value": "15",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eYh9ypND1_22BGIV_",
+      "description": "Fire Sticks",
+      "reference": "LT36",
+      "local_notes": "0.5\"-0.75\" diameter by 1' long",
+      "tech_level": "0",
+      "tags": [
+        "Fire",
+        "Survival"
+      ],
+      "base_value": "1",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ecJ8srul5zDkZ5iZQ",
+      "description": "Fishhooks & Line",
+      "reference": "B288",
+      "tech_level": "0",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "50",
+      "base_weight": "0.01 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eteRmf1ASqo2ezmtQ",
+      "description": "Fishhooks and Line",
+      "reference": "DFA111",
+      "local_notes": "Basic equipment for the Fishing skill",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "50",
+      "base_weight": "0.1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e1-sXpszwqA0IYb2x",
+      "description": "Grappling Hook, Padded",
+      "reference": "LT125",
+      "tech_level": "1",
+      "tags": [
+        "Climbing Gear"
+      ],
+      "base_value": "30",
+      "base_weight": "3 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e5Uxm4hs9yVTBRCmu",
+      "description": "Grappling Hook, Unpadded",
+      "reference": "LT125",
+      "tech_level": "1",
+      "tags": [
+        "Climbing Gear"
+      ],
+      "base_value": "20",
+      "base_weight": "2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eEQAT-gToZTItxAFp",
+      "description": "Group Basics",
+      "reference": "B288",
+      "local_notes": "Basic equipment for Cooking and Survival skill for a group. Cook pot, rope, hatchet etc., for 3-8 campers.",
+      "tech_level": "0",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "50",
+      "base_weight": "20 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eK3TSF4UtsEUSLicj",
+      "description": "Group Basics",
+      "reference": "DFA111",
+      "local_notes": "Basic equipment for the Survival skill for 3-8 people",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "50",
+      "base_weight": "20 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eTd25lNbTeB0Cr_5T",
+      "description": "Hammer Stone",
+      "reference": "LT36",
+      "tech_level": "0",
+      "tags": [
+        "Survival"
+      ],
+      "base_weight": "2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "EqGLOCQgQKRonjx5o",
+      "description": "Helmet Lamp",
+      "reference": "DFA112",
+      "local_notes": "Shuttered, hands-free lantern that throws a 5 yard beam; Burns for 12 hours on 1 pint of oil",
+      "tags": [
+        "Adventure-Wear",
+        "Light Sources",
+        "Special Orders"
+      ],
+      "base_value": "100",
+      "base_weight": "2 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_quantity_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": 1
+            }
+          },
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "1 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "eTwP-k03DZedAVlCK",
+      "description": "Iron Spike/Piton",
+      "reference": "B288",
+      "tech_level": "2",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "1",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e3_q6ve4BxmainudW",
+      "description": "Ladder, 6'",
+      "reference": "LT125",
+      "tech_level": "1",
+      "tags": [
+        "Climbing Gear"
+      ],
+      "base_value": "360",
+      "base_weight": "90 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eclP0ujahPSF8aa-z",
+      "description": "Ladder, Rope, 30 feet",
+      "reference": "LT125",
+      "tech_level": "1",
+      "tags": [
+        "Climbing Gear"
+      ],
+      "base_value": "50",
+      "base_weight": "22 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ePu7vpGSUT7YGS74Y",
+      "description": "Lantern",
+      "reference": "B288",
+      "local_notes": "Uses 1 pint of oil per 24 hours",
+      "tech_level": "2",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "20",
+      "base_weight": "2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "E5OLAHMTvbTqMiRDv",
+      "description": "Lantern",
+      "reference": "DFA111",
+      "local_notes": "Eliminates darkness penalties in a 2 yard radius; Requires a hand; Burns for 24 hours on 1 pint of oil",
+      "tags": [
+        "Light Sources"
+      ],
+      "base_value": "20",
+      "base_weight": "2 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_quantity_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": 1
+            }
+          },
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "1 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "eObWQtb_fiL7lCYz6",
+      "description": "Medicinal Spices",
+      "local_notes": "Urban price; discount by 50% at source",
+      "tech_level": "0",
+      "tags": [
+        "Food",
+        "Survival"
+      ],
+      "base_value": "110",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eokmkzYN8hP9XJ9Zu",
+      "description": "Oil",
+      "reference": "DFA111",
+      "local_notes": "For lanterns; 1 pint; not useful as a flaming weapon",
+      "tags": [
+        "Light Sources"
+      ],
+      "base_value": "2",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eq9O1aZ8wJBQt8Owu",
+      "description": "Oil, Lantern, 1 Pint",
+      "reference": "B288",
+      "tech_level": "2",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "2",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "esq5-v4yPModFkkE8",
+      "description": "Personal Basics",
+      "reference": "B288",
+      "local_notes": "Minimum gear for camping: -2 to any Survival roll without it. Includes utensils, tinderbox or flint and steel, towel, etc., as TL permits.",
+      "tech_level": "0",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "5",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ecAiwz-atM-m3tiZw",
+      "description": "Personal Basics",
+      "reference": "DFA111",
+      "local_notes": "Basic equipment for camping; -2 to Survival rolls without it",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "5",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eMyzMYvoe3-QWmQ3e",
+      "description": "Piton",
+      "reference": "LT125",
+      "tech_level": "2",
+      "tags": [
+        "Climbing Gear"
+      ],
+      "base_value": "4",
+      "base_weight": "0.75 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e7BR7aBu5oD8YeXKU",
+      "description": "Piton Hammer",
+      "reference": "LT125",
+      "tech_level": "2",
+      "tags": [
+        "Climbing Gear"
+      ],
+      "base_value": "10",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eUUffuPi9MYyF5FQ2",
+      "description": "Pole, 10'",
+      "reference": "B288",
+      "tech_level": "0",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "8",
+      "base_weight": "5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "evu2MZ9TRfy-m1lcc",
+      "description": "Pole, 6'",
+      "reference": "B288",
+      "tech_level": "0",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "5",
+      "base_weight": "3 lb",
+      "quantity": 1
+    },
+    {
+      "id": "E8K8sG1jUpQK8XRvU",
+      "description": "Pouch, Small",
+      "reference": "B288",
+      "tech_level": "1",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "10",
+      "base_weight": "0.5 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "3 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "epwCYy82XslMsbl9Y",
+      "description": "Punch",
+      "reference": "LT36",
+      "tech_level": "0",
+      "tags": [
+        "Survival"
+      ],
+      "base_value": "5",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "EgzG_Qn5Nysq55SX_",
+      "description": "Purse, Small",
+      "reference": "B288",
+      "tech_level": "1",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "10",
+      "base_weight": "0.2 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "1 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "eoDn4fzoEYPb0Sk4a",
+      "description": "Rations",
+      "reference": "DFA111",
+      "local_notes": "One meal",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "2",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e0K5gaJW45q_g8Qlv",
+      "description": "Rope, 3/4\", 10 yards",
+      "reference": "B288",
+      "local_notes": "Supports 1,100 lbs.",
+      "tech_level": "1",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "25",
+      "base_weight": "5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e9LavmMQoZnR9woDa",
+      "description": "Rope, 3/4\", 20 yards",
+      "reference": "B288",
+      "local_notes": "Supports 1,100 lbs.",
+      "tech_level": "1",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "50",
+      "base_weight": "10 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eB_B2CLbs6aAexKBv",
+      "description": "Rope, 3/8\", 10 yards",
+      "reference": "B288",
+      "local_notes": "Supports 300 lbs.",
+      "tech_level": "0",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "5",
+      "base_weight": "1.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eIh3zEH6i99O41iTa",
+      "description": "Rope, 3/8\", 20 yards",
+      "reference": "B288",
+      "local_notes": "Supports 300 lbs.",
+      "tech_level": "0",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "10",
+      "base_weight": "3 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eF4GuovZjb485q8q-",
+      "description": "Self-Lighting Matches",
+      "reference": "LT35",
+      "local_notes": "Immediate ignition when used with Sulphur Matches. 50 uses. Restricted availablity at TL4",
+      "tech_level": "4",
+      "tags": [
+        "Fire",
+        "Survival"
+      ],
+      "base_value": "1.5",
+      "quantity": 1
+    },
+    {
+      "id": "et9SJDBMqXefvVQxw",
+      "description": "Sleeping Fur",
+      "reference": "B288",
+      "tech_level": "0",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "50",
+      "base_weight": "8 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eA7QJMKlxg3EWuNzu",
+      "description": "Sleeping Fur",
+      "reference": "DFA111",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "50",
+      "base_weight": "8 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eucj0jDIaf1eHhhj-",
+      "description": "Stone Core",
+      "reference": "LT36",
+      "local_notes": "Used to create edged tools",
+      "tech_level": "0",
+      "tags": [
+        "Survival"
+      ],
+      "base_value": "12",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ePpTeg-v_yet03-pf",
+      "description": "Straw Mattress",
+      "reference": "LT36",
+      "tech_level": "0",
+      "tags": [
+        "Survival"
+      ],
+      "base_value": "8",
+      "base_weight": "20 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ecrv6828VDfvBmPVE",
+      "description": "Sulphur Matches",
+      "reference": "LT35",
+      "local_notes": "Quarters fire starting time",
+      "tech_level": "3",
+      "tags": [
+        "Fire",
+        "Survival"
+      ],
+      "base_value": "0.25",
+      "base_weight": "0.012 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eItpcL-JdXlmIYoVE",
+      "description": "Sundial, Miniature",
+      "reference": "DFA111",
+      "local_notes": "Allows Navigation at only -1 for equipment, but only in sunlight",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "40",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eWEIyBbz2x2Zc7LbU",
+      "description": "Tent, 1-Man",
+      "reference": "B288",
+      "local_notes": "Includes ropes; no poles needed",
+      "tech_level": "0",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "50",
+      "base_weight": "5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e7oA6kuvB6IYRkv0y",
+      "description": "Tent, 1-Person",
+      "reference": "DFA111",
+      "local_notes": "Includes ropes; no poles needed",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "50",
+      "base_weight": "5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eBy0TzaWipgWeF_BQ",
+      "description": "Tent, 2-Man",
+      "reference": "B288",
+      "local_notes": "Includes ropes; requires one 6' pole",
+      "tech_level": "0",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "80",
+      "base_weight": "12 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eJyQ5AW1SVlyAp-sD",
+      "description": "Tent, 2-Person",
+      "reference": "DFA111",
+      "local_notes": "Includes ropes; requires one 6' pole",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "80",
+      "base_weight": "12 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eiznPdhgzWD4XoEEg",
+      "description": "Tent, 20-Man",
+      "reference": "B288",
+      "local_notes": "Includes ropes; requires 12 6' poles, 4 10' poles",
+      "tech_level": "1",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "300",
+      "base_weight": "100 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ebpJFKRmG1XXGKjbT",
+      "description": "Tent, 20-Person",
+      "reference": "DFA111",
+      "local_notes": "Includes ropes; requires 16 poles",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "300",
+      "base_weight": "100 lb",
+      "quantity": 1
+    },
+    {
+      "id": "exH6OWONbEuGNYed1",
+      "description": "Tent, 4-Man",
+      "reference": "B288",
+      "local_notes": "Includes ropes; requires two 6' poles",
+      "tech_level": "0",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "150",
+      "base_weight": "30 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eXsR8sLsRuCTVU2ao",
+      "description": "Tent, 4-Person",
+      "reference": "DFA111",
+      "local_notes": "Includes ropes; requires two 6' poles",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "150",
+      "base_weight": "30 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ej7bdWZoS2Iz5Df8r",
+      "description": "Thin Cord (Feet)",
+      "reference": "LT36",
+      "local_notes": "0.5\"-0.75\" diameter by 1' long",
+      "tech_level": "0",
+      "tags": [
+        "Survival"
+      ],
+      "base_value": "1",
+      "base_weight": "0.01 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ebQwx8a6pJq3zNJ8D",
+      "description": "Timed Candle",
+      "reference": "DFA113",
+      "local_notes": "Lasts 12 hours; Marked in hours and minutes",
+      "tags": [
+        "Camping and Survival Gear",
+        "Special Orders"
+      ],
+      "base_value": "5",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eYmJ3CvDd6HuCC8UB",
+      "description": "Torch",
+      "reference": "B288",
+      "local_notes": "Burns for 1 hour",
+      "tech_level": "0",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "3",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eqk4HiKs4piyNimWh",
+      "description": "Torch",
+      "reference": "DFA111",
+      "local_notes": "Eliminates darkness penalties in a 2 yard radius; Requires a hand; Burns for 1 hour",
+      "tags": [
+        "Light Sources"
+      ],
+      "base_value": "3",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eGcy-6Lt6-zfOXV3X",
+      "description": "Traveler's Rations",
+      "reference": "B288",
+      "local_notes": "One meal",
+      "tech_level": "0",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "2",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eD2dirr8FK4hjMIaT",
+      "description": "Water",
+      "reference": "DFA111",
+      "local_notes": "1 Gallon",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_weight": "8 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eLMMZR-b3FGQwOkNp",
+      "description": "Whetstone",
+      "reference": "LT36",
+      "tech_level": "0",
+      "tags": [
+        "Survival"
+      ],
+      "base_value": "1",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eNeixJBAGWwif_aR_",
+      "description": "Wine (Quart)",
+      "local_notes": "Urban price; discount by 50% at source",
+      "tech_level": "0",
+      "tags": [
+        "Food",
+        "Survival"
+      ],
+      "base_value": "1.5",
+      "base_weight": "2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "EEryt3U4032S5MlVt",
+      "description": "Wineskin",
+      "reference": "B288",
+      "tech_level": "0",
+      "tags": [
+        "Camping and Survival Gear"
+      ],
+      "base_value": "10",
+      "base_weight": "0.25 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "8 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    }
+  ]
+}

@@ -1,0 +1,2278 @@
+{
+  "file_type": "skill_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "sYmAO45UzuU08E0xX",
+      "name": "Alchemy",
+      "reference": "B174",
+      "tags": [
+        "Magical",
+        "Natural Science",
+        "Occult"
+      ],
+      "difficulty": "iq/vh",
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sVbs6VWvOnRS4O9Jp",
+      "name": "Autohypnosis",
+      "reference": "B179,MA54",
+      "tags": [
+        "Esoteric"
+      ],
+      "difficulty": "will/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Meditation"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sdxzClX14M9agf25U",
+      "name": "Blind Fighting",
+      "reference": "B180,MA54",
+      "tags": [
+        "Esoteric"
+      ],
+      "difficulty": "per/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "starts_with",
+              "qualifier": "weapon master"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "trained by a master"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sCCy0sQtD7mRXJ_CJ",
+      "name": "Body Control",
+      "reference": "B181,MA54",
+      "tags": [
+        "Esoteric"
+      ],
+      "difficulty": "ht/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "meditation"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "breath control"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "trained by a master"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sKixsny867ogMUEqe",
+      "name": "Breaking Blow",
+      "reference": "B182,MA55",
+      "tags": [
+        "Esoteric"
+      ],
+      "difficulty": "iq/h",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "trained by a master"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sTPPTatIfb5DXwMHu",
+      "name": "Captivate",
+      "reference": "B191",
+      "tags": [
+        "Esoteric"
+      ],
+      "difficulty": "will/h",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "suggest"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 12
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "public speaking"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 12
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "charisma"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sMkwDHByMdIub7c84",
+      "name": "Dreaming",
+      "reference": "B188",
+      "tags": [
+        "Esoteric"
+      ],
+      "difficulty": "will/h",
+      "defaults": [
+        {
+          "type": "will",
+          "modifier": -6
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "svclT7EZeUqPj0BfG",
+      "name": "Enthrallment",
+      "reference": "B191",
+      "tags": [
+        "Esoteric"
+      ],
+      "difficulty": "will/h",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "charisma"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "public speaking"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 12
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sFNxPlsoGEQuigIZ5",
+      "name": "Esoteric Medicine",
+      "reference": "B192,MA56",
+      "tags": [
+        "Esoteric",
+        "Medical"
+      ],
+      "difficulty": "per/h",
+      "defaults": [
+        {
+          "type": "per",
+          "modifier": -6
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sXj4B3StAeU1IIXM0",
+      "name": "Esoteric Medicine",
+      "reference": "DFA32",
+      "tags": [
+        "Esoteric",
+        "Medical"
+      ],
+      "specialization": "Chi",
+      "difficulty": "per/h",
+      "defaults": [
+        {
+          "type": "per",
+          "modifier": -6
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "syywoi0yQzr2oNhfu",
+      "name": "Esoteric Medicine",
+      "reference": "DFA25",
+      "tags": [
+        "Esoteric",
+        "Medical"
+      ],
+      "specialization": "Druidic",
+      "difficulty": "per/h",
+      "defaults": [
+        {
+          "type": "per",
+          "modifier": -6
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sBpxV_OJr7iLiSAV_",
+      "name": "Esoteric Medicine",
+      "reference": "DFA22",
+      "tags": [
+        "Esoteric",
+        "Medical"
+      ],
+      "specialization": "Holy",
+      "difficulty": "per/h",
+      "defaults": [
+        {
+          "type": "per",
+          "modifier": -6
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sNUPCY0X23xWYLJ4C",
+      "name": "Exorcism",
+      "reference": "B193",
+      "tags": [
+        "Magical",
+        "Occult"
+      ],
+      "difficulty": "will/h",
+      "defaults": [
+        {
+          "type": "will",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Religious Ritual"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Ritual Magic"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Theology"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sfdoYVce9J93b-sLd",
+      "name": "Expert Skill",
+      "reference": "B193,MA56",
+      "tags": [
+        "Knowledge",
+        "Magical",
+        "Occult",
+        "Scholarly"
+      ],
+      "specialization": "Psionics",
+      "difficulty": "iq/h",
+      "points": 1
+    },
+    {
+      "id": "sSXNuKyutfXm9Niwh",
+      "name": "Flying Leap",
+      "reference": "B196,MA57",
+      "tags": [
+        "Esoteric"
+      ],
+      "difficulty": "iq/h",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "prereq_list",
+            "all": false,
+            "prereqs": [
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "starts_with",
+                  "qualifier": "weapon master"
+                }
+              },
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "trained by a master"
+                }
+              }
+            ]
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "power blow"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "jumping"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "s-0g5JsYi7bWpcx21",
+      "name": "Hidden Lore",
+      "reference": "B199,MA57",
+      "tags": [
+        "Knowledge",
+        "Magical",
+        "Occult"
+      ],
+      "specialization": "Demon Lore",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "sgdqKarUaXTitAG9M",
+      "name": "Hidden Lore",
+      "reference": "B199,MA57",
+      "tags": [
+        "Knowledge",
+        "Magical",
+        "Occult"
+      ],
+      "specialization": "Faerie Lore",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "svjggMCMw9s4LFB5e",
+      "name": "Hidden Lore",
+      "reference": "B199,MA57",
+      "tags": [
+        "Knowledge",
+        "Magical",
+        "Occult"
+      ],
+      "specialization": "Spirit Lore",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "s6d_sCS2j00Vy62vr",
+      "name": "Immovable Stance",
+      "reference": "B201",
+      "tags": [
+        "Esoteric"
+      ],
+      "difficulty": "dx/h",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "trained by a master"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sJPsUB7PktLFwwDVQ",
+      "name": "Invisibility Art",
+      "reference": "B202",
+      "tags": [
+        "Esoteric"
+      ],
+      "difficulty": "iq/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "stealth"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 14
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "hypnotism"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 14
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "trained by a master"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sG3j5v-v2b2B-WZ9G",
+      "name": "Kiai",
+      "reference": "B203,MA58",
+      "tags": [
+        "Esoteric"
+      ],
+      "difficulty": "ht/h",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "starts_with",
+              "qualifier": "weapon master"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "trained by a master"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "s5fj1yvIx9ftNm8Lz",
+      "name": "Light Walk",
+      "reference": "B205,MA58",
+      "tags": [
+        "Esoteric"
+      ],
+      "difficulty": "dx/h",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "trained by a master"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "stealth"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 14
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "acrobatics"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 14
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "s-u3ywtA8DIIJGCCF",
+      "name": "Meditation",
+      "reference": "B207",
+      "tags": [
+        "Esoteric"
+      ],
+      "difficulty": "will/h",
+      "defaults": [
+        {
+          "type": "will",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Autohypnosis"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sjWaNZ3-g9supTho0",
+      "name": "Mental Strength",
+      "reference": "B209",
+      "tags": [
+        "Esoteric"
+      ],
+      "difficulty": "will/e",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "notes": {
+              "compare": "contains",
+              "qualifier": "Permits Mental Strength"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Unusual Background (Psionic)"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Magery"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "starts_with",
+              "qualifier": "weapon master"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "trained by a master"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sIRcSmEIF1tb80FI1",
+      "name": "Mind Block",
+      "reference": "B210",
+      "tags": [
+        "Esoteric"
+      ],
+      "difficulty": "will/a",
+      "defaults": [
+        {
+          "type": "will",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Meditation"
+          },
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sQ2pUksu2dw5ftokm",
+      "name": "Musical Influence",
+      "reference": "B210",
+      "tags": [
+        "Esoteric"
+      ],
+      "difficulty": "iq/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "prereq_list",
+            "all": false,
+            "prereqs": [
+              {
+                "type": "skill_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "singing"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 12
+                }
+              },
+              {
+                "type": "skill_prereq",
+                "has": true,
+                "name": {
+                  "compare": "starts_with",
+                  "qualifier": "musical instrument"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 12
+                }
+              }
+            ]
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Musical Ability)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sBA1a81tzmSkDZLim",
+      "name": "Occultism",
+      "reference": "B212",
+      "tags": [
+        "Magical",
+        "Occult"
+      ],
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sH2sx8LL2_ME0RwRj",
+      "name": "Path of Body",
+      "reference": "MH1:32",
+      "tags": [
+        "Magical",
+        "Occult",
+        "Ritual Path Magic"
+      ],
+      "difficulty": "iq/vh",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Thaumatology"
+          },
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Thaumatology"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "syMyC-GatEYftLZDZ",
+      "name": "Path of Body (Yesod)",
+      "reference": "TRPM7",
+      "tags": [
+        "Magic",
+        "Ritual Path Magic"
+      ],
+      "difficulty": "iq/vh",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Thaumatology"
+          },
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Thaumatology"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "s_YxZRpE4TY6wc_-_",
+      "name": "Path of Chance",
+      "reference": "MH1:32",
+      "tags": [
+        "Magical",
+        "Occult",
+        "Ritual Path Magic"
+      ],
+      "difficulty": "iq/vh",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Thaumatology"
+          },
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Thaumatology"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "si5MYGJZScoW36bAg",
+      "name": "Path of Chance (Hod)",
+      "reference": "TRPM8",
+      "tags": [
+        "Magic",
+        "Ritual Path Magic"
+      ],
+      "difficulty": "iq/vh",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Thaumatology"
+          },
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Thaumatology"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "swYpOpXg2GxnBheYv",
+      "name": "Path of Crossroads",
+      "reference": "MH1:32",
+      "tags": [
+        "Magical",
+        "Occult",
+        "Ritual Path Magic"
+      ],
+      "difficulty": "iq/vh",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Thaumatology"
+          },
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Thaumatology"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sT2LecrUtitVUAs-a",
+      "name": "Path of Crossroads (Tiphareth)",
+      "reference": "TRPM9",
+      "tags": [
+        "Magic",
+        "Ritual Path Magic"
+      ],
+      "difficulty": "iq/vh",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Thaumatology"
+          },
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Thaumatology"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sbFCljkVjwhj2RmJA",
+      "name": "Path of Energy",
+      "reference": "MH1:32",
+      "tags": [
+        "Magical",
+        "Occult",
+        "Ritual Path Magic"
+      ],
+      "difficulty": "iq/vh",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Thaumatology"
+          },
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Thaumatology"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sRUtMRhgrNsNf--Py",
+      "name": "Path of Energy (Geburah)",
+      "reference": "TRPM9",
+      "tags": [
+        "Magic",
+        "Ritual Path Magic"
+      ],
+      "difficulty": "iq/vh",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Thaumatology"
+          },
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Thaumatology"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sgzl1QdgfzYp_eEoU",
+      "name": "Path of Magic",
+      "reference": "MH1:33",
+      "tags": [
+        "Magical",
+        "Occult",
+        "Ritual Path Magic"
+      ],
+      "difficulty": "iq/vh",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Thaumatology"
+          },
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Thaumatology"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "s5mJd9PYR3HjYk8wz",
+      "name": "Path of Magic (Chesed)",
+      "reference": "TRPM10",
+      "tags": [
+        "Magic",
+        "Ritual Path Magic"
+      ],
+      "difficulty": "iq/vh",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Thaumatology"
+          },
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Thaumatology"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sGDJj4Zd7HZhWenN2",
+      "name": "Path of Matter",
+      "reference": "MH1:33",
+      "tags": [
+        "Magical",
+        "Occult",
+        "Ritual Path Magic"
+      ],
+      "difficulty": "iq/vh",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Thaumatology"
+          },
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Thaumatology"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sHCcHmfguuJH-e3Gw",
+      "name": "Path of Matter (Netzach)",
+      "reference": "TRPM11",
+      "tags": [
+        "Magic",
+        "Ritual Path Magic"
+      ],
+      "difficulty": "iq/vh",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Thaumatology"
+          },
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Thaumatology"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "shfKEqFSb1zptWNie",
+      "name": "Path of Mind",
+      "reference": "MH1:33",
+      "tags": [
+        "Magical",
+        "Occult",
+        "Ritual Path Magic"
+      ],
+      "difficulty": "iq/vh",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Thaumatology"
+          },
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Thaumatology"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "syvfTnW24P6VXeajU",
+      "name": "Path of Mind (Chokmah)",
+      "reference": "TRPM11",
+      "tags": [
+        "Magic",
+        "Ritual Path Magic"
+      ],
+      "difficulty": "iq/vh",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Thaumatology"
+          },
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Thaumatology"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sIxBCS9vcBIBz8uom",
+      "name": "Path of Spirit",
+      "reference": "MH1:33",
+      "tags": [
+        "Magical",
+        "Occult",
+        "Ritual Path Magic"
+      ],
+      "difficulty": "iq/vh",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Thaumatology"
+          },
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Thaumatology"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "s2qQ71OuOfBaDEupp",
+      "name": "Path of Spirit (Binah)",
+      "reference": "TRPM12",
+      "tags": [
+        "Magic",
+        "Ritual Path Magic"
+      ],
+      "difficulty": "iq/vh",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Thaumatology"
+          },
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Thaumatology"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sLiXjulakXRgLPs3g",
+      "name": "Path of Undead",
+      "reference": "MH1:33",
+      "tags": [
+        "Magical",
+        "Occult",
+        "Ritual Path Magic"
+      ],
+      "difficulty": "iq/vh",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Thaumatology"
+          },
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Thaumatology"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sN0TMPGgk1p6mlXlI",
+      "name": "Path of Undead (Malkuth)",
+      "reference": "TRPM12",
+      "tags": [
+        "Magic",
+        "Ritual Path Magic"
+      ],
+      "difficulty": "iq/vh",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Thaumatology"
+          },
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Thaumatology"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sg7nnCqnmJYrPfWyA",
+      "name": "Persuade",
+      "reference": "B191",
+      "tags": [
+        "Esoteric"
+      ],
+      "difficulty": "will/h",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "charisma"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "public speaking"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 12
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "scRMBxJ6YNE2KuSEE",
+      "name": "Power Blow",
+      "reference": "B215,MA58",
+      "tags": [
+        "Esoteric"
+      ],
+      "difficulty": "will/h",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "starts_with",
+              "qualifier": "weapon master"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "trained by a master"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "slyN15ihA7r4suYiP",
+      "name": "Pressure Points",
+      "reference": "B215,MA58",
+      "tags": [
+        "Esoteric"
+      ],
+      "difficulty": "iq/h",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "starts_with",
+              "qualifier": "weapon master"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "trained by a master"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "scg7s7sOPVUebOgr4",
+      "name": "Pressure Secrets",
+      "reference": "B215,MA59",
+      "tags": [
+        "Esoteric"
+      ],
+      "difficulty": "iq/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "pressure points"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 16
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "trained by a master"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sm37m_50cvy8GUl1N",
+      "name": "Push",
+      "reference": "B216,MA59",
+      "tags": [
+        "Esoteric"
+      ],
+      "difficulty": "dx/h",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "trained by a master"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "s4teTiO3uYzQEAVCc",
+      "name": "Religious Ritual",
+      "reference": "DFA86",
+      "tags": [
+        "Magical",
+        "Occult"
+      ],
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Ritual Magic"
+          },
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Theology"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sVPc7SMQaYkGmS5n3",
+      "name": "Religious Ritual",
+      "reference": "B217",
+      "tags": [
+        "Magical",
+        "Occult"
+      ],
+      "specialization": "@Specialty@",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Ritual Magic"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Specialty@"
+          },
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Theology"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Specialty@"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sbk-Jiu_IEMe8MsYo",
+      "name": "Religious Ritual",
+      "reference": "DFA86",
+      "tags": [
+        "Magical",
+        "Occult"
+      ],
+      "specialization": "Druidic",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Ritual Magic"
+          },
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Theology"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Druidic"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sTWHgUbYw6kBOJLdo",
+      "name": "Ritual Magic",
+      "reference": "B218",
+      "tags": [
+        "Magical",
+        "Occult"
+      ],
+      "specialization": "@Specialty@",
+      "difficulty": "iq/vh",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Ritual Magic"
+          },
+          "modifier": -6
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sWFUrfDijnVRoUdZl",
+      "name": "Ritual Magic College",
+      "reference": "B242,  M200",
+      "reference_highlight": "Ritual Magic",
+      "local_notes": "AKA \"College of @College@\" or \"Path of @College@\"",
+      "tags": [
+        "Magical",
+        "Occult"
+      ],
+      "specialization": "@College@",
+      "difficulty": "iq/vh",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "@Core Skill@"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Specialty@"
+          },
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "@Core Skill@"
+            },
+            "specialization": {
+              "compare": "is",
+              "qualifier": "@Specialty@"
+            }
+          },
+          {
+            "type": "script_prereq",
+            "script": "(entity.exists && entity.skillLevel(\"@Core Skill@\", \"@Specialty@\") < self.level) ? \"Skill cannot exceed @Core Skill@ (@Specialty@)\" : \"\""
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "s67DMwlhZsb2MoKsN",
+      "name": "Suggest",
+      "reference": "B191",
+      "tags": [
+        "Esoteric"
+      ],
+      "difficulty": "will/h",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "persuade"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 12
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "public speaking"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 12
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "charisma"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sX23Tn8EpmVQ37jJh",
+      "name": "Sway Emotions",
+      "reference": "B192",
+      "tags": [
+        "Esoteric"
+      ],
+      "difficulty": "will/h",
+      "points": 1
+    },
+    {
+      "id": "sMGh2_lOFYmMzOMM5",
+      "name": "Symbol Drawing",
+      "reference": "B224",
+      "tags": [
+        "Magical",
+        "Occult"
+      ],
+      "specialization": "@Specialty@",
+      "difficulty": "iq/h",
+      "points": 1
+    },
+    {
+      "id": "s-YlR0gSMqcUOJvKj",
+      "name": "Symbol Magic: Air",
+      "reference": "M204",
+      "tags": [
+        "Magical",
+        "Occult"
+      ],
+      "specialization": "Noun",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "sNB8qgbq1WLz0ASeN",
+      "name": "Symbol Magic: Animal",
+      "reference": "M204",
+      "tags": [
+        "Magical",
+        "Occult"
+      ],
+      "specialization": "Noun",
+      "difficulty": "iq/h",
+      "points": 1
+    },
+    {
+      "id": "s0nI29Gygs8p80FUZ",
+      "name": "Symbol Magic: Body",
+      "reference": "M204",
+      "tags": [
+        "Magical",
+        "Occult"
+      ],
+      "specialization": "Noun",
+      "difficulty": "iq/h",
+      "points": 1
+    },
+    {
+      "id": "swinJox1Klq35idTN",
+      "name": "Symbol Magic: Communicate",
+      "reference": "M204",
+      "tags": [
+        "Magical",
+        "Occult"
+      ],
+      "specialization": "Verb",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "svhN-3DQ9RGf5Fji_",
+      "name": "Symbol Magic: Control",
+      "reference": "M204",
+      "tags": [
+        "Magical",
+        "Occult"
+      ],
+      "specialization": "Verb",
+      "difficulty": "iq/h",
+      "points": 1
+    },
+    {
+      "id": "sX5s10eiPgJKHCsi3",
+      "name": "Symbol Magic: Create",
+      "reference": "M204",
+      "tags": [
+        "Magical",
+        "Occult"
+      ],
+      "specialization": "Verb",
+      "difficulty": "iq/h",
+      "points": 1
+    },
+    {
+      "id": "sVEUKcinmBl8Ybt1r",
+      "name": "Symbol Magic: Earth",
+      "reference": "M204",
+      "tags": [
+        "Magical",
+        "Occult"
+      ],
+      "specialization": "Noun",
+      "difficulty": "iq/h",
+      "points": 1
+    },
+    {
+      "id": "s-MzyB9g6GRQ-L3z_",
+      "name": "Symbol Magic: Fire",
+      "reference": "M204",
+      "tags": [
+        "Magical",
+        "Occult"
+      ],
+      "specialization": "Noun",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "s_ljgglJtUgk9gRGy",
+      "name": "Symbol Magic: Food",
+      "reference": "M204",
+      "tags": [
+        "Magical",
+        "Occult"
+      ],
+      "specialization": "Noun",
+      "difficulty": "iq/e",
+      "points": 1
+    },
+    {
+      "id": "suGFPRCAsnf0C1T_v",
+      "name": "Symbol Magic: Heal",
+      "reference": "M204",
+      "tags": [
+        "Magical",
+        "Occult"
+      ],
+      "specialization": "Verb",
+      "difficulty": "iq/h",
+      "points": 1
+    },
+    {
+      "id": "s8KhrN2IhEdNBCSBv",
+      "name": "Symbol Magic: Image",
+      "reference": "M204",
+      "tags": [
+        "Magical",
+        "Occult"
+      ],
+      "specialization": "Noun",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "s11RJ7fL1-n796wPz",
+      "name": "Symbol Magic: Light",
+      "reference": "M204",
+      "tags": [
+        "Magical",
+        "Occult"
+      ],
+      "specialization": "Noun",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "s-CB9StoqWYI_01Qo",
+      "name": "Symbol Magic: Magic",
+      "reference": "M204",
+      "tags": [
+        "Magical",
+        "Occult"
+      ],
+      "specialization": "Noun",
+      "difficulty": "iq/h",
+      "points": 1
+    },
+    {
+      "id": "sOxdinL7wcQIss9qt",
+      "name": "Symbol Magic: Mind",
+      "reference": "M204",
+      "tags": [
+        "Magical",
+        "Occult"
+      ],
+      "specialization": "Noun",
+      "difficulty": "iq/h",
+      "points": 1
+    },
+    {
+      "id": "sr8oOGgw0GWaIM_tj",
+      "name": "Symbol Magic: Move",
+      "reference": "M204",
+      "tags": [
+        "Magical",
+        "Occult"
+      ],
+      "specialization": "Verb",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "soHtsNwXAX-64TRDL",
+      "name": "Symbol Magic: Plant",
+      "reference": "M204",
+      "tags": [
+        "Magical",
+        "Occult"
+      ],
+      "specialization": "Noun",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "sXxS3M_cKWcEqK6kh",
+      "name": "Symbol Magic: Protect",
+      "reference": "M204",
+      "tags": [
+        "Magical",
+        "Occult"
+      ],
+      "specialization": "Verb",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "s8NxIRR8ciUtalx56",
+      "name": "Symbol Magic: Sense",
+      "reference": "M204",
+      "tags": [
+        "Magical",
+        "Occult"
+      ],
+      "specialization": "Verb",
+      "difficulty": "iq/h",
+      "points": 1
+    },
+    {
+      "id": "skb7ZSXk-vePgGG8R",
+      "name": "Symbol Magic: Sound",
+      "reference": "M204",
+      "tags": [
+        "Magical",
+        "Occult"
+      ],
+      "specialization": "Noun",
+      "difficulty": "iq/e",
+      "points": 1
+    },
+    {
+      "id": "ssBQKh7PZh3zaByCM",
+      "name": "Symbol Magic: Spirit",
+      "reference": "M204",
+      "tags": [
+        "Magical",
+        "Occult"
+      ],
+      "specialization": "Noun",
+      "difficulty": "iq/h",
+      "points": 1
+    },
+    {
+      "id": "smUc8unapRs3bT1LD",
+      "name": "Symbol Magic: Strengthen",
+      "reference": "M204",
+      "tags": [
+        "Magical",
+        "Occult"
+      ],
+      "specialization": "Verb",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "sv0PDqdAal6WxAHNB",
+      "name": "Symbol Magic: Transform",
+      "reference": "M204",
+      "tags": [
+        "Magical",
+        "Occult"
+      ],
+      "specialization": "Verb",
+      "difficulty": "iq/h",
+      "points": 1
+    },
+    {
+      "id": "sJN7ntvL7m8nZvDPi",
+      "name": "Symbol Magic: Water",
+      "reference": "M204",
+      "tags": [
+        "Magical",
+        "Occult"
+      ],
+      "specialization": "Noun",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "sV_CSGDYWDffMSX94",
+      "name": "Symbol Magic: Weaken",
+      "reference": "M204",
+      "tags": [
+        "Magical",
+        "Occult"
+      ],
+      "specialization": "Verb",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "s15HUWDf-Qt9jRT0_",
+      "name": "Thaumatology",
+      "reference": "B225",
+      "tags": [
+        "Magical",
+        "Occult"
+      ],
+      "difficulty": "iq/vh",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -7
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sDMzVxRsDy6fRMkwa",
+      "name": "Throwing Art",
+      "reference": "B226,MA60",
+      "tags": [
+        "Esoteric"
+      ],
+      "difficulty": "dx/h",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "starts_with",
+              "qualifier": "weapon master"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "trained by a master"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "s5XWSd16dQiK95-Hu",
+      "name": "Zen Archery",
+      "reference": "B228,MA61",
+      "tags": [
+        "Esoteric"
+      ],
+      "difficulty": "iq/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "meditation"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "bow"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 18
+            }
+          },
+          {
+            "type": "prereq_list",
+            "all": false,
+            "prereqs": [
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "starts_with",
+                  "qualifier": "weapon master"
+                }
+              },
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "trained by a master"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "points": 1
+    }
+  ]
+}

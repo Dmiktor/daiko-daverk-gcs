@@ -1,0 +1,1194 @@
+{
+  "file_type": "trait_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "tFUaxmnOSVAFGb3FX",
+      "name": "Absorb Water",
+      "reference": "TCEP26",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Earth)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mFl6rW1UwHVwjoBcw",
+          "name": "Create",
+          "reference": "P92",
+          "local_notes": "Aqueous Solution",
+          "cost_adj": "10"
+        },
+        {
+          "id": "m9hVgWJpESCGqjNRB",
+          "name": "Destruction only",
+          "reference": "P94"
+        },
+        {
+          "id": "m1wYnCl5GlP5US3NJ",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mXLit3-GKJGLKqS7k",
+          "name": "Reduced Fatigue Cost",
+          "reference": "B108,P105",
+          "cost_adj": "20%",
+          "levels": 2
+        }
+      ]
+    },
+    {
+      "id": "tdSdJkHPkZakQ31BZ",
+      "name": "Accessory",
+      "reference": "TCEP26",
+      "local_notes": "Water Filter",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Earth)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          }
+        ]
+      },
+      "base_points": 1
+    },
+    {
+      "id": "tDhpXhmR3Ap_gM4Te",
+      "name": "Born Biter",
+      "reference": "MA115, DF3:15, DFRC2:53, FFK9, FUR15",
+      "local_notes": "Can hold on and worry targets after a bite (if not already permitted)",
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "for attackers to hit your face, nose or jaw",
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "to SM for determining what you can bite",
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tcxiIcyfNfBkujRYO",
+      "name": "Born War Leader",
+      "reference": "DFA47",
+      "tags": [
+        "Advantage",
+        "Physical"
+      ],
+      "points_per_level": 5,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "leadership"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "strategy"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "starts_with",
+            "qualifier": "tactics"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Connoisseur"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Weapons"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "savoir-faire"
+          },
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "t65XPkieAb8xS5edi",
+      "name": "Cast-Iron Stomach",
+      "reference": "DFM10",
+      "tags": [
+        "Advantage",
+        "Physical"
+      ],
+      "base_points": 2,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to resist food-borne poisons or diseases",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "id": "tcz1L3oBvbWx77C3r",
+      "name": "Claws, Blunt (Hands)",
+      "reference": "B42,ACT3:13",
+      "local_notes": "Only pay for hands or feet, not both",
+      "tags": [
+        "Advantage",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Iron Hands"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Trained by a Master"
+            }
+          }
+        ]
+      },
+      "base_points": 3,
+      "weapons": [
+        {
+          "id": "wM3nubB2jCX7rp9Ex",
+          "sv": 1,
+          "damage": {
+            "type": "cr",
+            "st": "thr",
+            "base": "-1",
+            "modifier_per_die": 1
+          },
+          "usage": "Punch",
+          "reach": "C",
+          "parry": "0",
+          "defaults": [
+            {
+              "type": "dx"
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Brawling"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Boxing"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Karate"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ttX6LhETQ2AVEgchE",
+      "name": "Combat Pole-Vaulting",
+      "reference": "ACT3:15",
+      "tags": [
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tJOste93my6-aOTjC",
+      "name": "Control (@Element@)",
+      "reference": "P90",
+      "tags": [
+        "Advantage",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mCkV1EaPIkMAZL4jX",
+          "name": "Persistent",
+          "reference": "P91",
+          "cost_adj": "40%",
+          "disabled": true
+        },
+        {
+          "id": "mew3FqbW5Qq6N9gBP",
+          "name": "Ranged",
+          "reference": "P91",
+          "cost_adj": "40%",
+          "disabled": true
+        },
+        {
+          "id": "mXor83cgUpD9DPOou",
+          "name": "Collective",
+          "reference": "P92",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mZ9ezqUuu9CB1qu8M",
+          "name": "Natural Phenomena",
+          "reference": "P92",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mKrmwz6SWH8naTas0",
+          "name": "Cosmetic",
+          "reference": "P92",
+          "cost_adj": "-80%",
+          "disabled": true
+        },
+        {
+          "id": "mTLUlYsE-SduARX5Q",
+          "name": "Super-Effort",
+          "reference": "SU26",
+          "cost_adj": "400%",
+          "disabled": true
+        },
+        {
+          "id": "mqxmBI2P1qwI7Mwdb",
+          "name": "Rare",
+          "reference": "P90",
+          "cost_adj": "x2",
+          "disabled": true
+        },
+        {
+          "id": "mSKcGSyr0nqRo82-p",
+          "name": "Occasional",
+          "reference": "P90",
+          "cost_adj": "x3",
+          "disabled": true
+        },
+        {
+          "id": "mCRz3u4R7WAxiS74s",
+          "name": "Common",
+          "reference": "P90",
+          "cost_adj": "x4",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "t56NFJryK4B0nSCvL",
+      "name": "Control Animal",
+      "reference": "DFA24",
+      "tags": [
+        "Advantage",
+        "Physical"
+      ],
+      "base_points": 33
+    },
+    {
+      "id": "tuuo5DOrqZs6l7Db-",
+      "name": "Create (@Item@)",
+      "reference": "P92",
+      "tags": [
+        "Advantage",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mqJLFARjIJxR14WIl",
+          "name": "Destruction",
+          "reference": "P94",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mDl7NnUb4aWKU2r_K",
+          "name": "Destruction Only",
+          "reference": "P94",
+          "disabled": true
+        },
+        {
+          "id": "mC9GZ8eUtm94XR1KD",
+          "name": "Transmutation",
+          "reference": "P94",
+          "local_notes": "@Category@ to @Category@",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mCfBeDKIuRzqYetao",
+          "name": "Transmutation only",
+          "reference": "P94",
+          "cost_adj": "-100%",
+          "disabled": true
+        },
+        {
+          "id": "mGXF6HCnvoxpYrJ0g",
+          "name": "Specific item",
+          "reference": "P92",
+          "cost_adj": "x1",
+          "disabled": true
+        },
+        {
+          "id": "miXev8Mawbn1QwxPn",
+          "name": "Small category",
+          "reference": "P92",
+          "cost_adj": "x2",
+          "disabled": true
+        },
+        {
+          "id": "mH-8EQE8ZTaZtHCfF",
+          "name": "Medium category",
+          "reference": "P92",
+          "cost_adj": "x4",
+          "disabled": true
+        },
+        {
+          "id": "mFaZYoBa3WmNGs57A",
+          "name": "Large category",
+          "reference": "P92",
+          "cost_adj": "x8",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tZj-VPGK1cWklzi4v",
+      "name": "Digitigrade",
+      "reference": "FUR15",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Hooves"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "t9So3MvfHZr0dviqB",
+      "name": "Dual Shooting (@One Handed Ranged Weapon Skill@)",
+      "reference": "MH1:23",
+      "local_notes": "Based on Technique",
+      "tags": [
+        "Advantage",
+        "Physical"
+      ],
+      "base_points": 5
+    },
+    {
+      "id": "tlFyTIXapQK1G8BVZ",
+      "name": "Dwarven Gear",
+      "reference": "DFA43",
+      "tags": [
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tjrIWIKBYP86n2FDO",
+      "name": "Elven Gear",
+      "reference": "DFA44",
+      "tags": [
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tns0NMhP2PRxsKk2m",
+      "name": "Every One's a Critical",
+      "reference": "DFA37",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "base_points": 15
+    },
+    {
+      "id": "t9gJL0ejpHnDGZ5wj",
+      "name": "Expert Backstabbing",
+      "reference": "DFA39",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "points_per_level": 2,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tOWnNAtvZh5on091o",
+      "name": "Four-Fingered",
+      "reference": "FUR15"
+    },
+    {
+      "id": "trBEHG0bU3iN5j5dZ",
+      "name": "Good and Bad Angel",
+      "reference": "FUR15"
+    },
+    {
+      "id": "t9bZxeeFGVcSAVEoQ",
+      "name": "Good Grip",
+      "reference": "FUR13",
+      "tags": [
+        "Advantage",
+        "Physical"
+      ],
+      "points_per_level": 5,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Climbing"
+          },
+          "amount": 2,
+          "per_level": true
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "to tasks which require a firm grip",
+          "amount": 2,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tun4mgiGOH5t00VTA",
+      "name": "Great Void",
+      "reference": "DFA37",
+      "tags": [
+        "Advantage",
+        "Physical"
+      ],
+      "base_points": 10
+    },
+    {
+      "id": "tqefazkNWI48Zp48v",
+      "name": "Halfling Marksmanship",
+      "reference": "DFA45",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "points_per_level": 5,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to reaction, Merchant, and Streetwise rolls when trying to buy or sell a ranged weapon",
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "bow"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "sling"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "thrown weapon"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "dart"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "contains",
+            "qualifier": "thrown weapon"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "knife"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "thrown weapon"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "stick"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "throwing"
+          },
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tOUAJ65-3ugfPpWX0",
+      "name": "Harmony with the Tao",
+      "reference": "TCEP15",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "base_points": 5,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from Taoists",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "tWXvNRB5sjvNt44VP",
+      "name": "Heroic Archer",
+      "reference": "MA45",
+      "tags": [
+        "Advantage",
+        "Physical"
+      ],
+      "base_points": 20
+    },
+    {
+      "id": "tZXlNs5u3PzvZu-LR",
+      "name": "High TL",
+      "reference": "B23",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tfv8_xZfCH0SCRNPK",
+      "name": "Holiness",
+      "reference": "DFA26",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "t8g4-nsc4pAhxcfhj",
+      "name": "Immunity",
+      "reference": "DFM11",
+      "tags": [
+        "Advantage",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "m9Ub1_wPuFBjej9Cj",
+          "name": "@Very Common: Metabolic Hazards, etc.@",
+          "reference": "B80",
+          "cost_adj": "30",
+          "disabled": true
+        },
+        {
+          "id": "mgNN9hvLxGL5J8x5m",
+          "name": "@Common: Poison, Sickness, etc.@",
+          "reference": "B81",
+          "cost_adj": "15",
+          "disabled": true
+        },
+        {
+          "id": "mdnnz-3_wXnagRAAO",
+          "name": "@Occasional: Disease, Ingested Poison, etc.@",
+          "reference": "B81",
+          "cost_adj": "10",
+          "disabled": true
+        },
+        {
+          "id": "maYjL0JerVDRP8rE4",
+          "name": "@Rare: Acceleration, Altitude Sickness, Bends, Seasickness, Space Sickness, Nanomachines, etc.@",
+          "reference": "B81",
+          "cost_adj": "5",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tZ-JD7aG79ZJhlrRx",
+      "name": "Improved Magic Resistance",
+      "reference": "DFA41",
+      "tags": [
+        "Advantage",
+        "Physical"
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "toO8-R8DvwSTYYB3s",
+      "name": "Injury Tolerance (Unbreakable Bones)",
+      "reference": "P53",
+      "tags": [
+        "Advantage",
+        "Physical"
+      ],
+      "base_points": 10
+    },
+    {
+      "id": "tsWExPmV7mC6ezpcp",
+      "name": "Leech",
+      "reference": "P96",
+      "tags": [
+        "Advantage",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mURBnTIuFNboktAPp",
+          "name": "Accelerated Healing",
+          "cost_adj": "25%",
+          "disabled": true
+        },
+        {
+          "id": "m36G3x_XkaQChGjcV",
+          "name": "Heals FP",
+          "local_notes": "After HP",
+          "cost_adj": "30%",
+          "disabled": true
+        },
+        {
+          "id": "m4jB6iL2dQCmzro7-",
+          "name": "Heals FP",
+          "local_notes": "Player Chooses",
+          "cost_adj": "60%",
+          "disabled": true
+        },
+        {
+          "id": "mX2uqfukoFFdm3X77",
+          "name": "Steal FP",
+          "cost_adj": "-25%",
+          "disabled": true
+        },
+        {
+          "id": "mIPQPAtnVDKY0rLWf",
+          "name": "Steal FP then HP",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mg-AqBWk-kfdi24j1",
+          "name": "Steal ST",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mYwJ4-pjqEyed3J87",
+          "name": "Steal HT",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mvGberEu3lk0j1bb5",
+          "name": "Steal DX",
+          "cost_adj": "300%",
+          "disabled": true
+        },
+        {
+          "id": "mOWV_bovb_etlrJLJ",
+          "name": "Steal IQ",
+          "cost_adj": "300%",
+          "disabled": true
+        },
+        {
+          "id": "m_LutbWOWMNqriRcL",
+          "name": "Steal Youth",
+          "local_notes": "Temporary",
+          "cost_adj": "300%",
+          "disabled": true
+        },
+        {
+          "id": "mXW_FuzFX8MAmLMmz",
+          "name": "Steal Youth",
+          "local_notes": "Permanent",
+          "cost_adj": "450%",
+          "disabled": true
+        },
+        {
+          "id": "mXK-fvkZjaP8lj34N",
+          "name": "Only Heals FP",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mQTU5w6wrbUX0A6bf",
+          "name": "Hazard: Dehydration",
+          "reference": "B104",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "m0XFcuX8D08lDv8pt",
+          "name": "Hazard: Drowning",
+          "reference": "B104",
+          "disabled": true
+        },
+        {
+          "id": "mPqNLQSod4bw7WcNm",
+          "name": "Hazard: Freezing",
+          "reference": "B104",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "mgaflXXyURwTN9KCb",
+          "name": "Hazard: Missed Sleep",
+          "reference": "B104",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mOAQOHscIJ_z6hNnS",
+          "name": "Hazard: Starvation",
+          "reference": "B104",
+          "cost_adj": "40%",
+          "disabled": true
+        },
+        {
+          "id": "mL3oHtSuKunh4UD8k",
+          "name": "Hazard: Suffocation",
+          "reference": "B104",
+          "disabled": true
+        }
+      ],
+      "base_points": 21,
+      "points_per_level": 4,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tVh9osj93_RJRvXiR",
+      "name": "Modified Head",
+      "reference": "B54, FUR12",
+      "tags": [
+        "Advantage",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mvptq7dLn28Lba0ht",
+          "name": "Long",
+          "reference": "FUR12",
+          "reference_highlight": "Long Neck",
+          "cost_adj": "+3",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tMO1OKx2If7GN3TAQ",
+      "name": "Motivational Lens",
+      "tags": [
+        "Lens",
+        "Mental"
+      ],
+      "base_points": 15
+    },
+    {
+      "id": "tZIYRLHK38549kqsk",
+      "name": "Pickaxe Penchant",
+      "reference": "DFA44",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "points_per_level": 5,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to Dodge or DX rolls to avoid falling rocks, collapsing walls, burial alive, etc.",
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "contains",
+            "qualifier": "axe/mace"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "forced entry"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "prospecting"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "thrown weapon"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "axe/mace"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "two handed axe/mace"
+          },
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tiiwJIkpqFnO4fOla",
+      "name": "Reduced Consumption",
+      "reference": "B80",
+      "tags": [
+        "Advantage",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mV4iHDLlXYvVeQuA1",
+          "name": "Cast-Iron Stomach",
+          "reference": "B80",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mefboxQJoHVUeJUyl",
+          "name": "Food Only",
+          "reference": "B80",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mH8fausXY4JIVpBrU",
+          "name": "Water Only",
+          "reference": "B80",
+          "cost_adj": "-50%",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 2,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tEVXzNmkza3T_kg7W",
+      "name": "Seven Secret Kicks",
+      "reference": "DFA31",
+      "tags": [
+        "Physical"
+      ],
+      "base_points": 7
+    },
+    {
+      "id": "tg5AhWY1nMK3DJMOo",
+      "name": "Song of Humiliation",
+      "reference": "DFA18",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "base_points": 4
+    },
+    {
+      "id": "twezcBowkXlEeQRFP",
+      "name": "Springing Attack",
+      "reference": "DFA37",
+      "tags": [
+        "Advantage",
+        "Physical"
+      ],
+      "base_points": 10
+    },
+    {
+      "id": "tKh6LpYqeC-NiwGYy",
+      "name": "Super Throw",
+      "reference": "TCEP16",
+      "local_notes": "Double range and +2 dam per die for each level",
+      "tags": [
+        "Advantage",
+        "Physical"
+      ],
+      "points_per_level": 10,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tE59W1co4CyHzXrr4",
+      "name": "Unarmed Master",
+      "reference": "DFA31",
+      "tags": [
+        "Physical"
+      ],
+      "base_points": 25
+    },
+    {
+      "id": "t-Q4Xk-uDtpSZWIXx",
+      "name": "Unusual Background",
+      "reference": "B96",
+      "local_notes": "@Description@",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ]
+    },
+    {
+      "id": "tOYbJ4waZHFsKIxnw",
+      "name": "Widget-Worker",
+      "reference": "DFA44",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "points_per_level": 5,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "armoury"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "missile weapons"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "forced entry"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "lockpicking"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "contains",
+            "qualifier": "scrounging"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "traps"
+          },
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "ttfSrU9JukePjuVeQ",
+      "name": "Zoomorph (@Animal@)",
+      "reference": "FUR15"
+    }
+  ]
+}

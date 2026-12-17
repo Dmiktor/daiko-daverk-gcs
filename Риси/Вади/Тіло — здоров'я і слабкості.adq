@@ -1,0 +1,2001 @@
+{
+  "file_type": "trait_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "tOgrlOzb0w0vCV6HN",
+      "name": "Amnesia (Partial)",
+      "reference": "B123",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "tznIcdApa-778v5rd",
+      "name": "Amnesia (Total)",
+      "reference": "B123",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -25
+    },
+    {
+      "id": "tx-dD2B-RmlB2TNnA",
+      "name": "Bad Smell",
+      "reference": "B124",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -10,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from most people and animals (although pests or carrion-eating scavengers might be attracted to you!)",
+          "amount": -2
+        }
+      ]
+    },
+    {
+      "id": "tDoiw8sWgXIrYp5Hm",
+      "name": "Chronic Pain",
+      "reference": "B126",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "MoYSPv7gQiYc8-gRQ",
+          "name": "Severity",
+          "children": [
+            {
+              "id": "mbrIYNGltz9QG15_i",
+              "name": "Mild",
+              "reference": "B126",
+              "local_notes": "-2 to DX, IQ, and self-control rolls",
+              "cost_adj": "-5",
+              "disabled": true
+            },
+            {
+              "id": "mEx6Tyyc0gUo3CsCu",
+              "name": "Severe",
+              "reference": "B126",
+              "local_notes": "-4 to DX, IQ, and self-control rolls",
+              "cost_adj": "-10",
+              "disabled": true
+            },
+            {
+              "id": "miBqhF-n7A8fDW48o",
+              "name": "Agonizing",
+              "reference": "B126",
+              "local_notes": "-6 to DX, IQ, and self-control rolls",
+              "cost_adj": "-15",
+              "disabled": true
+            }
+          ]
+        },
+        {
+          "id": "MDrGyz6JBHnKaMr8m",
+          "name": "Interval",
+          "children": [
+            {
+              "id": "maW6VB5Mwb24DrHk_",
+              "name": "1 hour interval",
+              "reference": "B126",
+              "cost_adj": "x0.5",
+              "disabled": true
+            },
+            {
+              "id": "mou2YFAqf2l_DCal2",
+              "name": "2 hour interval",
+              "reference": "B126",
+              "cost_adj": "x1",
+              "disabled": true
+            },
+            {
+              "id": "mGwrlDKJmJ-Uic7ii",
+              "name": "4 hour interval",
+              "reference": "B126",
+              "cost_adj": "x1.5",
+              "disabled": true
+            },
+            {
+              "id": "mJPlGi8Hs8ReLim4s",
+              "name": "8 hour interval",
+              "reference": "B126",
+              "cost_adj": "x2",
+              "disabled": true
+            }
+          ]
+        },
+        {
+          "id": "MSlEOH3ijspKdSDOG",
+          "name": "Frequency of Appearance",
+          "children": [
+            {
+              "id": "mSbdSqBvK7TPOEkeC",
+              "name": "Quite rarely",
+              "local_notes": "6-",
+              "cost_adj": "x0.5",
+              "disabled": true
+            },
+            {
+              "id": "mO-dOxrzdPkMvuDnu",
+              "name": "Fairly often",
+              "local_notes": "9-",
+              "cost_adj": "x1",
+              "disabled": true
+            },
+            {
+              "id": "mIPVOdqmvWDIvlPw7",
+              "name": "Quite often",
+              "local_notes": "12-",
+              "cost_adj": "x2",
+              "disabled": true
+            },
+            {
+              "id": "mR3P-Kpm9PGmCr8qV",
+              "name": "Almost all the time",
+              "local_notes": "15-",
+              "cost_adj": "x3",
+              "disabled": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tussnXlB7-O7OyqD6",
+      "name": "Combat Paralysis",
+      "reference": "B127",
+      "local_notes": "In any situation in which personal harm seems imminent, make a HT roll. Do not roll until the instant you need to fight, run, pull the trigger, or whatever. Any roll over 13 is a failure, even if you have HT 14+. On a success, you can act normally. On a failure, you are mentally stunned. ",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Combat Reflexes"
+            }
+          }
+        ]
+      },
+      "base_points": -15,
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "fright_check",
+          "amount": -2
+        }
+      ]
+    },
+    {
+      "id": "t_pBe3QurNOWUsyeW",
+      "name": "Confused",
+      "reference": "B129",
+      "local_notes": "In a strange place, or when there’s a commotion going on, you must make a self-control roll",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "cr": 12,
+      "base_points": -10
+    },
+    {
+      "id": "t_kJA4JxSmx_0US5E",
+      "name": "Decreased Air Move",
+      "reference": "B18",
+      "reference_highlight": "Move in Other Environments",
+      "tags": [
+        "Attribute",
+        "Disadvantage",
+        "Physical"
+      ],
+      "points_per_level": -2,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tXsrzA3BPXIe6RAhL",
+      "name": "Decreased Basic Move",
+      "reference": "B17",
+      "tags": [
+        "Attribute",
+        "Disadvantage",
+        "Physical"
+      ],
+      "points_per_level": -5,
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "basic_move",
+          "amount": -1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tN9q7RHkCu9U7bnQJ",
+      "name": "Decreased Basic Speed",
+      "reference": "B17",
+      "tags": [
+        "Attribute",
+        "Disadvantage",
+        "Physical"
+      ],
+      "points_per_level": -5,
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "basic_speed",
+          "amount": -0.25,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "trZ4sRHUeVw0cbfjD",
+      "name": "Decreased Dexterity",
+      "reference": "B15",
+      "tags": [
+        "Attribute",
+        "Disadvantage",
+        "Physical"
+      ],
+      "points_per_level": -20,
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "dx",
+          "amount": -1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "txETuHqTd0bqp-WSR",
+      "name": "Decreased Health",
+      "reference": "B14",
+      "tags": [
+        "Attribute",
+        "Disadvantage",
+        "Physical"
+      ],
+      "points_per_level": -10,
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "ht",
+          "amount": -1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "trYKz9tIB8N1i-SSd",
+      "name": "Decreased Size Modifier",
+      "reference": "B19",
+      "tags": [
+        "Attribute",
+        "Disadvantage",
+        "Physical"
+      ],
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "sm",
+          "amount": -1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tSvxwWGnc-I5RSiCb",
+      "name": "Decreased Strength",
+      "reference": "B14",
+      "tags": [
+        "Attribute",
+        "Disadvantage",
+        "Physical"
+      ],
+      "points_per_level": -10,
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "st",
+          "amount": -1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tt00g38T0ZtN6-QOi",
+      "name": "Decreased Water Move",
+      "reference": "B18",
+      "reference_highlight": "Move in Other Environments",
+      "tags": [
+        "Attribute",
+        "Disadvantage",
+        "Physical"
+      ],
+      "points_per_level": -5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "trAMZJjQ6L7ONKWTg",
+      "name": "Disturbing Voice",
+      "reference": "B132",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "voice"
+            }
+          }
+        ]
+      },
+      "base_points": -10,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "diplomacy"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "fast-talk"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "performance"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "public speaking"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "sex appeal"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "singing"
+          },
+          "amount": -2
+        }
+      ]
+    },
+    {
+      "id": "tqdCD8wdLfqWBw-36",
+      "name": "Easy to Kill",
+      "reference": "B134",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "points_per_level": -2,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to HT rolls made for survival at -HP or below, and on any HT roll where failure means instant death. You may not reduce your HT roll below 3.",
+          "amount": -1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tIn6XANkf5oF6mFfE",
+      "name": "Epilepsy",
+      "reference": "B136",
+      "local_notes": "Make a HT roll whenever you are in a stressful situation (especially if your life or the life of a friend is threatened). If you have any sort of Phobia, exposure to the object of your fear counts as a stressful situation; roll vs. HT once every 10 minutes. On a failure, you suffer a seizure that lasts 1d minutes and costs you 1d FP. You can do nothing during that time.",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -30
+    },
+    {
+      "id": "tg0zGsf8oD7_6hkuG",
+      "name": "Extra Sleep",
+      "reference": "B136",
+      "local_notes": "Require 1 hour/level more sleep for a full night's rest (max 4)",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "points_per_level": -2,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tY0nwhfU6W58Tn65p",
+      "name": "Fewer Hit Points",
+      "reference": "B16",
+      "tags": [
+        "Attribute",
+        "Disadvantage",
+        "Physical"
+      ],
+      "points_per_level": -2,
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "hp",
+          "amount": -1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "t3aF6k5B2zcMBTq5k",
+      "name": "Hemophilia",
+      "reference": "B138",
+      "local_notes": "Any untreated wound bleeds at a rate equal to its original damage every minute",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "attribute_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": 10
+            },
+            "which": "ht"
+          }
+        ]
+      },
+      "base_points": -30
+    },
+    {
+      "id": "tAAXFvJoCQR0VxwIg",
+      "name": "Increased Consumption",
+      "reference": "B139",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "m2dSO3j-M4QUiYcCL",
+          "name": "Consumption x2",
+          "reference": "B139",
+          "cost_adj": "-10",
+          "disabled": true
+        },
+        {
+          "id": "mjUFCcFDVpZz0ZiPT",
+          "name": "Consumption x4",
+          "reference": "B139",
+          "cost_adj": "-20",
+          "disabled": true
+        },
+        {
+          "id": "m8Axz5qIbPRBNFO_V",
+          "name": "Consumption x8",
+          "reference": "B139",
+          "cost_adj": "-30",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tO6SaM6E7KI29LVUu",
+      "name": "Insomniac",
+      "reference": "B140",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "m0EclOh5mqEa1VCAx",
+          "name": "Mild",
+          "reference": "B140",
+          "local_notes": "GM secretly rolls 3d for the number of days between episodes",
+          "cost_adj": "-10"
+        },
+        {
+          "id": "m7lNiqIW0M2H_KsM_",
+          "name": "Severe",
+          "reference": "B140",
+          "local_notes": "GM secretly rolls 2d-1 for the number of days between episodes",
+          "cost_adj": "-15",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tPgIkvb622zSADmR_",
+      "name": "Insomniac (Mild)",
+      "reference": "B140",
+      "local_notes": "GM secretly rolls 3d for the number of days between episodes",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "tcq0ukZMargGsKWTB",
+      "name": "Insomniac (Severe)",
+      "reference": "B140",
+      "local_notes": "GM secretly rolls 2d-1 for the number of days between episodes",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -15
+    },
+    {
+      "id": "tT_kUWQOm-OjeJVxN",
+      "name": "Killjoy",
+      "reference": "B140",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -15,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "carousing"
+          },
+          "amount": -3
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "contains",
+            "qualifier": "connoisseur"
+          },
+          "amount": -3
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "erotic art"
+          },
+          "amount": -3
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "gambling"
+          },
+          "amount": -3
+        },
+        {
+          "type": "reaction_bonus",
+          "situation": "(up to -3, at GM's discretion) from others in any situation where your lack of appreciation becomes obvious (GM’s decision)",
+          "amount": -1
+        }
+      ]
+    },
+    {
+      "id": "tnCWh828HOcd_BLQx",
+      "name": "Light Sleeper",
+      "reference": "B142",
+      "local_notes": "Whenever you must sleep in an uncomfortable place, or whenever there is more than the slightest noise, you must make a HT roll in order to fall asleep. On a failure, you can try again after one hour, but you will suffer all the usual effects of one hour of missed sleep.",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -5
+    },
+    {
+      "id": "tH3oHAkY7uqITsey-",
+      "name": "Low Pain Threshold",
+      "reference": "B142",
+      "local_notes": "Double the shock from any injury. Whenever you take a wound that does more than 1 HP of damage, you must make a Will roll to avoid crying out.",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "high pain threshold"
+            }
+          }
+        ]
+      },
+      "base_points": -10,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from \"macho\" individuals",
+          "amount": -1
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "to resist knockdown, stunning, and physical torture",
+          "amount": -4
+        }
+      ]
+    },
+    {
+      "id": "tZs3wd4TkiDmZU7ef",
+      "name": "Lunacy",
+      "reference": "B143",
+      "local_notes": "During the full moon, you are extremely emotional and volatile, while on nights of the new moon you are very passive (you temporarily suffer from the Laziness disadvantage, B142). While the moon is waxing, you are focused and pleasant; while it is waning, you are apathetic and a little touchy.",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -10,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to all Will and self-control rolls during the full moon",
+          "amount": -2
+        }
+      ]
+    },
+    {
+      "id": "tB9LbRbHl1saS6ybU",
+      "name": "Maintenance",
+      "reference": "B143",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mHbEDS1su7L_riUZf",
+          "name": "People Required: 1",
+          "reference": "B143",
+          "cost_adj": "-10",
+          "disabled": true
+        },
+        {
+          "id": "m2SWlp5d1plpK5di4",
+          "name": "People Required: 2",
+          "reference": "B143",
+          "cost_adj": "-20",
+          "disabled": true
+        },
+        {
+          "id": "mLBjeW1qt5pMP38d_",
+          "name": "People Required: 3-5",
+          "reference": "B143",
+          "cost_adj": "-30",
+          "disabled": true
+        },
+        {
+          "id": "mIPNMNYzWB8ecJxup",
+          "name": "People Required: 6-10",
+          "reference": "B143",
+          "cost_adj": "-40",
+          "disabled": true
+        },
+        {
+          "id": "mwORF-r1_Zjr8Gs_j",
+          "name": "People Required: 11-20",
+          "reference": "B143",
+          "cost_adj": "-50",
+          "disabled": true
+        },
+        {
+          "id": "mv1-y22S82IehJWI8",
+          "name": "People Required: 21-50",
+          "reference": "B143",
+          "cost_adj": "-60",
+          "disabled": true
+        },
+        {
+          "id": "mxSjh1leLm44i2lEr",
+          "name": "People Required: 51-100",
+          "reference": "B143",
+          "cost_adj": "-70",
+          "disabled": true
+        },
+        {
+          "id": "mUxAoA-_qc_tm_flj",
+          "name": "People Required: 101-200",
+          "reference": "B143",
+          "cost_adj": "-80",
+          "disabled": true
+        },
+        {
+          "id": "mrS6NVh1SaP6kNUqk",
+          "name": "People Required: 201-400",
+          "reference": "B143",
+          "cost_adj": "-90",
+          "disabled": true
+        },
+        {
+          "id": "mWWnhPFRiyGwm2cOG",
+          "name": "People Required: 401-800",
+          "reference": "B143",
+          "cost_adj": "-100",
+          "disabled": true
+        },
+        {
+          "id": "mDqCXCD5i8BxNB1ZL",
+          "name": "People Required: 801-1600",
+          "reference": "B143",
+          "cost_adj": "-110",
+          "disabled": true
+        },
+        {
+          "id": "mxUQZDEbllMyk-5cb",
+          "name": "People Required: 1601-3200",
+          "reference": "B143",
+          "cost_adj": "-120",
+          "disabled": true
+        },
+        {
+          "id": "mSuD1T0oN57zshjRB",
+          "name": "People Required: 3201-6400",
+          "reference": "B143",
+          "cost_adj": "-130",
+          "disabled": true
+        },
+        {
+          "id": "mj_D5R03zknKLrIm0",
+          "name": "People Required: 6401-12800",
+          "reference": "B143",
+          "cost_adj": "-140",
+          "disabled": true
+        },
+        {
+          "id": "miKaFFbTxeqyKpxME",
+          "name": "People Required: 12801-25600",
+          "reference": "B143",
+          "cost_adj": "-150",
+          "disabled": true
+        },
+        {
+          "id": "mHn1HiBhzp2QcOjK-",
+          "name": "Frequency: Monthly",
+          "reference": "B143",
+          "cost_adj": "x0.2",
+          "disabled": true
+        },
+        {
+          "id": "mWwd-OltweCmOvqLl",
+          "name": "Frequency: Bi-weekly",
+          "reference": "B143",
+          "cost_adj": "x1/3",
+          "disabled": true
+        },
+        {
+          "id": "mQl1fk-HU_M80295M",
+          "name": "Frequency: Weekly",
+          "reference": "B143",
+          "cost_adj": "x0.5",
+          "disabled": true
+        },
+        {
+          "id": "mahO9DEjZPOiOSO1W",
+          "name": "Frequency: Every other day",
+          "reference": "B143",
+          "cost_adj": "x0.75",
+          "disabled": true
+        },
+        {
+          "id": "msy9qLL7YOKEE-Zz9",
+          "name": "Frequency: Daily",
+          "reference": "B143",
+          "cost_adj": "x1",
+          "disabled": true
+        },
+        {
+          "id": "m_UVZFjdsyKHKvwYH",
+          "name": "Frequency: Twice daily",
+          "reference": "B143",
+          "cost_adj": "x2",
+          "disabled": true
+        },
+        {
+          "id": "mT3tMK5RpWFmDJ6lz",
+          "name": "Frequency: Three to five times daily",
+          "reference": "B143",
+          "cost_adj": "x3",
+          "disabled": true
+        },
+        {
+          "id": "mHf_gmlWP2cmyiZmE",
+          "name": "Frequency: Constant",
+          "reference": "B143",
+          "cost_adj": "x5",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tqJ38CV1g5kzL7HbD",
+      "name": "Mistaken Identity",
+      "reference": "B21",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -5
+    },
+    {
+      "id": "tt7u1hX-lT-jFqOq0",
+      "name": "Motion Sickness",
+      "reference": "B144",
+      "local_notes": "You may never learn any vehicle-operation skill. You must roll vs. HT as soon as you are aboard a moving vehicle. On a failure, you vomit and are at -5 on all DX, IQ, and skill rolls for the rest of the journey. On a success, you are merely miserably queasy and at -2 on DX, IQ, and skill rolls. Roll daily on long journeys.",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "submariner"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "submarine"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "spacer"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "shiphandling"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "seamanship"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "contains",
+              "qualifier": "crewman"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "boating"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "airshipman"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "contains",
+              "qualifier": "driving"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "contains",
+              "qualifier": "piloting"
+            }
+          }
+        ]
+      },
+      "base_points": -10
+    },
+    {
+      "id": "tnH4NLgCkcAMWC8ov",
+      "name": "Neurological Disorder (Crippling)",
+      "reference": "B144",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -55,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "artist"
+          },
+          "amount": -6
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "jeweler"
+          },
+          "amount": -6
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "knot-tying"
+          },
+          "amount": -6
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "leatherworking"
+          },
+          "amount": -6
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "lockpicking"
+          },
+          "amount": -6
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "pickpocket"
+          },
+          "amount": -6
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "sewing"
+          },
+          "amount": -6
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "sleight of hand"
+          },
+          "amount": -6
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "surgery"
+          },
+          "amount": -6
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "acting"
+          },
+          "amount": -6
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "leadership"
+          },
+          "amount": -6
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "performance"
+          },
+          "amount": -6
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "public speaking"
+          },
+          "amount": -6
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "sex appeal"
+          },
+          "amount": -6
+        }
+      ]
+    },
+    {
+      "id": "t2oe-ZCbG_Md08Sys",
+      "name": "Neurological Disorder (Mild)",
+      "reference": "B144",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -15,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "artist"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "jeweler"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "knot-tying"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "leatherworking"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "lockpicking"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "pickpocket"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "sewing"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "sleight of hand"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "surgery"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "acting"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "leadership"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "performance"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "pubic speaking"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "sex appeal"
+          },
+          "amount": -2
+        }
+      ]
+    },
+    {
+      "id": "tg7LUPrfHc3KWGxoG",
+      "name": "Neurological Disorder (Overwhelming)",
+      "reference": "B144",
+      "reference_highlight": "Overwhelming",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -55,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "artist"
+          },
+          "amount": -6
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "jeweler"
+          },
+          "amount": -6
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "knot-tying"
+          },
+          "amount": -6
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "leatherworking"
+          },
+          "amount": -6
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "lockpicking"
+          },
+          "amount": -6
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "pickpocket"
+          },
+          "amount": -6
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "sewing"
+          },
+          "amount": -6
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "sleight of hand"
+          },
+          "amount": -6
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "surgery"
+          },
+          "amount": -6
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "acting"
+          },
+          "amount": -6
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "leadership"
+          },
+          "amount": -6
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "performance"
+          },
+          "amount": -6
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "public speaking"
+          },
+          "amount": -6
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "sex appeal"
+          },
+          "amount": -6
+        }
+      ]
+    },
+    {
+      "id": "t3FUnzf6ly8_cordc",
+      "name": "Neurological Disorder (Severe)",
+      "reference": "B144",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -35,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "artist"
+          },
+          "amount": -4
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "jeweler"
+          },
+          "amount": -4
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "knot-tying"
+          },
+          "amount": -4
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "leatherworking"
+          },
+          "amount": -4
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "lockpicking"
+          },
+          "amount": -4
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "pickpocket"
+          },
+          "amount": -4
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "sewing"
+          },
+          "amount": -4
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "sleight of hand"
+          },
+          "amount": -4
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "surgery"
+          },
+          "amount": -4
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "acting"
+          },
+          "amount": -4
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "leadership"
+          },
+          "amount": -4
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "performance"
+          },
+          "amount": -4
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "pubic speaking"
+          },
+          "amount": -4
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "sex appeal"
+          },
+          "amount": -4
+        }
+      ]
+    },
+    {
+      "id": "tCuUcoUfy82Ojb0Zn",
+      "name": "No Peripheral Vision",
+      "reference": "B151",
+      "local_notes": "Your arc of vision is a 120° wedge to the front. On a map, your “left” and “right” hexes become “back” hexes – that is, you have three “back” hexes, and get no defense against attacks originating from these hexes!",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -15
+    },
+    {
+      "id": "t-5Ni9S9s4oOx8nyR",
+      "name": "Noisy",
+      "reference": "B146",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "points_per_level": -2,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "stealth"
+          },
+          "amount": -2,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tps_OSpvOftk9sXlD",
+      "name": "Odious Personal Habit",
+      "reference": "B22",
+      "local_notes": "@Habit@",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "points_per_level": -5,
+      "max_levels": "3",
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from people who notice your odious personal habit.",
+          "amount": -1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tePj8rjgObZE9_Ns3",
+      "name": "Odious Racial Habit",
+      "reference": "DFM13",
+      "local_notes": "@Habit@",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "m3oOwPuUjBegFkNkE",
+          "name": "-1 Reaction",
+          "reference": "DFA63",
+          "cost_adj": "-5",
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from others",
+              "amount": -1
+            }
+          ],
+          "disabled": true
+        },
+        {
+          "id": "m3qJhtA6LwtQzyrOJ",
+          "name": "-2 Reaction",
+          "reference": "DFA63",
+          "cost_adj": "-10",
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from others",
+              "amount": -2
+            }
+          ],
+          "disabled": true
+        },
+        {
+          "id": "mJfoCq3NRCH0uQJJM",
+          "name": "Two habits",
+          "reference": "DFA63",
+          "cost_adj": "-10",
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from others",
+              "amount": -2
+            }
+          ],
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tDQMMwuyjH5H8aOWv",
+      "name": "Panic Attacks (Crippling, 3d minutes)",
+      "reference": "H27",
+      "local_notes": "You have -4 to all attribute and skill rolls, and -6 to active\n\t\tdefenses. You can't move from the spot, although you may cower (crouch).\n\t\tAt the beginning of the attack, you lose 3 FP. At the end, the GM will\n\t\timmediately roll again to see if it triggers another attack!",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -25
+    },
+    {
+      "id": "t-B5jtdz4UC88WYRr",
+      "name": "Panic Attacks (Mild, 2d seconds)",
+      "reference": "H27",
+      "local_notes": "You have -2 to all attribute and skill rolls, and -4 to active defenses.",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -5
+    },
+    {
+      "id": "tt04BX0SBLHAivzb6",
+      "name": "Panic Attacks (Severe, 1d minutes)",
+      "reference": "H27",
+      "local_notes": "You have -3 to all attribute and skill rolls, and -5 to active\n\t\tdefenses. You can't move from the spot unless you flee at full Move from it!\n\t\tAt the beginning of the attack, you lose 2 FP. ",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "tYKEcxIF_AC9kI_jh",
+      "name": "Quadriplegic",
+      "reference": "B150",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -80
+    },
+    {
+      "id": "tdeaTFGX_RsTf70EQ",
+      "name": "Restricted Diet (@Food@)",
+      "reference": "B151",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "m1tGTgpiT6ceiTtTl",
+          "name": "Substitution",
+          "reference": "B151",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mfATi1DVaGfHdthrG",
+          "name": "Very Common",
+          "reference": "B151",
+          "cost_adj": "-10",
+          "disabled": true
+        },
+        {
+          "id": "mhIvzwlFHxmaue7RW",
+          "name": "Common",
+          "reference": "B151",
+          "cost_adj": "-20",
+          "disabled": true
+        },
+        {
+          "id": "mSSmsyJXelDXaKpED",
+          "name": "Occasional",
+          "reference": "B151",
+          "cost_adj": "-30",
+          "disabled": true
+        },
+        {
+          "id": "mhNjRJaESR94NmevY",
+          "name": "Rare",
+          "reference": "B151",
+          "cost_adj": "-40",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tXfsqnC6N7vkzOl2D",
+      "name": "Slow Healing",
+      "reference": "B155",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "points_per_level": -5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tvkoof_YOdQUBMSuM",
+      "name": "Slow Riser",
+      "reference": "B155",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -5,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "on all self-control rolls one hour after you awaken from any sleep longer than a one-hour nap",
+          "amount": -2
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "to IQ and IQ-based skills one hour after you awaken from any sleep longer than a one-hour nap",
+          "amount": -1
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "additional penalty whenever the GM assesses attribute penalties for missed sleep",
+          "amount": -1
+        }
+      ]
+    },
+    {
+      "id": "tgMjBmNg2qzE5GG9M",
+      "name": "Social Disease",
+      "reference": "B155",
+      "local_notes": "Those who know about it automatically resist your seduction attempts",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -5,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from those who know about your Social Disease",
+          "amount": -1
+        }
+      ]
+    },
+    {
+      "id": "tazSpmsZ6AgMA7qjo",
+      "name": "Squeamish",
+      "reference": "B156",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "cr": 12,
+      "base_points": -10
+    },
+    {
+      "id": "tS336pbJoo1v_1Eqo",
+      "name": "Susceptible (@Substance@)",
+      "reference": "B158",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "maeOZwyikKemresd3",
+          "name": "Occasional",
+          "reference": "B158",
+          "cost_adj": "x1",
+          "disabled": true
+        },
+        {
+          "id": "m41x2rlnbF5YMRDi9",
+          "name": "Common",
+          "reference": "B158",
+          "cost_adj": "x2",
+          "disabled": true
+        },
+        {
+          "id": "mqqwnyjMMgZHDksHs",
+          "name": "Very Common",
+          "reference": "B158",
+          "cost_adj": "x4",
+          "disabled": true
+        }
+      ],
+      "points_per_level": -1,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tJOYlIkKRutcCyn2i",
+      "name": "Terminally Ill",
+      "reference": "B158",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "ms87hFn6-SZZoUejS",
+          "name": "2 years to live",
+          "reference": "B158",
+          "cost_adj": "-50",
+          "disabled": true
+        },
+        {
+          "id": "mnP6Wo-zpGCN5MuCB",
+          "name": "1 year to live",
+          "reference": "B158",
+          "cost_adj": "-75",
+          "disabled": true
+        },
+        {
+          "id": "mz61TH7vcNQL4g4EE",
+          "name": "1 month to live",
+          "reference": "B158",
+          "cost_adj": "-100",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tZIzEdMeKECMy_Q2Y",
+      "name": "Timesickness",
+      "reference": "B158",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "t84uwSgAVi3HK3MG5",
+      "name": "Tunnel Vision",
+      "reference": "B151",
+      "local_notes": "Your arc of vision is a 60° wedge to the front. On a map, your only “front” hex is the one directly ahead of you. The hexes to either side of this are “side” hexes: you are at -2 to defend against attacks from these hexes, and can only attack into those hexes with a Wild Swing. Everything else is a “back” hex and get no defense against attacks originating from these hexes!",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -30
+    },
+    {
+      "id": "tLHyLSpxzWr-VKJ6w",
+      "name": "Unfit",
+      "reference": "B160",
+      "local_notes": "You lose FP at twice the normal rate",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -5,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to all HT rolls to remain conscious, avoid death, resist disease or poison, etc",
+          "amount": -1
+        }
+      ]
+    },
+    {
+      "id": "tPXnOu9L95VHgrJwk",
+      "name": "Unfit (Very)",
+      "reference": "DFA67",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "contains",
+              "qualifier": "resistant"
+            }
+          }
+        ]
+      },
+      "base_points": -15
+    },
+    {
+      "id": "tTZTo3wCGeMsTN366",
+      "name": "Very Unfit",
+      "reference": "B160",
+      "local_notes": "You lose FP at twice the normal rate and recover FP at only half the normal rate",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "contains",
+              "qualifier": "resistant"
+            }
+          }
+        ]
+      },
+      "base_points": -15,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "-2 to all HT rolls to remain conscious, avoid death, resist disease or poison, etc.",
+          "amount": -2
+        }
+      ]
+    },
+    {
+      "id": "tt1GHyy_ZdbKmZlOi",
+      "name": "Workaholic",
+      "reference": "B162",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -5
+    },
+    {
+      "id": "t38ws_cRwWv-hAWV3",
+      "name": "Wounded",
+      "reference": "B162",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -5
+    }
+  ]
+}

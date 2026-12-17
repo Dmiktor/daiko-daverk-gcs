@@ -1,0 +1,813 @@
+{
+  "file_type": "equipment_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "e3zkGermrCCLS6-y6",
+      "description": "Arbalest Bolt",
+      "reference": "LT81",
+      "tech_level": "3",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "16.5",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "es0HTbWPlnYSZRpQL",
+      "description": "Atlatl Dart",
+      "reference": "LT77",
+      "tech_level": "0",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "20",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eVJeq3p_onZ4RIVuY",
+      "description": "Ballista, 0.03-lb Bullet",
+      "reference": "LT83",
+      "local_notes": "+1 to damage, damage is pi+",
+      "tech_level": "2",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "0.048",
+      "base_weight": "0.03 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eLuiVfm-jL9fu53PF",
+      "description": "Ballista, 0.03-lb Stone",
+      "reference": "LT83",
+      "tech_level": "2",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "0.03",
+      "base_weight": "0.03 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e2xvYwfje_tgJ_KIQ",
+      "description": "Ballista, 0.06-lb Bullet",
+      "reference": "LT83",
+      "local_notes": "+1 to damage, damage is pi+",
+      "tech_level": "2",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "0.096",
+      "base_weight": "0.06 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eQrMwj_F8yf4ssRHW",
+      "description": "Ballista, 0.06-lb Stone",
+      "reference": "LT83",
+      "tech_level": "2",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "0.06",
+      "base_weight": "0.06 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eZUf3A04GrD4LVcqq",
+      "description": "Ballista, 0.12-lb Bullet",
+      "reference": "LT83",
+      "local_notes": "+1 to damage, damage is pi++",
+      "tech_level": "2",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "0.192",
+      "base_weight": "0.12 lb",
+      "quantity": 1
+    },
+    {
+      "id": "esDQqFE1x3RH8uHWc",
+      "description": "Ballista, 0.12-lb Stone",
+      "reference": "LT83",
+      "tech_level": "2",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "0.12",
+      "base_weight": "0.12 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eOK3-xepA-eCQgut-",
+      "description": "Ballista, 0.18-lb Bullet",
+      "reference": "LT83",
+      "local_notes": "+1 to damage, damage is pi++",
+      "tech_level": "2",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "0.288",
+      "base_weight": "0.18 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ejfglx4NrDU8GhpKK",
+      "description": "Ballista, 0.18-lb Stone",
+      "reference": "LT83",
+      "tech_level": "2",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "0.18",
+      "base_weight": "0.18 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eS6f4PchvuSXnrmSR",
+      "description": "Ballista, 1-lb Stone",
+      "reference": "LT81",
+      "tech_level": "3",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "1",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eO9lNFqlzsB8nxyfZ",
+      "description": "Ballista, 10-lb Stone",
+      "reference": "LT81",
+      "tech_level": "3",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "10",
+      "base_weight": "10 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eviLucr5fQJX3G32O",
+      "description": "Ballista, 15-lb Stone",
+      "reference": "LT81",
+      "tech_level": "3",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "15",
+      "base_weight": "15 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ekrvAZL4IEc1Vp8Xp",
+      "description": "Ballista, 180-lb Stone",
+      "reference": "LT81",
+      "tech_level": "3",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "180",
+      "base_weight": "180 lb",
+      "quantity": 1
+    },
+    {
+      "id": "er7-cwdZjRxy9CHa8",
+      "description": "Ballista, 2-lb Stone",
+      "reference": "LT81",
+      "tech_level": "3",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "2",
+      "base_weight": "2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "edfj7ecOhnq0OPdz9",
+      "description": "Ballista, 20-lb Stone",
+      "reference": "LT81",
+      "tech_level": "3",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "20",
+      "base_weight": "20 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eHQHEvnbMzW0RbUHY",
+      "description": "Ballista, 30-lb Stone",
+      "reference": "LT81",
+      "tech_level": "3",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "30",
+      "base_weight": "30 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ewU2uCu5Po0KYNsoI",
+      "description": "Ballista, 5-lb Stone",
+      "reference": "LT81",
+      "tech_level": "3",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "5",
+      "base_weight": "5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eTYX0FBDmUVE_V0xI",
+      "description": "Ballista, 60-lb Stone",
+      "reference": "LT81",
+      "tech_level": "3",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "60",
+      "base_weight": "60 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ego3sOhxY9uJbWCFK",
+      "description": "Barbed Arrow",
+      "reference": "LT73",
+      "local_notes": "Inflicts half the injury it delivered when yanked out",
+      "tech_level": "0",
+      "tags": [
+        "AmmoType:Arrow",
+        "Ammunition"
+      ],
+      "base_value": "2",
+      "base_weight": "0.1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e20HlmQQ7YYIdrHEN",
+      "description": "Beam Sling, 100-Man Stone",
+      "reference": "LT81",
+      "tech_level": "3",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "30",
+      "base_weight": "30 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e4i0dn9-H0NKr_bcM",
+      "description": "Beam Sling, 15-Man Stone",
+      "reference": "LT81",
+      "tech_level": "3",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "2",
+      "base_weight": "2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "euU8nRLgMiJSlq7Wo",
+      "description": "Beam Sling, 30-Man Stone",
+      "reference": "LT81",
+      "tech_level": "3",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "5",
+      "base_weight": "5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "euwjLHjmDTnY3sAzu",
+      "description": "Beam Sling, 50-Man Stone",
+      "reference": "LT81",
+      "tech_level": "3",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "10",
+      "base_weight": "10 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eoYdmUIelLyUp8iGC",
+      "description": "Blowpipe Dart",
+      "reference": "LT76",
+      "tech_level": "0",
+      "tags": [
+        "AmmoType:Dart",
+        "Ammunition"
+      ],
+      "base_value": "0.1",
+      "base_weight": "0.05 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eeJ2oZfOAn32vQYre",
+      "description": "Blunt Arrow",
+      "reference": "LT73",
+      "local_notes": "Converts damage to crushing",
+      "tech_level": "0",
+      "tags": [
+        "AmmoType:Arrow",
+        "Ammunition"
+      ],
+      "base_value": "1",
+      "base_weight": "0.1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "egbbWyxe5Wl_xFGzq",
+      "description": "Bowel-Raker Arrow",
+      "reference": "LT73",
+      "local_notes": "-1 Acc, subtracts five from both range multipliers; Converts damage to Cutting and inflicts half the injury it delivered when yanked out",
+      "tech_level": "0",
+      "tags": [
+        "AmmoType:Arrow",
+        "Ammunition"
+      ],
+      "base_value": "2",
+      "base_weight": "0.1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e9j5oh-FRBkWwOaVB",
+      "description": "Carroballista Bolt",
+      "reference": "LT81",
+      "tech_level": "3",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "16.5",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eYYNbo4a6GdZnIakw",
+      "description": "Cheiroballistra Bolt",
+      "reference": "LT83",
+      "tech_level": "2",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "3.96",
+      "base_weight": "0.12 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e83f1P9zDii_VzMBC",
+      "description": "Cutting Arrow",
+      "reference": "LT73",
+      "local_notes": "Converts damage to Cutting",
+      "tech_level": "0",
+      "tags": [
+        "AmmoType:Arrow",
+        "Ammunition"
+      ],
+      "base_value": "2",
+      "base_weight": "0.1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ebxSsbvuvleQjVHJl",
+      "description": "Dart Sling Dart",
+      "reference": "LT76",
+      "tech_level": "1",
+      "tags": [
+        "AmmoType:Dart",
+        "Ammunition"
+      ],
+      "base_value": "1",
+      "base_weight": "0.05 lb",
+      "quantity": 1
+    },
+    {
+      "id": "evLIONla1lPe3v7As",
+      "description": "Fire Arrow",
+      "reference": "LT73",
+      "local_notes": "-1 Acc, subtracts five from both range multipliers; Lighting requires Ready maneuver",
+      "tech_level": "0",
+      "tags": [
+        "AmmoType:Arrow",
+        "Ammunition"
+      ],
+      "base_value": "7",
+      "base_weight": "0.1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "epWtudb89l50QZRw5",
+      "description": "Fire-Cage Arrow",
+      "reference": "LT73",
+      "local_notes": "Convert damage to small piercing; fire damage is 1d-3 burn; -2 to hit, -1 Acc, subtracts five from both range multipliers; Lighting requires Ready maneuver",
+      "tech_level": "0",
+      "tags": [
+        "AmmoType:Arrow",
+        "Ammunition"
+      ],
+      "base_value": "2",
+      "base_weight": "0.1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ejH3P4JNihlUKAlkS",
+      "description": "Flight Arrow",
+      "reference": "LT73",
+      "local_notes": "Halve damage to 1/2D, no damage past 1/2D; Double range modifiers",
+      "tech_level": "0",
+      "tags": [
+        "AmmoType:Arrow",
+        "Ammunition"
+      ],
+      "base_value": "2",
+      "base_weight": "0.05 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eOvpMp-eZah-96THs",
+      "description": "Fowling Piece Shot",
+      "reference": "LT92",
+      "tech_level": "4",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "2",
+      "base_weight": "0.1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eH2bJw2Z2ZRuMM6gC",
+      "description": "Gastraphetes Bolt",
+      "reference": "LT81",
+      "tech_level": "3",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "66",
+      "base_weight": "2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eagItZbV3KyXoGSnn",
+      "description": "Gastraphetes Bolt",
+      "reference": "LT76",
+      "tech_level": "2",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "2",
+      "base_weight": "0.15 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e9rUiYApt0i4xSmjE",
+      "description": "Gastraphetes, Mountain Bolt",
+      "reference": "LT81",
+      "tech_level": "3",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "33",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eFUYdZv_eVW3iX7No",
+      "description": "Heavy Sling Shaped Rock",
+      "reference": "LT76",
+      "tech_level": "0",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "0.1",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e47xek5yKN2kZLJ1y",
+      "description": "Heavy Sling Shaped Rock",
+      "reference": "DFA104",
+      "tags": [
+        "AmmoType:Sling",
+        "Ammunition"
+      ],
+      "base_value": "1",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eVPTfENAQNGEXM6tl",
+      "description": "Heavy Sling Unshaped Rock",
+      "reference": "DFA104",
+      "local_notes": "-1 to hit",
+      "tags": [
+        "AmmoType:Sling",
+        "Ammunition"
+      ],
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e2xC-4v3ZByPl2DbG",
+      "description": "Humming Bulb Arrow",
+      "reference": "LT73",
+      "local_notes": "-1 Acc, subtracts five from both range multipliers; damage is Crushing with an armor divisor of 0.5",
+      "tech_level": "0",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "2",
+      "base_weight": "0.1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e269yoU3p5oSmBwWX",
+      "description": "Incendiary Blowpipe Charge",
+      "reference": "LT86",
+      "tech_level": "2",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "0.5",
+      "base_weight": "0.05 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eWmJhqseIkkIpnrJP",
+      "description": "Monankon Stone",
+      "reference": "LT81",
+      "tech_level": "2",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "15",
+      "base_weight": "15 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eToQQExVay7UxtUis",
+      "description": "Petrobolos, 40-lb Stone",
+      "reference": "LT81",
+      "tech_level": "3",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "40",
+      "base_weight": "40 lb",
+      "quantity": 1
+    },
+    {
+      "id": "erOUaIikVNS07x0Ht",
+      "description": "Petrobolos, 5-lb Stone",
+      "reference": "LT81",
+      "tech_level": "3",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "5",
+      "base_weight": "5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eszneJfvecx-yJo6K",
+      "description": "Polybolos Bolt",
+      "reference": "LT81",
+      "tech_level": "3",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "132",
+      "base_weight": "4 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ePRblz3PW8Ew6r-XL",
+      "description": "Prodd Pellet",
+      "reference": "LT76",
+      "tech_level": "3",
+      "tags": [
+        "AmmoType:Prodd",
+        "Ammunition"
+      ],
+      "base_value": "0.1",
+      "base_weight": "0.06 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eDoK6_gJ9a6o6Puue",
+      "description": "Scorpion, 13.5\" Bolt",
+      "reference": "LT83",
+      "tech_level": "2",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "1.98",
+      "base_weight": "0.06 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eNi-eAsGL3K-morDH",
+      "description": "Scorpion, 18\" Bolt",
+      "reference": "LT83",
+      "tech_level": "2",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "4.62",
+      "base_weight": "0.14 lb",
+      "quantity": 1
+    },
+    {
+      "id": "efyG0768U_zn6WwCU",
+      "description": "Scorpion, 27\" Bolt",
+      "reference": "LT81",
+      "tech_level": "3",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "16.5",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ewrpvmJYel7Rn9ZE3",
+      "description": "Scorpion, 36\" Bolt",
+      "reference": "LT81",
+      "tech_level": "3",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "39.6",
+      "base_weight": "1.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "emZqLXl-BEpNpLJf0",
+      "description": "Scorpion, 45\" Bolt",
+      "reference": "LT81",
+      "tech_level": "3",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "74.25",
+      "base_weight": "2.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e43QTmZzkw3tpFU30",
+      "description": "Scorpion, 54\" Bolt",
+      "reference": "LT81",
+      "tech_level": "3",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "132",
+      "base_weight": "4 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eBxX3VpGLVYoF1Ft3",
+      "description": "Scorpion, 72\" Bolt",
+      "reference": "LT81",
+      "tech_level": "3",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "330",
+      "base_weight": "10 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ej7OeoN9hcsyHW1JT",
+      "description": "Scorpion, 9\" Bolt",
+      "reference": "LT83",
+      "tech_level": "2",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "0.66",
+      "base_weight": "0.02 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e_59E6PvTsqZa630t",
+      "description": "Shaped Sling Stone",
+      "reference": "LT76",
+      "tech_level": "0",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "0.06",
+      "base_weight": "0.05 lb",
+      "quantity": 1
+    },
+    {
+      "id": "etSXiK_2Jd9aVdD0W",
+      "description": "Sling Lead Bullet",
+      "reference": "DFA104",
+      "local_notes": "+1 damage and double range",
+      "tags": [
+        "AmmoType:Sling",
+        "Ammunition"
+      ],
+      "base_value": "0.1",
+      "base_weight": "0.06 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eYltc_jToErr3gay4",
+      "description": "Sling Pellet",
+      "reference": "LT76",
+      "tech_level": "0",
+      "tags": [
+        "AmmoType:Sling",
+        "Ammunition"
+      ],
+      "base_value": "0.1",
+      "base_weight": "0.06 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eXiO2_Op3ml7Pnbj9",
+      "description": "Sling Shaped Stone",
+      "reference": "DFA104",
+      "tags": [
+        "AmmoType:Sling",
+        "Ammunition"
+      ],
+      "base_value": "0.05",
+      "base_weight": "0.05 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ejfdtudOoAH4a0CFz",
+      "description": "Slurbow Dart",
+      "reference": "LT76",
+      "tech_level": "0",
+      "tags": [
+        "AmmoType:Bolt",
+        "Ammunition"
+      ],
+      "base_value": "0.5",
+      "base_weight": "0.03 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eiCbgmnN6TYc5-tuD",
+      "description": "Springald Bolt",
+      "reference": "LT81",
+      "tech_level": "3",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "66",
+      "base_weight": "2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eEl_TZ617klGutltg",
+      "description": "Stone-Launching Stick Shaped Stone",
+      "reference": "LT77",
+      "local_notes": "Inflicts half the injury it delivered when yanked out",
+      "tech_level": "0",
+      "tags": [
+        "AmmoType:Sling",
+        "Ammunition"
+      ],
+      "base_value": "0.1",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e1EKitv54ZpfZ71ZI",
+      "description": "Trebuchet, Large Stone",
+      "reference": "LT81",
+      "tech_level": "3",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "80",
+      "base_weight": "80 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eSs6GBjsR5FMny4an",
+      "description": "Trebuchet, Small Stone",
+      "reference": "LT81",
+      "tech_level": "3",
+      "tags": [
+        "Ammunition"
+      ],
+      "base_value": "25",
+      "base_weight": "25 lb",
+      "quantity": 1
+    }
+  ]
+}

@@ -1,0 +1,1874 @@
+{
+  "file_type": "skill_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "szSiSY8I3rq5t59rs",
+      "name": "Accounting",
+      "reference": "B174",
+      "tags": [
+        "Business"
+      ],
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Finance"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Mathematics"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Statistics"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Merchant"
+          },
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "scNJ0m1vIr4-RZJUF",
+      "name": "Administration",
+      "reference": "B174",
+      "tags": [
+        "Business",
+        "Social"
+      ],
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Merchant"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sgpMLkzkLt1Nc2KLG",
+      "name": "Bartender",
+      "reference": "B216",
+      "tags": [
+        "Professional",
+        "Social"
+      ],
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Carousing"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "spEVaDJElCz2jZJKX",
+      "name": "Connoisseur",
+      "reference": "B185",
+      "tags": [
+        "Arts",
+        "Entertainment",
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "@Field@",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sChPU346GyyxPzY23",
+      "name": "Connoisseur",
+      "reference": "B185,MA56",
+      "tags": [
+        "Arts",
+        "Entertainment",
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "@Subject@",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sEL-9ulq9ZSp7y7lI",
+      "name": "Connoisseur",
+      "reference": "DFA74",
+      "tags": [
+        "Arts",
+        "Entertainment",
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "Art",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "se0bfI4IvvBAt7NiR",
+      "name": "Connoisseur",
+      "reference": "B185",
+      "tags": [
+        "Arts",
+        "Entertainment",
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "Cars",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sRrmIN2wb5eWOlJtb",
+      "name": "Connoisseur",
+      "reference": "B185,MA56",
+      "tags": [
+        "Arts",
+        "Entertainment",
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "Dance",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sEzfBJe7_eiSVFuzl",
+      "name": "Connoisseur",
+      "reference": "SE80, B185",
+      "tags": [
+        "Arts",
+        "Entertainment",
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "Fashion",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Sewing"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sL0BxlnHsRgsgAk1Z",
+      "name": "Connoisseur",
+      "reference": "B185,MA56",
+      "tags": [
+        "Arts",
+        "Entertainment",
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "Literature",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Literature"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Poetry"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Writing"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sQQ6AuOHH4jDm9Szo",
+      "name": "Connoisseur",
+      "reference": "DFA74",
+      "tags": [
+        "Arts",
+        "Entertainment",
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "Luxuries",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Savoir-Faire"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "saaFsyyHvx6n1ztE-",
+      "name": "Connoisseur",
+      "reference": "B185,ACT3:11",
+      "tags": [
+        "Arts",
+        "Entertainment",
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "Melee Weapons",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "stvqqs2d1CQaoZmE0",
+      "name": "Connoisseur",
+      "reference": "B185,MA56",
+      "tags": [
+        "Arts",
+        "Entertainment",
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "Music",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Group Performance"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Conducting"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Musical Composition"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Musical Instrument"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sJJJO7F9D1LKsZBY_",
+      "name": "Connoisseur",
+      "reference": "B185,MA56",
+      "tags": [
+        "Arts",
+        "Entertainment",
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "Visual Arts",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sF1cNRP9RZOm-0SJe",
+      "name": "Connoisseur",
+      "reference": "DFA74",
+      "tags": [
+        "Arts",
+        "Entertainment",
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "Weapons",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sMK__ipGNKTdxl-JX",
+      "name": "Connoisseur",
+      "reference": "B185,MA56",
+      "tags": [
+        "Arts",
+        "Entertainment",
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "Wine",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "szGSngI9qpX_3PAJY",
+      "name": "Current Affairs",
+      "reference": "DFA74",
+      "tags": [
+        "Business",
+        "Everyman",
+        "Knowledge",
+        "Social"
+      ],
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Research"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "shmEHr-7l4H9imtFg",
+      "name": "Current Affairs",
+      "reference": "B186",
+      "tags": [
+        "Everyman",
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "@Field@",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Research"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Current Affairs"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sZii2VDrIr9M7Ruur",
+      "name": "Current Affairs",
+      "reference": "B186",
+      "tags": [
+        "Business",
+        "Everyman",
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "@Subject@",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Research"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Current Affairs"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sMN8KVKHt_TMGGM_K",
+      "name": "Current Affairs",
+      "reference": "B186",
+      "tags": [
+        "Business",
+        "Everyman",
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "Business",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Research"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Current Affairs"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sI8aNV2_EOMEChZJ7",
+      "name": "Current Affairs",
+      "reference": "B186",
+      "tags": [
+        "Everyman",
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "Headline News",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Research"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Current Affairs"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "syaZcqzK5GbAxHlB6",
+      "name": "Current Affairs",
+      "reference": "B186",
+      "tags": [
+        "Arts",
+        "Entertainment",
+        "Everyman",
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "High Culture",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Research"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Current Affairs"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "s5c-uEVxhBdy24_Fc",
+      "name": "Current Affairs",
+      "reference": "B186",
+      "tags": [
+        "Everyman",
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "People",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Research"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Current Affairs"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "srKrPtyz-kTrBtGCa",
+      "name": "Current Affairs",
+      "reference": "B186",
+      "tags": [
+        "Everyman",
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "Politics",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Research"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Current Affairs"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sdC8BUofVux4tPt6N",
+      "name": "Current Affairs",
+      "reference": "B186",
+      "tags": [
+        "Arts",
+        "Entertainment",
+        "Everyman",
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "Popular Culture",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Research"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Current Affairs"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sS9UhHoWnr-gUjkPB",
+      "name": "Current Affairs",
+      "reference": "B186",
+      "tags": [
+        "Everyman",
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "Regional",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Research"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Current Affairs"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "s7xzrD59FuDeXG_BM",
+      "name": "Current Affairs",
+      "reference": "B186",
+      "tags": [
+        "Everyman",
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "Science & Technology",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Research"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Current Affairs"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sQ7GhDSY8SnrTsPXM",
+      "name": "Current Affairs",
+      "reference": "B186",
+      "tags": [
+        "Everyman",
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "Sports",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Research"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Current Affairs"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "s1cKx1lSXPHCFtGvC",
+      "name": "Current Affairs",
+      "reference": "SU35",
+      "tags": [
+        "Everyman",
+        "Knowledge",
+        "Social",
+        "Supers"
+      ],
+      "specialization": "Supers",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Research"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Current Affairs"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "swb2VvxL-bphxPrWN",
+      "name": "Current Affairs",
+      "reference": "B186",
+      "tags": [
+        "Everyman",
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "Travel",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Research"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Current Affairs"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "s5LD5GcPnO-25145Y",
+      "name": "Economics",
+      "reference": "B189",
+      "tags": [
+        "Business",
+        "Humanities",
+        "Social Sciences"
+      ],
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Finance"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Market Analysis"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Merchant"
+          },
+          "modifier": -6
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "syKexDCgLSHCbbsKO",
+      "name": "Erotic Art",
+      "reference": "B192",
+      "tags": [
+        "Social"
+      ],
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Acrobatics"
+          },
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sw5q0qIbIxTzQaWEw",
+      "name": "Finance",
+      "reference": "B195",
+      "tags": [
+        "Business"
+      ],
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Accounting"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Economics"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Merchant"
+          },
+          "modifier": -6
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sAJ8nbXpI83DZQFV9",
+      "name": "Fortune-Telling",
+      "reference": "B196",
+      "tags": [
+        "Social"
+      ],
+      "specialization": "Astrology",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Fast-Talk"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Occultism"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sk4XHDjPf9y1gY1FP",
+      "name": "Fortune-Telling",
+      "reference": "B196",
+      "tags": [
+        "Social"
+      ],
+      "specialization": "Augury",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Fast-Talk"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Occultism"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sKeVeQzGQEB4S5SGK",
+      "name": "Fortune-Telling",
+      "reference": "B196",
+      "tags": [
+        "Social"
+      ],
+      "specialization": "Crystal Gazing",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Fast-Talk"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Occultism"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sJ6TI7-BMZk2-2tai",
+      "name": "Fortune-Telling",
+      "reference": "B196",
+      "tags": [
+        "Social"
+      ],
+      "specialization": "Dream Interpretation",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Fast-Talk"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Occultism"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sL6JCXR08R9SH-Ap_",
+      "name": "Fortune-Telling",
+      "reference": "B196",
+      "tags": [
+        "Social"
+      ],
+      "specialization": "Feng Shui",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Fast-Talk"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Occultism"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sawN5IFPH7NNSobFY",
+      "name": "Fortune-Telling",
+      "reference": "B196",
+      "tags": [
+        "Social"
+      ],
+      "specialization": "Palmistry",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Fast-Talk"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Occultism"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sg4cT2BlbVIFKZeAA",
+      "name": "Fortune-Telling",
+      "reference": "B196",
+      "tags": [
+        "Social"
+      ],
+      "specialization": "Tarot",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Fast-Talk"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Occultism"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "s4ocjE8NssbPYgwmy",
+      "name": "Gesture",
+      "reference": "B198",
+      "tags": [
+        "Social"
+      ],
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sijRsZG9RJUyL631w",
+      "name": "Heraldry",
+      "reference": "B199",
+      "tags": [
+        "Knowledge",
+        "Social"
+      ],
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Savoir-Faire"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "High Society"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sMDHH-qScG7aGmMfP",
+      "name": "Heraldry",
+      "reference": "SE80, B199",
+      "tags": [
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "Athletic Uniforms",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Current Affairs"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Sports"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "szZJO-hfzMCZuECzc",
+      "name": "Heraldry",
+      "reference": "SE80, B199",
+      "tags": [
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "Coats of Arms/Mon",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Savoir-Faire"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "High Society"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Savoir-Faire"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Servant"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "s_LkGz9jgo1G7oPxi",
+      "name": "Heraldry",
+      "reference": "SE80, B199",
+      "tags": [
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "Corporate Logos",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Current Afairs"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Business"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sZmxqoKakcBLgEboE",
+      "name": "Heraldry",
+      "reference": "SE80, B199",
+      "tags": [
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "Grafitti Tags",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Streetwise"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "skUtcNx3Iaf-Bbhtb",
+      "name": "Heraldry",
+      "reference": "SE80, B199",
+      "tags": [
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "Hallmarks",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Connoisseur"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Jewelry"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "svRZCHj8ms6E-n0iX",
+      "name": "Heraldry",
+      "reference": "SE80, B199",
+      "tags": [
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "Insignia and Uniforms",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Savoir-Faire"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Military"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Savoir-Faire"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Police"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "s1HI5p4aoKUe8fa7r",
+      "name": "Heraldry",
+      "reference": "SE80, B199",
+      "tags": [
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "Religious Iconography",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Religious Ritual"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sVgKRYsnchH9xMi3G",
+      "name": "Hidden Lore",
+      "reference": "SE80, B199",
+      "local_notes": "-2 at a new prison for the first month",
+      "tags": [
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "Prison Lore",
+      "difficulty": "iq/a",
+      "points": 1
+    },
+    {
+      "id": "sTX9kYwZjOk7-QgAx",
+      "name": "Market Analysis",
+      "reference": "B207",
+      "tags": [
+        "Business"
+      ],
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Economics"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Merchant"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sB6_ag7lLiXHgwyH3",
+      "name": "Merchant",
+      "reference": "B209",
+      "tags": [
+        "Business",
+        "Social"
+      ],
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Merchant"
+          },
+          "modifier": -2
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Finance"
+          },
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Market Analysis"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "ss1Kvz6E9LHdr6rCM",
+      "name": "Politics",
+      "reference": "B215",
+      "tags": [
+        "Business",
+        "Social"
+      ],
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Diplomacy"
+          },
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "s388whB5LeyLcYbKV",
+      "name": "Public Speaking",
+      "reference": "B216",
+      "tags": [
+        "Business",
+        "Scholarly",
+        "Social"
+      ],
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Public Speaking"
+          },
+          "modifier": -2
+        },
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Acting"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Performance"
+          },
+          "modifier": -2
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Politics"
+          },
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "ssFeIsY72TrXoeQaq",
+      "name": "Savoir-Faire",
+      "reference": "DFA87",
+      "tags": [
+        "Business",
+        "Knowledge",
+        "Social"
+      ],
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sK78fXwWEVsmi4VJO",
+      "name": "Savoir-Faire",
+      "reference": "B218,MA59",
+      "tags": [
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "@Social group@",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Games"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sC4rrsgzz4EgplsI6",
+      "name": "Savoir-Faire",
+      "reference": "B218,MA59",
+      "tags": [
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "Dojo",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Games"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "seMgCjlMeV3ApPh7w",
+      "name": "Savoir-Faire",
+      "reference": "B218,MA59",
+      "tags": [
+        "Business",
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "High Society",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Savoir-Faire"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Servant"
+          },
+          "modifier": -2
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sVLxDEaUFKNK9PlPa",
+      "name": "Savoir-Faire",
+      "reference": "F136",
+      "tags": [
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "Magical",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sKsfuupsSnyQ1ylXa",
+      "name": "Savoir-Faire",
+      "reference": "B218,MA59",
+      "tags": [
+        "Everyman",
+        "Knowledge",
+        "Social"
+      ],
+      "specialization": "Servant",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Savoir-Faire"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "High Society"
+          },
+          "modifier": -2
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sb3qE4o0UmQUoChaB",
+      "name": "Sex Appeal",
+      "reference": "B219",
+      "tags": [
+        "Social"
+      ],
+      "difficulty": "ht/a",
+      "defaults": [
+        {
+          "type": "ht",
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "szRFKbk4rAXmW8lnv",
+      "name": "Teaching",
+      "reference": "B224",
+      "tags": [
+        "Scholarly",
+        "Social"
+      ],
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    }
+  ]
+}

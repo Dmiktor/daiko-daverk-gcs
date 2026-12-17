@@ -1,0 +1,154 @@
+{
+  "file_type": "template",
+  "version": 5,
+  "id": "B0UA56Bqy3kakee75",
+  "skills": [
+    {
+      "id": "SWrgTB0Y2Oa8Y7CuE",
+      "name": "Тінь",
+      "local_notes": "Роль «Тінь», 20 очок: проходить туди, куди не пускають, і виносить звідти слово чи річ.\n\nРоль — це ремесло, за яке тобі платять. Хто ти такий — каже архетип (папка «Архетипи/Тінь», 70 очок і вади на −20): фішка, вибір, вади, стартовий набір. Звідки ти — походження (папка «Походження», 10 очок).\n\nНа справі. Ти йдеш першою, поки решта чекає в провулку. Спершу придивися (Observation): варта, зміни, вікна, пси — і механічні теж. Потім пройди: Stealth проти Per вартового, а швидше за Move 1 — з −5. Узяла — і геть: Climbing, Urban Survival, Escape. Holdout — пронести своє повз обшук. У бійці не стій у першому ряду: удар по тому, хто про тебе не знає, відбити не можна (К 374). Як саме ти проходиш — дахами, замком, чужим обличчям, темрявою чи штуками — каже архетип.",
+      "children": [
+        {
+          "id": "sE_UI-p_a8WTyT8V1",
+          "name": "Stealth",
+          "reference": "B222",
+          "tags": [
+            "Criminal",
+            "Police",
+            "Spy",
+            "Street"
+          ],
+          "difficulty": "dx/a",
+          "encumbrance_penalty_multiplier": 1,
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -5
+            },
+            {
+              "type": "dx",
+              "modifier": -5
+            }
+          ],
+          "points": 8,
+          "local_notes": "Скрадатися непомітно: швидке змагання проти Per вартового (Х 222)."
+        },
+        {
+          "id": "s5jPqTXGv5lLBa3sd",
+          "name": "Observation",
+          "reference": "B211",
+          "tags": [
+            "Criminal",
+            "Military",
+            "Police",
+            "Spy",
+            "Street"
+          ],
+          "difficulty": "per/a",
+          "defaults": [
+            {
+              "type": "per",
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Shadowing"
+              },
+              "modifier": -5
+            }
+          ],
+          "points": 4,
+          "local_notes": "Роздивитися місце заздалегідь: варта, зміни, вікна."
+        },
+        {
+          "id": "sy8hInr7pH5mGGeBi",
+          "name": "Climbing",
+          "reference": "B183",
+          "tags": [
+            "Athletic",
+            "Criminal",
+            "Exploration",
+            "Outdoor",
+            "Street"
+          ],
+          "difficulty": "dx/a",
+          "encumbrance_penalty_multiplier": 1,
+          "defaults": [
+            {
+              "type": "dx",
+              "modifier": -5
+            }
+          ],
+          "points": 2,
+          "local_notes": "Лазити стінами й дахами."
+        },
+        {
+          "id": "sNqovtM1bEG-cwxig",
+          "name": "Urban Survival",
+          "reference": "B228",
+          "tags": [
+            "Criminal",
+            "Police",
+            "Street"
+          ],
+          "difficulty": "per/a",
+          "defaults": [
+            {
+              "type": "per",
+              "modifier": -5
+            }
+          ],
+          "points": 2,
+          "local_notes": "Перечекати облаву, знайти сховок у місті."
+        },
+        {
+          "id": "sEFn-9e5muMRb-D1o",
+          "name": "Holdout",
+          "reference": "B200",
+          "tags": [
+            "Criminal",
+            "Spy",
+            "Street"
+          ],
+          "difficulty": "iq/a",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Sleight of Hand"
+              },
+              "modifier": -3
+            }
+          ],
+          "points": 2,
+          "local_notes": "Сховати річ на собі від обшуку."
+        },
+        {
+          "id": "soTpSG5e8Eu04jmqZ",
+          "name": "Escape",
+          "reference": "B192",
+          "tags": [
+            "Criminal",
+            "Street"
+          ],
+          "difficulty": "dx/h",
+          "defaults": [
+            {
+              "type": "dx",
+              "modifier": -6
+            }
+          ],
+          "points": 2,
+          "local_notes": "Вибратися з мотузок і кайданів."
+        }
+      ]
+    }
+  ]
+}

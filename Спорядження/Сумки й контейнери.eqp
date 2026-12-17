@@ -1,0 +1,2906 @@
+{
+  "file_type": "equipment_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "EfV1v5ym5edAbtEJF",
+      "description": "Backpack, Frame",
+      "reference": "DFA111",
+      "tags": [
+        "Camping and Survival Gear",
+        "Container"
+      ],
+      "base_value": "100",
+      "base_weight": "10 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "100 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EfFyNzNmL8PFSVQcd",
+      "description": "Backpack, Small",
+      "reference": "DFA111",
+      "tags": [
+        "Camping and Survival Gear",
+        "Container"
+      ],
+      "base_value": "60",
+      "base_weight": "3 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "40 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "Eu9TLeB7Ec5X0L6j6",
+      "description": "Bandoleer",
+      "reference": "DFA113",
+      "local_notes": "Carries thrown weapons; Wearer can reach with Ready or Fast-Draw",
+      "tags": [
+        "Combat Accessories",
+        "Container",
+        "Special Orders"
+      ],
+      "base_value": "60",
+      "base_weight": "1 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "6 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EFYHaEZ6mrS3gRT8J",
+      "description": "Barrel",
+      "reference": "DFA111",
+      "local_notes": "DR 1; HP 11;  Holds 5 gallons of liquid",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "65",
+      "base_weight": "20 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "40 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EYU7uhG8X5PrOU8gG",
+      "description": "Bottle",
+      "reference": "DFA111",
+      "local_notes": "DR 1; HP 4; Holds 1 quart of liquid",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "3",
+      "base_weight": "1 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "2 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "Ew18MjCvdoENgpJY3",
+      "description": "Bottle, Small",
+      "reference": "DFA111",
+      "local_notes": "DR 1; HP 2; Holds 1 pint of liquid",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "2",
+      "base_weight": "0.5 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "1 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "E2mQM2fBiNBTUt7MI",
+      "description": "Bucket",
+      "reference": "DFA111",
+      "local_notes": "DR 1; HP 6; Holds 1 gallon of liquid; Includes rope handle",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "15",
+      "base_weight": "4 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "8 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "Ev0UzP3j9emmaAhuY",
+      "description": "Canteen",
+      "reference": "DFA111",
+      "local_notes": "Holds 1 quart of liquid",
+      "tags": [
+        "Camping and Survival Gear",
+        "Container"
+      ],
+      "base_value": "10",
+      "base_weight": "1 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "2 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "Eocu531vrzSY-AsiA",
+      "description": "Carry Frame",
+      "reference": "LT36",
+      "local_notes": "2d+10 seconds per item to load; 1d+10 seconds per item to unload",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "60",
+      "base_weight": "7 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "100 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EKikMRBgba7cVKcHC",
+      "description": "Carrying Yoke",
+      "reference": "LT36",
+      "local_notes": "Requires a hand on it to keep it steady; dropping is a free action",
+      "tech_level": "2",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "70",
+      "base_weight": "3 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "80 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EAnyNx-mN7-qmDaqn",
+      "description": "Chest, Wooden",
+      "reference": "DFA111",
+      "local_notes": "DR 1; HP 10; Small version; Has brackets for 2 poles for carrying",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "100",
+      "base_weight": "18 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "100 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "ESk2uSaBbIjDtkfIW",
+      "description": "Chest, Wooden",
+      "reference": "DFA111",
+      "local_notes": "DR 2; HP 14; Large version; Has brackets for 2 poles for carrying",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "200",
+      "base_weight": "40 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "400 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EU8jtqS5-4VnnnVKe",
+      "description": "Cloth Bag, 1 cup",
+      "reference": "LT34",
+      "local_notes": "DR 0; HP 2; Fragile (Combustible) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "0.25",
+      "base_weight": "0.01 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "0.4375 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EG1zZ0XdPEMo-bS5I",
+      "description": "Cloth Bag, 1 gallon",
+      "reference": "LT34",
+      "local_notes": "DR 0; HP 3; Fragile (Combustible) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "1.75",
+      "base_weight": "0.25 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "7.15 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EeO3AbcoubD_SMcbe",
+      "description": "Cloth Bag, 1 quart",
+      "reference": "LT34",
+      "local_notes": "DR 0; HP 2; Fragile (Combustible) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "0.75",
+      "base_weight": "0.1 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "1.8125 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EQ-vXDqSUErgrcy0h",
+      "description": "Cloth Bag, 120 gallons",
+      "reference": "LT34",
+      "local_notes": "DR 0; HP 8; Fragile (Combustible) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "42",
+      "base_weight": "6 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "880 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "E0D689P_fb_-JV4F3",
+      "description": "Cloth Bag, 2 gallons",
+      "reference": "LT34",
+      "local_notes": "DR 0; HP 3; Fragile (Combustible) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "2.75",
+      "base_weight": "0.5 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "14.85 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EqIKcgBWSQDkA5PzK",
+      "description": "Cloth Bag, 20 gallons",
+      "reference": "LT34",
+      "local_notes": "DR 0; HP 5; Fragile (Combustible) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "13",
+      "base_weight": "2 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "148.5 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "E2spPNzrrC7Jj-8Fa",
+      "description": "Cloth Bag, 40 gallons",
+      "reference": "LT34",
+      "local_notes": "DR 0; HP 6; Fragile (Combustible) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "20",
+      "base_weight": "3 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "291.5 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EAJHdUimEfujfYAtY",
+      "description": "Cloth Bag, 6 gallons",
+      "reference": "LT34",
+      "local_notes": "DR 0; HP 4; Fragile (Combustible) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "6",
+      "base_weight": "1 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "44 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "E2IaVkeQfmBqCcWP3",
+      "description": "Cloth Bag, 80 gallons",
+      "reference": "LT34",
+      "local_notes": "DR 0; HP 7; Fragile (Combustible) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "32",
+      "base_weight": "5 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "605 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EFNUKKC_s69Ufu3V8",
+      "description": "Cloth Bag, ¼ cup",
+      "reference": "LT34",
+      "local_notes": "DR 0; HP 1; Fragile (Combustible) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "0.1",
+      "base_weight": "0.005 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "0.1093 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EvESDBwktb3MHH1ss",
+      "description": "Delver’s Webbing",
+      "reference": "DFA112",
+      "local_notes": "Readying a carried item takes just 1 Ready maneuver (a free action on successful Fast-Draw)",
+      "tags": [
+        "Adventure-Wear",
+        "Container",
+        "Special Orders"
+      ],
+      "base_value": "160",
+      "base_weight": "3 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "20 lb"
+            }
+          }
+        ]
+      },
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to DX and Fast-Draw skill on rolls to reach items in Delver's Webbing",
+          "amount": 1
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "Esr83mp3rDpSuqUIO",
+      "description": "Earthenware Jar, 1 cup",
+      "reference": "LT34",
+      "local_notes": "DR 1, Fragile (Brittle) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "0.25",
+      "base_weight": "0.3 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "1.31 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EKAKvV7Vxg68_d2kO",
+      "description": "Earthenware Jar, 1 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 1, Fragile (Brittle) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "3",
+      "base_weight": "4 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "20.8 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "ENABfucnNP49nFQ2G",
+      "description": "Earthenware Jar, 1 quart",
+      "reference": "LT34",
+      "local_notes": "DR 1, Fragile (Brittle) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "1",
+      "base_weight": "1 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "5.44 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EBAZOBpkKtKCCgjOR",
+      "description": "Earthenware Jar, 1/4 cup",
+      "reference": "LT34",
+      "local_notes": "DR 1, Fragile (Brittle) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "0.1",
+      "base_weight": "0.15 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "0.33 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EJhxXWs_0g8WKZOmF",
+      "description": "Earthenware Jar, 2 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 1, Fragile (Brittle) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "7.5",
+      "base_weight": "10 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "43.2 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EVLJabn52tXClsmx9",
+      "description": "Earthenware Jar, 20 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 1, Fragile (Brittle) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "41",
+      "base_weight": "52 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "432 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "E3YfswDzvnGkUfjPr",
+      "description": "Earthenware Jar, 6 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 1, Fragile (Brittle) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "16",
+      "base_weight": "20 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "128 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "Eu6nQqM_JJ2lmxrLF",
+      "description": "Earthenware Jar, Porcelain, 1 cup",
+      "reference": "LT34",
+      "local_notes": "DR 1, Fragile (Brittle) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "0.75",
+      "base_weight": "0.3 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "1.31 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EuUlm0fictPi5xZdY",
+      "description": "Earthenware Jar, Porcelain, 1 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 1, Fragile (Brittle) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "9",
+      "base_weight": "4 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "20.8 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EAmWuPaKtkd3aTfkJ",
+      "description": "Earthenware Jar, Porcelain, 1 quart",
+      "reference": "LT34",
+      "local_notes": "DR 1, Fragile (Brittle) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "3",
+      "base_weight": "1 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "5.44 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "E_lrF3j34GcbWvM1i",
+      "description": "Earthenware Jar, Porcelain, 1/4 cup",
+      "reference": "LT34",
+      "local_notes": "DR 1, Fragile (Brittle) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "0.3",
+      "base_weight": "0.15 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "0.33 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EPQXC24wWGOLFaDZt",
+      "description": "Earthenware Jar, Porcelain, 2 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 1, Fragile (Brittle) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "22.5",
+      "base_weight": "10 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "43.2 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "E8SwubyPmdVGiChp4",
+      "description": "Earthenware Jar, Porcelain, 20 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 1, Fragile (Brittle) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "123",
+      "base_weight": "52 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "432 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EyzZZ9tsjRAOA2Odq",
+      "description": "Earthenware Jar, Porcelain, 6 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 1, Fragile (Brittle) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "48",
+      "base_weight": "20 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "128 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "E5OmYtwxSIf-0beiD",
+      "description": "Glass Bottle, 1 cup",
+      "reference": "LT34",
+      "local_notes": "DR 1, Fragile (Brittle) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "1.5",
+      "base_weight": "0.4 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "1.31 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "ElQ-WkCJDLK5TKIG6",
+      "description": "Glass Bottle, 1 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 1, Fragile (Brittle) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "13.5",
+      "base_weight": "4 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "20.8 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EhNkIfqYc30jihL-B",
+      "description": "Glass Bottle, 1 quart",
+      "reference": "LT34",
+      "local_notes": "DR 1, Fragile (Brittle) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "3.75",
+      "base_weight": "1 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "5.44 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "ELFJ1y6Ofoni1Agzd",
+      "description": "Glass Bottle, 1/4 cup",
+      "reference": "LT34",
+      "local_notes": "DR 1, Fragile (Brittle) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "0.5",
+      "base_weight": "0.15 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "0.33 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EwULLc3z54MqoJTt_",
+      "description": "Glass Bottle, 2 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 1, Fragile (Brittle) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "21",
+      "base_weight": "6 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "43.2 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "E8F1B8VFc0JE0gfd1",
+      "description": "Haversack",
+      "reference": "PY106:11",
+      "local_notes": "Worn on Shoulder",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "30",
+      "base_weight": "1 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "10 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EJ6mWPnd3BBRBOqVx",
+      "description": "Heavy Carrying Strap",
+      "reference": "LT36",
+      "local_notes": "Read notes Low Tech p.36",
+      "tech_level": "0",
+      "tags": [
+        "Container",
+        "Portage"
+      ],
+      "base_value": "5",
+      "base_weight": "0.75 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "100 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "Ef85myHQvVDdiAg3z",
+      "description": "Leather Pouch with Flap",
+      "reference": "LT34",
+      "local_notes": "0.27 cu. ft.",
+      "tech_level": "0",
+      "tags": [
+        "Container",
+        "Storage"
+      ],
+      "base_value": "10",
+      "base_weight": "1.25 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "20 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "ETNnHxt1QNRdHe_n7",
+      "description": "Leather Pouch, 1 cup",
+      "reference": "LT34",
+      "local_notes": "DR 2",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "0.75",
+      "base_weight": "0.1 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "0.66 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "El9HRDhfIbQWS-j62",
+      "description": "Leather Pouch, 1 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 2",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "4.5",
+      "base_weight": "0.75 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "10.79 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EhOFKhNgVBkuOuGwg",
+      "description": "Leather Pouch, 1 quart",
+      "reference": "LT34",
+      "local_notes": "DR 2",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "2",
+      "base_weight": "0.3 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "2.72 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "E_0pUoylDX0iuMoo2",
+      "description": "Leather Pouch, 1/4 cup",
+      "reference": "LT34",
+      "local_notes": "DR 2",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "0.25",
+      "base_weight": "0.05 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "0.16 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EN6Yhtd8CL2pLLaWR",
+      "description": "Leather Pouch, 120 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 2",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "111",
+      "base_weight": "18.5 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "1,328 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EGIzO753gEWcFqmRu",
+      "description": "Leather Pouch, 2 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 2",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "7.35",
+      "base_weight": "1.25 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "22.41 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "ETi3_r3xSqK0HVlOQ",
+      "description": "Leather Pouch, 20 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 2",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "34",
+      "base_weight": "5.5 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "224.1 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "ExV2HGBoGuAuesh1U",
+      "description": "Leather Pouch, 40 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 2",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "53",
+      "base_weight": "9 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "439.9 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EyRTEkRx8t4D3DqB5",
+      "description": "Leather Pouch, 6 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 2",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "15",
+      "base_weight": "2.5 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "66.4 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "Ej_CCzIEOs7NJwIJ9",
+      "description": "Leather Pouch, 80 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 2",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "85",
+      "base_weight": "14 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "913 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "E8ClTgWHlr-AeCMfh",
+      "description": "Light Carrying Strap",
+      "reference": "LT36",
+      "local_notes": "Read notes Low Tech p.36",
+      "tech_level": "0",
+      "tags": [
+        "Container",
+        "Portage"
+      ],
+      "base_value": "1",
+      "base_weight": "0.25 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "10 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "ELutHCmCPG0Gyb7hm",
+      "description": "Metal Box, Bronze, 1 cup",
+      "reference": "LT34",
+      "local_notes": "DR 3",
+      "tech_level": "1",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "72",
+      "base_weight": "1 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "1.75 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "E4_vTjLCc9Q5vhKkq",
+      "description": "Metal Box, Bronze, 1 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 3",
+      "tech_level": "1",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "460",
+      "base_weight": "6.5 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "27.95 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "ELaFrS5r_-4LZcgdP",
+      "description": "Metal Box, Bronze, 1 quart",
+      "reference": "LT34",
+      "local_notes": "DR 3",
+      "tech_level": "1",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "184",
+      "base_weight": "2.5 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "7.25 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "Erl0o-qCbW-7TG5-K",
+      "description": "Metal Box, Bronze, 1/4 cup",
+      "reference": "LT34",
+      "local_notes": "DR 3",
+      "tech_level": "1",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "28",
+      "base_weight": "0.4 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "0.44 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "E7RBmeA3J8uQEeOxl",
+      "description": "Metal Box, Bronze, 120 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 3",
+      "tech_level": "1",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "33636",
+      "base_weight": "467 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "3,440 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "ESOpNTpSs-CmnN4Mo",
+      "description": "Metal Box, Bronze, 2 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 3",
+      "tech_level": "1",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "1468",
+      "base_weight": "20 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "58.05 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EM5eTIpPi-Ur3EA8C",
+      "description": "Metal Box, Bronze, 20 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 3",
+      "tech_level": "1",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "6800",
+      "base_weight": "94 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "580.5 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "E2gMdDZ4yBpYI_rtj",
+      "description": "Metal Box, Bronze, 40 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 3",
+      "tech_level": "1",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "16200",
+      "base_weight": "225 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "1,139.5 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EnPyBZrYnp7k0t49C",
+      "description": "Metal Box, Bronze, 6 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 3",
+      "tech_level": "1",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "3044",
+      "base_weight": "42 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "172 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EwY9qpVn6pMDUc3xE",
+      "description": "Metal Box, Bronze, 80 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 3",
+      "tech_level": "1",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "25668",
+      "base_weight": "356 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "2,365 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EUxbDfQpbPRL3TONi",
+      "description": "Metal Box, Iron, 1 cup",
+      "reference": "LT34",
+      "local_notes": "DR 3",
+      "tech_level": "2",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "18",
+      "base_weight": "1 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "1.75 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "ElgcabUwHREfNyPZR",
+      "description": "Metal Box, Iron, 1 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 3",
+      "tech_level": "2",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "115",
+      "base_weight": "6.5 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "27.95 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "Eo57CdcX6KXFT0Ch8",
+      "description": "Metal Box, Iron, 1 quart",
+      "reference": "LT34",
+      "local_notes": "DR 3",
+      "tech_level": "2",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "46",
+      "base_weight": "2.5 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "7.25 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "E3wVCiXVgDUoGTPKL",
+      "description": "Metal Box, Iron, 1/4 cup",
+      "reference": "LT34",
+      "local_notes": "DR 3",
+      "tech_level": "2",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "7",
+      "base_weight": "0.4 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "0.44 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EgpmN5ElZPvY6Vtry",
+      "description": "Metal Box, Iron, 120 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 3",
+      "tech_level": "2",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "8409",
+      "base_weight": "467 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "3,440 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EexwP5bQmk-8jqPeS",
+      "description": "Metal Box, Iron, 2 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 3",
+      "tech_level": "2",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "367",
+      "base_weight": "20 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "58.05 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EMFw25p-GnL_ziB_u",
+      "description": "Metal Box, Iron, 20 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 3",
+      "tech_level": "2",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "1700",
+      "base_weight": "94 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "580.5 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EX8Z_KaTElcKggEZg",
+      "description": "Metal Box, Iron, 40 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 3",
+      "tech_level": "2",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "4050",
+      "base_weight": "225 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "1,139.5 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "E4c9GoD3w9vTIfpYH",
+      "description": "Metal Box, Iron, 6 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 3",
+      "tech_level": "2",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "761",
+      "base_weight": "42 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "172 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EJ_giaXNS21Dp3J0G",
+      "description": "Metal Box, Iron, 80 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 3",
+      "tech_level": "2",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "6417",
+      "base_weight": "356 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "2,365 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EKIpAR0qeyvp_k4so",
+      "description": "Potion Belt",
+      "reference": "DFA112",
+      "local_notes": "Has 4 slots, each of which can carry one \"grenade\" bottle or two potion vials; Padding gives the containers +2 DR vs deliberate attacks; Use Ready or Fast-Draw to pull one from a slot",
+      "tags": [
+        "Adventure-Wear",
+        "Container",
+        "Special Orders"
+      ],
+      "base_value": "60",
+      "base_weight": "1 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_quantity_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": 8
+            }
+          },
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "4 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EsghiuD_eMAKbjGdR",
+      "description": "Pouch",
+      "reference": "DFA111",
+      "tags": [
+        "Camping and Survival Gear",
+        "Container"
+      ],
+      "base_value": "10",
+      "base_weight": "0.2 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "3 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "E2v8ycfTWcqwQB897",
+      "description": "Purse",
+      "reference": "DFA111",
+      "tags": [
+        "Camping and Survival Gear",
+        "Container"
+      ],
+      "base_value": "10",
+      "base_weight": "0.2 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "3 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "E-UOOz40Uth9sS9C8",
+      "description": "Quick-Release Backpack",
+      "reference": "DFA112",
+      "local_notes": "Dropping is a Free Action; When dropped, fragile items inside must check for breakage (1 on 1d if not specified)",
+      "tags": [
+        "Adventure-Wear",
+        "Container",
+        "Special Orders"
+      ],
+      "base_value": "300",
+      "base_weight": "3 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "40 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EdThxU2TTlVAJZLQO",
+      "description": "Sack",
+      "reference": "DFA111",
+      "local_notes": "DR 1, HP 5; Requires two hands or a pole",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "30",
+      "base_weight": "3 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "40 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "ECvJhY_YROAcgk8gk",
+      "description": "Saddlebags",
+      "reference": "LT134",
+      "tech_level": "2",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "100",
+      "base_weight": "3 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "40 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "Eq5BAecuLbjkmVO3I",
+      "description": "Scroll Belt",
+      "reference": "DFA112",
+      "local_notes": "Waterproof; Prevents ignition by less than 10 points of fire damage; Wearer can reach scrolls with Ready or Fast-Draw. Unrolling them takes another Ready",
+      "tags": [
+        "Adventure-Wear",
+        "Container",
+        "Scrolls",
+        "Special Orders"
+      ],
+      "base_value": "60",
+      "base_weight": "1 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_quantity_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": 10
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EG4Ovh78ci1DipRWE",
+      "description": "Scroll Case",
+      "reference": "DFA114",
+      "local_notes": "Waterproof; Fireproof; Requires a Ready to open or close; 1d seconds to find a specific scroll; Comes with a shoulder strap",
+      "tags": [
+        "Container",
+        "Scholarly Gear",
+        "Scrolls",
+        "Special Orders"
+      ],
+      "base_value": "75",
+      "base_weight": "1 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_quantity_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": 20
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "E9rhi2ue-nMuYuNQG",
+      "description": "Strongbox, Iron",
+      "reference": "DFA111",
+      "local_notes": "DR 12; HP 10",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "250",
+      "base_weight": "15 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "40 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EOkKyRT6fUJs_VeXi",
+      "description": "Vial, Crystal",
+      "reference": "DFA111",
+      "local_notes": "DR 1; HP 1; Holds ½ pint of liquid; Includes stopper; Resists corrosion",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "5",
+      "base_weight": "0.25 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "0.5 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "E2sz8Hsqks1-lwr7Q",
+      "description": "Wicker Basket, 1 cup",
+      "reference": "LT34",
+      "local_notes": "DR 0, Fragile (Combustible) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "0.15",
+      "base_weight": "0.07 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "0.66 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EzldooVAibNFud4Hh",
+      "description": "Wicker Basket, 1 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 0, Fragile (Combustible) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "1.75",
+      "base_weight": "1 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "10.79 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EoUh9HcFXdBAYHx6s",
+      "description": "Wicker Basket, 1 quart",
+      "reference": "LT34",
+      "local_notes": "DR 0, Fragile (Combustible) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "0.5",
+      "base_weight": "0.25 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "2.72 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "Ew9RE_WM5YFXwe8Jz",
+      "description": "Wicker Basket, 1/4 cup",
+      "reference": "LT34",
+      "local_notes": "DR 0, Fragile (Combustible) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "0.1",
+      "base_weight": "0.025 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "0.16 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EOMUmtSR2nY2x3yTg",
+      "description": "Wicker Basket, 120 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 0, Fragile (Combustible) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "108",
+      "base_weight": "54 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "1,328 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "Edv2_EOUr_x8uGLiw",
+      "description": "Wicker Basket, 2 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 0, Fragile (Combustible) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "3",
+      "base_weight": "1.5 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "22.41 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EneeKniLGQDJfZazX",
+      "description": "Wicker Basket, 20 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 0, Fragile (Combustible) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "16",
+      "base_weight": "8 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "224.1 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "ENHOZNdR0kxFPINfe",
+      "description": "Wicker Basket, 40 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 0, Fragile (Combustible) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "39",
+      "base_weight": "20 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "439.9 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EmcBJD2MEpZdw29us",
+      "description": "Wicker Basket, 6 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 0, Fragile (Combustible) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "7.5",
+      "base_weight": "3.75 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "66.4 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EnK_f1qLzDUmr1xDq",
+      "description": "Wicker Basket, 80 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 0, Fragile (Combustible) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "62",
+      "base_weight": "31 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "913 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EZybFct_ITUT-LCzd",
+      "description": "Wineskin",
+      "reference": "DFA111",
+      "local_notes": "Holds 1 gallon of liquid",
+      "tags": [
+        "Camping and Survival Gear",
+        "Container"
+      ],
+      "base_value": "10",
+      "base_weight": "0.25 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "8 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "E4gfh8bMxf1PKvWmm",
+      "description": "Wooden Box or Barrel, 1 cup",
+      "reference": "LT34",
+      "local_notes": "DR 0, Fragile (Combustible) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "1",
+      "base_weight": "0.1 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "1.31 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EMmVduhu-eL8pUNMu",
+      "description": "Wooden Box or Barrel, 1 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 0, Fragile (Combustible) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "10",
+      "base_weight": "1.5 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "20.8 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EeKjs5ds-3-OFFT-m",
+      "description": "Wooden Box or Barrel, 1 quart",
+      "reference": "LT34",
+      "local_notes": "DR 0, Fragile (Combustible) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "3",
+      "base_weight": "0.25 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "5.44 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EDwUCXzpJqCqhKaxK",
+      "description": "Wooden Box or Barrel, 1/4 cup",
+      "reference": "LT34",
+      "local_notes": "DR 0, Fragile (Combustible) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "0.5",
+      "base_weight": "0.05 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "0.33 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "E_Ig5u-AVF1X4exmL",
+      "description": "Wooden Box or Barrel, 120 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 0, Fragile (Combustible) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "239",
+      "base_weight": "88 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "2,560 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EZhECYlMc6hZ8E4mP",
+      "description": "Wooden Box or Barrel, 2 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 0, Fragile (Combustible) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "17",
+      "base_weight": "2.5 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "43.2 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EJfMVuoZxZBydqplR",
+      "description": "Wooden Box or Barrel, 20 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 0, Fragile (Combustible) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "55",
+      "base_weight": "11 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "432 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "Eon2p3AWJyD17UW49",
+      "description": "Wooden Box or Barrel, 40 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 0, Fragile (Combustible) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "113",
+      "base_weight": "32 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "848 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EBYfK8RdoLoLHbXyv",
+      "description": "Wooden Box or Barrel, 6 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 0, Fragile (Combustible) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "31",
+      "base_weight": "6 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "128 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EIJqF0Wq10PRPIZar",
+      "description": "Wooden Box or Barrel, 80 gal.",
+      "reference": "LT34",
+      "local_notes": "DR 0, Fragile (Combustible) see B136",
+      "tech_level": "0",
+      "tags": [
+        "Container"
+      ],
+      "base_value": "178",
+      "base_weight": "50 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "1,760 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    }
+  ]
+}

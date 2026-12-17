@@ -1,0 +1,326 @@
+{
+  "file_type": "template",
+  "version": 5,
+  "id": "BamvSNsieb4UGHNDQ",
+  "traits": [
+    {
+      "id": "TOniZnudLzj9OBpu7",
+      "name": "ДайВайхі (з духом)",
+      "local_notes": "Расовий шаблон, 25 очок. Під час першого вдиху отримали спійманого духа вітру замість дихання Таярла.",
+      "children": [
+        {
+          "id": "tr64RzwHd2iNSgfRo",
+          "name": "Resistant (Disease) +8",
+          "local_notes": "Вайхі — декада пошестей, її діти хворобам не по зубах: +8 до HT проти хвороб.",
+          "tags": [
+            "Advantage",
+            "Physical"
+          ],
+          "reference": "B80",
+          "base_points": 5
+        },
+        {
+          "id": "tF4NKp6w9BVg2hIeP",
+          "name": "Absolute Direction",
+          "reference": "B34",
+          "tags": [
+            "Advantage",
+            "Mental",
+            "Physical"
+          ],
+          "modifiers": [
+            {
+              "id": "mpnvd6XgJ0gz5ZdxL",
+              "name": "Requires signal",
+              "reference": "B34",
+              "cost_adj": "-20%",
+              "disabled": true
+            },
+            {
+              "id": "mewKrRBBvadHe22Na",
+              "name": "3D Spatial Sense",
+              "reference": "B34",
+              "cost_adj": "5",
+              "features": [
+                {
+                  "type": "skill_bonus",
+                  "selection_type": "skills_with_name",
+                  "name": {
+                    "compare": "starts_with",
+                    "qualifier": "piloting"
+                  },
+                  "amount": 1
+                },
+                {
+                  "type": "skill_bonus",
+                  "selection_type": "skills_with_name",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "aerobatics"
+                  },
+                  "amount": 2
+                },
+                {
+                  "type": "skill_bonus",
+                  "selection_type": "skills_with_name",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "free fall"
+                  },
+                  "amount": 2
+                },
+                {
+                  "type": "skill_bonus",
+                  "selection_type": "skills_with_name",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "navigation"
+                  },
+                  "specialization": {
+                    "compare": "is",
+                    "qualifier": "hyperspace"
+                  },
+                  "amount": 2
+                },
+                {
+                  "type": "skill_bonus",
+                  "selection_type": "skills_with_name",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "navigation"
+                  },
+                  "specialization": {
+                    "compare": "is",
+                    "qualifier": "space"
+                  },
+                  "amount": 2
+                }
+              ],
+              "disabled": true
+            }
+          ],
+          "base_points": 5,
+          "features": [
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "body sense"
+              },
+              "amount": 3
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "navigation"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "air"
+              },
+              "amount": 3
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "navigation"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "land"
+              },
+              "amount": 3
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "navigation"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "sea"
+              },
+              "amount": 3
+            }
+          ],
+          "local_notes": "Вітер завжди підказує, де північ: мандрівники й гінці."
+        },
+        {
+          "id": "t3eC5Xgb17L71YBE9",
+          "name": "Increased Basic Move",
+          "reference": "B17",
+          "tags": [
+            "Advantage",
+            "Attribute",
+            "Physical"
+          ],
+          "points_per_level": 5,
+          "features": [
+            {
+              "type": "attribute_bonus",
+              "attribute": "basic_move",
+              "amount": 1,
+              "per_level": true
+            }
+          ],
+          "can_level": true,
+          "levels": 1,
+          "local_notes": "Вітер у спину."
+        },
+        {
+          "id": "tI16SIoHKzqqrMYTu",
+          "name": "Super Jump",
+          "reference": "B89,P79",
+          "local_notes": "Порив підхоплює стрибок: дальність і висота ×2.\n@New Move and Jump Stats@",
+          "tags": [
+            "Advantage",
+            "Exotic",
+            "Physical"
+          ],
+          "modifiers": [
+            {
+              "id": "mnQk9MLWkZgp26ppd",
+              "name": "Bouncing",
+              "reference": "P80",
+              "cost_adj": "50%",
+              "disabled": true
+            },
+            {
+              "id": "mf020Ad59QvmeYBQq",
+              "name": "Maneuverable",
+              "reference": "P80",
+              "cost_adj": "50%",
+              "disabled": true
+            },
+            {
+              "id": "muz-Ytd9gdAZ0txuG",
+              "name": "Full Power Only",
+              "reference": "P80",
+              "cost_adj": "-10%",
+              "disabled": true
+            },
+            {
+              "id": "mh5zWnaRi6qRCDec3",
+              "name": "Horizontal Only",
+              "reference": "P80",
+              "cost_adj": "-25%",
+              "disabled": true
+            },
+            {
+              "id": "mf3y4UIc4i1S10tY4",
+              "name": "Lighter Than Air",
+              "reference": "P80",
+              "cost_adj": "-10%",
+              "disabled": true
+            },
+            {
+              "id": "mR0cBw75J-j1dNksq",
+              "name": "Planetary",
+              "reference": "P80",
+              "cost_adj": "-5%",
+              "disabled": true
+            },
+            {
+              "id": "mM1zaDkUOSmRVTsb1",
+              "name": "Projectile",
+              "reference": "P80",
+              "cost_adj": "-20%",
+              "disabled": true
+            },
+            {
+              "id": "mUDN5Eh9-9KXa4qMc",
+              "name": "Vertical Only",
+              "reference": "P80",
+              "cost_adj": "-25%",
+              "disabled": true
+            },
+            {
+              "id": "m_vUKcW6XmmTaw-la",
+              "name": "Bouncing Only",
+              "reference": "SU28",
+              "cost_adj": "-50%",
+              "disabled": true
+            }
+          ],
+          "points_per_level": 10,
+          "can_level": true,
+          "levels": 1
+        },
+        {
+          "id": "tdDnKqi8IZv8hUf97",
+          "name": "Порив (Crushing Attack 2d)",
+          "local_notes": "Видихає порив вітру: 2d дробильної без поранень, подвійне відкидання, дальність ×1/5. Побудова: 2d crushing [10] × (Double Knockback +20%, No Wounding −50%, Reduced Range ×1/5 −20%) = 5.",
+          "tags": [
+            "Advantage",
+            "Exotic",
+            "Physical"
+          ],
+          "reference": "B61",
+          "base_points": 5,
+          "weapons": [
+            {
+              "id": "WN-KhC1SIxMAtvHv6",
+              "sv": 1,
+              "damage": {
+                "type": "cr",
+                "base": "2d"
+              },
+              "usage": "Breath",
+              "accuracy": "3",
+              "range": "2/20",
+              "rate_of_fire": "1",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Innate Attack"
+                  },
+                  "specialization": {
+                    "compare": "is",
+                    "qualifier": "Breath"
+                  }
+                }
+              ],
+              "usage_notes": "без поранень, подвійне відкидання"
+            }
+          ]
+        },
+        {
+          "id": "tiP1kEvUMRVS2ANlr",
+          "name": "Compulsive Behaviour (Мандри) (12)",
+          "local_notes": "Довго на одному місці не сидять: самоконтроль, коли варто б лишитися.",
+          "tags": [
+            "Disadvantage",
+            "Mental"
+          ],
+          "reference": "B128",
+          "base_points": -5
+        },
+        {
+          "id": "tCb2VZBMDAaOt7_ZW",
+          "name": "Дух вітру всередині",
+          "local_notes": "Дух — замість дихання. Сольова лазня першолюдей чи вигнання може його вимити — і ДайВайхі стане «без духу».",
+          "tags": [
+            "Feature",
+            "Physical"
+          ],
+          "reference": "B261"
+        }
+      ],
+      "ancestry": "Human",
+      "container_type": "ancestry"
+    }
+  ]
+}

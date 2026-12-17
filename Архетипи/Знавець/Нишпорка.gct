@@ -1,0 +1,1107 @@
+{
+  "file_type": "template",
+  "version": 5,
+  "id": "BaAakMJw-IUDF15TM",
+  "traits": [
+    {
+      "id": "TbfLnukBTiZ_zx1nh",
+      "name": "Нишпорка",
+      "local_notes": "Архетип ролі «Знавець», 70 очок і вади на −20. Сліди, докази, свідки. Ходить місцем справи, поки варта ще не все затоптала, і часто вгадує правильно.\n\nЯк граєш. Твої найкращі сліди — на місці справи й на вулиці. Search і Criminology — місце злочину; Tracking — куди пішов; Lip Reading — що казали через площу; Interrogation — свідок, якого притисли. Коли слідів немає, Intuition: раз за справу кидаєш здогадку без сліду, а ще ГМ таємно підказує правильний вибір (Х 63).\n\nФішка. Нюх: Per 13 і Intuition. І одна фішка на вибір: гострі чуття, вуличні очі або пам'ять.\n\nНабір: нижче, близько 135 совранів; решту докупи зі стартових грошей. У GCS ціни зі знаком $ — це совран.\n\nНа вільні очки: Danger Sense, Serendipity, Per, Streetwise, Common Sense.",
+      "children": [
+        {
+          "id": "t2fpHOg9HAi419Nxa",
+          "name": "Increased Intelligence",
+          "reference": "B15",
+          "tags": [
+            "Advantage",
+            "Attribute",
+            "Mental"
+          ],
+          "points_per_level": 20,
+          "features": [
+            {
+              "type": "attribute_bonus",
+              "attribute": "iq",
+              "amount": 1,
+              "per_level": true
+            }
+          ],
+          "can_level": true,
+          "levels": 1,
+          "local_notes": "IQ 11."
+        },
+        {
+          "id": "tRXPJi1u4WWsk8wJB",
+          "name": "Increased Perception",
+          "reference": "B16",
+          "tags": [
+            "Advantage",
+            "Attribute",
+            "Mental",
+            "Physical"
+          ],
+          "points_per_level": 5,
+          "features": [
+            {
+              "type": "attribute_bonus",
+              "attribute": "per",
+              "amount": 1,
+              "per_level": true
+            }
+          ],
+          "can_level": true,
+          "levels": 3,
+          "local_notes": "Per +3: помічати."
+        },
+        {
+          "id": "tuFZ1ERJTe8WCGn-k",
+          "name": "Intuition",
+          "reference": "B63,P56",
+          "tags": [
+            "Advantage",
+            "Mental"
+          ],
+          "modifiers": [
+            {
+              "id": "mU9tJjIhZvKZ27uid",
+              "name": "Inspired",
+              "reference": "P56",
+              "cost_adj": "100%",
+              "disabled": true
+            }
+          ],
+          "base_points": 15,
+          "local_notes": "Коли логіка мовчить, ГМ таємно кидає IQ і підказує правильний вибір (Х 63). Раз за справу — здогадка без сліду."
+        },
+        {
+          "id": "TI9vUYHP7i7JD-nzN",
+          "name": "Фішка нишпорки: вибери одне (10 очок)",
+          "local_notes": "Чим ти знаходиш.",
+          "template_picker": {
+            "type": "count",
+            "qualifier": {
+              "compare": "is",
+              "qualifier": 1
+            }
+          },
+          "children": [
+            {
+              "id": "Tc85QMrTuKb14piOa",
+              "name": "Гострі чуття",
+              "local_notes": "Бачиш і чуєш більше.",
+              "children": [
+                {
+                  "id": "tqlEM0HcfYADhoeJw",
+                  "name": "Acute Vision",
+                  "reference": "B35",
+                  "tags": [
+                    "Advantage",
+                    "Physical"
+                  ],
+                  "points_per_level": 2,
+                  "features": [
+                    {
+                      "type": "attribute_bonus",
+                      "attribute": "vision",
+                      "amount": 1,
+                      "per_level": true
+                    }
+                  ],
+                  "can_level": true,
+                  "levels": 3,
+                  "local_notes": "+3 до зору."
+                },
+                {
+                  "id": "tyLor241f33XTiIUD",
+                  "name": "Acute Hearing",
+                  "reference": "B35",
+                  "tags": [
+                    "Advantage",
+                    "Physical"
+                  ],
+                  "points_per_level": 2,
+                  "features": [
+                    {
+                      "type": "attribute_bonus",
+                      "attribute": "hearing",
+                      "amount": 1,
+                      "per_level": true
+                    }
+                  ],
+                  "can_level": true,
+                  "levels": 2,
+                  "local_notes": "+2 до слуху."
+                }
+              ]
+            },
+            {
+              "id": "T7i1EHNShW41vO9pl",
+              "name": "Вуличні очі",
+              "local_notes": "Дві мережі.",
+              "children": [
+                {
+                  "id": "tNX3y23ap04FBe_0k",
+                  "name": "Contact Group (вулична мережа)",
+                  "local_notes": "Хлопчаки, рикші, перекупки. Навичка 12, з'являються на 9 чи менше, надійні не завжди. Ціна: 1 × 5 за групу = 5.",
+                  "tags": [
+                    "Advantage",
+                    "Social"
+                  ],
+                  "reference": "B44",
+                  "base_points": 5
+                },
+                {
+                  "id": "tf58dZkWdcA3zTAxb",
+                  "name": "Contact Group (варта)",
+                  "local_notes": "Вартові, що за чарку розкажуть. Навичка 12, з'являються на 9 чи менше, надійні не завжди. Ціна: 1 × 5 за групу = 5.",
+                  "tags": [
+                    "Advantage",
+                    "Social"
+                  ],
+                  "reference": "B44",
+                  "base_points": 5
+                }
+              ]
+            },
+            {
+              "id": "Tfu0j8T4UDX5qLwiV",
+              "name": "Пам'ять",
+              "local_notes": "Нічого не забуваєш.",
+              "children": [
+                {
+                  "id": "txkLoQYPBRxW8XTEM",
+                  "name": "Eidetic Memory",
+                  "reference": "B51",
+                  "tags": [
+                    "Advantage",
+                    "Mental"
+                  ],
+                  "modifiers": [
+                    {
+                      "id": "m2ie6w3qJAcklZQwX",
+                      "name": "Photographic",
+                      "reference": "B51",
+                      "cost_adj": "5",
+                      "disabled": true
+                    }
+                  ],
+                  "base_points": 5,
+                  "local_notes": "Пам'ятаєш прочитане й побачене (Х 51)."
+                },
+                {
+                  "id": "t7XIhaeCZEq9sQ6FR",
+                  "name": "Single-Minded",
+                  "reference": "B85",
+                  "tags": [
+                    "Advantage",
+                    "Mental"
+                  ],
+                  "base_points": 5,
+                  "features": [
+                    {
+                      "type": "conditional_modifier",
+                      "situation": "to rolls for any lengthy mental task you concentrate on to the exclusion of other activities, if the GM feels such focus would be beneficial",
+                      "amount": 3
+                    },
+                    {
+                      "type": "conditional_modifier",
+                      "situation": "to all rolls to notice interruptions while obsessed with a task",
+                      "amount": -5
+                    }
+                  ],
+                  "local_notes": "+3, коли довго зайнятий однією справою (Х 85)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "TkRIYiiTmOJoKfPD8",
+          "name": "Вади: вибери на −20 очок",
+          "local_notes": "Познач варіанти на суму рівно −20. Число самоконтролю (CR) 12: коли вада спрацьовує, кидаєш 3d; 12 чи менше — втримався (приблизно 3 рази з 4), більше — піддався (Х 120). Можна не кидати й піддатися одразу — це добрий відіграш. Як працює кожна вада — у її примітці.",
+          "template_picker": {
+            "type": "points",
+            "qualifier": {
+              "compare": "is",
+              "qualifier": -20
+            }
+          },
+          "children": [
+            {
+              "id": "tlryi4f_yBLQ1NMIp",
+              "name": "Code of Honor (Professional)",
+              "reference": "B127",
+              "local_notes": "Кодекс підрядника: не здає замовника, тримає слово за контрактом, не бере двох замовлень одне проти одного. Без кидка: ти просто так чиниш, навіть ризикуючи собою. Порушиш — у місті підуть чутки, а ГМ має право вважати це поганим відіграшем (Х 127).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "base_points": -5
+            },
+            {
+              "id": "tVI-Z3zK0D1yCH43K",
+              "name": "Sense of Duty",
+              "reference": "B153",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "modifiers": [
+                {
+                  "id": "mLpAjlwdQry4vp9gr",
+                  "name": "Friends and Companions",
+                  "reference": "B153",
+                  "cost_adj": "-5"
+                },
+                {
+                  "id": "m9ZMTjecmSdeMtO8M",
+                  "name": "@Small Group@",
+                  "reference": "B153",
+                  "cost_adj": "-5",
+                  "disabled": true
+                },
+                {
+                  "id": "m9AXNEf5HFfz-L7O-",
+                  "name": "@Individual@",
+                  "reference": "B153",
+                  "cost_adj": "-2",
+                  "disabled": true
+                },
+                {
+                  "id": "mLnArioEcGYkjebdJ",
+                  "name": "@Large Group@",
+                  "reference": "B153",
+                  "cost_adj": "-10",
+                  "disabled": true
+                },
+                {
+                  "id": "mhW5lFAYH949VLaaA",
+                  "name": "@Entire Race@",
+                  "reference": "B153",
+                  "cost_adj": "-15",
+                  "disabled": true
+                },
+                {
+                  "id": "m5XU68eodCOmZSzYn",
+                  "name": "Every Living Being",
+                  "reference": "B153",
+                  "cost_adj": "-20",
+                  "disabled": true
+                }
+              ],
+              "local_notes": "Своя команда: не кине своїх на справі. Без кидка: ти не зрадиш своїх, не кинеш їх у біді й не даси їм страждати, якщо можеш допомогти (Х 153)."
+            },
+            {
+              "id": "tvZeY2aCYReWcxnDw",
+              "name": "Overconfidence",
+              "reference": "B148",
+              "local_notes": "Певен, що впорається з чим завгодно. Кидок самоконтролю, коли ГМ вважає, що ти обережничаєш не за характером. Провал — дієш так, ніби впораєшся. Молоді й наївні реагують на тебе +2, досвідчені — −2 (Х 148).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -5,
+              "features": [
+                {
+                  "type": "reaction_bonus",
+                  "situation": "from young or naive individuals who believe you are as good as you say you are",
+                  "amount": 2
+                },
+                {
+                  "type": "reaction_bonus",
+                  "situation": "from experienced NPCs",
+                  "amount": -2
+                }
+              ]
+            },
+            {
+              "id": "tKEwZEvx_pZINdhMA",
+              "name": "Enemy (@Хто@)",
+              "local_notes": "Дім чи банда, яким ти зірвав справу. Пам'ятають. Перед кожною сесією ГМ кидає 3d: на 6 чи менше ворог з'являється й заважає (Х 135). Ціна: середня група (−20), з'являється на 6 чи менше (×½) = −10.",
+              "tags": [
+                "Disadvantage",
+                "Social"
+              ],
+              "reference": "B135",
+              "base_points": -10
+            },
+            {
+              "id": "t8Iii9-W-dL2voMnp",
+              "name": "Secret (@Таємниця@) — Serious Embarrassment",
+              "local_notes": "Ганебна таємниця: дізнаються — сміятимуться й перестануть наймати. Перед кожною сесією ГМ кидає 3d: на 6 чи менше таємниця загрожує вийти назовні — шантаж, свідок, доказ; у тебе є шанс її зам'яти. Якщо таємниця розкрилася, вона перетворюється на інші вади вдвічі дорожчі: ворога, лиху славу, тавро (Х 152).",
+              "tags": [
+                "Disadvantage",
+                "Social"
+              ],
+              "reference": "B152",
+              "base_points": -5
+            },
+            {
+              "id": "tCOspS1ZsheZCPoNl",
+              "name": "Secret (@Таємниця@) — Utter Rejection",
+              "local_notes": "Таємниця, через яку від тебе відвернуться всі: працював на Наглядачів, здав своїх, порушив угоду дому. Перед кожною сесією ГМ кидає 3d: на 6 чи менше таємниця загрожує вийти назовні — шантаж, свідок, доказ; у тебе є шанс її зам'яти. Якщо таємниця розкрилася, вона перетворюється на інші вади вдвічі дорожчі: ворога, лиху славу, тавро (Х 152).",
+              "tags": [
+                "Disadvantage",
+                "Social"
+              ],
+              "reference": "B152",
+              "base_points": -10
+            },
+            {
+              "id": "tLucfRCQTZfykOV02",
+              "name": "Curious",
+              "reference": "B129",
+              "local_notes": "Пхає носа, куди не просять. Кидок самоконтролю, коли бачиш цікаву річ чи ситуацію. Провал — лізеш розбиратися, навіть якщо це небезпечно (Х 129).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -5
+            },
+            {
+              "id": "tmBKIGJSwoogWlqSC",
+              "name": "Obsession (@Мета@)",
+              "reference": "B146",
+              "local_notes": "Одна справа, яку він не відпустить. Усе життя крутиться довкола однієї довгої мети. Кидок самоконтролю, коли розумніше від неї відступити; провал — ідеш до мети, хоч би чим це скінчилося (Х 146).\n@Goal@; Make a self-control roll whenever it would be wise to deviate from your goal. If you fail, you continue to pursue your Obsession, regardless of the consequences.",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "modifiers": [
+                {
+                  "id": "mGgBZVBwTjHAoo7V5",
+                  "name": "Short term",
+                  "reference": "B146",
+                  "cost_adj": "-5",
+                  "disabled": true
+                },
+                {
+                  "id": "m_MbUAOVhfOlbGTkd",
+                  "name": "Long term",
+                  "reference": "B146",
+                  "cost_adj": "-10"
+                }
+              ],
+              "cr": 12
+            },
+            {
+              "id": "tD2eEeVMcAASwHC8C",
+              "name": "Stubbornness",
+              "reference": "B157",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "base_points": -5,
+              "features": [
+                {
+                  "type": "reaction_bonus",
+                  "situation": "from others",
+                  "amount": -1
+                }
+              ],
+              "local_notes": "Не поступається в суперечці. Без кидка: завжди хочеш по-своєму, друзям доводиться вмовляти тебе навіть на розумні плани. Довколишні реагують −1 (Х 157)."
+            },
+            {
+              "id": "t6ShJ3fT3e0fgDtsk",
+              "name": "Honesty",
+              "reference": "B138",
+              "local_notes": "Дотримується закону й угоди. Кидок самоконтролю, коли «треба» порушити навіть нерозумний закон чи угоду; провал — підкоряєшся. Якщо все ж порушив — другий кидок; провал — ідеш здаватися сам (Х 138).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -10
+            },
+            {
+              "id": "tFNj1hb4N15gCEBZQ",
+              "name": "Paranoia",
+              "reference": "B148",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "base_points": -10,
+              "features": [
+                {
+                  "type": "reaction_bonus",
+                  "situation": "from others",
+                  "amount": -2
+                },
+                {
+                  "type": "reaction_bonus",
+                  "situation": "toward any stranger and any “legitimate” reaction penalty (e.g., for an unfriendly race or nationality) is doubled",
+                  "amount": -4
+                }
+              ],
+              "local_notes": "Нікому не вірить. Без кидка: нікому не віриш, окрім старих друзів, і за ними теж наглядаєш. Більшість реагує на тебе −2 (Х 148)."
+            },
+            {
+              "id": "tI09qGmUnFlURrq4L",
+              "name": "Workaholic",
+              "reference": "B162",
+              "tags": [
+                "Disadvantage",
+                "Physical"
+              ],
+              "base_points": -5,
+              "local_notes": "Працює, доки інші сплять. Без кидка: працюєш щонайменше в півтора раза довше, ніж зазвичай, і часто недосипаєш. Спершу поважають (+1 до реакції), потім втомлюються від тебе (−1…−2) (Х 162)."
+            },
+            {
+              "id": "tQdWpFeetjCITfmAm",
+              "name": "Alcoholism",
+              "reference": "B122",
+              "tags": [
+                "Disadvantage",
+                "Physical"
+              ],
+              "modifiers": [
+                {
+                  "id": "m34EhyTgo8tOfc_i7",
+                  "name": "Illegal",
+                  "reference": "B122",
+                  "cost_adj": "-5",
+                  "disabled": true
+                }
+              ],
+              "base_points": -15,
+              "local_notes": "П'є. Удень працюєш нормально, п'єш вечорами. Але поруч із випивкою — кидок Will, щоб не пити; провал — запій. З часом здоров'я й розум здають (Х 122)."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "SOV8sum8VO5aUpURs",
+      "name": "Нишпорка",
+      "local_notes": "Нишпорка",
+      "children": [
+        {
+          "id": "sbU8S40QpP7J6OeNN",
+          "name": "Tracking",
+          "reference": "B226",
+          "tags": [
+            "Exploration",
+            "Outdoor"
+          ],
+          "difficulty": "per/a",
+          "defaults": [
+            {
+              "type": "per",
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Naturalist"
+              },
+              "modifier": -5
+            }
+          ],
+          "points": 2,
+          "local_notes": "Іти слідом."
+        },
+        {
+          "id": "s3Omax6_K6WB7LlHj",
+          "name": "Lip Reading",
+          "reference": "B205",
+          "tags": [
+            "Spy"
+          ],
+          "difficulty": "per/a",
+          "defaults": [
+            {
+              "type": "per",
+              "modifier": -10
+            }
+          ],
+          "points": 2,
+          "local_notes": "Читати по губах."
+        },
+        {
+          "id": "sXBv6HMF2RQDg76aM",
+          "name": "Interrogation",
+          "reference": "B202",
+          "tags": [
+            "Military",
+            "Police",
+            "Spy"
+          ],
+          "difficulty": "iq/a",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Intimidation"
+              },
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Psychology"
+              },
+              "modifier": -4
+            }
+          ],
+          "points": 2,
+          "local_notes": "Допитати."
+        },
+        {
+          "id": "s5k3lPEXojKdFRTD4",
+          "name": "Shadowing",
+          "reference": "B219",
+          "tags": [
+            "Criminal",
+            "Police",
+            "Spy",
+            "Street"
+          ],
+          "difficulty": "iq/a",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Observation"
+              },
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Stealth"
+              },
+              "modifier": -4
+            }
+          ],
+          "points": 2,
+          "local_notes": "Вести людину містом."
+        },
+        {
+          "id": "SD9xOGUHw65-3JW9s",
+          "name": "Зброя самозахисту: вибери одну (2 очки)",
+          "local_notes": "Не твоє ремесло, але без неї на справу не ходять.",
+          "template_picker": {
+            "type": "count",
+            "qualifier": {
+              "compare": "is",
+              "qualifier": 1
+            }
+          },
+          "children": [
+            {
+              "id": "s7_SbUezyWZFf5jsA",
+              "name": "Knife",
+              "reference": "B208",
+              "tags": [
+                "Combat",
+                "Melee Combat",
+                "Weapon"
+              ],
+              "difficulty": "dx/e",
+              "defaults": [
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Force Sword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Main-Gauche"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Shortsword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "dx",
+                  "modifier": -4
+                }
+              ],
+              "points": 2,
+              "local_notes": "Ніж."
+            },
+            {
+              "id": "sOF3ufUwp43tWchcd",
+              "name": "Staff",
+              "reference": "B208",
+              "tags": [
+                "Combat",
+                "Melee Combat",
+                "Weapon"
+              ],
+              "difficulty": "dx/a",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -5
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Polearm"
+                  },
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Spear"
+                  },
+                  "modifier": -2
+                }
+              ],
+              "points": 2,
+              "local_notes": "Палиця чи ціпок."
+            },
+            {
+              "id": "sMSQpWpidxMkiTrA9",
+              "name": "Smallsword",
+              "reference": "B208",
+              "tags": [
+                "Combat",
+                "Melee Combat",
+                "Weapon"
+              ],
+              "difficulty": "dx/a",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -5
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Shortsword"
+                  },
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Main-Gauche"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Rapier"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Saber"
+                  },
+                  "modifier": -3
+                }
+              ],
+              "points": 2,
+              "local_notes": "Легкий клинок, як у знаті."
+            },
+            {
+              "id": "sm8IdgcCkaLfI2NhN",
+              "name": "Crossbow",
+              "reference": "B186",
+              "tags": [
+                "Combat",
+                "Ranged Combat",
+                "Weapon"
+              ],
+              "difficulty": "dx/e",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                }
+              ],
+              "points": 2,
+              "local_notes": "Арбалет."
+            },
+            {
+              "id": "sVQdFLZXPiHJ5BANI",
+              "name": "Вогнепальна зброя",
+              "reference": "B179,B205",
+              "tags": [
+                "Combat",
+                "Ranged Combat",
+                "Weapon"
+              ],
+              "difficulty": "dx/e",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Вогнепальна зброя"
+                  },
+                  "specialization": {
+                    "compare": "is",
+                    "qualifier": "Вогнемет"
+                  },
+                  "modifier": -4
+                }
+              ],
+              "points": 2,
+              "local_notes": "Вогняний пістоль ДаЯлтів. Зброя за підпискою: без угоди з майстернею ДаЯлтів пістоля в тебе немає.",
+              "specialization": "Пістоль"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    {
+      "id": "E6nQKvrxKaTcJ8Oto",
+      "description": "Набір: Нишпорка",
+      "reference": "Дайко-Даверк",
+      "quantity": 1,
+      "local_notes": "Стартовий набір архетипу, близько 135 совранів.",
+      "children": [
+        {
+          "id": "ehh78XGJfUD8HB3VE",
+          "description": "Лупа",
+          "reference": "Дайко-Даверк",
+          "tech_level": "4",
+          "tags": [
+            "Дайко-Даверк"
+          ],
+          "base_value": "25",
+          "base_weight": "",
+          "quantity": 1,
+          "local_notes": "Сліди, почерк, волосинки."
+        },
+        {
+          "id": "eoNve9QHNPH-A-LzL",
+          "description": "Воскова табличка",
+          "reference": "B289",
+          "tech_level": "1",
+          "tags": [
+            "Communications and Information Gear"
+          ],
+          "base_value": "10",
+          "base_weight": "2 lb",
+          "quantity": 1
+        },
+        {
+          "id": "eKKfBW9ZAA5HvoAdm",
+          "description": "Ліхтар",
+          "reference": "B288",
+          "tech_level": "2",
+          "tags": [
+            "Camping and Survival Gear"
+          ],
+          "base_value": "20",
+          "base_weight": "2 lb",
+          "quantity": 1
+        },
+        {
+          "id": "eB6EzJvGAVqLpLO45",
+          "description": "Плащ",
+          "reference": "B287",
+          "tech_level": "1",
+          "tags": [
+            "Clothing"
+          ],
+          "base_value": "50",
+          "base_weight": "5 lb",
+          "weapons": [
+            {
+              "id": "W-wvzcmx4fPN6Nrv6",
+              "sv": 1,
+              "damage": {
+                "type": "See B404"
+              },
+              "usage": "Entangle",
+              "reach": "C,1",
+              "block": "0",
+              "defaults": [
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Cloak"
+                  }
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Shield"
+                  },
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Net"
+                  },
+                  "modifier": -4
+                },
+                {
+                  "type": "dx",
+                  "modifier": -5
+                }
+              ]
+            },
+            {
+              "id": "WeIBAr28DOD0guLm_",
+              "sv": 1,
+              "damage": {
+                "type": "See B411"
+              },
+              "strength": "8",
+              "usage": "Thrown",
+              "accuracy": "1",
+              "range": "2",
+              "rate_of_fire": "1",
+              "shots": "T",
+              "bulk": "-6",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -5
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Cloak"
+                  }
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Net"
+                  },
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Shield"
+                  },
+                  "modifier": -4
+                }
+              ]
+            }
+          ],
+          "features": [
+            {
+              "type": "conditional_modifier",
+              "situation": "to Dodge, Parry & Block against attacks from the front or shield side",
+              "amount": 2
+            }
+          ],
+          "quantity": 1
+        },
+        {
+          "id": "ePW_Z7I9lGQl-UkSG",
+          "description": "Малий ніж",
+          "reference": "B272",
+          "tech_level": "0",
+          "tags": [
+            "Melee Weapon",
+            "Missile Weapon"
+          ],
+          "base_value": "30",
+          "base_weight": "0.5 lb",
+          "weapons": [
+            {
+              "id": "WK_A2pqcmeVHoSEEs",
+              "sv": 1,
+              "damage": {
+                "type": "cut",
+                "st": "sw",
+                "base": "-3"
+              },
+              "strength": "5",
+              "usage": "Swung",
+              "reach": "C,1",
+              "parry": "-1",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Knife"
+                  }
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Force Sword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Main-Gauche"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Shortsword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Sword!"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "Wd5VtiZv6fHIwFqAZ",
+              "sv": 1,
+              "damage": {
+                "type": "imp",
+                "st": "thr",
+                "base": "-1"
+              },
+              "strength": "5",
+              "usage": "Thrust",
+              "reach": "C",
+              "parry": "-1",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Knife"
+                  }
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Force Sword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Main-Gauche"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Shortsword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Sword!"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "Wl7IgKq1Jf5CYnhPD",
+              "sv": 1,
+              "damage": {
+                "type": "imp",
+                "st": "thr",
+                "base": "-1"
+              },
+              "strength": "5",
+              "usage": "Thrown",
+              "range": "x0.5/x1",
+              "rate_of_fire": "1",
+              "shots": "T",
+              "bulk": "-1",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Thrown Weapon"
+                  },
+                  "specialization": {
+                    "compare": "is",
+                    "qualifier": "Knife"
+                  }
+                }
+              ]
+            }
+          ],
+          "quantity": 1
+        }
+      ]
+    }
+  ]
+}

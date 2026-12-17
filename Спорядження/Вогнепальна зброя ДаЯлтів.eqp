@@ -1,0 +1,127 @@
+{
+  "file_type": "equipment_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "e4IhNhG_cEg83vvCU",
+      "description": "Вогнемет ДаЯлтів",
+      "reference": "B280",
+      "tech_level": "4",
+      "legality_class": "3",
+      "tags": [
+        "Missile Weapon",
+        "Вогнепальна зброя ДаЯлтів"
+      ],
+      "base_value": "300",
+      "base_weight": "18 lb",
+      "quantity": 1,
+      "local_notes": "Чернетка ГМ. За мотивами вогнемета дварфа з Vermintide. За підпискою: ціна — тиждень користування. 5 секунд струменя, поповнюють лише в майстерні ДаЯлтів. Підпалює пальне (B433).",
+      "weapons": [
+        {
+          "id": "WAtVjuJf7Kcw4i5PE",
+          "sv": 1,
+          "damage": {
+            "type": "burn",
+            "base": "3d"
+          },
+          "strength": "10†",
+          "accuracy": "Jet",
+          "range": "10",
+          "rate_of_fire": "Jet",
+          "shots": "5",
+          "bulk": "-6",
+          "defaults": [
+            {
+              "type": "dx",
+              "modifier": -4
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Вогнепальна зброя"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Вогнемет"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Вогнепальна зброя"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Пістоль"
+              },
+              "modifier": -4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eXb7ChYANJb-nzKKJ",
+      "description": "Вогняний пістоль ДаЯлтів",
+      "reference": "B280",
+      "tech_level": "4",
+      "legality_class": "3",
+      "tags": [
+        "Missile Weapon",
+        "Вогнепальна зброя ДаЯлтів"
+      ],
+      "base_value": "100",
+      "base_weight": "2.5 lb",
+      "quantity": 1,
+      "local_notes": "Чернетка ГМ. За підпискою: ціна — тиждень користування. Заряди поповнюють лише в майстерні ДаЯлтів. Підпалює пальне (B433).",
+      "weapons": [
+        {
+          "id": "WuenKdtG8Mhk9zZdi",
+          "sv": 1,
+          "damage": {
+            "type": "burn",
+            "base": "2d"
+          },
+          "strength": "7",
+          "accuracy": "2",
+          "range": "15/40",
+          "rate_of_fire": "1",
+          "shots": "6",
+          "bulk": "-2",
+          "recoil": "1",
+          "defaults": [
+            {
+              "type": "dx",
+              "modifier": -4
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Вогнепальна зброя"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Пістоль"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Вогнепальна зброя"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Вогнемет"
+              },
+              "modifier": -4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

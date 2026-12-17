@@ -1,0 +1,902 @@
+{
+  "file_type": "trait_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "tARKz-vMznlcl93XQ",
+      "name": "Increased Threshold",
+      "reference": "T78",
+      "local_notes": "You can cast longer without needing to roll for Calamity. Increases Thresh by 20%/lvl (default: Thr 30 +6/lv)",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Magery"
+            },
+            "level": {
+              "compare": "at_least"
+            },
+            "notes": {
+              "compare": "contains",
+              "qualifier": "Threshold-based magic"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Magery"
+            },
+            "level": {
+              "compare": "at_least"
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Decreased Threshold"
+            }
+          }
+        ]
+      },
+      "points_per_level": 5,
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "tm_threshold",
+          "amount": 6,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tKMk2lRbMozhjDtFM",
+      "name": "Magery",
+      "reference": "B66",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "m5_Fa-e5jq0SSGP0N",
+          "name": "Dance",
+          "cost_adj": "-40%",
+          "affects": "levels_only",
+          "disabled": true
+        },
+        {
+          "id": "m5zYRY4FEn-8QHmhx",
+          "name": "Dark-Aspected",
+          "cost_adj": "-50%",
+          "affects": "levels_only",
+          "disabled": true
+        },
+        {
+          "id": "mXog3xxY4xhCX1qGo",
+          "name": "Day-Aspected",
+          "cost_adj": "-40%",
+          "affects": "levels_only",
+          "disabled": true
+        },
+        {
+          "id": "mjxs1o6AfxHLZJ4TC",
+          "name": "Musical",
+          "cost_adj": "-50%",
+          "affects": "levels_only",
+          "disabled": true
+        },
+        {
+          "id": "mbTMKAMVK8Sg9R4BN",
+          "name": "Night-Aspected",
+          "cost_adj": "-40%",
+          "affects": "levels_only",
+          "disabled": true
+        },
+        {
+          "id": "mWk2yyB4NT6Zoc2mu",
+          "name": "One College",
+          "local_notes": "@College@",
+          "cost_adj": "-40%",
+          "affects": "levels_only",
+          "disabled": true
+        },
+        {
+          "id": "mIdVMj7NVtKf5gghx",
+          "name": "Solitary",
+          "cost_adj": "-40%",
+          "affects": "levels_only",
+          "disabled": true
+        },
+        {
+          "id": "mRTNGQPjHHsXUcGpm",
+          "name": "Song",
+          "cost_adj": "-40%",
+          "affects": "levels_only",
+          "disabled": true
+        }
+      ],
+      "base_points": 5,
+      "points_per_level": 10,
+      "features": [
+        {
+          "type": "spell_bonus",
+          "match": "all_colleges",
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "thaumatology"
+          },
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tGn3IYjlvrV2xLZ77",
+      "name": "Magery (Ritual Path)",
+      "reference": "TRPM5",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "base_points": 5,
+      "points_per_level": 10,
+      "can_level": true
+    },
+    {
+      "id": "tLuKvbfZOghS0YDVZ",
+      "name": "Magic Resistance",
+      "reference": "B67",
+      "tags": [
+        "Advantage",
+        "Physical",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "mmFMPBoqBHBsfdDSx",
+          "name": "Improved",
+          "reference": "B67",
+          "cost_adj": "150%",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 2,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to resist spells",
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "to skill for others to cast a spell on you",
+          "amount": -1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tBzvaRvELA1tnv0gM",
+      "name": "Mana Damper",
+      "reference": "B67,P59",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "mIgV_166NHGS6-MdX",
+          "name": "Area Effect",
+          "reference": "B67",
+          "cost_adj": "50%",
+          "levels": 1,
+          "disabled": true
+        },
+        {
+          "id": "mQg9n4L7tpGg-Yume",
+          "name": "Switchable",
+          "reference": "B67",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mVdAAuEUPS7XZLYiH",
+          "name": "Discriminatory",
+          "reference": "P59",
+          "cost_adj": "150%",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 10,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tYa65qP8b7NwxB81K",
+      "name": "Mana Enhancer",
+      "reference": "B68,P59",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "mk9STWACgTLqneeqU",
+          "name": "Area Effect",
+          "reference": "B68",
+          "cost_adj": "50%",
+          "levels": 1,
+          "disabled": true
+        },
+        {
+          "id": "mNqrxeNOw-HSX7s3N",
+          "name": "Switchable",
+          "reference": "B68",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mM4fox7Ib7zks-9AM",
+          "name": "Discriminatory",
+          "reference": "P59",
+          "cost_adj": "150%",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 50,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tQ0kvUnQYexVx_nyB",
+      "name": "Power Investiture",
+      "reference": "B77",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "points_per_level": 10,
+      "features": [
+        {
+          "type": "spell_bonus",
+          "match": "all_colleges",
+          "name": {
+            "compare": "is",
+            "qualifier": "Clerical"
+          },
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tY4Bbkym3FA6gBEDV",
+      "name": "Power Investiture (Druidic)",
+      "reference": "DFA23",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "points_per_level": 10,
+      "features": [
+        {
+          "type": "spell_bonus",
+          "match": "power_source_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Druidic"
+          },
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tWKZdLJilBGm8OjHd",
+      "name": "Rapid Magical Recovery",
+      "reference": "T79",
+      "local_notes": "You recover faster from spellcasting. Each level adds +25% to your Recharge Rate (default: RR 8 +2/lvl).",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Magery"
+            },
+            "level": {
+              "compare": "at_least"
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Reduced Magical Recovery"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Magery"
+            },
+            "level": {
+              "compare": "at_least"
+            },
+            "notes": {
+              "compare": "contains",
+              "qualifier": "Threshold-based magic"
+            }
+          }
+        ]
+      },
+      "points_per_level": 5,
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "tm_rr",
+          "amount": 2,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tdD8lLscrmcVk82nZ",
+      "name": "Ritual Adept",
+      "reference": "MH1:25",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Magery"
+            }
+          }
+        ]
+      },
+      "base_points": 40
+    },
+    {
+      "id": "tHXmggFwM2TXHbbAZ",
+      "name": "Ritual Adept (Connection)",
+      "reference": "TRPM6",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Magery (Ritual Path)"
+            }
+          }
+        ]
+      },
+      "base_points": 10
+    },
+    {
+      "id": "tRnEArl-xwFOcxubY",
+      "name": "Ritual Adept (Space)",
+      "reference": "TRPM6",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Magery (Ritual Path)"
+            }
+          }
+        ]
+      },
+      "base_points": 10
+    },
+    {
+      "id": "tf6q5jOksGfiM71b4",
+      "name": "Ritual Adept (Time)",
+      "reference": "TRPM6",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Magery (Ritual Path)"
+            }
+          }
+        ]
+      },
+      "points_per_level": 10,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tvj-m0Yp2kDSrSVPM",
+      "name": "Ritual Magery",
+      "reference": "B66",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "mUs6kgPmlnH1cRGbE",
+          "name": "Dance",
+          "cost_adj": "-40%",
+          "affects": "levels_only",
+          "disabled": true
+        },
+        {
+          "id": "maliQcr3rUXdtR7wU",
+          "name": "Dark-Aspected",
+          "cost_adj": "-50%",
+          "affects": "levels_only",
+          "disabled": true
+        },
+        {
+          "id": "m8IJ8KxK30hiUYXto",
+          "name": "Day-Aspected",
+          "cost_adj": "-40%",
+          "affects": "levels_only",
+          "disabled": true
+        },
+        {
+          "id": "mhU2O39blwUKulZkw",
+          "name": "Musical",
+          "cost_adj": "-50%",
+          "affects": "levels_only",
+          "disabled": true
+        },
+        {
+          "id": "m5fapN6nIO-RedHif",
+          "name": "Night-Aspected",
+          "cost_adj": "-40%",
+          "affects": "levels_only",
+          "disabled": true
+        },
+        {
+          "id": "muAed0gcRUMHSHTk5",
+          "name": "One College",
+          "local_notes": "@College@",
+          "cost_adj": "-40%",
+          "affects": "levels_only",
+          "disabled": true
+        },
+        {
+          "id": "m73vqLzVkIuBfXeL-",
+          "name": "Solitary",
+          "cost_adj": "-40%",
+          "affects": "levels_only",
+          "disabled": true
+        },
+        {
+          "id": "m3tiXkjMCUdbKLJIW",
+          "name": "Song",
+          "cost_adj": "-40%",
+          "affects": "levels_only",
+          "disabled": true
+        }
+      ],
+      "base_points": 5,
+      "points_per_level": 10,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Ritual Magic College"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Thaumatology"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Ritual Magic"
+          },
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tLgO8g2UJob8OHnKp",
+      "name": "Safer Magical Excess",
+      "reference": "T79",
+      "local_notes": "You tend to produce less severe calamities. Each level doubles the number of excess Tally Points (default: 5) that will give +1 to Calamity rolls.",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Magery"
+            },
+            "level": {
+              "compare": "at_least"
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Seriously Calamity-Prone"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Magery"
+            },
+            "level": {
+              "compare": "at_least"
+            },
+            "notes": {
+              "compare": "contains",
+              "qualifier": "Threshold-based magic"
+            }
+          }
+        ]
+      },
+      "points_per_level": 10,
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "tm_calamity_bonus",
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tsZwt8PiTgeraA6id",
+      "name": "Sorcery Talent",
+      "reference": "TSOR5",
+      "tags": [
+        "Mental",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "meIutik5lvJLMIenQ",
+          "name": "Limited",
+          "cost_adj": "x0.5",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 10,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tCRUsAG5FpWb2a6wo",
+      "name": "Spirit Empathy",
+      "reference": "B88,P48",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "m6oJnMXTZWpwc-8RD",
+          "name": "Specialized",
+          "reference": "B87",
+          "local_notes": "@Type: Angels, Demons, Elementals, Faerie, Ghosts, etc.@",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "m-su_B3ASf195Qs3t",
+          "name": "Remote",
+          "reference": "P48",
+          "cost_adj": "50%",
+          "disabled": true
+        }
+      ],
+      "base_points": 10
+    },
+    {
+      "id": "tc923eNKFoZKuVbBH",
+      "name": "Talent (Pickaxe Penchant)",
+      "reference": "PU3:14",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural",
+        "Talent"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Dwarf"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "muI2flQQJ65CYkpsp",
+          "name": "Alternative Cost",
+          "affects": "levels_only",
+          "disabled": true
+        },
+        {
+          "id": "MDMdf3_RPquyJXX5C",
+          "name": "Benefits",
+          "children": [
+            {
+              "id": "mKx5u816drxPeZn8r",
+              "name": "Reaction Bonus",
+              "use_level_from_trait": true,
+              "features": [
+                {
+                  "type": "reaction_bonus",
+                  "situation": "From miners.",
+                  "amount": 1,
+                  "per_level": true
+                }
+              ]
+            },
+            {
+              "id": "m2LJauxSnoP-30NoZ",
+              "name": "Alternative Benefit",
+              "use_level_from_trait": true,
+              "features": [
+                {
+                  "type": "conditional_modifier",
+                  "situation": "Bonus to will for Extra Effort when digging, HT on failure at such, and all rolls to avoid disasters in mines",
+                  "amount": 1,
+                  "per_level": true
+                }
+              ],
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "points_per_level": 5,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Axe/Mace"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Forced Entry"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Prospecting"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Thrown Weapon"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Axe/Mace"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Two-Handed Axe/Mace"
+          },
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tIKClz2Rs6UAaKmL_",
+      "name": "Wild Magic",
+      "reference": "DFA41",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "points_per_level": 21,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tW6-2v8rwFRgizcdr",
+      "name": "Wild Talent",
+      "reference": "B99,P89,MA49",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "mBe-1Gmox11tdCxmk",
+          "name": "Retention",
+          "reference": "B99",
+          "cost_adj": "25%",
+          "disabled": true
+        },
+        {
+          "id": "mtsWuUm11w5Rfc4jX",
+          "name": "Emergencies Only",
+          "reference": "B100",
+          "cost_adj": "-30%",
+          "disabled": true
+        },
+        {
+          "id": "mkeSk_darnyTQ0wtm",
+          "name": "Focused",
+          "reference": "B99",
+          "local_notes": "@Type: Mental, Physical, Magical or Chi@",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mgvxiNhQbouT1licC",
+          "name": "Wild Ability",
+          "reference": "P90",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mKM3kw6FQtOodl6E9",
+          "name": "External",
+          "reference": "P90",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "m_3U1z5HYa2uhDgkC",
+          "name": "No Advantage Requirements",
+          "reference": "DF4:8",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mT7amEgcIchLdtMOS",
+          "name": "Game Time",
+          "reference": "P108",
+          "local_notes": "Uses per game week equal to its maximum possible uses per session",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 20,
+      "can_level": true,
+      "levels": 1
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "file_type": "template",
+  "version": 5,
+  "id": "BLUtbUU6eGYRvVCzL",
+  "traits": [
+    {
+      "id": "T0LM4L8halvf557uX",
+      "name": "ДайВайхі (без духу)",
+      "local_notes": "Расовий шаблон, −45 очок. Батькам не вдалося спіймати духа вітру до першого вдиху. Дуже хворі.",
+      "children": [
+        {
+          "id": "trOq4d_lbtqSqNrMA",
+          "name": "Short Lifespan",
+          "reference": "B154",
+          "tags": [
+            "Disadvantage",
+            "Exotic",
+            "Physical"
+          ],
+          "points_per_level": -10,
+          "can_level": true,
+          "levels": 1,
+          "local_notes": "Частіше помирають немовлятами; рідкісний доживає до тридцяти."
+        },
+        {
+          "id": "tG4_6SVZs2855ex8X",
+          "name": "Very Unfit",
+          "reference": "B160",
+          "local_notes": "Дуже хворі: −2 до HT, щоб не впасти й не померти; втомлюються вдвічі швидше, відпочивають вдвічі довше.",
+          "tags": [
+            "Disadvantage",
+            "Physical"
+          ],
+          "prereqs": {
+            "type": "prereq_list",
+            "all": true,
+            "prereqs": [
+              {
+                "type": "trait_prereq",
+                "has": false,
+                "name": {
+                  "compare": "contains",
+                  "qualifier": "resistant"
+                }
+              }
+            ]
+          },
+          "base_points": -15,
+          "features": [
+            {
+              "type": "conditional_modifier",
+              "situation": "-2 to all HT rolls to remain conscious, avoid death, resist disease or poison, etc.",
+              "amount": -2
+            }
+          ]
+        },
+        {
+          "id": "tfVIGSm5m5NMeSTKI",
+          "name": "Dependency (лікування в лікарів міста), Common, Weekly",
+          "local_notes": "Живі, доки їх лікують: без щотижневого лікування в лікарів Дайко-Даверка втрачають 1 HP кожні 6 годин. Тому й не можуть жити поза містом. Побудова: Common −10 × Weekly ×2 = −20.",
+          "tags": [
+            "Disadvantage",
+            "Physical"
+          ],
+          "reference": "B130",
+          "base_points": -20
+        },
+        {
+          "id": "tlyT_P1BOJl3ZvC_O",
+          "name": "Без особливостей ДайВайхі",
+          "local_notes": "Ні пориву, ні вітру — лише сім'я, хвороба й рахунки за лікування. Дорослому можна підсадити духа на чорному ринку — лінза «Підсаджений дух».",
+          "tags": [
+            "Feature",
+            "Physical"
+          ],
+          "reference": "B261"
+        }
+      ],
+      "ancestry": "Human",
+      "container_type": "ancestry"
+    }
+  ]
+}

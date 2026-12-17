@@ -1,0 +1,187 @@
+{
+  "file_type": "skill_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "sECkvwPcI1IXFxSn-",
+      "name": "Assassin!",
+      "reference": "ACT1:23",
+      "tags": [
+        "Wildcard"
+      ],
+      "difficulty": "dx/w",
+      "points": 1
+    },
+    {
+      "id": "sjwlH91Y-VIJ-Tre-",
+      "name": "Blade!",
+      "reference": "MH1:29",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Weapon",
+        "Wildcard"
+      ],
+      "difficulty": "dx/w",
+      "points": 1
+    },
+    {
+      "id": "svqN2_SVl7TCgyAXP",
+      "name": "Cleaner!",
+      "reference": "ACT1:23",
+      "tags": [
+        "Wildcard"
+      ],
+      "difficulty": "iq/w",
+      "points": 1
+    },
+    {
+      "id": "sNA9AmIhJ-m7zEvDs",
+      "name": "Detective!",
+      "reference": "MH1:29",
+      "tags": [
+        "Police",
+        "Wildcard"
+      ],
+      "difficulty": "iq/w",
+      "points": 1
+    },
+    {
+      "id": "sRCZhf5UHyk40yD3l",
+      "name": "Face Man!",
+      "reference": "ACT1:23",
+      "tags": [
+        "Wildcard"
+      ],
+      "difficulty": "dx/w",
+      "points": 1
+    },
+    {
+      "id": "s3sh3BVEnY3CLccP3",
+      "name": "Infiltrator!",
+      "reference": "ACT1:23",
+      "tags": [
+        "Wildcard"
+      ],
+      "difficulty": "dx/w",
+      "points": 1
+    },
+    {
+      "id": "sVASX9Uqtgna0fCuf",
+      "name": "Inventor!",
+      "reference": "MH1:29",
+      "tags": [
+        "Design",
+        "Invention",
+        "Wildcard"
+      ],
+      "difficulty": "iq/w",
+      "points": 1
+    },
+    {
+      "id": "shZuAmy73b03bGn95",
+      "name": "Investigator!",
+      "reference": "ACT1:23",
+      "tags": [
+        "Wildcard"
+      ],
+      "difficulty": "iq/w",
+      "points": 1
+    },
+    {
+      "id": "sxl73L0_wDYhCz2nT",
+      "name": "Lore!",
+      "reference": "MH1:29",
+      "tags": [
+        "Humanities",
+        "Scholarly",
+        "Social Sciences",
+        "Wildcard"
+      ],
+      "difficulty": "iq/w",
+      "points": 1
+    },
+    {
+      "id": "s6naoNmTtleLHaPSE",
+      "name": "Medic!",
+      "reference": "MH1:30",
+      "tags": [
+        "Medical",
+        "Wildcard"
+      ],
+      "difficulty": "iq/w",
+      "points": 1
+    },
+    {
+      "id": "sEvk2aNg0vmX7zEyb",
+      "name": "Science!",
+      "reference": "MH1:30",
+      "tags": [
+        "Design",
+        "Humanities",
+        "Invention",
+        "Natural Science",
+        "Social Sciences",
+        "Wildcard"
+      ],
+      "difficulty": "iq/w",
+      "points": 1
+    },
+    {
+      "id": "srSAhlPy7mo2AQhtN",
+      "name": "Shooter!",
+      "reference": "ACT1:23",
+      "tags": [
+        "Wildcard"
+      ],
+      "difficulty": "dx/w",
+      "points": 1
+    },
+    {
+      "id": "sXHbLbD3W7Jpvcy2d",
+      "name": "Talker!",
+      "reference": "MH1:30",
+      "tags": [
+        "Business",
+        "Crime",
+        "Police",
+        "Social",
+        "Spy",
+        "Wildcard"
+      ],
+      "difficulty": "iq/w",
+      "points": 1
+    },
+    {
+      "id": "swG017oMhRPBs5Qyy",
+      "name": "Ten-Hut!",
+      "reference": "MH1:31",
+      "tags": [
+        "Military",
+        "Wildcard"
+      ],
+      "difficulty": "iq/w",
+      "points": 1
+    },
+    {
+      "id": "soB58ctAEnkkE4BOo",
+      "name": "Wheel Man!",
+      "reference": "ACT1:23",
+      "tags": [
+        "Wildcard"
+      ],
+      "difficulty": "dx/w",
+      "points": 1
+    },
+    {
+      "id": "saLpQgqtmEIPciE0n",
+      "name": "Wire Rat!",
+      "reference": "ACT1:23",
+      "tags": [
+        "Wildcard"
+      ],
+      "difficulty": "iq/w",
+      "points": 1
+    }
+  ]
+}

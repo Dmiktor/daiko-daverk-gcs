@@ -1,0 +1,552 @@
+{
+  "file_type": "trait_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "t6DWrIZ16tr2JCodq",
+      "name": "@Social Perk@",
+      "reference": "B100, PU2:17",
+      "reference_highlight": "Perks",
+      "tags": [
+        "Perk",
+        "Social"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t2eYccGExOOtbvXO2",
+      "name": "Accent (@Language@)",
+      "reference": "PU2:12",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "th0dvFi4ZcMCmYqQd",
+      "name": "Base",
+      "reference": "PU2:17",
+      "local_notes": "@Description@",
+      "tags": [
+        "Perk",
+        "Social"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tvzmnNDgnORHIyxq2",
+      "name": "Better (@Gear@)",
+      "reference": "PU2:8",
+      "tags": [
+        "Perk",
+        "Social"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tw2otPWRDEev7LMKy",
+      "name": "Brotherhood (@Group@)",
+      "reference": "PU2:17",
+      "tags": [
+        "Perk",
+        "Social"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tNPYHfsChVz19hBgd",
+      "name": "Cheaper (@Gear@; @Percentage@%)",
+      "reference": "PU2:8",
+      "local_notes": "@Reason@",
+      "tags": [
+        "Perk",
+        "Social"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t5kqiW3SDPeTNjSxs",
+      "name": "Citizenship",
+      "reference": "SE79",
+      "tags": [
+        "Perk",
+        "Social"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tUEChG0HZmDpkqJCJ",
+      "name": "Citizenship (@State@)",
+      "reference": "PU2:17",
+      "tags": [
+        "Perk",
+        "Social"
+      ],
+      "modifiers": [
+        {
+          "id": "maMQ1fSeVmaVbaqCl",
+          "name": "Home",
+          "local_notes": "You get one free citizenship.",
+          "cost_adj": "-1",
+          "disabled": true
+        }
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tqNl_6OR4lqfGiWV6",
+      "name": "Classical Features",
+      "reference": "SE78",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tFP3PPzuW76yiIjyE",
+      "name": "Convicing Nod",
+      "reference": "SE78, B101",
+      "local_notes": "Fast-Talk",
+      "tags": [
+        "Perk",
+        "Social"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tRvbg_zWbqiZi_hgY",
+      "name": "Courtesy Title",
+      "reference": "SE79",
+      "tags": [
+        "Perk",
+        "Social"
+      ],
+      "points_per_level": 1,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tBIo8NpyG20wb77dd",
+      "name": "Courtesy Title (@Title@)",
+      "reference": "PU2:18",
+      "tags": [
+        "Perk",
+        "Social"
+      ],
+      "points_per_level": 1,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "t4shtVQlc_ESIbWbo",
+      "name": "Covenant of Rest",
+      "reference": "PU2:19",
+      "tags": [
+        "Perk",
+        "Social",
+        "Supernatural"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tg5c8T8DOZ0nPS2Od",
+      "name": "Disarming Smile",
+      "reference": "SE78, B101",
+      "local_notes": "Diplomacy",
+      "tags": [
+        "Perk",
+        "Social"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tX_Tm-nJ9shwEM2jI",
+      "name": "Disposable Identity",
+      "reference": "PU2:18",
+      "local_notes": "@Details@",
+      "tags": [
+        "Perk",
+        "Social"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t7wOwBiVZdzmtxIw_",
+      "name": "Emeritus Professor",
+      "reference": "PU2:18",
+      "tags": [
+        "Perk",
+        "Social"
+      ],
+      "points_per_level": 1,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "t8BqWfw-UU1uIIKzs",
+      "name": "Ex-Cop",
+      "reference": "PU2:18",
+      "tags": [
+        "Perk",
+        "Social"
+      ],
+      "points_per_level": 1,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tlUnAld8vN7DVAUvI",
+      "name": "Fearsome Stare",
+      "reference": "SE78, B101",
+      "local_notes": "Intimidation",
+      "tags": [
+        "Perk",
+        "Social"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tJrpfOkuAwDN292ts",
+      "name": "Forgettable Face",
+      "reference": "SE78",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tb2hPmsedlOqnClVr",
+      "name": "Friend",
+      "reference": "PU2:18",
+      "local_notes": "@Details@",
+      "tags": [
+        "Perk",
+        "Social"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t-mpLBc0bUtjL3zJn",
+      "name": "Gangster Swagger",
+      "reference": "SE78, B101",
+      "local_notes": "Streetwise",
+      "tags": [
+        "Perk",
+        "Social"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tSOSPTLdi_sURWEhG",
+      "name": "Haughty Sneer",
+      "reference": "SE78, B101",
+      "local_notes": "Savoir-Faire (High Society)",
+      "tags": [
+        "Perk",
+        "Social"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tqDY5dd5081m2Tjrj",
+      "name": "Hidden Status",
+      "reference": "SE79",
+      "tags": [
+        "Perk",
+        "Social"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tYh3PSsYfqbN6yDNr",
+      "name": "Honest Face",
+      "reference": "B101",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to trained Acting skill for the sole purpose of \"acting innocent\"",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "tWguqXLtI5HBrvQJC",
+      "name": "License (@Type@)",
+      "reference": "PU2:18",
+      "tags": [
+        "Perk",
+        "Social"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t-8HyCev4bSXzaP6g",
+      "name": "Looks Good in Uniform",
+      "reference": "SE78",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "when wearing your legitimate service uniform for official purposes",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "t4AvsPsjsBVVqiok-",
+      "name": "Named Possession",
+      "reference": "F132",
+      "tags": [
+        "Perk",
+        "Social",
+        "Supernatural"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tMqvBxNVfH9NDkFYr",
+      "name": "Named Possession (@Name@)",
+      "reference": "PU2:19",
+      "tags": [
+        "Perk",
+        "Social",
+        "Supernatural"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tYew5nyl0bjhiDdiX",
+      "name": "Networked",
+      "reference": "SE79",
+      "tags": [
+        "Perk",
+        "Social"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t-dqXpWhULm5UiWnP",
+      "name": "Obscure True Name",
+      "reference": "PU2:19",
+      "tags": [
+        "Perk",
+        "Social",
+        "Supernatural"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t35ovadPLWSYVbdW_",
+      "name": "Office",
+      "reference": "SE79",
+      "tags": [
+        "Perk",
+        "Social"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tmnrVEorAsPJk4tnB",
+      "name": "Office (@Type@)",
+      "reference": "PU2:18",
+      "tags": [
+        "Perk",
+        "Social"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tk9IbfKllL3qoGs4o",
+      "name": "One-Way Fluency (@Language@)",
+      "reference": "PU2:13",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tCSt-ZLLXRaSYycC9",
+      "name": "One-Way Literacy (@Language@)",
+      "reference": "PU2:13",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t_PGPI2M698hWql-9",
+      "name": "Passing Apperance",
+      "reference": "SE78",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mHgXF0xaj4iKaPLE1",
+          "name": "Androgynus",
+          "reference": "SE78",
+          "cost_adj": "1",
+          "disabled": true
+        },
+        {
+          "id": "m3dUUbJwD0rJjNye_",
+          "name": "Passing Complexion",
+          "reference": "SE78",
+          "cost_adj": "1",
+          "disabled": true
+        }
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t5ccc8BV-qjIslZ1F",
+      "name": "Penetrating Voice",
+      "reference": "B101",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to others' Hearing roll in siturations where you want to be heard over noise",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "id": "t2GuaIKkLuCp9THds",
+      "name": "Permit",
+      "reference": "SE79",
+      "tags": [
+        "Perk",
+        "Social"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tva8f4Npi4I4LFaSw",
+      "name": "Permit (@Type@)",
+      "reference": "PU2:18",
+      "tags": [
+        "Perk",
+        "Social"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tUHdSuN1SnaVU4szL",
+      "name": "Pet (@Type@)",
+      "reference": "PU2:18",
+      "tags": [
+        "Perk",
+        "Social"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tIgq8sz4W4LtkPlM7",
+      "name": "Photogenic",
+      "reference": "SE78",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tQRzy_Gdw_zViI7ka",
+      "name": "Rehearsed Role",
+      "reference": "SE79",
+      "tags": [
+        "Perk",
+        "Social"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tzhEf5akh2m0oupcv",
+      "name": "Social Arbiter",
+      "reference": "SE79",
+      "tags": [
+        "Perk",
+        "Social"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tTcBdKf2ifwOcDJKZ",
+      "name": "Soft-Spoken",
+      "reference": "SE79",
+      "tags": [
+        "Perk",
+        "Social"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tcLa388_12Oemh6XX",
+      "name": "Spirit Contract (@Patron@)",
+      "reference": "PU2:20",
+      "tags": [
+        "Perk",
+        "Social",
+        "Supernatural"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "thEF_w-XIY-h5HF43",
+      "name": "Trivial Reputation",
+      "reference": "SE79",
+      "tags": [
+        "Perk",
+        "Social"
+      ],
+      "base_points": 1,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from a specialized group of people",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "tDSJ25QSmFjt93awy",
+      "name": "Trivial Reputation (@Description@)",
+      "reference": "PU2:18",
+      "tags": [
+        "Perk",
+        "Social"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t4eA9HS0915-L_LGs",
+      "name": "Vehicle (@Type@)",
+      "reference": "PU2:18",
+      "tags": [
+        "Perk",
+        "Social"
+      ],
+      "base_points": 1
+    }
+  ]
+}

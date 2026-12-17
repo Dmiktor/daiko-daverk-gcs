@@ -1,0 +1,1218 @@
+{
+  "file_type": "skill_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "s1Purrv3AJi4ZKzu4",
+      "name": "Axe/Mace",
+      "reference": "B208",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Two-Handed Axe/Mace"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Flail"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "ssbmCMig7KMauskVS",
+      "name": "Boxing",
+      "reference": "B182,MA55",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/a",
+      "features": [
+        {
+          "type": "weapon_bonus",
+          "selection_type": "weapons_with_required_skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Boxing"
+          },
+          "level": {
+            "compare": "at_least",
+            "qualifier": 1
+          },
+          "amount": 1,
+          "per_die": true
+        },
+        {
+          "type": "weapon_bonus",
+          "selection_type": "weapons_with_required_skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Boxing"
+          },
+          "level": {
+            "compare": "at_least",
+            "qualifier": 2
+          },
+          "amount": 1,
+          "per_die": true
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "ss2m4UQWipdDtBfE9",
+      "name": "Brawling",
+      "reference": "B182,MA55",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/e",
+      "features": [
+        {
+          "type": "weapon_bonus",
+          "selection_type": "weapons_with_required_skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Brawling"
+          },
+          "level": {
+            "compare": "at_least",
+            "qualifier": 2
+          },
+          "amount": 1,
+          "per_die": true
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "suUGITinvwDsz05ds",
+      "name": "Broadsword",
+      "reference": "B208",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Force Sword"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Rapier"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Saber"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Shortsword"
+          },
+          "modifier": -2
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Two-Handed Sword"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "dx",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sTwJR2iPOS9tYiHkT",
+      "name": "Cloak",
+      "reference": "B184",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Net"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Shield"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sWMyTJGvJL9y9-4Vv",
+      "name": "Fast-Draw",
+      "reference": "B194,MA56",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "specialization": "Knife",
+      "difficulty": "dx/e",
+      "points": 1
+    },
+    {
+      "id": "srUEzcpd1O87wXDKu",
+      "name": "Fast-Draw",
+      "reference": "B194,MA56",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "specialization": "Sword",
+      "difficulty": "dx/e",
+      "points": 1
+    },
+    {
+      "id": "stfSHZSGe7g-lv3Qe",
+      "name": "Fast-Draw",
+      "reference": "B194,MA56",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "specialization": "Two-Handed Sword",
+      "difficulty": "dx/e",
+      "points": 1
+    },
+    {
+      "id": "sCKxgUaGNmUqObVtJ",
+      "name": "Flail",
+      "reference": "B208",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/h",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Axe/Mace"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Two-Handed Flail"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "so2u_g3e_gwskklWW",
+      "name": "Garrote",
+      "reference": "B197",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/e",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sAuI2N1Yd5VJbQaWB",
+      "name": "Jitte/Sai",
+      "reference": "B208",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Force Sword"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Main-Gauche"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Shortsword"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "dx",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "scQCKxzchMUYo630L",
+      "name": "Judo",
+      "reference": "B203,MA57",
+      "local_notes": "Allows parrying two different attacks per turn, one with each hand.",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/h",
+      "encumbrance_penalty_multiplier": 1,
+      "weapons": [
+        {
+          "id": "wJlycd1dGDJxTz1MX",
+          "sv": 1,
+          "damage": {
+            "type": "cr",
+            "st": "thr",
+            "base": "-1"
+          },
+          "usage": "Throw",
+          "reach": "C,1",
+          "parry": "0F",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Judo"
+              }
+            }
+          ]
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sirMlM7tSl0L0KKYh",
+      "name": "Karate",
+      "reference": "B203,MA57",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/h",
+      "encumbrance_penalty_multiplier": 1,
+      "features": [
+        {
+          "type": "weapon_bonus",
+          "selection_type": "weapons_with_required_skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Karate"
+          },
+          "level": {
+            "compare": "at_least"
+          },
+          "amount": 1,
+          "per_die": true
+        },
+        {
+          "type": "weapon_bonus",
+          "selection_type": "weapons_with_required_skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Karate"
+          },
+          "level": {
+            "compare": "at_least",
+            "qualifier": 1
+          },
+          "amount": 1,
+          "per_die": true
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sPG-XJV9jSMUrscwt",
+      "name": "Knife",
+      "reference": "B208",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/e",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Force Sword"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Main-Gauche"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Shortsword"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "dx",
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sZUfk1glJNlW5dtby",
+      "name": "Kusari",
+      "reference": "B209",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/h",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Force Whip"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Monowire Whip"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Whip"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Two-Handed Flail"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sKL3HOHigeW1yBigU",
+      "name": "Lance",
+      "reference": "B204",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Spear"
+          },
+          "modifier": -3
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "starts_with",
+              "qualifier": "riding"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sVd8heuL242oYa9WA",
+      "name": "Main-Gauche",
+      "reference": "B208,MA58",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Jitte/Sai"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Knife"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Rapier"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Saber"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Smallsword"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sy58yp0cRcOHIbrVk",
+      "name": "Parry Missile-Weapons",
+      "reference": "B212",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/h",
+      "points": 1
+    },
+    {
+      "id": "s-y_J0Qm6OhMKCBAN",
+      "name": "Polearm",
+      "reference": "B208",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Spear"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Staff"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Two-Handed Axe/Mace"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sa0NYFHdV1BYOw3h9",
+      "name": "Rapier",
+      "reference": "B208",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Broadsword"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Main-Gauche"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Saber"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Smallsword"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "ssDBmH6HHCAROlxby",
+      "name": "Saber",
+      "reference": "B208",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Broadsword"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Shortsword"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Main-Gauche"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Rapier"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Smallsword"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sgpcPgqwJ9zIQkXj0",
+      "name": "Shield",
+      "reference": "B220",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "specialization": "Buckler",
+      "difficulty": "dx/e",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Shield"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Force"
+          },
+          "modifier": -2
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "s58kEiO2l5lircByb",
+      "name": "Shield",
+      "reference": "B220",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "specialization": "Shield",
+      "difficulty": "dx/e",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sBkvJvWKthl-iMCdY",
+      "name": "Shortsword",
+      "reference": "B209",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Broadsword"
+          },
+          "modifier": -2
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Force Sword"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Jitte/Sai"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Knife"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Saber"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Smallsword"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Tonfa"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "dx",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "soOSWoCsiY0RnuxlN",
+      "name": "Smallsword",
+      "reference": "B208",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Shortsword"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Main-Gauche"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Rapier"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Saber"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "skziOGO0FyGHArz-V",
+      "name": "Spear",
+      "reference": "B208",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Polearm"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Staff"
+          },
+          "modifier": -2
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "s1ruegz8sRAAuwPPe",
+      "name": "Staff",
+      "reference": "B208",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Polearm"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Spear"
+          },
+          "modifier": -2
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sGGJAvWwl85apochg",
+      "name": "Sumo Wrestling",
+      "reference": "B223,MA59",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/a",
+      "points": 1
+    },
+    {
+      "id": "smVWJM9GXXp9OfiR1",
+      "name": "Tonfa",
+      "reference": "B209,MA61",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Shortsword"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sQDeJ-ZV8kDhkmuLe",
+      "name": "Two-Handed Axe/Mace",
+      "reference": "B208",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Axe/Mace"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Polearm"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Two-Handed Flail"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sIDDbvQsu8nTUcN7-",
+      "name": "Two-Handed Flail",
+      "reference": "B208",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/h",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Flail"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Kusari"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Two-Handed Axe/Mace"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sGvqTfEvQFeOiGnXW",
+      "name": "Two-Handed Sword",
+      "reference": "B209",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Broadsword"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Force Sword"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "dx",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sR7vhI5Og-dw92CsA",
+      "name": "Whip",
+      "reference": "B209",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Force Whip"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Kusari"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Monowire Whip"
+          },
+          "modifier": -3
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sbniobz82oKMOyx9E",
+      "name": "Wrestling",
+      "reference": "B228,MA61",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/a",
+      "points": 1
+    }
+  ]
+}

@@ -1,0 +1,2126 @@
+{
+  "file_type": "trait_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "tx1Bg1t4UyldaRlUi",
+      "name": "Altered Time Rate",
+      "reference": "B38,P41,MA42",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mpAFm6AYkFRljyp9K",
+          "name": "Super-Speed",
+          "reference": "P42",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "mgqrv7L6BwSFFYCkA",
+          "name": "Non-Combat Speed",
+          "reference": "P42",
+          "cost_adj": "-60%",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 100,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tT2ezrvYz4ur7cPjI",
+      "name": "Compartmentalized Mind",
+      "reference": "B43,PSI13",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "m3A036d-Zx8V2Lyhk",
+          "name": "Massively Parallel",
+          "reference": "SU26",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "mdjhbTytO5m7j1V_W",
+          "name": "Controls",
+          "reference": "B43",
+          "cost_adj": "-25",
+          "affects": "base_only",
+          "disabled": true
+        },
+        {
+          "id": "mUOXVic4whfAGJJf0",
+          "name": "Dedicated Controls",
+          "reference": "B43",
+          "cost_adj": "-40",
+          "affects": "base_only",
+          "disabled": true
+        },
+        {
+          "id": "mFP9GiMtWIRPOHlbR",
+          "name": "Limited, One Ability",
+          "reference": "PSI13",
+          "local_notes": "@Ability@",
+          "cost_adj": "-30%",
+          "disabled": true
+        },
+        {
+          "id": "mC3rHWtsJbRuZx5Py",
+          "name": "Limited, One Power",
+          "reference": "PSI13",
+          "local_notes": "@Power@",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mTBH-0USzBpm0CUjb",
+          "name": "Mental Separation Only",
+          "reference": "PSI13",
+          "cost_adj": "-80%",
+          "disabled": true
+        },
+        {
+          "id": "mnygctRAzFvMV754I",
+          "name": "Mentalism",
+          "reference": "PSI14",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mfuEU2-kavA3ptCmT",
+          "name": "No Mental Separation",
+          "reference": "PSI14",
+          "cost_adj": "-20%",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 50,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "twjHcukv_cQEA_sjr",
+      "name": "Dominance",
+      "reference": "B50",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental"
+      ],
+      "base_points": 20
+    },
+    {
+      "id": "t42qkv2PYNmFePdzq",
+      "name": "Energy Reserve (@Source@)",
+      "reference": "P119",
+      "tags": [
+        "Advantage",
+        "Attribute",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mP2IE3sGabYlpIhNd",
+          "name": "Abilities Only",
+          "reference": "P119",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mBb1EV7aerRVby_Kc",
+          "name": "One Power",
+          "reference": "P119",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "msZjH1fIaoesvY4RE",
+          "name": "Slow Recharge",
+          "reference": "P119",
+          "local_notes": "1/hour",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mMzBEBZUZUAwRAAyn",
+          "name": "Slow Recharge",
+          "reference": "P119",
+          "local_notes": "1/day",
+          "cost_adj": "-60%",
+          "disabled": true
+        },
+        {
+          "id": "mrVvhw2d9pcRIFtlz",
+          "name": "Special Recharge",
+          "reference": "P119",
+          "cost_adj": "-70%",
+          "disabled": true
+        },
+        {
+          "id": "mKqPQRvmMU36dKP8A",
+          "name": "Special Recharge",
+          "reference": "P119",
+          "local_notes": "1/s bleed",
+          "cost_adj": "-80%",
+          "disabled": true
+        },
+        {
+          "id": "mz2N7RCb5WMK4a8yd",
+          "name": "Stunts Only",
+          "reference": "P119",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 3,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tn5bgBqz_yP4GxUUC",
+      "name": "Energy Reserve (Druidic)",
+      "reference": "DFA48",
+      "tags": [
+        "Advantage",
+        "Attribute",
+        "Exotic",
+        "Physical"
+      ],
+      "points_per_level": 3,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tcOXXSWocjwfsvdZm",
+      "name": "Energy Reserve (Magical)",
+      "reference": "DFA48",
+      "tags": [
+        "Advantage",
+        "Attribute",
+        "Exotic",
+        "Physical"
+      ],
+      "points_per_level": 3,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tMxshVIQ6MOaAe5GO",
+      "name": "Higher Purpose",
+      "reference": "DFA27",
+      "local_notes": "Slay @Class@",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental"
+      ],
+      "points_per_level": 5,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to all attack and damage rolls against @Class@",
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "t90dOvdeMJoH2Jutc",
+      "name": "Higher Purpose (@Purpose@)",
+      "reference": "B59",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental"
+      ],
+      "points_per_level": 5,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to @circumstance the bonus applies to@",
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tW6BPkw1ozToqH2er",
+      "name": "Higher Purpose (Acquire Knowledge)",
+      "reference": "B59,MH1:24",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental"
+      ],
+      "base_points": 5
+    },
+    {
+      "id": "tWHKKCgG9QlJOjgyZ",
+      "name": "Higher Purpose (Defend the Faith)",
+      "reference": "B59,MH1:24",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental"
+      ],
+      "base_points": 5
+    },
+    {
+      "id": "tLvDi9JiKJMAIf2P2",
+      "name": "Higher Purpose (Hunt @one type of monster@)",
+      "reference": "B59,MH1:24",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental"
+      ],
+      "base_points": 5
+    },
+    {
+      "id": "tugVSaB9nvPkNbLLv",
+      "name": "Higher Purpose (Tradition)",
+      "reference": "TRPM5",
+      "local_notes": "Demonology",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental"
+      ],
+      "base_points": 5
+    },
+    {
+      "id": "tcBCerZCRVYQP9kfk",
+      "name": "Lifting ST",
+      "reference": "B65,P58",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "m2qW--Ct_ZHMVI-u-",
+          "name": "No Fine Manipulators",
+          "reference": "B15",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "mx-sqYCMxEP8E-jCW",
+          "name": "Size",
+          "reference": "B15",
+          "cost_adj": "-10%",
+          "levels": 1,
+          "disabled": true
+        },
+        {
+          "id": "m58hC6s8d18YRvK_h",
+          "name": "Super-Effort",
+          "reference": "P58",
+          "cost_adj": "400%",
+          "disabled": true
+        },
+        {
+          "id": "mck_tw8EEWhzKfT7B",
+          "name": "Know Your Own Strength Variant Price",
+          "reference": "PY83:18",
+          "cost_adj": "4",
+          "affects": "levels_only",
+          "disabled": true
+        },
+        {
+          "id": "mzdpY-FtZy34ITKrF",
+          "name": "@Limb@ Grip ST",
+          "reference": "MATG28",
+          "cost_adj": "-70%",
+          "disabled": true
+        },
+        {
+          "id": "m32jMT5CSPmLWMuAu",
+          "name": "Bite ST",
+          "reference": "MATG28",
+          "cost_adj": "-70%",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 3,
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "limitation": "lifting_only",
+          "attribute": "st",
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tSZe0EWn5S34NJHCX",
+      "name": "Limited Camouflage",
+      "reference": "DFM11",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": 10
+    },
+    {
+      "id": "t4KjFBWE4kfbMujjf",
+      "name": "Mind Control",
+      "reference": "B68,P61,PSI15",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mxXepFQ7qOFRz8Kb6",
+          "name": "Conditioning",
+          "reference": "B69",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mLJMnlxiJwusvgAe9",
+          "name": "No Memory",
+          "reference": "B69",
+          "cost_adj": "10%",
+          "disabled": true
+        },
+        {
+          "id": "mvQUK27VetQfNVpl-",
+          "name": "Conditioning Only",
+          "reference": "B69",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mzHLanFNw_rSofbCV",
+          "name": "Puppet",
+          "reference": "B69",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "mkIVU6nTKF1ULlbES",
+          "name": "Independent",
+          "reference": "P61",
+          "cost_adj": "70%",
+          "disabled": true
+        },
+        {
+          "id": "mw9Qxsarubo0Z7zQf",
+          "name": "Emotion Control",
+          "reference": "P61",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mowUysdgCJNMQ7A2x",
+          "name": "One Emotion Only",
+          "reference": "H17",
+          "cost_adj": "-80%",
+          "disabled": true
+        },
+        {
+          "id": "m7H3b7iEHtRmlPCFQ",
+          "name": "Suggestion",
+          "reference": "P61",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "m28LVrKhqFszXm_zz",
+          "name": "Rationalization",
+          "reference": "PSI15",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "mgEQw_sczbtCLnL6m",
+          "name": "Slow and Sure",
+          "reference": "PSI15",
+          "local_notes": "1 hour",
+          "cost_adj": "80%",
+          "disabled": true
+        },
+        {
+          "id": "m7gJtD0YZweJtW1db",
+          "name": "Slow and Sure Only",
+          "reference": "PSI15",
+          "local_notes": "1 hour",
+          "cost_adj": "40%",
+          "disabled": true
+        },
+        {
+          "id": "m0AaBgIkxkmitRLtM",
+          "name": "Slow and Sure",
+          "reference": "PSI15",
+          "local_notes": "10 minutes",
+          "cost_adj": "110%",
+          "disabled": true
+        },
+        {
+          "id": "mjCzh0bHOM_F7Z0VV",
+          "name": "Slow and Sure Only",
+          "reference": "PSI15",
+          "local_notes": "10 minutes",
+          "cost_adj": "70%",
+          "disabled": true
+        },
+        {
+          "id": "mkMXj731sJ1w7T2dV",
+          "name": "Slow and Sure",
+          "reference": "PSI15",
+          "local_notes": "10 seconds",
+          "cost_adj": "155%",
+          "disabled": true
+        },
+        {
+          "id": "m7e_-pjCrHgat56JA",
+          "name": "Slow and Sure Only",
+          "reference": "PSI15",
+          "local_notes": "10 seconds",
+          "cost_adj": "115%",
+          "disabled": true
+        },
+        {
+          "id": "mZz2UFH5AX1DJU_-m",
+          "name": "Mind Tricks",
+          "reference": "PSI15",
+          "cost_adj": "-30%",
+          "disabled": true
+        }
+      ],
+      "base_points": 50
+    },
+    {
+      "id": "tEe30aG11pd2awtvs",
+      "name": "Mind Probe",
+      "reference": "B69,P61",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mWw-Ko4IUsBPR1YSv",
+          "name": "Cybernetic",
+          "reference": "B69",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mIKsRr-chH-0VAV6v",
+          "name": "Sensory",
+          "reference": "B69",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "mv7_LNtVmxHx6xZ7G",
+          "name": "Universal",
+          "reference": "B69",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mGJIz9KlhjAG2O8Yt",
+          "name": "Cybernetic Only",
+          "reference": "B70",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "m9xil4QPizJ0zThKo",
+          "name": "Racial",
+          "reference": "B70",
+          "local_notes": "@Race@",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mM2UdxKjXf7GZyn5t",
+          "name": "Sensory Only",
+          "reference": "B70",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "m_IM59e2PCJIts2q_",
+          "name": "Telecommunication",
+          "reference": "B70",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mjt3KDbg1s97ij9MP",
+          "name": "Invasive",
+          "reference": "P62",
+          "cost_adj": "75%",
+          "disabled": true
+        },
+        {
+          "id": "m4l0mNp3uQfMpQzCH",
+          "name": "Memory Bank",
+          "reference": "P62",
+          "local_notes": "IQ snapshots",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mqHh2g72rtEx7QF24",
+          "name": "Memory Bank",
+          "reference": "P62",
+          "local_notes": "Unlimited snapshots",
+          "cost_adj": "150%",
+          "disabled": true
+        }
+      ],
+      "base_points": 20
+    },
+    {
+      "id": "tOKS6VTgGoAMW8On4",
+      "name": "Mind Reading",
+      "reference": "B69,P61",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mCtdDPWleG1AT0PMg",
+          "name": "Cybernetic",
+          "reference": "B69",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mop55OTQk7T0kP6Om",
+          "name": "Sensory",
+          "reference": "B69",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "mRo821hs8B8vUJsyW",
+          "name": "Universal",
+          "reference": "B69",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "msKPrfB6DdYqiTLis",
+          "name": "Cybernetic Only",
+          "reference": "B70",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mxq-sWZoUmPnDKior",
+          "name": "Racial",
+          "reference": "B70",
+          "local_notes": "@Race@",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mJ9WeeiPoD_yJkGMT",
+          "name": "Sensory Only",
+          "reference": "B70",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "m9xgdnB5c58zHam64",
+          "name": "Telecommunication",
+          "reference": "B70",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "m05da_IWWMr4_F45n",
+          "name": "Multiple Contacts",
+          "reference": "P62",
+          "cost_adj": "50%",
+          "disabled": true
+        }
+      ],
+      "base_points": 30
+    },
+    {
+      "id": "tiBepBtvkQ1SwKNsM",
+      "name": "Mind Shield",
+      "reference": "B70,P62,PSI15",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mldB3itPxF0B8ZtWu",
+          "name": "Cybernetic",
+          "reference": "B70",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mG8RYMgQXnTFsoA9i",
+          "name": "Limited",
+          "reference": "P62",
+          "local_notes": "@Source@",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "m-HQZ5AkstzCTskvs",
+          "name": "Limited",
+          "reference": "P62",
+          "local_notes": "@Power/College/Focus@",
+          "cost_adj": "-75%",
+          "disabled": true
+        },
+        {
+          "id": "mGaskOLd3qoUCgjpY",
+          "name": "Lockdown",
+          "reference": "PSI15",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "m_KhVK7BkyLc0CCv-",
+          "name": "Profiling",
+          "reference": "PSI15",
+          "cost_adj": "10%",
+          "disabled": true
+        },
+        {
+          "id": "msjjcHMvOpP-BoQaG",
+          "name": "Reflection",
+          "reference": "PSI15",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "m5gbTOM9g7jb0x0ZU",
+          "name": "Active",
+          "reference": "PSI15",
+          "cost_adj": "-25%",
+          "disabled": true
+        },
+        {
+          "id": "mIxEKH9N9v9rL_0k6",
+          "name": "Always On",
+          "reference": "PSI15",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mEUY4i_zp6l48jZlv",
+          "name": "Feedback",
+          "reference": "PSI15",
+          "cost_adj": "-25%",
+          "disabled": true
+        },
+        {
+          "id": "mfn6eTDAn3MW00quS",
+          "name": "Feedback",
+          "reference": "PSI15",
+          "local_notes": "With Always On",
+          "cost_adj": "-50%",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 4,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tbPdIYNrBSmCimCme",
+      "name": "Modular Abilities (Chip Slots)",
+      "reference": "B71,P62",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mRuIqdoF9ydP8S9a0",
+          "name": "Physical",
+          "reference": "B71",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "m_HhbJyhyZqpf3gnP",
+          "name": "Physical Only",
+          "reference": "B71",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mXzj5Y4--xvEUTaep",
+          "name": "Spells Only",
+          "reference": "B71",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "m4vugQ-_pRdURNeHV",
+          "name": "Virtual",
+          "reference": "B71",
+          "local_notes": "@Realm@",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mrYIQ_fzIjP9Cb1Mo",
+          "name": "Social Only",
+          "reference": "P63",
+          "disabled": true
+        },
+        {
+          "id": "mmXwW6oYEVwzCwJWf",
+          "name": "Social",
+          "reference": "P63",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mjVBWzgD0DcJnHaAU",
+          "name": "Focus-Limited (@Very versatile focus@)",
+          "reference": "P63",
+          "cost_adj": "-5%",
+          "disabled": true
+        },
+        {
+          "id": "maeKy-Lh3-HFJb7kV",
+          "name": "Focus-Limited (@Any ordinary variety of matter or energy@)",
+          "reference": "P63",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "m3aJNBzHXwipVMg7_",
+          "name": "Focus-Limited (@Specialized focus@)",
+          "reference": "P63",
+          "cost_adj": "-15%",
+          "disabled": true
+        },
+        {
+          "id": "mVZlE-XHOxRnr1lik",
+          "name": "Trait-Limited (@Subset of traits@)",
+          "reference": "P64",
+          "local_notes": "Set cost manually",
+          "disabled": true
+        }
+      ],
+      "base_points": 5,
+      "points_per_level": 3,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "thbScxlNuYdu0TyA2",
+      "name": "Modular Abilities (Cosmic Power)",
+      "reference": "B71,P62",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mZyo3GehEMqHj4vvD",
+          "name": "Physical Only",
+          "reference": "B71",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "ms3huYfRrpvWyCGds",
+          "name": "Physical",
+          "reference": "B71",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "m_EhdYAuliTsBPE4R",
+          "name": "Spells Only",
+          "reference": "B71",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "maRriHFD8ZQnQ37yH",
+          "name": "Virtual",
+          "reference": "B71",
+          "local_notes": "@Realm@",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "m4HiOpwikC4a29CU1",
+          "name": "Social Only",
+          "reference": "P63",
+          "disabled": true
+        },
+        {
+          "id": "mmB8JgrMJ-blrC2xk",
+          "name": "Social",
+          "reference": "P63",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "m02H7ZWbbTxpfiWKo",
+          "name": "Focus-Limited (@Very versatile focus@)",
+          "reference": "P63",
+          "cost_adj": "-5%",
+          "disabled": true
+        },
+        {
+          "id": "m4_96QSZ-PUHL1kWQ",
+          "name": "Focus-Limited (@Any ordinary variety of matter or energy@)",
+          "reference": "P63",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mRZEx6GxYN04lEK5S",
+          "name": "Focus-Limited (@Specialized focus@)",
+          "reference": "P63",
+          "cost_adj": "-15%",
+          "disabled": true
+        },
+        {
+          "id": "mhjWgA3AQgMQJF-7C",
+          "name": "Trait-Limited (@Subset of traits@)",
+          "reference": "P64",
+          "local_notes": "Set cost manually",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 10,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tUzLDc9IpjCH2CyJm",
+      "name": "Modular Abilities (Spirit Trapping)",
+      "reference": "F130",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mOm3PAu_giSSYoz0j",
+          "name": "With physical objects",
+          "cost_adj": "-20%",
+          "disabled": true
+        }
+      ],
+      "base_points": 6,
+      "points_per_level": 4,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tKgN6vIkd4ZBCBv-K",
+      "name": "Modular Abilities (Super-Memorization)",
+      "reference": "B71,P62",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mBs8pS3ImJe5RqhD-",
+          "name": "Spells Only",
+          "reference": "B71",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mqejD9jXeCWjyVQId",
+          "name": "Physical",
+          "reference": "B71",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mdoHfxS7ZEssioL9n",
+          "name": "Physical Only",
+          "reference": "B71",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mUzh_7Lmv389kgdI9",
+          "name": "Virtual",
+          "reference": "B71",
+          "local_notes": "@Realm@",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mAZ0WvcPAlCh5iVpL",
+          "name": "Social Only",
+          "reference": "P63",
+          "disabled": true
+        },
+        {
+          "id": "mNlM67b_X0zcOMkkC",
+          "name": "Social",
+          "reference": "P63",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mMtvd4j2A7l3af9Em",
+          "name": "Focus-Limited (@Very versatile focus@)",
+          "reference": "P63",
+          "cost_adj": "-5%",
+          "disabled": true
+        },
+        {
+          "id": "mgq4DM3JLDtyd6ojr",
+          "name": "Focus-Limited (@Any ordinary variety of matter or energy@)",
+          "reference": "P63",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "m2bky6Z25FP5x-cAh",
+          "name": "Focus-Limited (@Specialized focus@)",
+          "reference": "P63",
+          "cost_adj": "-15%",
+          "disabled": true
+        },
+        {
+          "id": "miVivfeKTjcSCFgra",
+          "name": "Trait-Limited (@Subset of traits@)",
+          "reference": "P64",
+          "local_notes": "Set cost manually",
+          "disabled": true
+        }
+      ],
+      "base_points": 5,
+      "points_per_level": 3,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tOm2JAZXIFeO_Py4r",
+      "name": "Multi-Aim",
+      "reference": "DFA35",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "points_per_level": 6,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tJ3dCAzhBQ2wzNLJz",
+      "name": "Nature's Shield",
+      "reference": "DFA24",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "points_per_level": 7,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tuEhdUUZBWelNdEML",
+      "name": "Neutralize (@Source@)",
+      "reference": "P97,PSI16",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mrAdx3NsN2Xucwt2s",
+          "name": "Power Theft",
+          "reference": "P97",
+          "cost_adj": "200%",
+          "disabled": true
+        },
+        {
+          "id": "m6hrBNpyII6tT1W4I",
+          "name": "One Power",
+          "reference": "P97",
+          "local_notes": "@Power@",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mCq6xAak0C_DclhNb",
+          "name": "Cosmic",
+          "reference": "P97",
+          "local_notes": "Any Source",
+          "cost_adj": "300%",
+          "disabled": true
+        },
+        {
+          "id": "maZaSiIeGVZislBGZ",
+          "name": "Power Theft",
+          "reference": "P97",
+          "local_notes": "Point Total",
+          "cost_adj": "300%",
+          "disabled": true
+        },
+        {
+          "id": "mGh_jEQO23etpSXng",
+          "name": "Precise",
+          "reference": "P97",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "myeYmoILZRYIyUPqY",
+          "name": "Derange",
+          "reference": "P97",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mxMh-9ksC31LZc-py",
+          "name": "One Ability",
+          "reference": "P97",
+          "local_notes": "@Ability@ in @Power@",
+          "cost_adj": "-80%",
+          "disabled": true
+        },
+        {
+          "id": "mI21_BL8zh36ztbT3",
+          "name": "Derangable",
+          "reference": "PSI16",
+          "cost_adj": "10%",
+          "disabled": true
+        },
+        {
+          "id": "mFwHl0mb8AX_J3z9B",
+          "name": "Power Theft, Weak",
+          "reference": "PSI16",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "m-gxndicY9DmN_u0e",
+          "name": "Interruption",
+          "reference": "PSI16",
+          "cost_adj": "-50%",
+          "disabled": true
+        }
+      ],
+      "base_points": 50
+    },
+    {
+      "id": "tWpScjN1SukxLd7x1",
+      "name": "Neutralize (Psi)",
+      "reference": "B71",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mfTjE3hRGLgxQ6iFX",
+          "name": "Power Theft",
+          "reference": "B71",
+          "cost_adj": "200%",
+          "disabled": true
+        },
+        {
+          "id": "mUvxaffIGbC4PutLp",
+          "name": "One Power",
+          "reference": "B71",
+          "local_notes": "@Power@",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mhwEfk_zZZi1TZMBi",
+          "name": "Power Theft",
+          "reference": "P97",
+          "local_notes": "Point Total",
+          "cost_adj": "300%",
+          "disabled": true
+        },
+        {
+          "id": "mPAZqwjCtest3U8Jl",
+          "name": "Precise",
+          "reference": "P97",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "mPoKoeXrCqxb-GShD",
+          "name": "Derange",
+          "reference": "P97",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mDXJDvP-hv0yCmDU9",
+          "name": "One Ability",
+          "reference": "P97",
+          "local_notes": "@Ability@ in @Power@",
+          "cost_adj": "-80%",
+          "disabled": true
+        },
+        {
+          "id": "mIHfZqgywVcXcRTmq",
+          "name": "Derangable",
+          "reference": "PSI16",
+          "cost_adj": "10%",
+          "disabled": true
+        },
+        {
+          "id": "meBtCk14sZZLybmI5",
+          "name": "Power Theft, Weak",
+          "reference": "PSI16",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mJqQty-zqAbj6KUnH",
+          "name": "Interruption",
+          "reference": "PSI16",
+          "cost_adj": "-50%",
+          "disabled": true
+        }
+      ],
+      "base_points": 50
+    },
+    {
+      "id": "tx3y8zymtaaruv0_s",
+      "name": "Possession",
+      "reference": "B75,P67,PSI16",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mursBnRr8O2hGjjLd",
+          "name": "Assimilation",
+          "reference": "B76",
+          "cost_adj": "10%",
+          "disabled": true
+        },
+        {
+          "id": "mdWG-CZDSosUic0bo",
+          "name": "Chronic",
+          "reference": "B76",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "m-qmTEnJ5urwMNLp4",
+          "name": "Mind Swap",
+          "reference": "B76",
+          "cost_adj": "10%",
+          "disabled": true
+        },
+        {
+          "id": "mT199Wh7FC_GeHw21",
+          "name": "Telecontrol",
+          "reference": "B76",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "myvOFOT-8cWo6QNBA",
+          "name": "Digital",
+          "reference": "B76",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "mluFXcfYJnHrJhjF1",
+          "name": "Magical",
+          "reference": "B76",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mrjX9bUD76sn2TNBr",
+          "name": "Mindlink Required",
+          "reference": "B76",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "m5n2ZWOssUYowWPPN",
+          "name": "No Memory Access",
+          "reference": "B76",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "m0o9V07-XZ7175r_X",
+          "name": "Parasitic",
+          "reference": "B76",
+          "cost_adj": "-60%",
+          "disabled": true
+        },
+        {
+          "id": "mVatD-s2dNxfCFie2",
+          "name": "Puppet Only",
+          "reference": "B76",
+          "cost_adj": "-30%",
+          "disabled": true
+        },
+        {
+          "id": "mV-hOZqnF9p9C-7tS",
+          "name": "Spiritual",
+          "reference": "B76",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mdK4SPwu5inMVSo3i",
+          "name": "Full Memory Access",
+          "reference": "P67",
+          "cost_adj": "10%",
+          "disabled": true
+        },
+        {
+          "id": "md9iX44DF1Yo2Iot_",
+          "name": "Telecontrol 2",
+          "reference": "P67",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "m8LPJu9JFrlQXWZ4Q",
+          "name": "Specialized",
+          "reference": "P67",
+          "local_notes": "@Basis: Carbon Based@",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mg3UXjGQ6RhVcLyVM",
+          "name": "Specialized",
+          "reference": "P67",
+          "local_notes": "@Planet of Origin: Terran@",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mWKO9Vclkd1xaNGRb",
+          "name": "Specialized",
+          "reference": "P67",
+          "local_notes": "@Kingdom: Animalia@",
+          "cost_adj": "-25%",
+          "disabled": true
+        },
+        {
+          "id": "mSKWIrx-tf9I2nykR",
+          "name": "Specialized",
+          "reference": "P67",
+          "local_notes": "@Class: Mammalia@",
+          "cost_adj": "-30%",
+          "disabled": true
+        },
+        {
+          "id": "m0zmbGhMm3AjE9xG5",
+          "name": "Specialized",
+          "reference": "P67",
+          "local_notes": "@Species: Canis Lupus@",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "m6bvUHAR8rSjrJEgv",
+          "name": "Specialized",
+          "local_notes": "@Family: Canidae@",
+          "cost_adj": "-35%",
+          "disabled": true
+        },
+        {
+          "id": "mzeK1E3mryBKQZpC3",
+          "name": "Poor Control",
+          "reference": "PSI16",
+          "cost_adj": "-5%",
+          "levels": 1,
+          "disabled": true
+        },
+        {
+          "id": "mMHc32eDujxeUtyJJ",
+          "name": "Poor Control",
+          "reference": "PSI16",
+          "local_notes": "40 Hour Practice",
+          "cost_adj": "-10%",
+          "levels": 1,
+          "disabled": true
+        },
+        {
+          "id": "meWTnsvdM8kYYYWPc",
+          "name": "Poor Control, Permanent",
+          "reference": "PSI16",
+          "cost_adj": "-15%",
+          "levels": 1,
+          "disabled": true
+        }
+      ],
+      "base_points": 100
+    },
+    {
+      "id": "tChk6NnnFeeNpkEnT",
+      "name": "Puppet (@Ally Group@)",
+      "reference": "B78",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "possession"
+            }
+          },
+          {
+            "type": "prereq_list",
+            "all": false,
+            "prereqs": [
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "contains",
+                  "qualifier": "ally"
+                }
+              },
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "contains",
+                  "qualifier": "dependent"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "base_points": 10
+    },
+    {
+      "id": "tupe0RCm_YqCK_TO5",
+      "name": "Puppet (@Ally or Dependent@)",
+      "reference": "B78",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "prereq_list",
+            "all": false,
+            "prereqs": [
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "contains",
+                  "qualifier": "dependent"
+                }
+              },
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "contains",
+                  "qualifier": "ally"
+                }
+              }
+            ]
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "possession"
+            }
+          }
+        ]
+      },
+      "base_points": 5
+    },
+    {
+      "id": "toKZQ9L3bjirhykbE",
+      "name": "Racial Memory",
+      "reference": "B78,P70",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mIZ_o3E5Rh7XVa8UC",
+          "name": "Passive",
+          "reference": "B78",
+          "cost_adj": "15",
+          "disabled": true
+        },
+        {
+          "id": "mpQ9XwbdiefF9Hfim",
+          "name": "Active",
+          "reference": "B78",
+          "cost_adj": "40",
+          "disabled": true
+        },
+        {
+          "id": "mx35d3z4zurT4trT-",
+          "name": "Immersive",
+          "reference": "P70",
+          "cost_adj": "50%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tq-cZNoRWfTGeIGK-",
+      "name": "Racial Skill Bonus - @Skill without a specialization@",
+      "reference": "BX452",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental",
+        "Talent"
+      ],
+      "points_per_level": 2,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@Skill without a specialization@"
+          },
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tws6AIGmiBDso2vA9",
+      "name": "Racial Skill Bonus - @Skill@ (@Specialization@)",
+      "reference": "BX452",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental",
+        "Talent"
+      ],
+      "points_per_level": 2,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@Skill@"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Specialization@"
+          },
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tsgssVw4QTSxlbCGq",
+      "name": "Shield Mastery",
+      "reference": "DFA29",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": 15,
+      "features": [
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "eye"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "skull"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "face"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "neck"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "torso"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "vitals"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "groin"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "arm"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "hand"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "leg"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "foot"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "tail"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "wing"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "fin"
+          ],
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "brain"
+          ],
+          "amount": 1,
+          "per_level": true
+        }
+      ]
+    },
+    {
+      "id": "tYGXWVfFX9DFO0nnT",
+      "name": "Song of Command",
+      "reference": "DFA18",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental"
+      ],
+      "base_points": 35
+    },
+    {
+      "id": "t-gaCigkJEzVFOjXa",
+      "name": "Song of Echoes",
+      "reference": "DFA18",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": 14
+    },
+    {
+      "id": "tqKttTEQvlQiHqr8D",
+      "name": "Song of Sending",
+      "reference": "DFA18",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental",
+        "Physical"
+      ],
+      "base_points": 21
+    },
+    {
+      "id": "tTYB2hAh70GhSLjm2",
+      "name": "Song of the Wild",
+      "reference": "DFA18",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental"
+      ],
+      "base_points": 18
+    },
+    {
+      "id": "tHehHpq9Iu0qMy7He",
+      "name": "Talent (Mesmerist)",
+      "reference": "H19,PU3:12",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental",
+        "Talent"
+      ],
+      "modifiers": [
+        {
+          "id": "mRdtoayalSPxF1yXQ",
+          "name": "Reaction Bonus",
+          "local_notes": "The foolish and weak-minded"
+        },
+        {
+          "id": "m2jM-lkVS5chYqNjB",
+          "name": "Alternate Benefit",
+          "local_notes": "Bonus to resist covered skills",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 10,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Autohypnosis"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Brainwashing"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Captivate"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Gesture"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Hypnotism"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Intimidation"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Musical Influence"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Persuade"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Suggest"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Sway Emotions"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is"
+          },
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "t6BdMZbZ7b-SbNg2L",
+      "name": "Telekinesis",
+      "reference": "B92,P82,PSI17",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mKc5I-IMROXvj_P3b",
+          "name": "Magnetic",
+          "reference": "B92",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "m8r6fjrag0FlDhQ1y",
+          "name": "Visible",
+          "reference": "B92",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mm2G_0F6RC5Q-Xae-",
+          "name": "Super-Effort",
+          "reference": "P83",
+          "cost_adj": "400%",
+          "disabled": true
+        },
+        {
+          "id": "mMz-tgKXiWEZxDiaF",
+          "name": "Animation",
+          "reference": "P83",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mMC5F3l88P4ZOJJ2S",
+          "name": "Animation",
+          "reference": "P83",
+          "local_notes": "No Flight",
+          "cost_adj": "-30%",
+          "disabled": true
+        },
+        {
+          "id": "mlDdf6rKRh3HwQaj2",
+          "name": "Attraction",
+          "reference": "P83",
+          "cost_adj": "-60%",
+          "disabled": true
+        },
+        {
+          "id": "mdM3Bgv8GVJUPwp2S",
+          "name": "Repulsion",
+          "reference": "P83",
+          "cost_adj": "-60%",
+          "disabled": true
+        },
+        {
+          "id": "m-VxrFnErsZ5otLXb",
+          "name": "Attraction/Repulsion",
+          "reference": "P83",
+          "cost_adj": "-30%",
+          "disabled": true
+        },
+        {
+          "id": "m4bTwHbXtriVqjZb7",
+          "name": "Lift Only",
+          "reference": "P83",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mtebVMrMgL3MFpdPL",
+          "name": "Move Only",
+          "reference": "P83",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "m3CSC8mtB37gVHo2V",
+          "name": "Animate Life-forms",
+          "reference": "SU28",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mmI8opiV-HRaSiBEb",
+          "name": "Animate Life-forms",
+          "reference": "SU28",
+          "local_notes": "Partial",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "ml6GracifyV3rzFwU",
+          "name": "Super-Damage",
+          "reference": "SU29",
+          "cost_adj": "900%",
+          "disabled": true
+        },
+        {
+          "id": "m8s60YYMawirKVj2z",
+          "name": "Cannot Affect Self",
+          "reference": "PSI17",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "m8eycDWICU0mh6Lhp",
+          "name": "Cannot Punch",
+          "reference": "PSI17",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mkrxCG12b5K9XcDz0",
+          "name": "Enveloping",
+          "reference": "MATG28",
+          "cost_adj": "60%",
+          "disabled": true
+        },
+        {
+          "id": "mFAoujgmJIBIk3p4X",
+          "name": "Grappling Only",
+          "reference": "MATG28",
+          "cost_adj": "-30%",
+          "disabled": true
+        },
+        {
+          "id": "mixzHqoSpboeY5qQo",
+          "name": "Restraint Only",
+          "reference": "MATG28",
+          "cost_adj": "-45%",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tsGA-TusBA1r85x21",
+      "name": "Temperature Control",
+      "reference": "B92,P83",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mhO3PlZo3gKm_Ryev",
+          "name": "Cold",
+          "reference": "B92",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mV3Km1GLo1_WwCG73",
+          "name": "Heat",
+          "reference": "B92",
+          "cost_adj": "-50%",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tzSW-xT9X8NRqum0O",
+      "name": "Terrain Adaptation (@Terrain Type@)",
+      "reference": "B93,P83",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "msnHaRUza7mA4--Rq",
+          "name": "Unstable on solid ground",
+          "reference": "B93",
+          "cost_adj": "-5",
+          "disabled": true
+        },
+        {
+          "id": "mva8tcZvOwh_fjBrI",
+          "name": "Active",
+          "reference": "P84",
+          "cost_adj": "300%",
+          "disabled": true
+        }
+      ],
+      "base_points": 5
+    },
+    {
+      "id": "tPxNAXukLQr8i3fuQ",
+      "name": "Uninterrupted Flurry",
+      "reference": "DFA31",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": 20
+    }
+  ]
+}

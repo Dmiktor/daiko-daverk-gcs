@@ -1,0 +1,1425 @@
+{
+  "file_type": "trait_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "td56Sv07KuKYTXi2a",
+      "name": "@Type@ Rank",
+      "reference": "B29",
+      "tags": [
+        "Advantage",
+        "Social"
+      ],
+      "modifiers": [
+        {
+          "id": "mIvQHXLNCTCt-1G4G",
+          "name": "Replaces Status",
+          "reference": "B29",
+          "cost_adj": "5",
+          "affects": "levels_only",
+          "disabled": true
+        },
+        {
+          "id": "mFL-k8ea6ofBZat3M",
+          "name": "Courtesy",
+          "reference": "B29",
+          "cost_adj": "-4",
+          "affects": "levels_only",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tb8CxAhL1sqcHz7x5",
+      "name": "Alternate Identity",
+      "reference": "B39",
+      "local_notes": "@Identity@",
+      "tags": [
+        "Advantage",
+        "Social"
+      ],
+      "modifiers": [
+        {
+          "id": "maxHm0osnUzrETdSb",
+          "name": "Illegal",
+          "cost_adj": "10",
+          "disabled": true
+        }
+      ],
+      "base_points": 5
+    },
+    {
+      "id": "tQPS5wdA0e1n33hfB",
+      "name": "Average Wealth",
+      "reference": "B25, L8, DFA54, DW33",
+      "reference_highlight": "Average",
+      "local_notes": "Starting wealth is normal",
+      "tags": [
+        "Advantage",
+        "Social",
+        "Wealth"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Comfortable Wealth"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Dead Broke"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Poor"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Struggling"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Wealthy"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Very Wealthy"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Filthy Rich"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Multimillionaire"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "ty4wXQ-gjPrdjFBc3",
+      "name": "Claim to Hospitality",
+      "reference": "B41",
+      "tags": [
+        "Advantage",
+        "Social"
+      ],
+      "modifiers": [
+        {
+          "id": "mw6icVpSl_rxEzWL4",
+          "name": "@Friend with crash space@ (crash space)",
+          "cost_adj": "1",
+          "disabled": true
+        },
+        {
+          "id": "mDpyriv6wkBpVogtH",
+          "name": "@Group@ - @Services@",
+          "cost_adj": "1",
+          "disabled": true
+        },
+        {
+          "id": "mOvFx5bOJV9LqE9Vc",
+          "name": "@Group@ - Has @Resources@",
+          "cost_adj": "2",
+          "disabled": true
+        },
+        {
+          "id": "mfTHPnU9hONoeBz_Z",
+          "name": "@Large Group@ - Has @Lots of Services@",
+          "cost_adj": "5",
+          "disabled": true
+        },
+        {
+          "id": "mdhCYRzdLeHYuCmnA",
+          "name": "@Vast Group@ - @Complete Services@",
+          "cost_adj": "10",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "t7Vq52OccTn6DWGP0",
+      "name": "Clerical Investment",
+      "reference": "B43",
+      "tags": [
+        "Advantage",
+        "Social"
+      ],
+      "base_points": 5,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from members of your religion and those who respect your faith",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "tuZdbWEpofwSPRvdJ",
+      "name": "Comfortable Wealth",
+      "reference": "B25, L8, DFA54, DW33",
+      "reference_highlight": "Comfortable",
+      "local_notes": "Starting wealth is twice normal",
+      "tags": [
+        "Advantage",
+        "Social",
+        "Wealth"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Average Wealth"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Dead Broke"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Poor"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Struggling"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Wealthy"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Very Wealthy"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Filthy Rich"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Multimillionaire"
+            }
+          }
+        ]
+      },
+      "base_points": 10
+    },
+    {
+      "id": "tA4IlIog2ZOjmzDNV",
+      "name": "Crazy Rich",
+      "reference": "DFRC2:49",
+      "local_notes": "Starting wealth is $10,000,000, you sell at 100%",
+      "tags": [
+        "Advantage",
+        "Social",
+        "Wealth"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Rich Beyond Measure"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Far Too Rich"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Stinking Rich"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Filthy Rich"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Average Wealth"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Dead Broke"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Poor"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Struggling"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Comfortable Wealth"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Wealthy"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Very Wealthy"
+            }
+          }
+        ]
+      },
+      "base_points": 100,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to any roll within your realm that money and title could influence",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "id": "tWeEu0qb4PfcpENBH",
+      "name": "Far Too Rich",
+      "reference": "DFRC2:49",
+      "local_notes": "Starting wealth is $100,000,000, you sell at 100%",
+      "tags": [
+        "Advantage",
+        "Social",
+        "Wealth"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Rich Beyond Measure"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Crazy Rich"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Stinking Rich"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Filthy Rich"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Average Wealth"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Dead Broke"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Poor"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Struggling"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Comfortable Wealth"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Wealthy"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Very Wealthy"
+            }
+          }
+        ]
+      },
+      "base_points": 125,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to any roll within your realm that money and title could influence",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "id": "tYjfkjMZ_pUuJ5Fkg",
+      "name": "Filthy Rich",
+      "reference": "B25, L8, DFRC2:49, DW33",
+      "local_notes": "Starting wealth is 100x normal",
+      "tags": [
+        "Advantage",
+        "Social",
+        "Wealth"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Average Wealth"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Dead Broke"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Poor"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Struggling"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Comfortable Wealth"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Wealthy"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Very Wealthy"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Multimillionaire"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "maKmaowNtuW3dM8gG",
+          "name": "Wealth grants Status",
+          "reference": "B26",
+          "reference_highlight": "Wealth and Status",
+          "features": [
+            {
+              "type": "trait_bonus",
+              "name": {
+                "compare": "is",
+                "qualifier": "Status"
+              },
+              "amount": 1
+            }
+          ],
+          "disabled": true
+        }
+      ],
+      "base_points": 50
+    },
+    {
+      "id": "t786z__F5Z6cfMhIq",
+      "name": "Independent Income",
+      "reference": "B26",
+      "tags": [
+        "Advantage",
+        "Social"
+      ],
+      "points_per_level": 1,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tKbPn2MFmj8ENJhs1",
+      "name": "Legal Enforcement Powers",
+      "reference": "B65",
+      "local_notes": "@Description@",
+      "tags": [
+        "Advantage",
+        "Social"
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tYu0ratC_rxlfZO8O",
+      "name": "Legal Immunity",
+      "reference": "B65",
+      "tags": [
+        "Advantage",
+        "Social"
+      ],
+      "modifiers": [
+        {
+          "id": "m1lGAowzUcW0g_lkf",
+          "name": "UN Observer",
+          "reference": "B65",
+          "cost_adj": "5",
+          "disabled": true
+        },
+        {
+          "id": "mH196Jod3U9Ne6aM3",
+          "name": "Petty Diplomat",
+          "reference": "B65",
+          "cost_adj": "15",
+          "disabled": true
+        },
+        {
+          "id": "mqnbxZ09PrkglXqvP",
+          "name": "Diplomatic Immunity",
+          "reference": "B65",
+          "cost_adj": "20",
+          "disabled": true
+        },
+        {
+          "id": "mEVgK00pnLj45mthH",
+          "name": "Bard",
+          "reference": "B65",
+          "cost_adj": "10",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tAzYlF9U4HY82kzsl",
+      "name": "Multimillionaire",
+      "reference": "B25, DFRC2:49, DW33",
+      "local_notes": "Starting wealth is <script>\n// Partial Multimillionaire Levels (SS2:26) allows Multimillionaire level to be any multiple of 0.2.\nlet whole = Math.trunc(self.level), partial = Math.round((self.level - whole)* 10) || 1;\nformatNum(10 ** ( whole + 2) * partial, true, false)\n</script>x normal",
+      "tags": [
+        "Advantage",
+        "Social",
+        "Wealth"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "script_prereq",
+            "script": "const statusModifier = self.findActiveModifier(\"Wealth grants Status\");\nif (statusModifier && statusModifier.level == 2 && (self.level < 1 || self.level >= 2)) {\n  \"Multimillionaire level must be at least 1 and less than 2 for Wealth grants Status 2\"\n} else if (statusModifier && statusModifier.level == 3 && self.level < 2) {\n  \"Multimillionaire level must be at least 2 for Wealth grants Status 3\"\n} else { \n  \"\"\n}"
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Average Wealth"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Dead Broke"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Poor"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Struggling"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Comfortable Wealth"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Wealthy"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Very Wealthy"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Filthy Rich"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "Mmi4wWmVyteU4hUZE",
+          "name": "Multimillionaire 1 only",
+          "children": [
+            {
+              "id": "mEfHz9bbUK9aqLc8-",
+              "name": "Wealth grants Status",
+              "reference": "B26",
+              "reference_highlight": "Wealth and Status",
+              "features": [
+                {
+                  "type": "trait_bonus",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Status"
+                  },
+                  "amount": 2
+                }
+              ],
+              "levels": 2,
+              "disabled": true
+            }
+          ]
+        },
+        {
+          "id": "MzgOmcfWbJXTinyb1",
+          "name": "Multimillionaire 2+",
+          "children": [
+            {
+              "id": "mjcoR2JVHxq1Q90LA",
+              "name": "Wealth grants Status",
+              "reference": "B26",
+              "reference_highlight": "Wealth and Status",
+              "features": [
+                {
+                  "type": "trait_bonus",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Status"
+                  },
+                  "amount": 3
+                }
+              ],
+              "levels": 3,
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "base_points": 50,
+      "points_per_level": 25,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tccvO8Ex-sZjT4Wza",
+      "name": "Rank",
+      "reference": "B29",
+      "local_notes": "@Type@: @Title@",
+      "tags": [
+        "Advantage",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mhanOEZC3NdpZAyby",
+          "name": "Replaces Status",
+          "reference": "B29",
+          "cost_adj": "5",
+          "affects": "levels_only",
+          "disabled": true
+        },
+        {
+          "id": "ml7YcI4-IK8S4SdBA",
+          "name": "Courtesy",
+          "reference": "B29",
+          "cost_adj": "-4",
+          "affects": "levels_only",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tJO71FmysoZUTGaNr",
+      "name": "Rich Beyond Measure",
+      "reference": "DFRC2:49",
+      "local_notes": "Starting wealth is $1,000,000,000, you sell at 100%",
+      "tags": [
+        "Advantage",
+        "Social",
+        "Wealth"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Far Too Rich"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Crazy Rich"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Stinking Rich"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Filthy Rich"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Average Wealth"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Dead Broke"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Poor"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Struggling"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Comfortable Wealth"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Wealthy"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Very Wealthy"
+            }
+          }
+        ]
+      },
+      "base_points": 150,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to any roll within your realm that money and title could influence",
+          "amount": 5
+        }
+      ]
+    },
+    {
+      "id": "tdBVt4F6gpJ-rSYVs",
+      "name": "Security Clearance",
+      "reference": "B82",
+      "tags": [
+        "Advantage",
+        "Social"
+      ],
+      "modifiers": [
+        {
+          "id": "m74-iIJ8yQDYyK7DF",
+          "name": "Narrow Clearance on a \"Need to Know\" Basis",
+          "reference": "B82",
+          "local_notes": "@What@",
+          "cost_adj": "5",
+          "disabled": true
+        },
+        {
+          "id": "mUIzkHOg_wvyfZ-TR",
+          "name": "Narrow Clearance with Free Access",
+          "reference": "B82",
+          "local_notes": "@What@",
+          "cost_adj": "10",
+          "disabled": true
+        },
+        {
+          "id": "mbq2IqjLDZnyG4E2_",
+          "name": "Broad Clearance on a \"Need to Know\" Basis",
+          "reference": "B82",
+          "local_notes": "@What@",
+          "cost_adj": "10",
+          "disabled": true
+        },
+        {
+          "id": "mIUQRTByvNsuZEwd3",
+          "name": "Broad Clearance with Free Access",
+          "reference": "B82",
+          "local_notes": "@What@",
+          "cost_adj": "15",
+          "disabled": true
+        },
+        {
+          "id": "mTNnXrZf0G06mubXG",
+          "name": "Minor Importance",
+          "reference": "B83",
+          "cost_adj": "x0.5",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tOSRCwFPP72lmNVq6",
+      "name": "Signature Gear",
+      "reference": "B85",
+      "local_notes": "For equipment normally bought with money, each point gives goods worth up to 50% of the average campaign starting wealth (but never cash).",
+      "tags": [
+        "Advantage",
+        "Social"
+      ],
+      "points_per_level": 1,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tOdEtzZr8Ys34H4ME",
+      "name": "Signature Gear (@Item@)",
+      "reference": "DFA53",
+      "tags": [
+        "Advantage",
+        "Social"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tJ6sJUYXTjCJUMoms",
+      "name": "Social Regard",
+      "reference": "B87",
+      "local_notes": "@Type: Feared, Respected or Venerated@: @Reason@",
+      "tags": [
+        "Advantage",
+        "Social"
+      ],
+      "points_per_level": 5,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from those who hold you in high regard for being a @Reason@, in a @Type: Feared, Respected or Venerated@ way.",
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tcE00dXIPSZb7qJDX",
+      "name": "Status",
+      "reference": "B28, L8, DW37",
+      "local_notes": "@Description@",
+      "tags": [
+        "Advantage",
+        "Social"
+      ],
+      "points_per_level": 5,
+      "can_level": true
+    },
+    {
+      "id": "tc4gSEh9S2CFPDztV",
+      "name": "Stinking Rich",
+      "reference": "DFRC2:49",
+      "local_notes": "Starting wealth is $1,000,000, you sell at 100%",
+      "tags": [
+        "Advantage",
+        "Social",
+        "Wealth"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Rich Beyond Measure"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Far Too Rich"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Crazy Rich"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Filthy Rich"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Average Wealth"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Dead Broke"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Poor"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Struggling"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Comfortable Wealth"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Wealthy"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Very Wealthy"
+            }
+          }
+        ]
+      },
+      "base_points": 75,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to any roll within your realm that money and title could influence",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "id": "tQgIO190Z5FQs0sAG",
+      "name": "Tenure",
+      "reference": "B93",
+      "tags": [
+        "Advantage",
+        "Social"
+      ],
+      "base_points": 5
+    },
+    {
+      "id": "t6gj7yc3BMN8Eq7P-",
+      "name": "Very Wealthy",
+      "reference": "B25, L8, DFA54, DW33",
+      "local_notes": "Starting wealth is 20x normal",
+      "tags": [
+        "Advantage",
+        "Social",
+        "Wealth"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Average Wealth"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Dead Broke"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Poor"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Struggling"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Comfortable Wealth"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Wealthy"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Filthy Rich"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Multimillionaire"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mKRieLsSPr7Jolrke",
+          "name": "Wealth grants Status",
+          "reference": "B26",
+          "reference_highlight": "Wealth and Status",
+          "features": [
+            {
+              "type": "trait_bonus",
+              "name": {
+                "compare": "is",
+                "qualifier": "Status"
+              },
+              "amount": 1
+            }
+          ],
+          "disabled": true
+        }
+      ],
+      "base_points": 30
+    },
+    {
+      "id": "tDMHmmQD9qU42wk9c",
+      "name": "Wealthy",
+      "reference": "B25, L8, DFA54, DW33",
+      "local_notes": "Starting wealth is 5x normal",
+      "tags": [
+        "Advantage",
+        "Social",
+        "Wealth"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Average Wealth"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Dead Broke"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Poor"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Struggling"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Comfortable Wealth"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Very Wealthy"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Filthy Rich"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Multimillionaire"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mL1gy_y8RHRyqaLCV",
+          "name": "Wealth grants Status",
+          "reference": "B26",
+          "reference_highlight": "Wealth and Status",
+          "features": [
+            {
+              "type": "trait_bonus",
+              "name": {
+                "compare": "is",
+                "qualifier": "Status"
+              },
+              "amount": 1
+            }
+          ],
+          "disabled": true
+        }
+      ],
+      "base_points": 20
+    },
+    {
+      "id": "tyhqB3fHBB2tSsjVF",
+      "name": "Zeroed",
+      "reference": "B100",
+      "tags": [
+        "Advantage",
+        "Social"
+      ],
+      "base_points": 10
+    },
+    {
+      "id": "t7JUvG1nvJcGObCQ5",
+      "name": "Zeroed (Ninja)",
+      "reference": "B99,ACT3:14",
+      "tags": [
+        "Advantage",
+        "Social"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Trained by a Master"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Weapon Master"
+            }
+          }
+        ]
+      },
+      "base_points": 10
+    }
+  ]
+}

@@ -1,0 +1,2510 @@
+{
+  "file_type": "skill_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "skxbxl_1IUn0twaHS",
+      "name": "Airshipman",
+      "reference": "B185",
+      "tags": [
+        "Vehicle"
+      ],
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "stwtJXMkCESTN1yYR",
+      "name": "Architecture",
+      "reference": "B176",
+      "tags": [
+        "Design",
+        "Invention"
+      ],
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Engineer"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Civil"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sCh3lk5iOsxxgE7NQ",
+      "name": "Artist",
+      "reference": "B179",
+      "tags": [
+        "Arts",
+        "Craft",
+        "Entertainment"
+      ],
+      "specialization": "Pottery",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Artist"
+          },
+          "modifier": -6
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "ss7WHFl3DUd1oYpeW",
+      "name": "Artist",
+      "reference": "B179",
+      "tags": [
+        "Arts",
+        "Craft",
+        "Entertainment"
+      ],
+      "specialization": "Sculpting",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Artist"
+          },
+          "modifier": -6
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "saoUdY965wrXE7IDH",
+      "name": "Artist",
+      "reference": "B179",
+      "tags": [
+        "Arts",
+        "Craft",
+        "Entertainment"
+      ],
+      "specialization": "Woodworking",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Carpentry"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Artist"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Interior Decorating"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Artist"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Scene Design"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Artist"
+          },
+          "modifier": -6
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sKacbESWwFOzwB5Jp",
+      "name": "Bicycling",
+      "reference": "B180",
+      "tags": [
+        "Athletic",
+        "Vehicle"
+      ],
+      "difficulty": "dx/e",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Driving"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Motorcycle"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "suKeoBxZKTinUlAQN",
+      "name": "Bioengineering",
+      "reference": "B180",
+      "tags": [
+        "Design",
+        "Invention"
+      ],
+      "specialization": "@Specialty@",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Biology"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Bioengineering"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sen0SYhAYaUVdlAWH",
+      "name": "Bioengineering",
+      "reference": "B180",
+      "tags": [
+        "Design",
+        "Invention"
+      ],
+      "specialization": "Cloning",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Biology"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Bioengineering"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sXHVf7FDw_JhEDpxn",
+      "name": "Bioengineering",
+      "reference": "B180",
+      "tags": [
+        "Design",
+        "Invention"
+      ],
+      "specialization": "Tissue Engineering",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Biology"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Bioengineering"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sXM63JR_uPT8wthiX",
+      "name": "Boating",
+      "reference": "DFA73",
+      "tags": [
+        "Vehicle"
+      ],
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -5
+        },
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Boating"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Motorboat"
+          },
+          "modifier": -2
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Boating"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Sailboat"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Boating"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Unpowered"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Seamanship"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sN3RXWpFvLfRjdRAY",
+      "name": "Boating",
+      "reference": "B180",
+      "tags": [
+        "Vehicle"
+      ],
+      "specialization": "@Boat class@",
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -5
+        },
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Boating"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Motorboat"
+          },
+          "modifier": -2
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Boating"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Sailboat"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Boating"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Unpowered"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Seamanship"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "s2hnNyFSBVkbLGmus",
+      "name": "Boating",
+      "reference": "B180",
+      "tags": [
+        "Vehicle"
+      ],
+      "specialization": "Sailboat",
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -5
+        },
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Boating"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Large Powerboat"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Boating"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Motorboat"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Boating"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Unpowered"
+          },
+          "modifier": -3
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sJ9T3eNdfIdOrMDSz",
+      "name": "Boating",
+      "reference": "B180",
+      "tags": [
+        "Vehicle"
+      ],
+      "specialization": "Unpowered",
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "dx",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Boating"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Large Powerboat"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Boating"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Motorboat"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Boating"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Sailboat"
+          },
+          "modifier": -3
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sebIoo1nKnpaBMvq3",
+      "name": "Carpentry",
+      "reference": "B183",
+      "tags": [
+        "Craft"
+      ],
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "s5s17nBtAAnwTWEVR",
+      "name": "Driving",
+      "reference": "B188",
+      "tags": [
+        "Vehicle"
+      ],
+      "specialization": "@Vehicle class@",
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -5
+        },
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Driving"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Heavy Wheeled"
+          },
+          "modifier": -2
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Driving"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "s392SRVjQDarwYH_4",
+      "name": "Driving",
+      "reference": "B188",
+      "tags": [
+        "Vehicle"
+      ],
+      "specialization": "Construction Equipment",
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -5
+        },
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Driving"
+          },
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sEZMX1pREWKqtC73G",
+      "name": "Engineer",
+      "reference": "B190",
+      "tags": [
+        "Design",
+        "Engineer",
+        "Invention"
+      ],
+      "specialization": "@Field of expertise@",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Armoury"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Heavy Weapons"
+          },
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "when_tl": {
+          "compare": "at_least",
+          "qualifier": 5
+        },
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "mathematics"
+            },
+            "specialization": {
+              "compare": "is",
+              "qualifier": "applied"
+            }
+          }
+        ]
+      },
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sYG-hQrmXMvdEYuV-",
+      "name": "Engineer",
+      "reference": "B190",
+      "tags": [
+        "Design",
+        "Engineer",
+        "Invention"
+      ],
+      "specialization": "Artillery",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Armoury"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Heavy Weapons"
+          },
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "when_tl": {
+          "compare": "at_least",
+          "qualifier": 5
+        },
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "mathematics"
+            },
+            "specialization": {
+              "compare": "is",
+              "qualifier": "applied"
+            }
+          }
+        ]
+      },
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "saS7iVznKMjAUa-RV",
+      "name": "Engineer",
+      "reference": "B190",
+      "tags": [
+        "Design",
+        "Engineer",
+        "Invention"
+      ],
+      "specialization": "Civil",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Architecture"
+          },
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "when_tl": {
+          "compare": "at_least",
+          "qualifier": 5
+        },
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "mathematics"
+            },
+            "specialization": {
+              "compare": "is",
+              "qualifier": "applied"
+            }
+          }
+        ]
+      },
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sANhXZQgw9JSOuNBz",
+      "name": "Engineer",
+      "reference": "B190",
+      "tags": [
+        "Design",
+        "Engineer",
+        "Invention"
+      ],
+      "specialization": "Clockwork",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Mechanic"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Clockwork"
+          },
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "when_tl": {
+          "compare": "at_least",
+          "qualifier": 5
+        },
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "mathematics"
+            },
+            "specialization": {
+              "compare": "is",
+              "qualifier": "applied"
+            }
+          }
+        ]
+      },
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sWTqz3n5GsRIMUtik",
+      "name": "Engineer",
+      "reference": "B190",
+      "tags": [
+        "Design",
+        "Engineer",
+        "Invention"
+      ],
+      "specialization": "Combat",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Explosives"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Demolition"
+          },
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "when_tl": {
+          "compare": "at_least",
+          "qualifier": 5
+        },
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "mathematics"
+            },
+            "specialization": {
+              "compare": "is",
+              "qualifier": "applied"
+            }
+          }
+        ]
+      },
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "smD0aSDZT3SD71DV_",
+      "name": "Engineer",
+      "reference": "B190",
+      "tags": [
+        "Design",
+        "Engineer",
+        "Invention"
+      ],
+      "specialization": "Electrical",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Electrician"
+          },
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "when_tl": {
+          "compare": "at_least",
+          "qualifier": 5
+        },
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "mathematics"
+            },
+            "specialization": {
+              "compare": "is",
+              "qualifier": "applied"
+            }
+          }
+        ]
+      },
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "s0gBcVxL1bVMECbV3",
+      "name": "Engineer",
+      "reference": "B190",
+      "tags": [
+        "Design",
+        "Engineer",
+        "Invention"
+      ],
+      "specialization": "Materials",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Chemistry"
+          },
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Metallurgy"
+          },
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "prereq_list",
+            "all": true,
+            "when_tl": {
+              "compare": "at_least",
+              "qualifier": 5
+            },
+            "prereqs": [
+              {
+                "type": "skill_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "mathematics"
+                },
+                "specialization": {
+                  "compare": "is",
+                  "qualifier": "applied"
+                }
+              }
+            ]
+          },
+          {
+            "type": "prereq_list",
+            "all": false,
+            "prereqs": [
+              {
+                "type": "skill_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "metallurgy"
+                }
+              },
+              {
+                "type": "skill_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "chemistry"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sC_tGq19lqzsOmrb_",
+      "name": "Engineer",
+      "reference": "B190",
+      "tags": [
+        "Design",
+        "Engineer",
+        "Invention"
+      ],
+      "specialization": "Microtechnology",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Mechanic"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Micromachines"
+          },
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "when_tl": {
+          "compare": "at_least",
+          "qualifier": 5
+        },
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "mathematics"
+            },
+            "specialization": {
+              "compare": "is",
+              "qualifier": "applied"
+            }
+          }
+        ]
+      },
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sXbPkABjARDX1uOt9",
+      "name": "Engineer",
+      "reference": "B190",
+      "tags": [
+        "Design",
+        "Engineer",
+        "Invention"
+      ],
+      "specialization": "Mining",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Explosives"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Demolition"
+          },
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Geology"
+          },
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "when_tl": {
+          "compare": "at_least",
+          "qualifier": 5
+        },
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "mathematics"
+            },
+            "specialization": {
+              "compare": "is",
+              "qualifier": "applied"
+            }
+          }
+        ]
+      },
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "schiK2Fd2W5zSVz5T",
+      "name": "Engineer",
+      "reference": "B190",
+      "tags": [
+        "Design",
+        "Engineer",
+        "Invention"
+      ],
+      "specialization": "Parachronic",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Electronics Operation"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Parachronic"
+          },
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "prereq_list",
+            "all": true,
+            "when_tl": {
+              "compare": "at_least",
+              "qualifier": 5
+            },
+            "prereqs": [
+              {
+                "type": "skill_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "mathematics"
+                },
+                "specialization": {
+                  "compare": "is",
+                  "qualifier": "applied"
+                }
+              }
+            ]
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "physics"
+            }
+          }
+        ]
+      },
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "ssEuUpSGXafqZJZoQ",
+      "name": "Engineer",
+      "reference": "B190",
+      "tags": [
+        "Design",
+        "Engineer",
+        "Invention"
+      ],
+      "specialization": "Psychotronics",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Electronics Operation"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Psychotronics"
+          },
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "when_tl": {
+          "compare": "at_least",
+          "qualifier": 5
+        },
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "mathematics"
+            },
+            "specialization": {
+              "compare": "is",
+              "qualifier": "applied"
+            }
+          }
+        ]
+      },
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sZVqoEwfzVhSrAOHw",
+      "name": "Engineer",
+      "reference": "B190",
+      "tags": [
+        "Design",
+        "Engineer",
+        "Invention"
+      ],
+      "specialization": "Robotics",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Mechanic"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Robotics"
+          },
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "when_tl": {
+          "compare": "at_least",
+          "qualifier": 5
+        },
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "mathematics"
+            },
+            "specialization": {
+              "compare": "is",
+              "qualifier": "applied"
+            }
+          }
+        ]
+      },
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "s7x0JgM0Uv_OU9FC2",
+      "name": "Engineer",
+      "reference": "B190",
+      "tags": [
+        "Design",
+        "Engineer",
+        "Invention"
+      ],
+      "specialization": "Ships",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Mechanic"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Ships"
+          },
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "when_tl": {
+          "compare": "at_least",
+          "qualifier": 5
+        },
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "mathematics"
+            },
+            "specialization": {
+              "compare": "is",
+              "qualifier": "applied"
+            }
+          }
+        ]
+      },
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "svixYNB-s1YLbHHiL",
+      "name": "Engineer",
+      "reference": "B190",
+      "tags": [
+        "Design",
+        "Engineer",
+        "Invention"
+      ],
+      "specialization": "Small Arms",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Armoury"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Small Arms"
+          },
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "when_tl": {
+          "compare": "at_least",
+          "qualifier": 5
+        },
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "mathematics"
+            },
+            "specialization": {
+              "compare": "is",
+              "qualifier": "applied"
+            }
+          }
+        ]
+      },
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sXXTSBvYsnWhZcjSm",
+      "name": "Engineer",
+      "reference": "B190",
+      "tags": [
+        "Design",
+        "Engineer",
+        "Invention"
+      ],
+      "specialization": "Starships",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Mechanic"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Starships"
+          },
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "when_tl": {
+          "compare": "at_least",
+          "qualifier": 5
+        },
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "mathematics"
+            },
+            "specialization": {
+              "compare": "is",
+              "qualifier": "applied"
+            }
+          }
+        ]
+      },
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "s2dq9kpbqH2GOciQT",
+      "name": "Engineer",
+      "reference": "B190",
+      "tags": [
+        "Design",
+        "Engineer",
+        "Invention"
+      ],
+      "specialization": "Temporal",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Electronics Operation"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Temporal"
+          },
+          "modifier": -6
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "prereq_list",
+            "all": true,
+            "when_tl": {
+              "compare": "at_least",
+              "qualifier": 5
+            },
+            "prereqs": [
+              {
+                "type": "skill_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "mathematics"
+                },
+                "specialization": {
+                  "compare": "is",
+                  "qualifier": "applied"
+                }
+              }
+            ]
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "physics"
+            }
+          }
+        ]
+      },
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "s4O3uaZR2fgGOJGQX",
+      "name": "Engineer",
+      "reference": "B190",
+      "tags": [
+        "Design",
+        "Engineer",
+        "Invention"
+      ],
+      "specialization": "Вузли К'янто",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        }
+      ],
+      "tech_level": "",
+      "points": 1,
+      "local_notes": "Вигадувати й будувати механізми на вузлах К'янто."
+    },
+    {
+      "id": "sOC0PGMylKve2hFlr",
+      "name": "Environment Suit",
+      "reference": "B192",
+      "tags": [
+        "Technical"
+      ],
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sV5s6LKVUShjrDld9",
+      "name": "Freight Handling",
+      "reference": "B197",
+      "tags": [
+        "Technical",
+        "Vehicle"
+      ],
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "skOPK8AQrK9dYwM3A",
+      "name": "Hazardous Materials",
+      "reference": "DFA77",
+      "tags": [
+        "Technical"
+      ],
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sL9txp_9efiAybKE9",
+      "name": "Hazardous Materials",
+      "reference": "B199",
+      "tags": [
+        "Technical"
+      ],
+      "specialization": "@Specialization@",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sghBG4XnhokQDUlMw",
+      "name": "Hazardous Materials",
+      "reference": "B199",
+      "tags": [
+        "Technical"
+      ],
+      "specialization": "Biological",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sN8XXI5MO2lwT-EY_",
+      "name": "Hazardous Materials",
+      "reference": "B199",
+      "tags": [
+        "Technical"
+      ],
+      "specialization": "Chemical",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sHN_kucQ_KV09boeF",
+      "name": "Hazardous Materials",
+      "reference": "B199",
+      "tags": [
+        "Technical"
+      ],
+      "specialization": "Magical",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "swoycTUYWgLN9WaOP",
+      "name": "Jeweler",
+      "reference": "B203",
+      "tags": [
+        "Craft"
+      ],
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Smith"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Copper"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Smith"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Lead & Tin"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sZY9MK9GYlclyIr_e",
+      "name": "Leatherworking",
+      "reference": "B205",
+      "tags": [
+        "Craft"
+      ],
+      "difficulty": "dx/e",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sKA0_CJILD1wQYIYe",
+      "name": "Machinist",
+      "reference": "B206",
+      "tags": [
+        "Maintenance",
+        "Repair"
+      ],
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Mechanic"
+          },
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sAoOOXp1PDzDht2Zo",
+      "name": "Masonry",
+      "reference": "B207",
+      "tags": [
+        "Craft"
+      ],
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sbG_ZblVAvZ7_bSC2",
+      "name": "Mathematics",
+      "reference": "B207",
+      "tags": [
+        "Natural Science",
+        "Technical"
+      ],
+      "specialization": "Surveying",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Cartography"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Navigation"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sXkG7WU4UBbhoag7O",
+      "name": "Mechanic",
+      "reference": "B207",
+      "tags": [
+        "Maintenance",
+        "Repair"
+      ],
+      "specialization": "@Machine class@",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Engineer"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Machine class@"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Machinist"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Mechanic"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sNPHGL0Ldd3AO0ZaW",
+      "name": "Mechanic",
+      "reference": "B207",
+      "tags": [
+        "Maintenance",
+        "Repair"
+      ],
+      "specialization": "Clockwork",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Engineer"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Clockwork"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Machinist"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Mechanic"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "saTcGP_-NmGsb4RG4",
+      "name": "Mechanic",
+      "reference": "B207",
+      "tags": [
+        "Maintenance",
+        "Repair"
+      ],
+      "specialization": "Construction Equipment",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Engineer"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Construction Equipment"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Machinist"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Mechanic"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sYk-19evgaMiNWD3U",
+      "name": "Mechanic",
+      "reference": "B207",
+      "tags": [
+        "Maintenance",
+        "Repair"
+      ],
+      "specialization": "Free-Flooding Sub",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Engineer"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Free-Flooding Sub"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Machinist"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Mechanic"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "s6I5PhIYepNmp37aG",
+      "name": "Mechanic",
+      "reference": "B207",
+      "tags": [
+        "Maintenance",
+        "Repair"
+      ],
+      "specialization": "Glider",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Engineer"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Glider"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Machinist"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Mechanic"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sAJ587QQrRiCLwE3c",
+      "name": "Mechanic",
+      "reference": "B207",
+      "tags": [
+        "Maintenance",
+        "Repair"
+      ],
+      "specialization": "Robotics",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Engineer"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Robotics"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Machinist"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Mechanic"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sqizGXjNa-Rutsc98",
+      "name": "Mechanic",
+      "reference": "B207",
+      "tags": [
+        "Maintenance",
+        "Repair"
+      ],
+      "specialization": "Вузли К'янто",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Engineer"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Вузли К'янто"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Machinist"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Mechanic"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1,
+      "local_notes": "Лагодити й налаштовувати механізми на вузлах К'янто. Чужинцям −2 за незнайому техніку."
+    },
+    {
+      "id": "s7CiMy6JVlYprkf85",
+      "name": "Seamanship",
+      "reference": "B185",
+      "tags": [
+        "Vehicle"
+      ],
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sAry4vdgVkF3SIPLI",
+      "name": "Sewing",
+      "reference": "B219",
+      "tags": [
+        "Craft",
+        "Everyman"
+      ],
+      "difficulty": "dx/e",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "swep9JjeW6hpI886w",
+      "name": "Shiphandling",
+      "reference": "B220",
+      "tags": [
+        "Vehicle"
+      ],
+      "specialization": "@Ship class@",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Airshipman"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Piloting"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Lighter-Than-Air"
+          },
+          "modifier": -5
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "navigation"
+            },
+            "specialization": {
+              "compare": "is",
+              "qualifier": "air"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "leadership"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "airshipman"
+            }
+          }
+        ]
+      },
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sETs1NPQJLqGD7nq6",
+      "name": "Shiphandling",
+      "reference": "B220",
+      "tags": [
+        "Vehicle"
+      ],
+      "specialization": "Airship",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Airshipman"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Piloting"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Lighter-Than-Air"
+          },
+          "modifier": -5
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "navigation"
+            },
+            "specialization": {
+              "compare": "is",
+              "qualifier": "air"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "leadership"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "airshipman"
+            }
+          }
+        ]
+      },
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sE6CzVGYt5SZQsi78",
+      "name": "Shiphandling",
+      "reference": "B220",
+      "tags": [
+        "Vehicle"
+      ],
+      "specialization": "Ship",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Seamanship"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Boating"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Large Powerboat"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Boating"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Sailboat"
+          },
+          "modifier": -5
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "seamanship"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "navigation"
+            },
+            "specialization": {
+              "compare": "is",
+              "qualifier": "sea"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "leadership"
+            }
+          }
+        ]
+      },
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sk930gMhzQnJW9lS3",
+      "name": "Smith",
+      "reference": "B221",
+      "tags": [
+        "Craft"
+      ],
+      "specialization": "Copper",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Jeweler"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Smith"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sWmHYPpkafYygABFu",
+      "name": "Smith",
+      "reference": "B221",
+      "tags": [
+        "Craft"
+      ],
+      "specialization": "Iron",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Smith"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sY3VFNlAq6cr5_NDa",
+      "name": "Smith",
+      "reference": "B221",
+      "tags": [
+        "Craft"
+      ],
+      "specialization": "Lead & Tin",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Jeweler"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Smith"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sBDSBd2rvabrptAI9",
+      "name": "Spacer",
+      "reference": "B185",
+      "tags": [
+        "Vehicle"
+      ],
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "spoUt9LcqDjiyAEnt",
+      "name": "Submariner",
+      "reference": "B185",
+      "tags": [
+        "Vehicle"
+      ],
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "s9gO6OetRp2BCFrkq",
+      "name": "Typing",
+      "reference": "B228",
+      "tags": [
+        "Everyman",
+        "Scholarly",
+        "Technical"
+      ],
+      "difficulty": "dx/e",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "smSjgOCKVtgWRObsi",
+      "name": "Weird Science",
+      "reference": "B228",
+      "tags": [
+        "Design",
+        "Invention"
+      ],
+      "difficulty": "iq/vh",
+      "points": 1
+    }
+  ]
+}

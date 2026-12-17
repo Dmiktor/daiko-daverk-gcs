@@ -1,0 +1,626 @@
+{
+  "file_type": "skill_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "scvtEEGQWYh15hKZr",
+      "name": "Diagnosis",
+      "reference": "B187",
+      "tags": [
+        "Medical"
+      ],
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "First Aid"
+          },
+          "modifier": -8
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Physician"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Veterinary"
+          },
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sMGTf4j_WKLNM5bm3",
+      "name": "Expert Skill",
+      "reference": "B193,MA56",
+      "tags": [
+        "Knowledge",
+        "Medical",
+        "Natural Science",
+        "Scholarly"
+      ],
+      "specialization": "Epidemiology",
+      "difficulty": "iq/h",
+      "points": 1
+    },
+    {
+      "id": "sNac01981qv6td_Xb",
+      "name": "First Aid",
+      "reference": "B195",
+      "tags": [
+        "Everyman",
+        "Medical"
+      ],
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Esoteric Medicine"
+          }
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Physician"
+          }
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Veterinary"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sin1qx7q90xK2YCTh",
+      "name": "Hypnotism",
+      "reference": "B201",
+      "tags": [
+        "Medical"
+      ],
+      "difficulty": "iq/h",
+      "points": 1
+    },
+    {
+      "id": "szjUBa3Bgq0D1Kzo_",
+      "name": "Pharmacy",
+      "reference": "B213",
+      "tags": [
+        "Design",
+        "Invention",
+        "Medical"
+      ],
+      "specialization": "Synthetic",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Chemistry"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Physician"
+          },
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sXK8pzRkkzQFv6Ipj",
+      "name": "Physician",
+      "reference": "B213",
+      "tags": [
+        "Medical"
+      ],
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -7
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "First Aid"
+          },
+          "modifier": -11
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Veterinary"
+          },
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "s4MTFWtv8eg1WeUvO",
+      "name": "Physiology",
+      "reference": "B213",
+      "tags": [
+        "Medical",
+        "Natural Science"
+      ],
+      "specialization": "@Specialty@",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Diagnosis"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Physician"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Surgery"
+          },
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "skxR392u-fhCezdHG",
+      "name": "Physiology",
+      "reference": "DFA85",
+      "tags": [
+        "Medical",
+        "Natural Science"
+      ],
+      "specialization": "Animals",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Diagnosis"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Physician"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Surgery"
+          },
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "s6QLqzKKLM7u-NjUO",
+      "name": "Physiology",
+      "reference": "DFA85",
+      "tags": [
+        "Medical",
+        "Natural Science"
+      ],
+      "specialization": "Constructs",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Diagnosis"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Physician"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Surgery"
+          },
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sJh4w6De8EOHoN2hp",
+      "name": "Physiology",
+      "reference": "DFA85",
+      "tags": [
+        "Medical",
+        "Natural Science"
+      ],
+      "specialization": "Demons",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Diagnosis"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Physician"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Surgery"
+          },
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "stHoUDDPFyWuGKSUF",
+      "name": "Physiology",
+      "reference": "DFA85",
+      "tags": [
+        "Medical",
+        "Natural Science"
+      ],
+      "specialization": "Elementals",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Diagnosis"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Physician"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Surgery"
+          },
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sLf98pbgy7aG3pCe6",
+      "name": "Physiology",
+      "reference": "DFA85",
+      "tags": [
+        "Medical",
+        "Natural Science"
+      ],
+      "specialization": "Faeries",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Diagnosis"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Physician"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Surgery"
+          },
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sMPBrv8SqRM54cpz9",
+      "name": "Physiology",
+      "reference": "DFA85",
+      "tags": [
+        "Medical",
+        "Natural Science"
+      ],
+      "specialization": "Hybrids",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Diagnosis"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Physician"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Surgery"
+          },
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "smr4paK_yyrQwHr9b",
+      "name": "Physiology",
+      "reference": "DFA85",
+      "tags": [
+        "Medical",
+        "Natural Science"
+      ],
+      "specialization": "Plants",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Diagnosis"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Physician"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Surgery"
+          },
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sOepOxGRmdr470eRN",
+      "name": "Physiology",
+      "reference": "DFA85",
+      "tags": [
+        "Medical",
+        "Natural Science"
+      ],
+      "specialization": "Undead",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Diagnosis"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Physician"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Surgery"
+          },
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sgGN_jqERO0q7ScTQ",
+      "name": "Surgery",
+      "reference": "B223",
+      "tags": [
+        "Medical"
+      ],
+      "difficulty": "iq/vh",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "First Aid"
+          },
+          "modifier": -12
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Physician"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Physiology"
+          },
+          "modifier": -8
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Veterinary"
+          },
+          "modifier": -5
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "first aid"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "physician"
+            }
+          }
+        ]
+      },
+      "tech_level": "",
+      "points": 1
+    }
+  ]
+}

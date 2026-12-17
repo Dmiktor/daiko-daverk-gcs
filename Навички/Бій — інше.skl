@@ -1,0 +1,1123 @@
+{
+  "file_type": "skill_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "sX5KIgW6szGPFk1E_",
+      "name": "Armory",
+      "reference": "DFA73",
+      "tags": [
+        "Maintenance",
+        "Military",
+        "Repair"
+      ],
+      "specialization": "Body Armor",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Engineer"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Body Armor"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "ss6IkPEEEgZrmiK_S",
+      "name": "Armory",
+      "reference": "DFA73",
+      "tags": [
+        "Maintenance",
+        "Military",
+        "Repair"
+      ],
+      "specialization": "Melee Weapons",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Engineer"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Melee Weapons"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sjlahNySGbjyWWijf",
+      "name": "Armory",
+      "reference": "DFA73",
+      "tags": [
+        "Maintenance",
+        "Military",
+        "Repair"
+      ],
+      "specialization": "Missile Weapons",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Engineer"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Missile Weapons"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "s77i1JujNSIfGK2VI",
+      "name": "Armoury",
+      "reference": "B178",
+      "tags": [
+        "Maintenance",
+        "Military",
+        "Repair"
+      ],
+      "specialization": "@Armor type@",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Engineer"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Armor type@"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sAdyd-ciRmvgSErA9",
+      "name": "Armoury",
+      "reference": "B178",
+      "tags": [
+        "Maintenance",
+        "Military",
+        "Repair"
+      ],
+      "specialization": "Battlesuits",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Engineer"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Battlesuits"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "skdBuZ6oUkG_9DGUG",
+      "name": "Armoury",
+      "reference": "B178",
+      "tags": [
+        "Maintenance",
+        "Military",
+        "Repair"
+      ],
+      "specialization": "Body Armor",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Engineer"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Body Armor"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Smith"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Bronze"
+          },
+          "modifier": -3,
+          "when_tl": {
+            "compare": "is",
+            "qualifier": 1
+          }
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Smith"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Iron"
+          },
+          "modifier": -3,
+          "when_tl": {
+            "compare": "at_most",
+            "qualifier": 4
+          }
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Machinist"
+          },
+          "modifier": -3,
+          "when_tl": {
+            "compare": "at_least",
+            "qualifier": 5
+          }
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "s1PNSn_wxwpC2IMTk",
+      "name": "Armoury",
+      "reference": "B178",
+      "tags": [
+        "Maintenance",
+        "Military",
+        "Repair"
+      ],
+      "specialization": "Force Shields",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Engineer"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Force Shields"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sk3mmOicFITgaMszG",
+      "name": "Armoury",
+      "reference": "B178",
+      "tags": [
+        "Maintenance",
+        "Military",
+        "Repair"
+      ],
+      "specialization": "Heavy Weapons",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Engineer"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Heavy Weapons"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sY2QIprk0OfPBRDBm",
+      "name": "Armoury",
+      "reference": "B178",
+      "tags": [
+        "Maintenance",
+        "Military",
+        "Repair"
+      ],
+      "specialization": "Melee Weapons",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Engineer"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Melee Weapons"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Smith"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Bronze"
+          },
+          "modifier": -3,
+          "when_tl": {
+            "compare": "is",
+            "qualifier": 1
+          }
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Smith"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Iron"
+          },
+          "modifier": -3,
+          "when_tl": {
+            "compare": "at_most",
+            "qualifier": 4
+          }
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Machinist"
+          },
+          "modifier": -3,
+          "when_tl": {
+            "compare": "at_least",
+            "qualifier": 5
+          }
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sikNpBB13hVgRyObM",
+      "name": "Armoury",
+      "reference": "B178",
+      "tags": [
+        "Maintenance",
+        "Military",
+        "Repair"
+      ],
+      "specialization": "Missile Weapons",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Engineer"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Missile Weapons"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "szh5XQDJaqomQ8KU9",
+      "name": "Armoury",
+      "reference": "B178",
+      "tags": [
+        "Maintenance",
+        "Military",
+        "Repair"
+      ],
+      "specialization": "Small Arms",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Engineer"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Small Arms"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Machinist"
+          },
+          "modifier": -5,
+          "when_tl": {
+            "compare": "at_least",
+            "qualifier": 5
+          }
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sZCHbgC2T5J1hiQB5",
+      "name": "Armoury",
+      "reference": "B178",
+      "tags": [
+        "Maintenance",
+        "Military",
+        "Repair"
+      ],
+      "specialization": "Vehicular Armor",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Engineer"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Vehicular Armor"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sZAsx4wQ8ExCGAVpQ",
+      "name": "Brainwashing",
+      "reference": "B182",
+      "tags": [
+        "Military",
+        "Spy"
+      ],
+      "difficulty": "iq/h",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "psychology"
+            }
+          }
+        ]
+      },
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sp-jJ20Hv7CrptoxX",
+      "name": "Camouflage",
+      "reference": "B183",
+      "tags": [
+        "Exploration",
+        "Military",
+        "Outdoor"
+      ],
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "modifier": -2
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "svbwjsUyvkSJXhgoo",
+      "name": "Cryptography",
+      "reference": "B186",
+      "tags": [
+        "Military",
+        "Spy"
+      ],
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Mathematics"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Cryptology"
+          },
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sMWUm1zQvt7_4OxEV",
+      "name": "Expert Skill",
+      "reference": "B193,MA56",
+      "tags": [
+        "Knowledge",
+        "Military",
+        "Scholarly"
+      ],
+      "specialization": "Military Science",
+      "difficulty": "iq/h",
+      "points": 1
+    },
+    {
+      "id": "s8ZsrkpeDNWOlysKV",
+      "name": "Fast-Draw",
+      "reference": "DFA76",
+      "tags": [
+        "Combat",
+        "Weapon"
+      ],
+      "specialization": "Potion",
+      "difficulty": "dx/e",
+      "points": 1
+    },
+    {
+      "id": "soH26_Wy5KkJ1PjST",
+      "name": "Fast-Draw",
+      "reference": "DFA76",
+      "tags": [
+        "Combat",
+        "Weapon"
+      ],
+      "specialization": "Scroll",
+      "difficulty": "dx/e",
+      "points": 1
+    },
+    {
+      "id": "s8O_Y71ZPGTJXu_lp",
+      "name": "Forward Observer",
+      "reference": "B196",
+      "tags": [
+        "Military"
+      ],
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Artillery"
+          },
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sOOwd8MglIXT0KObT",
+      "name": "Intelligence Analysis",
+      "reference": "B201",
+      "tags": [
+        "Military",
+        "Police",
+        "Spy"
+      ],
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Intelligence Analysis"
+          },
+          "modifier": -2
+        },
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Strategy"
+          },
+          "modifier": -6
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sVd8-pZoABG0YwT57",
+      "name": "Interrogation",
+      "reference": "B202",
+      "tags": [
+        "Military",
+        "Police",
+        "Spy"
+      ],
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Intimidation"
+          },
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Psychology"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "suGtTsinFSn5g-dn_",
+      "name": "Leadership",
+      "reference": "B204",
+      "tags": [
+        "Military",
+        "Social"
+      ],
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "snUWZsgRe6ilyb8en",
+      "name": "Observation",
+      "reference": "B211",
+      "tags": [
+        "Criminal",
+        "Military",
+        "Police",
+        "Spy",
+        "Street"
+      ],
+      "difficulty": "per/a",
+      "defaults": [
+        {
+          "type": "per",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Shadowing"
+          },
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "s7T3R6tkZTiEb3JbJ",
+      "name": "Parachuting",
+      "reference": "B212",
+      "tags": [
+        "Athletic",
+        "Military",
+        "Technical"
+      ],
+      "difficulty": "dx/e",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "s8EBoOdmBUNPwH8Je",
+      "name": "Propaganda",
+      "reference": "B216",
+      "tags": [
+        "Business",
+        "Military",
+        "Social",
+        "Spy"
+      ],
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Merchant"
+          },
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Psychology"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sztEt1Ys0TXBdqTIT",
+      "name": "Savoir-Faire",
+      "reference": "B218,MA59",
+      "tags": [
+        "Knowledge",
+        "Military",
+        "Social"
+      ],
+      "specialization": "Military",
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sPMc3aWDma9gqmVgp",
+      "name": "Scuba",
+      "reference": "B219",
+      "tags": [
+        "Athletic",
+        "Exploration",
+        "Military",
+        "Outdoor",
+        "Technical"
+      ],
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Diving Suit"
+          },
+          "modifier": -2
+        }
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "swimming"
+            }
+          }
+        ]
+      },
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sTh-anwLJ2NKv-yF_",
+      "name": "Soldier",
+      "reference": "B221",
+      "tags": [
+        "Military"
+      ],
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "siTUoFirdgCkXRD9u",
+      "name": "Strategy",
+      "reference": "DFA90",
+      "tags": [
+        "Military"
+      ],
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Intelligence Analysis"
+          },
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Tactics"
+          },
+          "modifier": -6
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "s33EcVZgJlQWo764S",
+      "name": "Strategy",
+      "reference": "B222",
+      "tags": [
+        "Military"
+      ],
+      "specialization": "Air",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Intelligence Analysis"
+          },
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Tactics"
+          },
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Strategy"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sUQ4KSKriR4iQiSAc",
+      "name": "Strategy",
+      "reference": "B222",
+      "tags": [
+        "Military"
+      ],
+      "specialization": "Land",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Intelligence Analysis"
+          },
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Tactics"
+          },
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Strategy"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sQrjV1zWEMKs4q0vq",
+      "name": "Strategy",
+      "reference": "B222",
+      "tags": [
+        "Military"
+      ],
+      "specialization": "Naval",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Intelligence Analysis"
+          },
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Tactics"
+          },
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Strategy"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sjxRDHCf7x7o5AOvW",
+      "name": "Strategy",
+      "reference": "B222",
+      "tags": [
+        "Military"
+      ],
+      "specialization": "Space",
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Intelligence Analysis"
+          },
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Tactics"
+          },
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Strategy"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "s-LmGyCXkFedA037S",
+      "name": "Tactics",
+      "reference": "B224,MA60",
+      "tags": [
+        "Military",
+        "Police"
+      ],
+      "difficulty": "iq/h",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -6
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Strategy"
+          },
+          "modifier": -6
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "s39LkOV1KOK8RX7gb",
+      "name": "Traps",
+      "reference": "B226",
+      "tags": [
+        "Criminal",
+        "Military",
+        "Street"
+      ],
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Lockpicking"
+          },
+          "modifier": -3
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    }
+  ]
+}

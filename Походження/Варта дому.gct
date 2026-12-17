@@ -1,0 +1,157 @@
+{
+  "file_type": "template",
+  "version": 5,
+  "id": "BVtv8NwUK7XguACII",
+  "skills": [
+    {
+      "id": "SulMV-4n-cKtZciZe",
+      "name": "Варта дому",
+      "local_notes": "Походження, 10 очок. Служив у варті одного з домів: обходи, нічні зміни, чужі таємниці за дверима, які ти стеріг. Знаєш, як ставлять варту і де в ній діри. Якщо навичка звідси вже є в ролі чи архетипі, GCS покаже її двічі: залиш один рядок і додай очки до нього.",
+      "children": [
+        {
+          "id": "sYUfiCRmMcGRlK9N9",
+          "name": "Soldier",
+          "reference": "B221",
+          "tags": [
+            "Military"
+          ],
+          "difficulty": "iq/a",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -5
+            }
+          ],
+          "tech_level": "",
+          "points": 2,
+          "local_notes": "Служба, дозори, стрій."
+        },
+        {
+          "id": "sR0JpsaWUn14d0Kpc",
+          "name": "Savoir-Faire",
+          "reference": "B218,MA59",
+          "tags": [
+            "Knowledge",
+            "Military",
+            "Social"
+          ],
+          "specialization": "Military",
+          "difficulty": "iq/e",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -4
+            }
+          ],
+          "points": 2,
+          "local_notes": "Звичаї служби."
+        },
+        {
+          "id": "sAzjzSRAmyAZYqvZX",
+          "name": "Area Knowledge",
+          "reference": "B176",
+          "local_notes": "Квартал свого дому.",
+          "tags": [
+            "Everyman",
+            "Knowledge"
+          ],
+          "specialization": "Квартал дому",
+          "difficulty": "iq/e",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Geography"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "@Specialty@"
+              },
+              "modifier": -3
+            }
+          ],
+          "points": 2
+        },
+        {
+          "id": "sZgxigpVOOtC4VxhD",
+          "name": "Hiking",
+          "reference": "B200",
+          "tags": [
+            "Athletic",
+            "Exploration",
+            "Outdoor"
+          ],
+          "difficulty": "ht/a",
+          "defaults": [
+            {
+              "type": "ht",
+              "modifier": -5
+            }
+          ],
+          "points": 2,
+          "local_notes": "Довгі обходи."
+        },
+        {
+          "id": "s_qVau10gYYRgJUV7",
+          "name": "Brawling",
+          "reference": "B182,MA55",
+          "tags": [
+            "Combat",
+            "Melee Combat",
+            "Weapon"
+          ],
+          "difficulty": "dx/e",
+          "features": [
+            {
+              "type": "weapon_bonus",
+              "selection_type": "weapons_with_required_skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Brawling"
+              },
+              "level": {
+                "compare": "at_least",
+                "qualifier": 2
+              },
+              "amount": 1,
+              "per_die": true
+            }
+          ],
+          "points": 1,
+          "local_notes": "Бійка голіруч."
+        },
+        {
+          "id": "sZNBV9Lefzo1388up",
+          "name": "Heraldry",
+          "reference": "B199",
+          "tags": [
+            "Knowledge",
+            "Social"
+          ],
+          "difficulty": "iq/a",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Savoir-Faire"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "High Society"
+              },
+              "modifier": -3
+            }
+          ],
+          "points": 1,
+          "local_notes": "Герби домів."
+        }
+      ]
+    }
+  ]
+}

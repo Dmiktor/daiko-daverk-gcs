@@ -1,0 +1,192 @@
+{
+  "file_type": "template",
+  "version": 5,
+  "id": "BBDp36wz-IGR53rVp",
+  "traits": [
+    {
+      "id": "TVLrrm6r91xNWXLvY",
+      "name": "ДАят",
+      "local_notes": "Расовий шаблон, 30 очок. Морозне дихання дано, коли люди знемагали від спеки.",
+      "children": [
+        {
+          "id": "tMsD_8AghBGsWiztp",
+          "name": "Морозне дихання (Fatigue Attack 1d)",
+          "local_notes": "Видихають холод: 1d втоми (FP), дальність ×1/5. 10 × (Reduced Range −20%) = 8, як альтернатива до «Цілющого дихання» — 2. Ним же студять їжу — звідси міські запаси їжі в ДАятів.",
+          "tags": [
+            "Advantage",
+            "Exotic",
+            "Physical"
+          ],
+          "reference": "B61",
+          "base_points": 8,
+          "weapons": [
+            {
+              "id": "WE_E_kNcYkKkbxOwR",
+              "sv": 1,
+              "damage": {
+                "type": "fat",
+                "base": "1d"
+              },
+              "usage": "Breath",
+              "accuracy": "3",
+              "range": "2/20",
+              "rate_of_fire": "1",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Innate Attack"
+                  },
+                  "specialization": {
+                    "compare": "is",
+                    "qualifier": "Breath"
+                  }
+                }
+              ]
+            }
+          ],
+          "modifiers": [
+            {
+              "id": "muqKokK6bpDHZBfNy",
+              "name": "Альтернативна здібність",
+              "cost_adj": "x0.2",
+              "reference": "B61",
+              "local_notes": "Те саме дихання лікує («Цілюще дихання»): за один хід або студиш ворога, або лікуєш. Платиш 1/5: 8 → 2 (Х 61; Powers 11)."
+            }
+          ]
+        },
+        {
+          "id": "tEBXQg3RdPAlX6aZJ",
+          "name": "Цілюще дихання (Healing)",
+          "reference": "B59",
+          "tags": [
+            "Advantage",
+            "Exotic",
+            "Mental"
+          ],
+          "modifiers": [
+            {
+              "id": "myLsVJtDfFkexpDLH",
+              "name": "Injuries Only",
+              "cost_adj": "-20%",
+              "reference": "B59",
+              "local_notes": "Лише рани: хвороб холод не лікує."
+            },
+            {
+              "id": "mlUomOLSa-S40DQd6",
+              "name": "Лише свіжі рани",
+              "cost_adj": "-10%",
+              "local_notes": "Лише рани, отримані за останню годину: старі вже треба шити."
+            }
+          ],
+          "base_points": 30,
+          "local_notes": "Видихають холод на свіжу рану: вона біліє, береться інеєм і стягується. Секунда зосередження й кидок IQ (−2, якщо поранений непритомний); 1 FP за кожні 2 HP. Навіть 1 HP зупиняє кровотечу. Повторно того ж дня на тому ж пораненому — −3 за кожне лікування (Х 59). Побудова: 30 × (Injuries Only −20%, Лише свіжі рани −10%) = 21."
+        },
+        {
+          "id": "tDzf-CUFlos5yuz-U",
+          "name": "Temperature Tolerance 2 (жар)",
+          "local_notes": "Діти спеки: жару переносять легко.",
+          "tags": [
+            "Advantage",
+            "Physical"
+          ],
+          "reference": "B93",
+          "base_points": 2
+        },
+        {
+          "id": "toRlGG-jIy40eUORF",
+          "name": "Talent (Дар Аята)",
+          "reference": "B89",
+          "local_notes": "Лікарі й кухарі: +1 за рівень до Cooking, First Aid, Physician, Diagnosis, Pharmacy, Carousing. Малий талант.",
+          "tags": [
+            "Advantage",
+            "Mental",
+            "Talent"
+          ],
+          "points_per_level": 5,
+          "can_level": true,
+          "levels": 1,
+          "features": [
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Cooking"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "First Aid"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Physician"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Diagnosis"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Pharmacy"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Carousing"
+              },
+              "amount": 1,
+              "per_level": true
+            }
+          ]
+        },
+        {
+          "id": "teGNJxJSVpU52wsek",
+          "name": "Ластовиння-іскри",
+          "local_notes": "Смаглява шкіра, руде ластовиння іскрами, вогонь в очах, синюваті від морозного дихання губи.",
+          "tags": [
+            "Feature",
+            "Physical"
+          ],
+          "reference": "B261"
+        }
+      ],
+      "ancestry": "Human",
+      "container_type": "ancestry"
+    }
+  ]
+}

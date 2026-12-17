@@ -1,0 +1,408 @@
+{
+  "file_type": "trait_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "tARn_DpmIRYkr4NYE",
+      "name": "Bad Sight (Farsighted)",
+      "reference": "B123",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mqzDDHJgW_6FFEKz2",
+          "name": "Mitigator",
+          "local_notes": "Glasses",
+          "cost_adj": "-60%",
+          "disabled": true
+        }
+      ],
+      "base_points": -25,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to Vision rolls to spot items within 1 yd",
+          "amount": -6
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "to DX for any close manual task, including close combat",
+          "amount": -3
+        }
+      ]
+    },
+    {
+      "id": "tQEirGHLMts3lArKI",
+      "name": "Bad Sight (Nearsighted)",
+      "reference": "B123",
+      "local_notes": "Double actual distance to the target when calculating the range modifier for ranged attacks",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mxdoUjlMW-iglXU8j",
+          "name": "Mitigator",
+          "local_notes": "Glasses",
+          "cost_adj": "-60%",
+          "disabled": true
+        }
+      ],
+      "base_points": -25,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to Vision rolls to spot items more than 1 yd away",
+          "amount": -6
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "to all melee attacks",
+          "amount": -2
+        }
+      ]
+    },
+    {
+      "id": "tQ-ME2f-vN7qIWtQU",
+      "name": "Blindness",
+      "reference": "B124",
+      "local_notes": "Cannot target hit locations",
+      "tags": [
+        "Disadvantage",
+        "Language",
+        "Physical"
+      ],
+      "base_points": -50,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "tags": {
+            "compare": "contains",
+            "qualifier": "combat"
+          },
+          "amount": -6
+        }
+      ]
+    },
+    {
+      "id": "t07Pqg7aEpngXPePy",
+      "name": "Cannot Speak (Mute)",
+      "reference": "B125",
+      "tags": [
+        "Disadvantage",
+        "Language",
+        "Physical"
+      ],
+      "base_points": -25
+    },
+    {
+      "id": "tSw0SXW6GrBVbT3Il",
+      "name": "Colorblindness",
+      "reference": "B127",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -10,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "contains",
+            "qualifier": "artist"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "contains",
+            "qualifier": "chemistry"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "contains",
+            "qualifier": "driving"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "merchant"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "contains",
+            "qualifier": "piloting"
+          },
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "contains",
+            "qualifier": "tracking"
+          },
+          "amount": -1
+        }
+      ]
+    },
+    {
+      "id": "tc0gEWUvDPPHq6uhO",
+      "name": "Deafness",
+      "reference": "B129",
+      "tags": [
+        "Disadvantage",
+        "Language",
+        "Physical"
+      ],
+      "base_points": -20
+    },
+    {
+      "id": "tHGHDH_KKFveJCk7b",
+      "name": "Hard of Hearing",
+      "reference": "B138",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -10,
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "hearing",
+          "amount": -4
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "to any skill roll where it is important that you understand someone speaking",
+          "amount": -4
+        }
+      ]
+    },
+    {
+      "id": "tOTdnMF14xEdVVfVD",
+      "name": "Mute",
+      "reference": "DFM13",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -25
+    },
+    {
+      "id": "tYZFP1NoSvCPc-mxN",
+      "name": "Night Blindness",
+      "reference": "B144",
+      "local_notes": "If the vision or combat penalty for poor lighting is between -1 and -4 for most people, your penalty is the worse of double the usual penalty or -3. If the usual penalty is -5 or worse, you function as though you were completely blind. If you have Acute Vision, it only applies in situations with no darkness penalty.",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "dark vision"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "night vision"
+            }
+          }
+        ]
+      },
+      "base_points": -10
+    },
+    {
+      "id": "tgIe6oj3jwuGS8W-f",
+      "name": "No Depth Perception",
+      "reference": "B145",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "one eye"
+            }
+          }
+        ]
+      },
+      "base_points": -15,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to DX in combat and on any task involving hand-eye coordination",
+          "amount": -1
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "on ranged attacks (unless you Aim first) and on rolls to operate any vehicle faster than a horse and buggy",
+          "amount": -3
+        }
+      ]
+    },
+    {
+      "id": "tS2VmBy669COziDzC",
+      "name": "No Sense of Smell/Taste",
+      "reference": "B146",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -5
+    },
+    {
+      "id": "t66urh7-tZeRi5dT1",
+      "name": "Numb",
+      "reference": "B146",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -20
+    },
+    {
+      "id": "tnL695efRFE4q4qiE",
+      "name": "One Eye",
+      "reference": "B147",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "No Depth Perception"
+            }
+          }
+        ]
+      },
+      "base_points": -15,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to DX in combat and on any task involving hand-eye coordination",
+          "amount": -1
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "on ranged attacks (unless you Aim first) and on rolls to operate any vehicle faster than a horse and buggy",
+          "amount": -3
+        }
+      ]
+    },
+    {
+      "id": "tRWURmcHH2QPdBpbc",
+      "name": "Stuttering",
+      "reference": "B157",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -10,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "diplomacy"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "fast-talk"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "performance"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "public speaking"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "sex appeal"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "singing"
+          },
+          "amount": -2
+        },
+        {
+          "type": "reaction_bonus",
+          "situation": "from others where conversation is required",
+          "amount": -2
+        }
+      ]
+    }
+  ]
+}

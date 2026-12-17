@@ -1,0 +1,382 @@
+{
+  "file_type": "template",
+  "version": 5,
+  "id": "BOsK77SVH_HjyxWF0",
+  "traits": [
+    {
+      "id": "TF8rXjNCKHj2MOtaU",
+      "name": "Клинок-дух",
+      "local_notes": "Аркуш духа в клинку Дуелянта (Thaumatology 116–119: річ як персонаж). Застосуй до порожнього аркуша. Бюджет — до 37 очок (25%). Дари, якими користуєшся ти, — на твоєму аркуші («Що вже прокинулося в клинку»); тут — характер, бажання й те, що він бачить. Що прокинеться далі, ГМ вирішує від слави й убитих ворогів (Thaumatology 112–113).",
+      "children": [
+        {
+          "id": "tziDMfd3vKvlbfvV-",
+          "name": "Increased Intelligence",
+          "reference": "B15",
+          "tags": [
+            "Advantage",
+            "Attribute",
+            "Mental"
+          ],
+          "points_per_level": 20,
+          "features": [
+            {
+              "type": "attribute_bonus",
+              "attribute": "iq",
+              "amount": 1,
+              "per_level": true
+            }
+          ],
+          "can_level": true,
+          "levels": 1,
+          "local_notes": "Дух розумний: радить і пам'ятає."
+        },
+        {
+          "id": "tjZa5RKWFxX3v4iti",
+          "name": "Increased Will",
+          "reference": "B16",
+          "tags": [
+            "Advantage",
+            "Attribute",
+            "Mental"
+          ],
+          "points_per_level": 5,
+          "features": [
+            {
+              "type": "attribute_bonus",
+              "attribute": "will",
+              "amount": 1,
+              "per_level": true
+            }
+          ],
+          "can_level": true,
+          "levels": 3,
+          "local_notes": "Сильна воля: з ним не посперечаєшся."
+        },
+        {
+          "id": "tr68cHbcI_Twal0XF",
+          "name": "Increased Perception",
+          "reference": "B16",
+          "tags": [
+            "Advantage",
+            "Attribute",
+            "Mental",
+            "Physical"
+          ],
+          "points_per_level": 5,
+          "features": [
+            {
+              "type": "attribute_bonus",
+              "attribute": "per",
+              "amount": 1,
+              "per_level": true
+            }
+          ],
+          "can_level": true,
+          "levels": 2,
+          "local_notes": "Бачить, де в ворога слабке місце."
+        },
+        {
+          "id": "tODhy22wVUxw02adq",
+          "name": "Mindlink",
+          "reference": "B70",
+          "tags": [
+            "Advantage",
+            "Mental",
+            "Supernatural"
+          ],
+          "modifiers": [
+            {
+              "id": "m_tXAAhUeVYAWKFzB",
+              "name": "Single person",
+              "reference": "B70",
+              "local_notes": "@Who@",
+              "cost_adj": "5",
+              "disabled": true
+            },
+            {
+              "id": "m5H5_Zyj7YtqbNXza",
+              "name": "2-9 people",
+              "reference": "B70",
+              "local_notes": "@Who@",
+              "cost_adj": "10",
+              "disabled": true
+            },
+            {
+              "id": "mbATqzFFZ_j6AHUU8",
+              "name": "10-99 people",
+              "reference": "B70",
+              "local_notes": "@Who@",
+              "cost_adj": "20",
+              "disabled": true
+            },
+            {
+              "id": "mjQFIOGQdlTRq4mI2",
+              "name": "100-999 people",
+              "reference": "B70",
+              "local_notes": "@Who@",
+              "cost_adj": "30",
+              "disabled": true
+            },
+            {
+              "id": "mFmZGNZRG5GnOYxos",
+              "name": "1000-9999 people",
+              "reference": "B70",
+              "local_notes": "@Who@",
+              "cost_adj": "40",
+              "disabled": true
+            },
+            {
+              "id": "mRHg1a5p-hBP0YtU7",
+              "name": "10000-99999 people",
+              "reference": "B70",
+              "local_notes": "@Who@",
+              "cost_adj": "50",
+              "disabled": true
+            },
+            {
+              "id": "mAY1fi0yZzUajHoMi",
+              "name": "Broadcast",
+              "reference": "B91",
+              "cost_adj": "50%",
+              "disabled": true
+            },
+            {
+              "id": "mwa4G6FHyiiugruje",
+              "name": "Cybernetic",
+              "reference": "B69",
+              "cost_adj": "50%",
+              "disabled": true
+            },
+            {
+              "id": "mpLiMENKycZCv7Tbe",
+              "name": "Sensory",
+              "reference": "B69",
+              "cost_adj": "20%",
+              "disabled": true
+            },
+            {
+              "id": "mOdLV9B3_DnvwCtBI",
+              "name": "Universal",
+              "reference": "B69",
+              "cost_adj": "50%",
+              "disabled": true
+            },
+            {
+              "id": "mVWW9NvL0Evwa19Ek",
+              "name": "Video",
+              "reference": "B91",
+              "cost_adj": "40%",
+              "disabled": true
+            },
+            {
+              "id": "mMv0_4pzR1S4p7ACs",
+              "name": "Cybernetic Only",
+              "reference": "B70",
+              "cost_adj": "-50%",
+              "disabled": true
+            },
+            {
+              "id": "mk_Ru5bjJp_1t-ezb",
+              "name": "Racial",
+              "reference": "B70",
+              "local_notes": "@Race@",
+              "cost_adj": "-20%",
+              "disabled": true
+            },
+            {
+              "id": "mBgLRfW0ieYlJJd1H",
+              "name": "Sensory Only",
+              "reference": "B70",
+              "cost_adj": "-20%",
+              "disabled": true
+            },
+            {
+              "id": "m9YipJXtXwVukAU42",
+              "name": "Telecommunication",
+              "reference": "B70",
+              "cost_adj": "-20%",
+              "disabled": true
+            },
+            {
+              "id": "mHQZ4wmHlfD3JHJIT",
+              "name": "Vague",
+              "reference": "B91",
+              "cost_adj": "-50%",
+              "disabled": true
+            }
+          ],
+          "local_notes": "Говорить із власником подумки (Х 70)."
+        },
+        {
+          "id": "tIMC7xmCfA7t3hqzW",
+          "name": "No Legs (Portable)",
+          "local_notes": "Клинок сам не ходить: його носять (Thaumatology 119).",
+          "tags": [
+            "Disadvantage",
+            "Physical",
+            "Дайко-Даверк"
+          ],
+          "reference": "Thaum119",
+          "base_points": -30
+        },
+        {
+          "id": "tKSVhAC4bzxQ4qxT-",
+          "name": "No Manipulators",
+          "reference": "B145",
+          "tags": [
+            "Disadvantage",
+            "Exotic",
+            "Physical"
+          ],
+          "base_points": -50,
+          "features": [
+            {
+              "type": "cost_reduction",
+              "attribute": "st",
+              "percentage": 40
+            },
+            {
+              "type": "cost_reduction",
+              "attribute": "dx",
+              "percentage": 40
+            }
+          ],
+          "local_notes": "Рук немає: діє лише через того, хто тримає (Х 145)."
+        },
+        {
+          "id": "tNU_Tw23wuW-iAsvK",
+          "name": "Obsession (слава)",
+          "reference": "B146",
+          "local_notes": "Слава: щоб його ім'я знали. Усе життя крутиться довкола однієї довгої мети. Кидок самоконтролю, коли розумніше від неї відступити; провал — ідеш до мети, хоч би чим це скінчилося (Х 146).\n@Goal@; Make a self-control roll whenever it would be wise to deviate from your goal. If you fail, you continue to pursue your Obsession, regardless of the consequences.",
+          "tags": [
+            "Disadvantage",
+            "Mental"
+          ],
+          "modifiers": [
+            {
+              "id": "mQO3NvrJ_uIpM3WxA",
+              "name": "Short term",
+              "reference": "B146",
+              "cost_adj": "-5",
+              "disabled": true
+            },
+            {
+              "id": "mPxIbJX4EmtYUfvJF",
+              "name": "Long term",
+              "reference": "B146",
+              "cost_adj": "-10"
+            }
+          ],
+          "cr": 12
+        },
+        {
+          "id": "toVbMx96z4kvSZ4li",
+          "name": "Bloodlust",
+          "reference": "B125",
+          "local_notes": "Хоче крові. Кидок самоконтролю, коли треба прийняти здачу, обійти вартового чи взяти полоненого. Провал — убиваєш, навіть якщо ворог здається чи вже лежить (Х 125).",
+          "tags": [
+            "Disadvantage",
+            "Mental"
+          ],
+          "cr": 12,
+          "base_points": -10
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "SpSzj1zuPgzhFkN6N",
+      "name": "Клинок-дух",
+      "local_notes": "Клинок-дух",
+      "children": [
+        {
+          "id": "s7t3cFhEE_XjzAJvn",
+          "name": "Tactics",
+          "reference": "B224,MA60",
+          "tags": [
+            "Military",
+            "Police"
+          ],
+          "difficulty": "iq/h",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -6
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Strategy"
+              },
+              "modifier": -6
+            }
+          ],
+          "points": 2,
+          "local_notes": "Підказує, де стати."
+        },
+        {
+          "id": "sOJ28Slo2uV3qYxba",
+          "name": "Savoir-Faire",
+          "reference": "B218,MA59",
+          "tags": [
+            "Business",
+            "Knowledge",
+            "Social"
+          ],
+          "specialization": "High Society",
+          "difficulty": "iq/e",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -4
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Savoir-Faire"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Servant"
+              },
+              "modifier": -2
+            }
+          ],
+          "points": 2,
+          "local_notes": "Знає правила дуелі."
+        },
+        {
+          "id": "snOrILmR0FwPSlFz-",
+          "name": "Intimidation",
+          "reference": "B202",
+          "tags": [
+            "Criminal",
+            "Police",
+            "Social",
+            "Street"
+          ],
+          "difficulty": "will/a",
+          "defaults": [
+            {
+              "type": "will",
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Acting"
+              },
+              "modifier": -3
+            }
+          ],
+          "points": 2,
+          "local_notes": "Шепоче погрози, які чує лише власник."
+        }
+      ]
+    }
+  ]
+}

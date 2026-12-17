@@ -1,0 +1,2496 @@
+{
+  "file_type": "skill_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "slMeciVa0WSBSvKM0",
+      "name": "Annihilating Weapon",
+      "reference": "PU1:6",
+      "tags": [
+        "Enhancement",
+        "Imbue",
+        "Melee"
+      ],
+      "specialization": "@Melee Weapon Skill|*|Unarmed@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 2
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sPpZ5659O-5-lVp0g",
+      "name": "Annihilating Weapon!",
+      "reference": "PU1:6",
+      "tags": [
+        "Enhancement",
+        "Imbue",
+        "Melee"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 2
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "s7-iQry9awSXucVCo",
+      "name": "Arching Shot",
+      "reference": "PU1:6",
+      "tags": [
+        "Enhancement",
+        "Imbue",
+        "Ranged"
+      ],
+      "specialization": "@Ranged Weapon Skill|*|Throwing@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 2
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sc_VYWY9phD4y0-t6",
+      "name": "Arching Shot!",
+      "reference": "PU1:6",
+      "tags": [
+        "Enhancement",
+        "Imbue",
+        "Ranged"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 2
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sXFDe67kjr1eBwVPm",
+      "name": "Bank Shot",
+      "reference": "PU1:6",
+      "tags": [
+        "Enhancement",
+        "Imbue",
+        "Ranged"
+      ],
+      "specialization": "@Ranged Weapon Skill|*|Throwing@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 2
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sbwZX-ANQoI3qQxVv",
+      "name": "Bank Shot!",
+      "reference": "PU1:6",
+      "tags": [
+        "Enhancement",
+        "Imbue",
+        "Ranged"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 2
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sKQj39a2inUblewpV",
+      "name": "Binding Shot",
+      "reference": "PU1:11",
+      "tags": [
+        "Imbue",
+        "Ranged",
+        "Transformation"
+      ],
+      "specialization": "@Ranged Weapon Skill|*|Throwing@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "s8CKS4k3YESdFD68a",
+      "name": "Binding Shot!",
+      "reference": "PU1:11",
+      "tags": [
+        "Imbue",
+        "Ranged",
+        "Transformation"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "s7MvP_Wg9Xx-_7nGS",
+      "name": "Burning Strike",
+      "reference": "PU1:11",
+      "tags": [
+        "General",
+        "Imbue",
+        "Transformation"
+      ],
+      "specialization": "@Any Weapon Skill|*|Throwing|Unarmed@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 2
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sHaiyX5KWBK2vdZ_q",
+      "name": "Burning Strike!",
+      "reference": "PU1:11",
+      "tags": [
+        "General",
+        "Imbue",
+        "Transformation"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 2
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sEEoITxB6Jb9CQR4D",
+      "name": "Chilling Strike",
+      "reference": "PU1:11",
+      "tags": [
+        "General",
+        "Imbue",
+        "Transformation"
+      ],
+      "specialization": "@Any Weapon Skill|*|Throwing|Unarmed@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "s5Pp82eFWjWnNm1dS",
+      "name": "Chilling Strike!",
+      "reference": "PU1:11",
+      "tags": [
+        "General",
+        "Imbue",
+        "Transformation"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sqZ1Pimj7YL2uWiOA",
+      "name": "Conic Blast",
+      "reference": "PU1:6",
+      "tags": [
+        "Enhancement",
+        "Imbue",
+        "Ranged"
+      ],
+      "specialization": "@Missile Weapon Skill|*@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "s5QNgjjPr1Wr4IcsX",
+      "name": "Conic Blast!",
+      "reference": "PU1:6",
+      "tags": [
+        "Enhancement",
+        "Imbue",
+        "Ranged"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "skIlx06susiS2DuCu",
+      "name": "Continuing Attack",
+      "reference": "PU1:7",
+      "tags": [
+        "Enhancement",
+        "General",
+        "Imbue"
+      ],
+      "specialization": "@Any Weapon Skill|*|Throwing|Unarmed@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "saAD7B5AqasimnqtJ",
+      "name": "Continuing Attack!",
+      "reference": "PU1:7",
+      "tags": [
+        "Enhancement",
+        "General",
+        "Imbue"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sCtnH7GFUsU_0UlJM",
+      "name": "Corrosive Strike",
+      "reference": "PU1:11",
+      "tags": [
+        "General",
+        "Imbue",
+        "Transformation"
+      ],
+      "specialization": "@Any Weapon Skill|*|Throwing|Unarmed@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "smWhFweomK8rMK7--",
+      "name": "Corrosive Strike!",
+      "reference": "PU1:11",
+      "tags": [
+        "General",
+        "Imbue",
+        "Transformation"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sEKRZck59lLl0PWzn",
+      "name": "Crippling Blow",
+      "reference": "PU1:7",
+      "tags": [
+        "Enhancement",
+        "General",
+        "Imbue"
+      ],
+      "specialization": "@Any Weapon Skill|*|Throwing|Unarmed@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sDuuY5mJrphY6i3zC",
+      "name": "Crippling Blow!",
+      "reference": "PU1:7",
+      "tags": [
+        "Enhancement",
+        "General",
+        "Imbue"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sowLZey2Um50HE4al",
+      "name": "Crushing Strike",
+      "reference": "PU1:11",
+      "tags": [
+        "General",
+        "Imbue",
+        "Transformation"
+      ],
+      "specialization": "@Any Weapon Skill|*|Throwing|Unarmed@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "spowP4awiFr32IESm",
+      "name": "Crushing Strike!",
+      "reference": "PU1:11",
+      "tags": [
+        "General",
+        "Imbue",
+        "Transformation"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "s-nir548wFYsdf0ok",
+      "name": "Cutting Strike",
+      "reference": "PU1:12",
+      "tags": [
+        "General",
+        "Imbue",
+        "Transformation"
+      ],
+      "specialization": "@Any Weapon Skill|*|Throwing|Unarmed@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 2
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "swMCjMXZjJDOAWYJD",
+      "name": "Cutting Strike!",
+      "reference": "PU1:12",
+      "tags": [
+        "General",
+        "Imbue",
+        "Transformation"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 2
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sOY-ab3AbWNn60bdq",
+      "name": "Dancing Weapon",
+      "reference": "PU1:7",
+      "tags": [
+        "Enhancement",
+        "General",
+        "Imbue"
+      ],
+      "specialization": "@Any Weapon Skill|*|Throwing@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sdbv0Aghi8_4kwoZP",
+      "name": "Dancing Weapon!",
+      "reference": "PU1:7",
+      "tags": [
+        "Enhancement",
+        "General",
+        "Imbue"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "s8DVawOQJl-TMnIdA",
+      "name": "Dazzling Display",
+      "reference": "PU1:12",
+      "tags": [
+        "General",
+        "Imbue",
+        "Transformation"
+      ],
+      "specialization": "@Any Weapon Skill|*|Throwing|Unarmed@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 2
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "seuT-Jo4-xLKuo4zb",
+      "name": "Dazzling Display!",
+      "reference": "PU1:12",
+      "tags": [
+        "General",
+        "Imbue",
+        "Transformation"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 2
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "soImPjNUqisRf5km2",
+      "name": "Deafening Display",
+      "reference": "PU1:12",
+      "tags": [
+        "General",
+        "Imbue",
+        "Transformation"
+      ],
+      "specialization": "@Any Weapon Skill|*|Throwing|Unarmed@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sOhxqvBFGg2LGVaZ-",
+      "name": "Deafening Display!",
+      "reference": "PU1:12",
+      "tags": [
+        "General",
+        "Imbue",
+        "Transformation"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sT0E3WdHD0_hKqLhV",
+      "name": "Drugged Weapon",
+      "reference": "PU1:7",
+      "tags": [
+        "Enhancement",
+        "General",
+        "Imbue"
+      ],
+      "specialization": "@Any Weapon Skill|*|Throwing|Unarmed@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sKDrm-5ELRWOOkDdR",
+      "name": "Drugged Weapon!",
+      "reference": "PU1:7",
+      "tags": [
+        "Enhancement",
+        "General",
+        "Imbue"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sEXd6MbBM8fmm0oVF",
+      "name": "Electric Weapon",
+      "reference": "PU1:7",
+      "tags": [
+        "Enhancement",
+        "General",
+        "Imbue"
+      ],
+      "specialization": "@Any Weapon Skill|*|Throwing|Unarmed@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "s_u4okab4z_P1eaDT",
+      "name": "Electric Weapon!",
+      "reference": "PU1:7",
+      "tags": [
+        "Enhancement",
+        "General",
+        "Imbue"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "seRw4kDmiLbe_IuPo",
+      "name": "Envenomed Weapon",
+      "reference": "PU1:8",
+      "tags": [
+        "Enhancement",
+        "General",
+        "Imbue"
+      ],
+      "specialization": "@Any Weapon Skill|*|Throwing|Unarmed@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "scxCw3h8P-DU8IdFO",
+      "name": "Envenomed Weapon!",
+      "reference": "PU1:8",
+      "tags": [
+        "Enhancement",
+        "General",
+        "Imbue"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sYZRsS3TMxefqgYZt",
+      "name": "Far Shot",
+      "reference": "PU1:8",
+      "tags": [
+        "Enhancement",
+        "Imbue",
+        "Ranged"
+      ],
+      "specialization": "@Ranged Weapon Skill|*|Throwing@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 2
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "svbMUJkC5kd8yk-Ic",
+      "name": "Far Shot!",
+      "reference": "PU1:8",
+      "tags": [
+        "Enhancement",
+        "Imbue",
+        "Ranged"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 2
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sfQpn5selCEbN2F2L",
+      "name": "Fatiguing Strike",
+      "reference": "PU1:12",
+      "tags": [
+        "General",
+        "Imbue",
+        "Transformation"
+      ],
+      "specialization": "@Any Weapon Skill|*|Throwing|Unarmed@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 2
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sWZMmzVDtlx9tkq4s",
+      "name": "Fatiguing Strike!",
+      "reference": "PU1:12",
+      "tags": [
+        "General",
+        "Imbue",
+        "Transformation"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 2
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "snBHsAlzaWHgfW6j9",
+      "name": "Forceful Blow",
+      "reference": "PU1:8",
+      "tags": [
+        "Enhancement",
+        "General",
+        "Imbue"
+      ],
+      "specialization": "@Any Weapon Skill|*|Throwing|Unarmed@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "s2TKpUVFAi6rnAe8k",
+      "name": "Forceful Blow!",
+      "reference": "PU1:8",
+      "tags": [
+        "Enhancement",
+        "General",
+        "Imbue"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sl-LOL2csIvSvdlsW",
+      "name": "Ghostly Weapon",
+      "reference": "PU1:8",
+      "tags": [
+        "Enhancement",
+        "General",
+        "Imbue"
+      ],
+      "specialization": "@Any Weapon Skill|*|Throwing|Unarmed@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "s2kRuKZTEBgUSiP7T",
+      "name": "Ghostly Weapon!",
+      "reference": "PU1:8",
+      "tags": [
+        "Enhancement",
+        "General",
+        "Imbue"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "s9N176EdcWL88Tmho",
+      "name": "Guided Weapon",
+      "reference": "PU1:8",
+      "tags": [
+        "Enhancement",
+        "Imbue",
+        "Ranged"
+      ],
+      "specialization": "@Ranged Weapon Skill|*|Throwing@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 2
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sn7up8nWYthCinzZ8",
+      "name": "Guided Weapon!",
+      "reference": "PU1:8",
+      "tags": [
+        "Enhancement",
+        "Imbue",
+        "Ranged"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 2
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "s9NA6Rl8eHU-phkZi",
+      "name": "Homing Weapon",
+      "reference": "PU1:9",
+      "tags": [
+        "Enhancement",
+        "Imbue",
+        "Ranged"
+      ],
+      "specialization": "@Ranged Weapon Skill|*|Throwing@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "s_wbhV_j6zUjGtnY-",
+      "name": "Homing Weapon!",
+      "reference": "PU1:9",
+      "tags": [
+        "Enhancement",
+        "Imbue",
+        "Ranged"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sVycgJEj2qVk0irsU",
+      "name": "Impaling Strike",
+      "reference": "PU1:12",
+      "tags": [
+        "General",
+        "Imbue",
+        "Transformation"
+      ],
+      "specialization": "@Any Weapon Skill|*|Throwing|Unarmed@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "s9QJBmGjAfRAyQvjJ",
+      "name": "Impaling Strike!",
+      "reference": "PU1:12",
+      "tags": [
+        "General",
+        "Imbue",
+        "Transformation"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sDqYZN3VmUK9dhMvW",
+      "name": "Incendiary Weapon",
+      "reference": "PU1:9",
+      "tags": [
+        "Enhancement",
+        "General",
+        "Imbue"
+      ],
+      "specialization": "@Any Weapon Skill|*|Throwing|Unarmed@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sOOJpqqzdFwblSqL5",
+      "name": "Incendiary Weapon!",
+      "reference": "PU1:9",
+      "tags": [
+        "Enhancement",
+        "General",
+        "Imbue"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "skO9d-QsZmFMFYQzh",
+      "name": "Multi-Shot",
+      "reference": "PU1:9",
+      "tags": [
+        "Enhancement",
+        "Imbue",
+        "Ranged"
+      ],
+      "specialization": "@Ranged Weapon Skill|*|Throwing@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "s6ZdcP2mhlC72ThVX",
+      "name": "Multi-Shot!",
+      "reference": "PU1:9",
+      "tags": [
+        "Enhancement",
+        "Imbue",
+        "Ranged"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sALNPZ9hDE4YCNjYt",
+      "name": "Penetrating Strike",
+      "reference": "PU1:9",
+      "tags": [
+        "Enhancement",
+        "General",
+        "Imbue"
+      ],
+      "specialization": "@Any Weapon Skill|*|Throwing|Unarmed@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sUVR9DCIH8In9OMK9",
+      "name": "Penetrating Strike!",
+      "reference": "PU1:9",
+      "tags": [
+        "Enhancement",
+        "General",
+        "Imbue"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sORVP2um7ZYdGAJ9u",
+      "name": "Piercing Strike",
+      "reference": "PU1:13",
+      "tags": [
+        "General",
+        "Imbue",
+        "Transformation"
+      ],
+      "specialization": "@Any Weapon Skill|*|Throwing|Unarmed@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 2
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sIwtxSIT9dZou-wap",
+      "name": "Piercing Strike!",
+      "reference": "PU1:13",
+      "tags": [
+        "General",
+        "Imbue",
+        "Transformation"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 2
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sNypS9weY2agx8BU7",
+      "name": "Project Blow",
+      "reference": "PU1:9",
+      "tags": [
+        "Enhancement",
+        "Imbue",
+        "Melee"
+      ],
+      "specialization": "@Melee Weapon Skill|*|Unarmed@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "s-9dauRD3lrJp52hu",
+      "name": "Project Blow!",
+      "reference": "PU1:9",
+      "tags": [
+        "Enhancement",
+        "Imbue",
+        "Melee"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sIa4nGXw_u6z-KPoX",
+      "name": "Shattershot",
+      "reference": "PU1:9",
+      "tags": [
+        "Enhancement",
+        "Imbue",
+        "Ranged"
+      ],
+      "specialization": "@Ranged Weapon Skill|*|Throwing@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 2
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sF0m8yeWYTAPT9iAc",
+      "name": "Shattershot!",
+      "reference": "PU1:9",
+      "tags": [
+        "Enhancement",
+        "Imbue",
+        "Ranged"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 2
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sC8iO-aS_-A8mFSWF",
+      "name": "Shockwave",
+      "reference": "PU1:10",
+      "tags": [
+        "Enhancement",
+        "General",
+        "Imbue"
+      ],
+      "specialization": "@Any Weapon Skill|*|Throwing|Unarmed@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sbL6PI6hZvxkthZOJ",
+      "name": "Shockwave!",
+      "reference": "PU1:10",
+      "tags": [
+        "Enhancement",
+        "General",
+        "Imbue"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sp2BbIyXe9YajJsIH",
+      "name": "Stealthy Attack",
+      "reference": "PU1:10",
+      "tags": [
+        "Enhancement",
+        "General",
+        "Imbue"
+      ],
+      "specialization": "@Any Weapon Skill|*|Throwing|Unarmed@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sZnwyAH7gmpOBvdpn",
+      "name": "Stealthy Attack!",
+      "reference": "PU1:10",
+      "tags": [
+        "Enhancement",
+        "General",
+        "Imbue"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "s3a22xV_VQg_htLzA",
+      "name": "Strike of Negation",
+      "reference": "PU1:13",
+      "tags": [
+        "Imbue",
+        "Melee",
+        "Transformation"
+      ],
+      "specialization": "@Melee Weapon Skill|*|Unarmed@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "s_g5zi2VC_X3zp9h6",
+      "name": "Strike of Negation!",
+      "reference": "PU1:13",
+      "tags": [
+        "Imbue",
+        "Melee",
+        "Transformation"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "s-oRUlAAd7Ey8_l3o",
+      "name": "Stupefying Blow",
+      "reference": "PU1:10",
+      "tags": [
+        "Enhancement",
+        "General",
+        "Imbue"
+      ],
+      "specialization": "@Any Weapon Skill|*|Throwing|Unarmed@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "snHzbkqvh44ONYOqL",
+      "name": "Stupefying Blow!",
+      "reference": "PU1:10",
+      "tags": [
+        "Enhancement",
+        "General",
+        "Imbue"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "shjiBCeJyhZiYKHW8",
+      "name": "Sudden Death",
+      "reference": "PU1:10",
+      "tags": [
+        "Enhancement",
+        "General",
+        "Imbue"
+      ],
+      "specialization": "@Any Weapon Skill|*|Throwing|Unarmed@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 2
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "s6NjWrRz8_SJVtMpM",
+      "name": "Sudden Death!",
+      "reference": "PU1:10",
+      "tags": [
+        "Enhancement",
+        "General",
+        "Imbue"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 2
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "so0pY1rWe-Mpw7Pfz",
+      "name": "Supreme Control",
+      "reference": "PU1:10",
+      "tags": [
+        "Enhancement",
+        "General",
+        "Imbue"
+      ],
+      "specialization": "@Any Weapon Skill|*|Throwing|Unarmed@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sPxpy5oqgTedzpYNM",
+      "name": "Supreme Control!",
+      "reference": "PU1:10",
+      "tags": [
+        "Enhancement",
+        "General",
+        "Imbue"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sTFsuyq1uDxL98wPr",
+      "name": "Telescoping Weapon",
+      "reference": "PU1:10",
+      "tags": [
+        "Enhancement",
+        "Imbue",
+        "Melee"
+      ],
+      "specialization": "@Melee Weapon Skill|*|Unarmed@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sNr8mwa-XjdYlN1cE",
+      "name": "Telescoping Weapon!",
+      "reference": "PU1:10",
+      "tags": [
+        "Enhancement",
+        "Imbue",
+        "Melee"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sOKLSh-PPMpeJoo9y",
+      "name": "Toxic Strike",
+      "reference": "PU1:13",
+      "tags": [
+        "General",
+        "Imbue",
+        "Transformation"
+      ],
+      "specialization": "@Any Weapon Skill|*|Throwing|Unarmed@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sDPBrHxzmRxrNgR5D",
+      "name": "Toxic Strike!",
+      "reference": "PU1:13",
+      "tags": [
+        "General",
+        "Imbue",
+        "Transformation"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sBj8_CFUEmOOFPGRR",
+      "name": "Traumatic Blow",
+      "reference": "PU1:11",
+      "tags": [
+        "Enhancement",
+        "General",
+        "Imbue"
+      ],
+      "specialization": "@Any Weapon Skill|*|Throwing|Unarmed@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sM_7wt0u9hyJw89Ld",
+      "name": "Traumatic Blow!",
+      "reference": "PU1:11",
+      "tags": [
+        "Enhancement",
+        "General",
+        "Imbue"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "s5zh2Ficuwa09iQLg",
+      "name": "Vampiric Weapon",
+      "reference": "PU1:13",
+      "tags": [
+        "Imbue",
+        "Melee",
+        "Transformation"
+      ],
+      "specialization": "@Melee Weapon Skill|*|Unarmed@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sNY4fXB0vtwtz-AjH",
+      "name": "Vampiric Weapon!",
+      "reference": "PU1:13",
+      "tags": [
+        "Imbue",
+        "Melee",
+        "Transformation"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "sSyMtTjzs9U6iBYrk",
+      "name": "Withering Strike",
+      "reference": "PU1:13",
+      "tags": [
+        "General",
+        "Imbue",
+        "Transformation"
+      ],
+      "specialization": "@Any Weapon Skill|*|Throwing|Unarmed@",
+      "difficulty": "dx/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "szltBO8GuG4i8h04W",
+      "name": "Withering Strike!",
+      "reference": "PU1:13",
+      "tags": [
+        "General",
+        "Imbue",
+        "Transformation"
+      ],
+      "difficulty": "dx/w",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Imbue"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "points": 1
+    }
+  ]
+}

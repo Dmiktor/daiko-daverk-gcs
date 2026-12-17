@@ -1,0 +1,1852 @@
+{
+  "file_type": "trait_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "TEcN7htCFtEKKKzAn",
+      "name": "Beak and Tongue",
+      "reference": "FUR12",
+      "container_type": "meta_trait",
+      "children": [
+        {
+          "id": "tFoJrYAtamjtQhLxa",
+          "source": {
+            "library": "richardwilkes/gcs_master_library",
+            "path": "Basic Set/Basic Set Traits.adq",
+            "id": "thPFKJyIHLhGxoiKY"
+          },
+          "name": "Extra Arm",
+          "reference": "B53",
+          "tags": [
+            "Advantage",
+            "Exotic",
+            "Physical"
+          ],
+          "modifiers": [
+            {
+              "id": "mqEmTt2KC89x_-eS2",
+              "name": "Extra-Flexible",
+              "reference": "B53",
+              "cost_adj": "50%",
+              "disabled": true
+            },
+            {
+              "id": "mRQUZID7ETnCaOmeD",
+              "name": "Long",
+              "reference": "B53",
+              "cost_adj": "100%",
+              "levels": 1,
+              "disabled": true
+            },
+            {
+              "id": "m3FvtqaC8XtjxPp4J",
+              "name": "Foot Manipulators",
+              "reference": "B53",
+              "cost_adj": "-30%",
+              "disabled": true
+            },
+            {
+              "id": "mqyiPoGo4IdXUkH_J",
+              "name": "No Physical Attack",
+              "reference": "B53",
+              "cost_adj": "-50%",
+              "disabled": true
+            },
+            {
+              "id": "mkhdQgNa1j1R50WJl",
+              "name": "Short",
+              "reference": "B53",
+              "cost_adj": "-50%"
+            },
+            {
+              "id": "m79NrR5KDzUlGRkg3",
+              "name": "Weak",
+              "reference": "B53",
+              "local_notes": "Half body ST",
+              "cost_adj": "-25%",
+              "disabled": true
+            },
+            {
+              "id": "mWISU6QwGMkhFCe8f",
+              "name": "Weak",
+              "reference": "B53",
+              "local_notes": "Quarter body ST",
+              "cost_adj": "-50%",
+              "disabled": true
+            },
+            {
+              "id": "mdeU5oOuICmOY98qq",
+              "name": "Weapon Mount",
+              "reference": "B53",
+              "cost_adj": "-80%",
+              "disabled": true
+            },
+            {
+              "id": "mXgyW5zkEOyvx1aFe",
+              "name": "No Grasping Hand",
+              "reference": "MATG28",
+              "cost_adj": "-40%",
+              "disabled": true
+            }
+          ],
+          "points_per_level": 10,
+          "can_level": true,
+          "levels": 1
+        }
+      ]
+    },
+    {
+      "id": "TdHQ80_mHh9iPxUam",
+      "name": "Breathing Water",
+      "reference": "TCEP30",
+      "container_type": "meta_trait",
+      "children": [
+        {
+          "id": "twwCMcLSN0S6I2qaQ",
+          "name": "Breathing",
+          "reference": "TCEP30",
+          "prereqs": {
+            "type": "prereq_list",
+            "all": false,
+            "prereqs": [
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Water)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "External Only"
+                }
+              },
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Elemental)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "External Only"
+                }
+              }
+            ]
+          },
+          "modifiers": [
+            {
+              "id": "mSmtiir27fzjXvY7w",
+              "name": "Doesn't Breathe",
+              "reference": "B49",
+              "cost_adj": "20"
+            },
+            {
+              "id": "mIfleon-twSWOHK28",
+              "name": "Accessibility",
+              "reference": "TCEP17",
+              "local_notes": "While conscious",
+              "cost_adj": "-5%"
+            },
+            {
+              "id": "mkhPeH9F3RX7Is6T0",
+              "name": "Chi",
+              "reference": "TCEP9,P26",
+              "cost_adj": "-10%"
+            },
+            {
+              "id": "mvTEYQxGaeJxfcllW",
+              "name": "Gills",
+              "reference": "B49",
+              "cost_adj": "-50%"
+            },
+            {
+              "id": "m3GT-Sq1TtfBAO64Y",
+              "name": "Link",
+              "reference": "B106",
+              "cost_adj": "10%"
+            }
+          ],
+          "weapons": [
+            {
+              "id": "wuBO9E7JzTM-sklqx",
+              "sv": 1,
+              "damage": {
+                "type": "cr",
+                "st": "thr",
+                "base": "2d"
+              },
+              "usage": "Shove",
+              "reach": "C",
+              "defaults": [
+                {
+                  "type": "dx"
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Sumo Wrestling"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t2EN8q6dmzCpP0GT5",
+          "name": "Pressure",
+          "reference": "TCEP30",
+          "prereqs": {
+            "type": "prereq_list",
+            "all": false,
+            "prereqs": [
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Water)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "External Only"
+                }
+              },
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Elemental)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "External Only"
+                }
+              }
+            ]
+          },
+          "modifiers": [
+            {
+              "id": "m92_irhFI7H_VsnQ0",
+              "name": "Pressure Support 1",
+              "reference": "B77",
+              "cost_adj": "5"
+            },
+            {
+              "id": "mAEnGj3H19aWEd03A",
+              "name": "Accessibility",
+              "reference": "TCEP17",
+              "local_notes": "While conscious",
+              "cost_adj": "-5%"
+            },
+            {
+              "id": "mulv-kwiS0APPw7ov",
+              "name": "Chi",
+              "reference": "TCEP9,P26",
+              "cost_adj": "-10%"
+            },
+            {
+              "id": "mHrxLHBEA-kCVL8T9",
+              "name": "Link",
+              "reference": "B106",
+              "cost_adj": "10%"
+            }
+          ],
+          "weapons": [
+            {
+              "id": "wp_y6TuE_I7R3_3K3",
+              "sv": 1,
+              "damage": {
+                "type": "cr",
+                "st": "thr",
+                "base": "2d"
+              },
+              "usage": "Shove",
+              "reach": "C",
+              "defaults": [
+                {
+                  "type": "dx"
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Sumo Wrestling"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TP-K4aLyX1Y5NSj25",
+      "name": "Forest Walking",
+      "reference": "TCEP22",
+      "tags": [
+        "Ability",
+        "Internal",
+        "Wood"
+      ],
+      "container_type": "meta_trait",
+      "children": [
+        {
+          "id": "tqwwQClh0Pi9OHRit",
+          "name": "Permeation (Dense Vegetation)",
+          "reference": "B75",
+          "prereqs": {
+            "type": "prereq_list",
+            "all": false,
+            "prereqs": [
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Wood)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "External Only"
+                }
+              },
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Elemental)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "External Only"
+                }
+              }
+            ]
+          },
+          "modifiers": [
+            {
+              "id": "mbQ-nsLA6eSxd3HS2",
+              "name": "Can carry objects (No encumbrance)",
+              "reference": "B75",
+              "cost_adj": "10%"
+            },
+            {
+              "id": "mb3dPcLo1G8eha5yU",
+              "name": "Chi",
+              "reference": "TCEP9,P26",
+              "cost_adj": "-10%"
+            },
+            {
+              "id": "mPTyd0dY0yjk21sah",
+              "name": "Link",
+              "reference": "B106",
+              "cost_adj": "10%"
+            }
+          ],
+          "base_points": 10,
+          "features": [
+            {
+              "type": "conditional_modifier",
+              "situation": "to DX or skill rolls to move while using Forest Walking per level of Talent (Wood)",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "tGIg8S3zBNcvkyLbc",
+          "name": "Silence 1",
+          "reference": "B85",
+          "prereqs": {
+            "type": "prereq_list",
+            "all": false,
+            "prereqs": [
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Wood)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "External Only"
+                }
+              },
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Elemental)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "External Only"
+                }
+              }
+            ]
+          },
+          "modifiers": [
+            {
+              "id": "mSzFg1-oTUyEcoW70",
+              "name": "Chi",
+              "reference": "TCEP9,P26",
+              "cost_adj": "-10%"
+            },
+            {
+              "id": "mLM7v_kDlo6NP7IMq",
+              "name": "Environmental (Dense Vegetation)",
+              "reference": "P110",
+              "cost_adj": "-40%"
+            },
+            {
+              "id": "mWjna9EB2iEM2dsMV",
+              "name": "Link",
+              "reference": "B106",
+              "cost_adj": "10%"
+            }
+          ],
+          "base_points": 5
+        }
+      ]
+    },
+    {
+      "id": "TzhKP3HteOwr0cygu",
+      "name": "Heat Endurance",
+      "reference": "TCEP24",
+      "tags": [
+        "Ability",
+        "Fire",
+        "Internal"
+      ],
+      "container_type": "meta_trait",
+      "children": [
+        {
+          "id": "tbMvNLmwSrrx9TFas",
+          "name": "DR Against fire",
+          "reference": "TCEP24",
+          "prereqs": {
+            "type": "prereq_list",
+            "all": false,
+            "prereqs": [
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Fire)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "External Only"
+                }
+              },
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Elemental)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "External Only"
+                }
+              }
+            ]
+          },
+          "modifiers": [
+            {
+              "id": "m8dize4aW0qbfg5og",
+              "name": "Damage Resistance 4",
+              "reference": "B46",
+              "cost_adj": "20"
+            },
+            {
+              "id": "m2qrJA-9aXBW3Vzk2",
+              "name": "Accessibility",
+              "reference": "TCEP17",
+              "local_notes": "While conscious",
+              "cost_adj": "-5%"
+            },
+            {
+              "id": "mEqE9tI0tHkuOPV2d",
+              "name": "Chi",
+              "reference": "TCEP9,P26",
+              "cost_adj": "-10%"
+            },
+            {
+              "id": "mHhks0roNPMtK3qm7",
+              "name": "Force Field",
+              "reference": "B47",
+              "cost_adj": "20%"
+            },
+            {
+              "id": "mEA6P-sKKtUOAf3vc",
+              "name": "Limited",
+              "reference": "B47",
+              "local_notes": "Heat / Fire",
+              "cost_adj": "-40%"
+            },
+            {
+              "id": "mGWI86GqoL6sh1CcN",
+              "name": "Link",
+              "reference": "B106",
+              "cost_adj": "10%"
+            }
+          ]
+        },
+        {
+          "id": "tFEknIrkv-qD53FPX",
+          "name": "Temperature Tolerance",
+          "reference": "TCEP24",
+          "prereqs": {
+            "type": "prereq_list",
+            "all": false,
+            "prereqs": [
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Fire)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "External Only"
+                }
+              },
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Elemental)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "External Only"
+                }
+              }
+            ]
+          },
+          "modifiers": [
+            {
+              "id": "mqzXtIUmwANpBMhSj",
+              "name": "Temperature Tolerance 4",
+              "reference": "B93",
+              "cost_adj": "4"
+            },
+            {
+              "id": "mHOc05TaFTnks7iP_",
+              "name": "Extension at hot end of comfort zone",
+              "reference": "B93"
+            },
+            {
+              "id": "mBdebEGIFONmIa_-V",
+              "name": "Accessibility",
+              "reference": "TCEP17",
+              "local_notes": "While conscious",
+              "cost_adj": "-5%"
+            },
+            {
+              "id": "mMnlzr1k56G5_XT7h",
+              "name": "Chi",
+              "reference": "TCEP9,P26",
+              "cost_adj": "-10%"
+            },
+            {
+              "id": "mPBfCQANWy1rZsnKF",
+              "name": "Link",
+              "reference": "B106",
+              "cost_adj": "10%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T-VHgMC0_AkxcmUD9",
+      "name": "Skunk Spray",
+      "reference": "FUR27",
+      "container_type": "meta_trait",
+      "children": [
+        {
+          "id": "tL5aAxilNG3rScivz",
+          "source": {
+            "library": "richardwilkes/gcs_master_library",
+            "path": "Basic Set/Basic Set Traits.adq",
+            "id": "tr1aXBgOd5O_RT--X"
+          },
+          "name": "Affliction",
+          "reference": "B35,P39,PSI13",
+          "tags": [
+            "Advantage",
+            "Exotic",
+            "Physical"
+          ],
+          "replacements": {
+            "3-4": "4",
+            "Disadvantage": "Blindness",
+            "linked abilities": "Skunk Spray",
+            "one hex": "Rear"
+          },
+          "modifiers": [
+            {
+              "id": "mevjaw3k0lsHMR0OZ",
+              "source": {
+                "library": "richardwilkes/gcs_master_library",
+                "path": "Basic Set/Basic Set Limitation Modifiers.adm",
+                "id": "mWhCNcpFnmv0S4Kia"
+              },
+              "name": "Contact Agent",
+              "reference": "B111,P101",
+              "cost_adj": "-30%"
+            },
+            {
+              "id": "mnotDGTW5S5qi3kl5",
+              "name": "300x Duration",
+              "reference": "B105",
+              "local_notes": "Stinky only",
+              "cost_adj": "+5%"
+            },
+            {
+              "id": "mxfQmo99DDox_5L4B",
+              "source": {
+                "library": "richardwilkes/gcs_master_library",
+                "path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+                "id": "mbCim3-XRCu6BwJFr"
+              },
+              "name": "2x Increased 1/2 D Range",
+              "reference": "B106",
+              "cost_adj": "5%"
+            },
+            {
+              "id": "mYuwbSMXA-oIiruPu",
+              "source": {
+                "library": "richardwilkes/gcs_master_library",
+                "path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+                "id": "m4RHa5btpkQk23rSB"
+              },
+              "name": "Jet",
+              "reference": "B106,P103"
+            },
+            {
+              "id": "mOpseAys4u4U_3KER",
+              "name": "Limited Arc, -2 except @one hex@",
+              "reference": "FUR14, B88",
+              "reference_highlight": "Limited Arc",
+              "cost_adj": "-40%"
+            },
+            {
+              "id": "mnvRNZ665DO2BjKmt",
+              "name": "Limited Arc, can't see least awkward angle",
+              "reference": "FUR14, B88",
+              "reference_highlight": "Limited Arc",
+              "cost_adj": "-20%"
+            },
+            {
+              "id": "muN8e7o11xFVYboft",
+              "source": {
+                "library": "richardwilkes/gcs_master_library",
+                "path": "Basic Set/Basic Set Limitation Modifiers.adm",
+                "id": "my7_H8W7jbpWOddJh"
+              },
+              "name": "Limited Use",
+              "reference": "B112,P103",
+              "local_notes": "@3-4@ uses per day",
+              "cost_adj": "-20%"
+            },
+            {
+              "id": "myXCUc1zslJg1rQY7",
+              "source": {
+                "library": "richardwilkes/gcs_master_library",
+                "path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+                "id": "mf9C2B9ted6JOUukr"
+              },
+              "name": "Link",
+              "reference": "B106,P103",
+              "local_notes": "@linked abilities@, must be used as a single ability",
+              "cost_adj": "10%"
+            },
+            {
+              "id": "M6fzdEMoY9xd0yjJ7",
+              "name": "Irritations",
+              "reference": "B36",
+              "children": [
+                {
+                  "id": "mKPQ8K9yKvekFm704",
+                  "name": "Moderate Pain",
+                  "reference": "B428",
+                  "local_notes": "-2 to all DX, IQ, skill and self-control rolls",
+                  "cost_adj": "20%"
+                }
+              ]
+            },
+            {
+              "id": "m_9BJiHhX-4x6QyPF",
+              "name": "Reversed Arc",
+              "reference": "FUR14, B88",
+              "cost_adj": "+0%"
+            },
+            {
+              "id": "mgxdZCcEFkeB0AA-B",
+              "name": "Reversed Nuisance Effect, Stinky",
+              "cost_adj": "+5%"
+            },
+            {
+              "id": "Mk0ytGkTdMnhLHZtQ",
+              "name": "Traits",
+              "children": [
+                {
+                  "id": "mbb8G-GEdOlW8bqfm",
+                  "name": "Secondary Gives @Disadvantage@",
+                  "reference": "B36",
+                  "local_notes": "5 points per level",
+                  "cost_adj": "1%",
+                  "levels": 10
+                }
+              ]
+            }
+          ],
+          "points_per_level": 10,
+          "weapons": [
+            {
+              "id": "wo2MapBt8gp_3oAQ9",
+              "sv": 1,
+              "damage": {
+                "type": "aff"
+              },
+              "usage_notes": "Resist at <script>formatNum(1-self.attachedTo.level, false, true)</script>",
+              "reach": "C",
+              "parry": "0",
+              "defaults": [
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Brawling"
+                  }
+                },
+                {
+                  "type": "dx"
+                }
+              ],
+              "hide": true
+            },
+            {
+              "id": "WAMl5nvkoKxVTLOrd",
+              "sv": 1,
+              "damage": {
+                "type": "aff"
+              },
+              "usage_notes": "Resist at <script>formatNum(1-self.attachedTo.level, false, true)</script>",
+              "accuracy": "3",
+              "range": "10/100",
+              "rate_of_fire": "1",
+              "recoil": "1",
+              "defaults": [
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Innate Attack"
+                  },
+                  "specialization": {
+                    "compare": "is",
+                    "qualifier": "@Attack Type@"
+                  }
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Innate Attack"
+                  },
+                  "modifier": -2
+                },
+                {
+                  "type": "dx",
+                  "modifier": -4
+                }
+              ]
+            }
+          ],
+          "can_level": true,
+          "levels": 3
+        },
+        {
+          "id": "t3usDAAYyVFz6S030",
+          "source": {
+            "library": "richardwilkes/gcs_master_library",
+            "path": "Basic Set/Basic Set Traits.adq",
+            "id": "t-C_YQ3Z_gtha_4eO"
+          },
+          "name": "Affliction",
+          "reference": "B35,P39,PSI13",
+          "tags": [
+            "Advantage",
+            "Exotic",
+            "Physical"
+          ],
+          "replacements": {
+            "3-4": "4",
+            "Disadvantage": "No Sense of Smell/Taste",
+            "linked abilities": "Skunk Spray",
+            "one hex": "Rear",
+            "senses": "Smell"
+          },
+          "modifiers": [
+            {
+              "id": "MXfchNhAUo_hibNBf",
+              "name": "Traits",
+              "children": [
+                {
+                  "id": "mBOJbt49A77v1g1HW",
+                  "name": "Gives @Disadvantage@",
+                  "reference": "B36",
+                  "local_notes": "1 point per level",
+                  "cost_adj": "1%",
+                  "levels": 5
+                }
+              ]
+            },
+            {
+              "id": "mzIkbtKUaerED3IxF",
+              "source": {
+                "library": "richardwilkes/gcs_master_library",
+                "path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+                "id": "mIhJTlTikQIqMw2Yb"
+              },
+              "name": "2x Increased 1/2 D Range",
+              "reference": "B106",
+              "cost_adj": "5%"
+            },
+            {
+              "id": "mNkL85GA5naW1HM9E",
+              "source": {
+                "library": "richardwilkes/gcs_master_library",
+                "path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+                "id": "mwQIIb6sGlwogANka"
+              },
+              "name": "Jet",
+              "reference": "B106,P103"
+            },
+            {
+              "id": "md1gccFVkUEHZqIiw",
+              "name": "Limited Arc, -2 except @one hex@",
+              "reference": "FUR14, B88",
+              "reference_highlight": "Limited Arc",
+              "cost_adj": "-40%"
+            },
+            {
+              "id": "mBD3c4728ukenMtuk",
+              "name": "Limited Arc, can't see least awkward angle",
+              "reference": "FUR14, B88",
+              "reference_highlight": "Limited Arc",
+              "cost_adj": "-20%"
+            },
+            {
+              "id": "mjbmVJ_E1V2sH7bqc",
+              "source": {
+                "library": "richardwilkes/gcs_master_library",
+                "path": "Basic Set/Basic Set Limitation Modifiers.adm",
+                "id": "m42-sWt2XJXg87Lim"
+              },
+              "name": "Limited Use",
+              "reference": "B112,P103",
+              "local_notes": "@3-4@ uses per day",
+              "cost_adj": "-20%"
+            },
+            {
+              "id": "mJKpmGATHIP4pFIZh",
+              "source": {
+                "library": "richardwilkes/gcs_master_library",
+                "path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+                "id": "mwKYzcNnAgynN4ko1"
+              },
+              "name": "Link",
+              "reference": "B106,P103",
+              "local_notes": "@linked abilities@, must be used as a single ability",
+              "cost_adj": "10%"
+            },
+            {
+              "id": "mJax7_4sQnkf9AQyo",
+              "name": "Reversed Arc",
+              "reference": "FUR14, B88",
+              "cost_adj": "+0%"
+            },
+            {
+              "id": "MwmrF9kYw3J5Tmh3b",
+              "name": "Irritations",
+              "reference": "B36",
+              "children": [
+                {
+                  "id": "mWBxyj8wU4v9I6yI-",
+                  "name": "Secondary Retching",
+                  "reference": "B429",
+                  "cost_adj": "10%"
+                }
+              ]
+            },
+            {
+              "id": "mCebfuVUIajWnAPdv",
+              "source": {
+                "library": "richardwilkes/gcs_master_library",
+                "path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+                "id": "mO8GXjrE2Cc1lWx-E"
+              },
+              "name": "Sense-Based (@senses@)",
+              "reference": "B109",
+              "local_notes": "Manually add +50% for each sense beyond the first",
+              "cost_adj": "150%"
+            }
+          ],
+          "points_per_level": 10,
+          "weapons": [
+            {
+              "id": "wHhgAGrQgSo3wYwR_",
+              "sv": 1,
+              "damage": {
+                "type": "aff"
+              },
+              "usage_notes": "Resist at <script>formatNum(1-self.attachedTo.level, false, true)</script>",
+              "reach": "C",
+              "parry": "0",
+              "defaults": [
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Brawling"
+                  }
+                },
+                {
+                  "type": "dx"
+                }
+              ],
+              "hide": true
+            },
+            {
+              "id": "WzG7iHaw8ancYHAkw",
+              "sv": 1,
+              "damage": {
+                "type": "aff"
+              },
+              "usage_notes": "Resist at <script>formatNum(1-self.attachedTo.level, false, true)</script>",
+              "accuracy": "3",
+              "range": "10/100",
+              "rate_of_fire": "1",
+              "recoil": "1",
+              "defaults": [
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Innate Attack"
+                  },
+                  "specialization": {
+                    "compare": "is",
+                    "qualifier": "@Attack Type@"
+                  }
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Innate Attack"
+                  },
+                  "modifier": -2
+                },
+                {
+                  "type": "dx",
+                  "modifier": -4
+                }
+              ]
+            }
+          ],
+          "can_level": true,
+          "levels": 3
+        },
+        {
+          "id": "tWfLJ_pk2wMTdlmZA",
+          "source": {
+            "library": "richardwilkes/gcs_master_library",
+            "path": "Basic Set/Basic Set Traits.adq",
+            "id": "tWiScKXkDneAfOp7s"
+          },
+          "name": "Obscure (@Sense@)",
+          "reference": "B72,P64,PSI16",
+          "tags": [
+            "Advantage",
+            "Exotic",
+            "Physical"
+          ],
+          "replacements": {
+            "Sense": "Smell"
+          },
+          "modifiers": [
+            {
+              "id": "mv4T7DylW3LWSW650",
+              "source": {
+                "library": "richardwilkes/gcs_master_library",
+                "path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+                "id": "mLmIywakXeDjDkWZI"
+              },
+              "name": "2x Increased 1/2 D Range",
+              "reference": "B106",
+              "cost_adj": "5%"
+            },
+            {
+              "id": "mq3rgM02ojY33y7xz",
+              "source": {
+                "library": "richardwilkes/gcs_master_library",
+                "path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+                "id": "mbLcygcyr14jpDqgC"
+              },
+              "name": "Jet",
+              "reference": "B106,P103"
+            },
+            {
+              "id": "m-FnWIarY3AdbGtlE",
+              "name": "Limited Arc, -2 except @one hex@",
+              "reference": "FUR14, B88",
+              "reference_highlight": "Limited Arc",
+              "cost_adj": "-40%"
+            },
+            {
+              "id": "myBV2QMG0xSG67nLd",
+              "name": "Limited Arc, can't see least awkward angle",
+              "reference": "FUR14, B88",
+              "reference_highlight": "Limited Arc",
+              "cost_adj": "-20%"
+            },
+            {
+              "id": "mlHF8Ln52taidk24H",
+              "source": {
+                "library": "richardwilkes/gcs_master_library",
+                "path": "Basic Set/Basic Set Limitation Modifiers.adm",
+                "id": "mDZI_xOvs3OqRLDXJ"
+              },
+              "name": "Limited Use",
+              "reference": "B112,P103",
+              "local_notes": "@3-4@ uses per day",
+              "cost_adj": "-20%"
+            },
+            {
+              "id": "mJ7iKs8YMyNZQupKS",
+              "source": {
+                "library": "richardwilkes/gcs_master_library",
+                "path": "Basic Set/Basic Set Enhancement Modifiers.adm",
+                "id": "mO1U372lSonA8yPzT"
+              },
+              "name": "Link",
+              "reference": "B106,P103",
+              "local_notes": "@linked abilities@, must be used as a single ability",
+              "cost_adj": "10%"
+            },
+            {
+              "id": "m05_lXirUhW7YB1EO",
+              "name": "Ranged",
+              "reference": "B72",
+              "cost_adj": "50%"
+            },
+            {
+              "id": "mB4gToaG1yXdkGufy",
+              "name": "Reversed Arc",
+              "reference": "FUR14, B88",
+              "cost_adj": "+0%"
+            }
+          ],
+          "points_per_level": 2,
+          "can_level": true,
+          "levels": 5
+        }
+      ]
+    },
+    {
+      "id": "TojfO6SQFAz6vfckW",
+      "name": "Smoke Endurance",
+      "reference": "TCEP24",
+      "tags": [
+        "Ability",
+        "Fire",
+        "Internal"
+      ],
+      "container_type": "meta_trait",
+      "children": [
+        {
+          "id": "tzGTYHNE9ZZ1ZeQ5V",
+          "name": "Lungs",
+          "reference": "TCEP24",
+          "prereqs": {
+            "type": "prereq_list",
+            "all": false,
+            "prereqs": [
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Fire)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "External Only"
+                }
+              },
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Elemental)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "External Only"
+                }
+              }
+            ]
+          },
+          "modifiers": [
+            {
+              "id": "mr2qirm2kUlfePs14",
+              "name": "Filter Lungs",
+              "reference": "B55",
+              "cost_adj": "5"
+            },
+            {
+              "id": "mQGCDZuVa8uxFx5fZ",
+              "name": "Accessibility",
+              "reference": "TCEP17",
+              "local_notes": "While conscious",
+              "cost_adj": "-5%"
+            },
+            {
+              "id": "me0yZSFI256wVoqpy",
+              "name": "Chi",
+              "reference": "TCEP9,P26",
+              "cost_adj": "-10%"
+            },
+            {
+              "id": "mlWYEwxc7b7yqKGff",
+              "name": "Link",
+              "reference": "B106",
+              "cost_adj": "10%"
+            }
+          ],
+          "features": [
+            {
+              "type": "conditional_modifier",
+              "situation": "to HT rolls to resist coughing or choking, or to recover from smoke/vapor eye damage per level of Talent (Fire)",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "t5QZQfwaMsjXag71M",
+          "name": "Eyes",
+          "reference": "TCEP24",
+          "prereqs": {
+            "type": "prereq_list",
+            "all": false,
+            "prereqs": [
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Fire)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "External Only"
+                }
+              },
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Elemental)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "External Only"
+                }
+              }
+            ]
+          },
+          "modifiers": [
+            {
+              "id": "m1O_muTKoldKw3yiP",
+              "name": "Nictitating Membrane 2",
+              "reference": "B71",
+              "cost_adj": "2"
+            },
+            {
+              "id": "m91VYvDe-SKfdvzfm",
+              "name": "Accessibility",
+              "reference": "TCEP17",
+              "local_notes": "While conscious",
+              "cost_adj": "-5%"
+            },
+            {
+              "id": "mt7WatzKTmKDGNpwr",
+              "name": "Chi",
+              "reference": "TCEP9,P26",
+              "cost_adj": "-10%"
+            },
+            {
+              "id": "mjLI3aKTIbEnPOrBN",
+              "name": "Link",
+              "reference": "B106",
+              "cost_adj": "10%"
+            }
+          ],
+          "features": [
+            {
+              "type": "conditional_modifier",
+              "situation": "to all HT rolls concerned with eye protection",
+              "amount": 2
+            },
+            {
+              "type": "dr_bonus",
+              "locations": [
+                "eye"
+              ],
+              "amount": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TlX-egZ9t2dKzDq0u",
+      "name": "Sorcery",
+      "container_type": "alternative_abilities",
+      "alternative_slots": 1,
+      "children": [
+        {
+          "id": "tWi4Lc_ELGPRbP3v4",
+          "name": "Sorcerous Empowerment",
+          "reference": "TSOR4",
+          "tags": [
+            "Mental",
+            "Supernatural"
+          ],
+          "modifiers": [
+            {
+              "id": "mWgWCCya-SRQcFJjX",
+              "name": "Limited Colleges (1 College) (@College@)",
+              "reference": "TSOR4",
+              "cost_adj": "-40%",
+              "affects": "levels_only",
+              "disabled": true
+            },
+            {
+              "id": "m0KEBoP0ZbDD_FF0V",
+              "name": "Limited Colleges (2 Colleges) (@Colleges@)",
+              "reference": "TSOR4",
+              "cost_adj": "-30%",
+              "affects": "levels_only",
+              "disabled": true
+            },
+            {
+              "id": "mVOTOsDGwiyvw3KYp",
+              "name": "Limited Colleges (3 Colleges) (@Colleges@)",
+              "reference": "TSOR4",
+              "cost_adj": "-20%",
+              "affects": "levels_only",
+              "disabled": true
+            },
+            {
+              "id": "mLg_H_62CCM1h95TG",
+              "name": "Limited Colleges (4 Colleges) (@Colleges@)",
+              "reference": "TSOR4",
+              "cost_adj": "-10%",
+              "affects": "levels_only",
+              "disabled": true
+            },
+            {
+              "id": "mJKbyeAdobv_fWnEF",
+              "name": "Limited Scope",
+              "reference": "TSOR4",
+              "local_notes": "The GM may limit Sorcerous Empowerment in a way that doesn't line up with normal colleges",
+              "cost_adj": "-20%",
+              "disabled": true
+            }
+          ],
+          "base_points": 10,
+          "points_per_level": 10,
+          "can_level": true,
+          "levels": 1
+        }
+      ]
+    },
+    {
+      "id": "TS0zosiwIFYcuG-mL",
+      "name": "Storm of Rain",
+      "reference": "TCEP33",
+      "tags": [
+        "Ability",
+        "External",
+        "Water"
+      ],
+      "container_type": "meta_trait",
+      "children": [
+        {
+          "id": "tqzlRa-mR3X6HDb-a",
+          "name": "Storm",
+          "reference": "TCEP33",
+          "prereqs": {
+            "type": "prereq_list",
+            "all": false,
+            "prereqs": [
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Water)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "Internal Only"
+                }
+              },
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Elemental)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "Internal Only"
+                }
+              }
+            ]
+          },
+          "modifiers": [
+            {
+              "id": "myFJenFzN1a5OVNzv",
+              "name": "Innate Attack",
+              "reference": "B61",
+              "local_notes": "Crushing 1d-7",
+              "cost_adj": "4"
+            },
+            {
+              "id": "mduabBLaWeS7oSh4q",
+              "name": "Chi",
+              "reference": "TCEP9,P26",
+              "cost_adj": "-10%"
+            },
+            {
+              "id": "mede1bMQI92MqC93K",
+              "name": "Double Knockback (dkb)",
+              "reference": "B104",
+              "cost_adj": "20%"
+            },
+            {
+              "id": "maESOa-Ozw9yUQ6bo",
+              "name": "Elemental",
+              "reference": "TCEP9",
+              "cost_adj": "-10%"
+            },
+            {
+              "id": "MCJ8aGKB9PQ8DOnh7",
+              "name": "Elemental Storm",
+              "reference": "TCEP17",
+              "children": [
+                {
+                  "id": "mVVCai9e-eCjqfXxz",
+                  "name": "Accessibility",
+                  "reference": "TCEP17",
+                  "local_notes": "Requires dramatic gesture",
+                  "cost_adj": "-10%"
+                },
+                {
+                  "id": "m4v0UJOoPp2YqrO51",
+                  "name": "Area effect",
+                  "reference": "TCEP17",
+                  "local_notes": "16 yards",
+                  "cost_adj": "200%"
+                },
+                {
+                  "id": "mfsxuVUMMLj4oHwYb",
+                  "name": "Bombardment",
+                  "reference": "TCEP17",
+                  "local_notes": "Skill 14",
+                  "cost_adj": "-5%"
+                },
+                {
+                  "id": "mONqldFU7kC80jQlR",
+                  "name": "Emanation",
+                  "reference": "TCEP17",
+                  "cost_adj": "-20%"
+                },
+                {
+                  "id": "mRm0tlfjnQlTjqzMm",
+                  "name": "Limited use",
+                  "reference": "TCEP17",
+                  "local_notes": "1 / day",
+                  "cost_adj": "-40%"
+                },
+                {
+                  "id": "m5KJl1QaQKQXE5IdA",
+                  "name": "Nuisance effect",
+                  "reference": "TCEP17",
+                  "local_notes": "Exploitable hole in center",
+                  "cost_adj": "-5%"
+                },
+                {
+                  "id": "m2UyYzo-CefrJY7M-",
+                  "name": "Overhead",
+                  "reference": "TCEP17",
+                  "cost_adj": "30%"
+                },
+                {
+                  "id": "mXJe2sJj1qG3VVc0Q",
+                  "name": "Persistent",
+                  "reference": "TCEP17",
+                  "cost_adj": "40%"
+                }
+              ]
+            },
+            {
+              "id": "mVqyhhnxHzPh8Lrxy",
+              "name": "Extended Duration",
+              "reference": "B105",
+              "local_notes": "3x duration",
+              "cost_adj": "20%"
+            },
+            {
+              "id": "mSDPMtGya5KUvjWQv",
+              "name": "Link",
+              "reference": "B106",
+              "cost_adj": "10%"
+            },
+            {
+              "id": "mOJb1uoL7l9yove4b",
+              "name": "No Wounding (nw)",
+              "reference": "B111",
+              "cost_adj": "-50%"
+            }
+          ]
+        },
+        {
+          "id": "t25AQpC8Pqm4smpVE",
+          "name": "Rain",
+          "reference": "TCEP33",
+          "prereqs": {
+            "type": "prereq_list",
+            "all": false,
+            "prereqs": [
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Water)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "Internal Only"
+                }
+              },
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Elemental)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "Internal Only"
+                }
+              }
+            ]
+          },
+          "modifiers": [
+            {
+              "id": "m-JGRvelS4xW0PCF8",
+              "name": "Innate Attack",
+              "reference": "B61",
+              "local_notes": "Fatigue 0d+1",
+              "cost_adj": "3"
+            },
+            {
+              "id": "mLdc6b6w3Bxh00ynW",
+              "name": "Chi",
+              "reference": "TCEP9,P26",
+              "cost_adj": "-10%"
+            },
+            {
+              "id": "mGVnb2FGNTYLZUfSP",
+              "name": "Hazard",
+              "reference": "B104",
+              "local_notes": "Drowning"
+            },
+            {
+              "id": "m62_4PXJL3ILPu4vS",
+              "name": "Elemental",
+              "reference": "TCEP9",
+              "cost_adj": "-10%"
+            },
+            {
+              "id": "MUCbyaKOZHW2zN0-7",
+              "name": "Elemental Storm",
+              "reference": "TCEP17",
+              "children": [
+                {
+                  "id": "mYgo-kbShOeqWYEEm",
+                  "name": "Accessibility",
+                  "reference": "TCEP17",
+                  "local_notes": "Requires dramatic gesture",
+                  "cost_adj": "-10%"
+                },
+                {
+                  "id": "miVWEOe5IhgYt1HLd",
+                  "name": "Area effect",
+                  "reference": "TCEP17",
+                  "local_notes": "16 yards",
+                  "cost_adj": "200%"
+                },
+                {
+                  "id": "mlfsj1YGqGbMe7mrr",
+                  "name": "Bombardment",
+                  "reference": "TCEP17",
+                  "local_notes": "Skill 14",
+                  "cost_adj": "-5%"
+                },
+                {
+                  "id": "mlLsllNEgrsWUGIUv",
+                  "name": "Emanation",
+                  "reference": "TCEP17",
+                  "cost_adj": "-20%"
+                },
+                {
+                  "id": "mv-YIvkXYQ8Nbs1ZV",
+                  "name": "Limited use",
+                  "reference": "TCEP17",
+                  "local_notes": "1 / day",
+                  "cost_adj": "-40%"
+                },
+                {
+                  "id": "maiMyC1smubig1QGn",
+                  "name": "Nuisance effect",
+                  "reference": "TCEP17",
+                  "local_notes": "Exploitable hole in center",
+                  "cost_adj": "-5%"
+                },
+                {
+                  "id": "mNh0V00kU0mUyqLHt",
+                  "name": "Overhead",
+                  "reference": "TCEP17",
+                  "cost_adj": "30%"
+                },
+                {
+                  "id": "mUJwzrqZph58CC4NJ",
+                  "name": "Persistent",
+                  "reference": "TCEP17",
+                  "cost_adj": "40%"
+                }
+              ]
+            },
+            {
+              "id": "mGfMQ7lLTalmIGnbI",
+              "name": "Extended Duration",
+              "reference": "B105",
+              "local_notes": "3x duration",
+              "cost_adj": "20%"
+            },
+            {
+              "id": "mvUh9yCHaCHJ6q2td",
+              "name": "Link",
+              "reference": "B106",
+              "cost_adj": "10%"
+            },
+            {
+              "id": "mPe79QjA0wumE2p62",
+              "name": "Resistible",
+              "reference": "B115,P105",
+              "local_notes": "HT + (level - 6) to resist",
+              "cost_adj": "-5%",
+              "levels": 8
+            },
+            {
+              "id": "m0mX8P4TOk0SS_Hhi",
+              "name": "Respiratory Agent",
+              "reference": "B108",
+              "cost_adj": "50%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TDtREh3nUxlvj-1k4",
+      "name": "Taking the Narrow Passage",
+      "reference": "TCEP31",
+      "tags": [
+        "Ability",
+        "Internal",
+        "Water"
+      ],
+      "container_type": "meta_trait",
+      "children": [
+        {
+          "id": "tJ8dlpN5Au2iaUJED",
+          "name": "Flexible",
+          "reference": "TCEP31",
+          "prereqs": {
+            "type": "prereq_list",
+            "all": false,
+            "prereqs": [
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Water)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "External Only"
+                }
+              },
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Elemental)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "External Only"
+                }
+              }
+            ]
+          },
+          "modifiers": [
+            {
+              "id": "m17idoKSc7GdxoH0Q",
+              "name": "Flexibility",
+              "reference": "B56",
+              "local_notes": "Double-jointed",
+              "cost_adj": "15"
+            },
+            {
+              "id": "mG8i35W1GmnrNdgDA",
+              "name": "Accessibility",
+              "reference": "TCEP17",
+              "local_notes": "While conscious",
+              "cost_adj": "-5%"
+            },
+            {
+              "id": "mu4nh3a9BlinWkQHb",
+              "name": "Accessibility",
+              "reference": "B110",
+              "local_notes": "Only to fit through narrow spaces",
+              "cost_adj": "-20%"
+            },
+            {
+              "id": "mgnSt_-P9mFUztbl1",
+              "name": "Chi",
+              "reference": "TCEP9,P26",
+              "cost_adj": "-10%"
+            },
+            {
+              "id": "me1aTnxUS5ePMWZ9Z",
+              "name": "Link",
+              "reference": "B106",
+              "cost_adj": "20%"
+            }
+          ],
+          "features": [
+            {
+              "type": "conditional_modifier",
+              "situation": "to Escape rolls",
+              "amount": 5
+            }
+          ]
+        },
+        {
+          "id": "tdo8EgQ6HG5CZYrH7",
+          "name": "Stretchy",
+          "reference": "TCEP31",
+          "prereqs": {
+            "type": "prereq_list",
+            "all": false,
+            "prereqs": [
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Water)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "External Only"
+                }
+              },
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Elemental)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "External Only"
+                }
+              }
+            ]
+          },
+          "modifiers": [
+            {
+              "id": "mQ-nKyrKujip8a9WI",
+              "name": "Stretching 1",
+              "reference": "B88",
+              "cost_adj": "6"
+            },
+            {
+              "id": "mqIbB6_vLktFncFVk",
+              "name": "Accessibility",
+              "reference": "B110",
+              "local_notes": "Only to fit through narrow spaces",
+              "cost_adj": "-20%"
+            },
+            {
+              "id": "ms-M6LO2k1QjfduZP",
+              "name": "Chi",
+              "reference": "TCEP9,P26",
+              "cost_adj": "-10%"
+            },
+            {
+              "id": "mOBHnAY25FZUdVUlT",
+              "name": "Link",
+              "reference": "B106",
+              "cost_adj": "10%"
+            }
+          ],
+          "features": [
+            {
+              "type": "conditional_modifier",
+              "situation": "to Escape rolls",
+              "amount": 5
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

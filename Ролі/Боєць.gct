@@ -1,0 +1,158 @@
+{
+  "file_type": "template",
+  "version": 5,
+  "id": "B9QRRwnxnsDHHDEjN",
+  "traits": [
+    {
+      "id": "TkNIsu4TN3dlQqhJ5",
+      "name": "Боєць",
+      "local_notes": "Роль «Боєць», 20 очок: той, хто ставить крапку в розмові. Тримає прохід, лякає, бере живим.\n\nРоль — це ремесло, за яке тобі платять. Хто ти такий — каже архетип (папка «Архетипи/Боєць», 70 очок і вади на −20): фішка, вибір, вади, стартовий набір. Звідки ти — походження (папка «Походження», 10 очок).\n\nНа справі. У Дайко-Даверку бійка коштує дорожче за слова: рана гоїться тижнями, костоправ бере совранами, а труп у провулку — це вже справа для варти дому. Тому спершу лякай: Intimidation замість кидка реакції (К 359) часто закінчує бій, не почавши. Combat Reflexes — ти не завмираєш, коли з-за рогу вилітає ніж. Tactics — хто де стоїть і звідки прийде підмога. У бою обирай маневр, а не «б'ю»: фінт (К 365), удар у вразливе місце (К 398), відступ дає +3 до захисту (К 377).",
+      "children": [
+        {
+          "id": "tgOFok1pumirNjcTL",
+          "name": "Combat Reflexes",
+          "reference": "B43",
+          "local_notes": "Не завмирає від раптовості, +1 до захистів, +2 до Fast-Draw (Х 43).",
+          "tags": [
+            "Advantage",
+            "Mental"
+          ],
+          "prereqs": {
+            "type": "prereq_list",
+            "all": true,
+            "prereqs": [
+              {
+                "type": "trait_prereq",
+                "has": false,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Enhanced Time Sense"
+                }
+              }
+            ]
+          },
+          "base_points": 15,
+          "features": [
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "starts_with",
+                "qualifier": "fast-draw"
+              },
+              "amount": 1
+            },
+            {
+              "type": "attribute_bonus",
+              "attribute": "dodge",
+              "amount": 1
+            },
+            {
+              "type": "attribute_bonus",
+              "attribute": "parry",
+              "amount": 1
+            },
+            {
+              "type": "attribute_bonus",
+              "attribute": "block",
+              "amount": 1
+            },
+            {
+              "type": "attribute_bonus",
+              "attribute": "fright_check",
+              "amount": 2
+            },
+            {
+              "type": "conditional_modifier",
+              "situation": "on all IQ rolls to wake up or to recover from surprise or mental stun",
+              "amount": 6
+            },
+            {
+              "type": "conditional_modifier",
+              "situation": "to initiative rolls for your side (+2 if you are the leader)",
+              "amount": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "SSzLMVuF9SjVKqt5Y",
+      "name": "Боєць",
+      "local_notes": "Боєць",
+      "children": [
+        {
+          "id": "sz2v5cMfFziXADFWI",
+          "name": "Intimidation",
+          "reference": "B202",
+          "tags": [
+            "Criminal",
+            "Police",
+            "Social",
+            "Street"
+          ],
+          "difficulty": "will/a",
+          "defaults": [
+            {
+              "type": "will",
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Acting"
+              },
+              "modifier": -3
+            }
+          ],
+          "points": 2,
+          "local_notes": "Залякати замість кидка реакції (К 359)."
+        },
+        {
+          "id": "sqtLmRu0-WG5EBh9Q",
+          "name": "Tactics",
+          "reference": "B224,MA60",
+          "tags": [
+            "Military",
+            "Police"
+          ],
+          "difficulty": "iq/h",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -6
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Strategy"
+              },
+              "modifier": -6
+            }
+          ],
+          "points": 2,
+          "local_notes": "Обрати позицію, засідку, хто де стоїть."
+        },
+        {
+          "id": "s3EhsZtP4CdBtFKeO",
+          "name": "Fast-Draw",
+          "reference": "B194,MA56",
+          "tags": [
+            "Combat",
+            "Ranged Combat",
+            "Weapon"
+          ],
+          "specialization": "Основна зброя",
+          "difficulty": "dx/e",
+          "points": 1,
+          "local_notes": "Вихопити основну зброю миттєво.",
+          "defaults": []
+        }
+      ]
+    }
+  ]
+}

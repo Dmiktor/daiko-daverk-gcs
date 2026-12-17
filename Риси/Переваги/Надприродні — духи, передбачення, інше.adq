@@ -1,0 +1,4270 @@
+{
+  "file_type": "trait_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "t0-gW6vpkAg-r6qli",
+      "name": "Awe",
+      "reference": "P84",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "mOt-4UhZSCkrX4Vpf",
+          "name": "Always On",
+          "reference": "B93",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "maeFbic7L3P9qaw5C",
+          "name": "Active",
+          "reference": "P84",
+          "disabled": true
+        },
+        {
+          "id": "mKwh5MhC-1XXOXRVD",
+          "name": "Presence",
+          "reference": "P84",
+          "cost_adj": "25%",
+          "disabled": true
+        }
+      ],
+      "base_points": 30,
+      "points_per_level": 10,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tQv-5Fd3HEcf-cSLr",
+      "name": "Channeling",
+      "reference": "B41,P43",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "m5d0EtQvfjQUJ_Lmj",
+          "name": "Aware",
+          "reference": "P43",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mr33StBpaCJpbnBYd",
+          "name": "Specialized",
+          "reference": "P44",
+          "local_notes": "@Type@",
+          "cost_adj": "-50%",
+          "disabled": true
+        }
+      ],
+      "base_points": 10
+    },
+    {
+      "id": "tl2LEMdenI0gnG-nP",
+      "name": "Clairsentience",
+      "reference": "B42,P44,PSI13",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "m6Z45AsDTPPO4bYWu",
+          "name": "Clairaudience",
+          "cost_adj": "-30%",
+          "disabled": true
+        },
+        {
+          "id": "mxZXZvWp3wOKjncqr",
+          "name": "Clairosmia",
+          "cost_adj": "-60%",
+          "disabled": true
+        },
+        {
+          "id": "mmWWBgd72U0pXlXgF",
+          "name": "Clairvoyance",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mil8i-SOwFwk75w0y",
+          "name": "Visible",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "moosMWRySRkxIut-c",
+          "name": "Aware",
+          "reference": "P44",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mkVYzlNCO3rXSQfJ2",
+          "name": "Projection",
+          "reference": "P43",
+          "local_notes": "Only affects insubstantial world",
+          "disabled": true
+        },
+        {
+          "id": "mMfLW-lOD6Dqmibe2",
+          "name": "Projection",
+          "reference": "P44",
+          "local_notes": "Can use abilities on material world",
+          "cost_adj": "140%",
+          "disabled": true
+        },
+        {
+          "id": "m9GuTnqroNgjEa4J-",
+          "name": "Second Nature",
+          "reference": "P44",
+          "cost_adj": "70%",
+          "disabled": true
+        },
+        {
+          "id": "mrHhko38B8bvindh0",
+          "name": "Fixed Range",
+          "reference": "PSI13",
+          "cost_adj": "-5%",
+          "disabled": true
+        },
+        {
+          "id": "mAh9P2GXqr49YX_Gb",
+          "name": "Normal Sight",
+          "reference": "PSI13",
+          "cost_adj": "-20%",
+          "disabled": true
+        }
+      ],
+      "base_points": 50
+    },
+    {
+      "id": "tDoElOsWFwfNjlVbs",
+      "name": "Confusion",
+      "reference": "P84",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "mTxyA3v7yWAYXQ5rF",
+          "name": "Always On",
+          "reference": "B93",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "my4eUU73DvFsyJ4ui",
+          "name": "Active",
+          "reference": "P84",
+          "disabled": true
+        },
+        {
+          "id": "m3DVfHxK5esA-yFAz",
+          "name": "Presence",
+          "reference": "P84",
+          "cost_adj": "25%",
+          "disabled": true
+        }
+      ],
+      "base_points": 30,
+      "points_per_level": 10,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tbipEIv_evr2Vnj7h",
+      "name": "Contingency Casting",
+      "reference": "DFA20",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "points_per_level": 14,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tIvmwsF8w5CWWdYEE",
+      "name": "Destiny (@Advantage@)",
+      "reference": "B132",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "mVJctmm2dzs6S9Fhp",
+          "name": "Minor",
+          "reference": "B132",
+          "cost_adj": "5",
+          "disabled": true
+        },
+        {
+          "id": "mb2attzvA-Zh6qduc",
+          "name": "Major",
+          "reference": "B132",
+          "cost_adj": "10",
+          "disabled": true
+        },
+        {
+          "id": "m3UKXQhocV1eK-VLZ",
+          "name": "Great",
+          "reference": "B132",
+          "cost_adj": "15",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "t4Rjrdem-r6H91N6g",
+      "name": "Forest Guardian",
+      "reference": "DFA44, PU3:10, DF3:7, FFE18",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental",
+        "Supernatural",
+        "Talent"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "ends_with",
+              "qualifier": "Elf"
+            }
+          }
+        ]
+      },
+      "points_per_level": 5,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from druids, Faeries, and bunnies",
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Bow"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Camouflage"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Fast-Draw"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Arrow"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Stealth"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Woodlands"
+          },
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tNLa8FMM_fmKhzERM",
+      "name": "Heroic Feats of @One of Strength, Dexterity, or Health@",
+      "reference": "B41",
+      "local_notes": "Once per game session, you may add 1d to @One of Strength, Dexterity, or Health@, which lasts 3d seconds",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "base_points": 10
+    },
+    {
+      "id": "tmBWsQFGP9HcB7u56",
+      "name": "Heroic Grace",
+      "reference": "DFA26",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "points_per_level": 9,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "t5HXYTUbkTSatziFG",
+      "name": "Heroic Might",
+      "reference": "DFA26",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "points_per_level": 9,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "teat_dbayGkcUlqoG",
+      "name": "Heroic Vitality",
+      "reference": "DFA26",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "points_per_level": 9,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "teL-RQDF-8yyyiJN0",
+      "name": "Higher Purpose (\"Medic!\")",
+      "reference": "ACT1:18",
+      "local_notes": "+1 to all rolls made to heal someone, or get to them.",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "base_points": 5
+    },
+    {
+      "id": "tsg_g_l7kQqQ0kcp-",
+      "name": "Higher Purpose (Deliver the Package)",
+      "reference": "ACT1:18",
+      "local_notes": "+1 to all rolls made to ferry any important cargo or passenger.",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "base_points": 5
+    },
+    {
+      "id": "tdKlQzmMe41VYshtr",
+      "name": "Illuminated",
+      "reference": "B60",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "base_points": 15
+    },
+    {
+      "id": "thxFl_nqWXPao2JBI",
+      "name": "Imbue",
+      "reference": "PU1:4",
+      "tags": [
+        "Imbue",
+        "Mental",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "MrXltVyMpps1pZzEl",
+          "name": "Cost Adjuster",
+          "local_notes": "This modifier ensures proper point cost scaling: Please ignore it!",
+          "choice": {
+            "type": "count",
+            "qualifier": {
+              "compare": "is",
+              "qualifier": 1
+            }
+          },
+          "children": [
+            {
+              "id": "mmRGNdPY-ooAYYzTU",
+              "name": "Level",
+              "cost_adj": "+5",
+              "use_level_from_trait": true,
+              "affects": "levels_only"
+            }
+          ]
+        },
+        {
+          "id": "MGsL7y0z-11HSbry0",
+          "name": "Limited Skill Access",
+          "reference": "PU1:4",
+          "choice": {
+            "type": "count",
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": 1
+            }
+          },
+          "children": [
+            {
+              "id": "mcF5fhrib00XX8o0P",
+              "name": "Only One Skill",
+              "reference": "PU1:4",
+              "cost_adj": "-80%",
+              "disabled": true
+            },
+            {
+              "id": "mGoUhRy5HE61bSCHZ",
+              "name": "Only Two Skills",
+              "reference": "PU1:4",
+              "cost_adj": "-60%",
+              "disabled": true
+            },
+            {
+              "id": "mlPa_G9HCUrGIRMWc",
+              "name": "Only Three Skills",
+              "reference": "PU1:4",
+              "cost_adj": "-40%",
+              "disabled": true
+            },
+            {
+              "id": "mv9048x0iMbSQTqt3",
+              "name": "Only Four Skills",
+              "reference": "PU1:4",
+              "cost_adj": "-20%",
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "base_points": 10,
+      "points_per_level": -5,
+      "max_levels": "3",
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tr1sAro-1qxpQ1EzQ",
+      "name": "Imbue Talent",
+      "reference": "PU1:17",
+      "tags": [
+        "Enhancement",
+        "Imbue",
+        "Mental",
+        "Supernatural",
+        "Transformation"
+      ],
+      "points_per_level": 10,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "tags": {
+            "compare": "is",
+            "qualifier": "Imbue"
+          },
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tJWMo70UzoYDY9tsG",
+      "name": "Jumper (@World/Time/Spirit@)",
+      "reference": "B64,P57,PSI15,DF9:5",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "nameables": {
+        "World/Time/Spirit": {
+          "label": "World/Time/Spirit",
+          "options": [
+            "World",
+            "Time",
+            "Spirit"
+          ]
+        }
+      },
+      "modifiers": [
+        {
+          "id": "mR6dQeV5As6TwgJgp",
+          "name": "Extra Carrying Capacity",
+          "reference": "B64",
+          "local_notes": "Up to Light Encumbrance",
+          "cost_adj": "10%",
+          "disabled": true
+        },
+        {
+          "id": "mM8YEc8fbYdEgj3-W",
+          "name": "Extra Carrying Capacity",
+          "reference": "B64",
+          "local_notes": "Up to Medium Encumbrance",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "mMRi4CYh91DqKBYZc",
+          "name": "Extra Carrying Capacity",
+          "reference": "B64",
+          "local_notes": "Up to Heavy Encumbrance",
+          "cost_adj": "30%",
+          "disabled": true
+        },
+        {
+          "id": "mY_PbnDIwM4M_h5Hl",
+          "name": "Extra Carrying Capacity",
+          "reference": "B64",
+          "local_notes": "Up to Extra-Heavy Encumbrance",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "m27vmplknqVFJ5sHG",
+          "name": "New Worlds",
+          "reference": "B64",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mA0lk6_vPbFYCKoeb",
+          "name": "Omni-Jump",
+          "reference": "B64",
+          "cost_adj": "10%",
+          "disabled": true
+        },
+        {
+          "id": "mMLW65diFpTSwuslm",
+          "name": "Tracking",
+          "reference": "B64",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "m6l31Fx9xbHD5TweQ",
+          "name": "Tunnel",
+          "reference": "B64",
+          "cost_adj": "40%",
+          "disabled": true
+        },
+        {
+          "id": "mLCraEe_s9O8P_Iu2",
+          "name": "Warp Jump",
+          "reference": "B64",
+          "cost_adj": "10%",
+          "disabled": true
+        },
+        {
+          "id": "mXHX-UuYm7B_tyE97",
+          "name": "Cannot Escort",
+          "reference": "B64",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mw2hzOqR8o_iuHsVG",
+          "name": "Cannot Follow",
+          "reference": "B64",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "miwKF866_zmxHsEbK",
+          "name": "Drift",
+          "reference": "B64",
+          "cost_adj": "-15%",
+          "disabled": true
+        },
+        {
+          "id": "mO26QXIW5SX6-lnd1",
+          "name": "Limited Jump",
+          "reference": "B64",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mVIa8WHlwhrBa_Syp",
+          "name": "Maximum Range",
+          "reference": "B64",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mJwRIFHES13YqAqT7",
+          "name": "Naked",
+          "reference": "B65",
+          "cost_adj": "-30%",
+          "disabled": true
+        },
+        {
+          "id": "mxuIayylhiwkpmGUw",
+          "name": "Stunned",
+          "reference": "B65",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "muRs8mf8qY7hUGyXn",
+          "name": "Interplanar",
+          "reference": "P57",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mRVDNLTPFvvzBrMFM",
+          "name": "Interplanar Only",
+          "reference": "P57",
+          "disabled": true
+        },
+        {
+          "id": "mPM2J4mmGvOyjoHVz",
+          "name": "Reliable",
+          "reference": "P57",
+          "cost_adj": "5%",
+          "levels": 1,
+          "disabled": true
+        },
+        {
+          "id": "mvYVw5j9vYIWOatj5",
+          "name": "Limited Access",
+          "reference": "P57",
+          "local_notes": "@Worlds@",
+          "disabled": true
+        },
+        {
+          "id": "m6AIhBzg6rm54Cdkc",
+          "name": "Projection",
+          "reference": "P58",
+          "local_notes": "Can't Affect",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mluuuYl345PBFTGxI",
+          "name": "Projection",
+          "reference": "P58",
+          "local_notes": "Can Affect",
+          "disabled": true
+        },
+        {
+          "id": "mznps5wegZrK7bEev",
+          "name": "Projection",
+          "reference": "P58",
+          "local_notes": "Physical",
+          "cost_adj": "-25%",
+          "disabled": true
+        },
+        {
+          "id": "mUPwFC9jZL00WnPrh",
+          "name": "Special Movement",
+          "reference": "P58",
+          "local_notes": "@Movement@",
+          "disabled": true
+        },
+        {
+          "id": "mBSdG-jkHwBXh6bLi",
+          "name": "Special Portal, @Portal@",
+          "reference": "P58",
+          "local_notes": "1 level per % limitation, higher levels for rarer portals",
+          "cost_adj": "-1%",
+          "hide_notes": true,
+          "levels": 1,
+          "disabled": true
+        },
+        {
+          "id": "mlR3pTcggqvnKLKNN",
+          "name": "Faster Concentration",
+          "reference": "PSI15",
+          "cost_adj": "5%",
+          "levels": 1,
+          "disabled": true
+        },
+        {
+          "id": "maSfBafMzYbUtsE_M",
+          "name": "Improved",
+          "reference": "PSI15",
+          "cost_adj": "10%",
+          "disabled": true
+        }
+      ],
+      "base_points": 100
+    },
+    {
+      "id": "tmni_RJ2H03TmB08s",
+      "name": "Medium",
+      "reference": "B68,P59",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "mDbk_o4GOaaf1vQm5",
+          "name": "Manifestation",
+          "reference": "P60",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mw8l7dnqhKJAKc8XX",
+          "name": "Universal",
+          "reference": "P60",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mss9MBlx6bm6hLIWm",
+          "name": "Visual",
+          "reference": "P60",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "m4TOW_tUUdfkaqHCp",
+          "name": "Specialized",
+          "reference": "P60",
+          "local_notes": "@Class of Spirits@",
+          "cost_adj": "-50%",
+          "disabled": true
+        }
+      ],
+      "base_points": 10
+    },
+    {
+      "id": "t6eczoxk5_aMNR-PH",
+      "name": "Mindlink",
+      "reference": "B70",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "mzf4ucoHlMN01IVKY",
+          "name": "Single person",
+          "reference": "B70",
+          "local_notes": "@Who@",
+          "cost_adj": "5",
+          "disabled": true
+        },
+        {
+          "id": "moM2D5yfy3vZcbmLs",
+          "name": "2-9 people",
+          "reference": "B70",
+          "local_notes": "@Who@",
+          "cost_adj": "10",
+          "disabled": true
+        },
+        {
+          "id": "mcQOc7kgstCCj8YBB",
+          "name": "10-99 people",
+          "reference": "B70",
+          "local_notes": "@Who@",
+          "cost_adj": "20",
+          "disabled": true
+        },
+        {
+          "id": "ma8Xy8pE8j6qhK1YM",
+          "name": "100-999 people",
+          "reference": "B70",
+          "local_notes": "@Who@",
+          "cost_adj": "30",
+          "disabled": true
+        },
+        {
+          "id": "mgXjrliYQkiiK2b_a",
+          "name": "1000-9999 people",
+          "reference": "B70",
+          "local_notes": "@Who@",
+          "cost_adj": "40",
+          "disabled": true
+        },
+        {
+          "id": "mgx6Yase5YHKis8bK",
+          "name": "10000-99999 people",
+          "reference": "B70",
+          "local_notes": "@Who@",
+          "cost_adj": "50",
+          "disabled": true
+        },
+        {
+          "id": "mCrjikkfRVIdUzKw1",
+          "name": "Broadcast",
+          "reference": "B91",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "m0OLxHbWYllXKsEnd",
+          "name": "Cybernetic",
+          "reference": "B69",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mxuZE_HPK6dGmgaSt",
+          "name": "Sensory",
+          "reference": "B69",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "mvoWT3Z4cRrCupz-a",
+          "name": "Universal",
+          "reference": "B69",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "m03cyVitL81sGfsXT",
+          "name": "Video",
+          "reference": "B91",
+          "cost_adj": "40%",
+          "disabled": true
+        },
+        {
+          "id": "mZti_fBLDJchYB0xH",
+          "name": "Cybernetic Only",
+          "reference": "B70",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mktgBg_SeNNeNshQe",
+          "name": "Racial",
+          "reference": "B70",
+          "local_notes": "@Race@",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mfZ-TPyaSsHY4AtON",
+          "name": "Sensory Only",
+          "reference": "B70",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mXEcAM33nOMbw-d3z",
+          "name": "Telecommunication",
+          "reference": "B70",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mJ9pACUUFBgbZgFhM",
+          "name": "Vague",
+          "reference": "B91",
+          "cost_adj": "-50%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "t8l0Tiu5aOyPjUhX2",
+      "name": "Oracle",
+      "reference": "B72,P65",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "m4naTmD3TZ6qtVw2Z",
+          "name": "Inspired",
+          "reference": "P65",
+          "cost_adj": "100%",
+          "disabled": true
+        }
+      ],
+      "base_points": 15
+    },
+    {
+      "id": "tt1YUUMR07XWBbV2L",
+      "name": "Precognition",
+      "reference": "B77,P68,PSI16",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "mIKQ-mOCZZCbtVK65",
+          "name": "Can't See Own Death",
+          "reference": "B77",
+          "cost_adj": "-60%",
+          "disabled": true
+        },
+        {
+          "id": "mnkP-Dx5sRyFrHEvj",
+          "name": "One Event",
+          "reference": "B77",
+          "local_notes": "@Event Type@",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "m6WvpgZ64GYRG4ewd",
+          "name": "Directed",
+          "reference": "P68",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mBiSMY0ZC8uJOrtVs",
+          "name": "Active Only",
+          "reference": "P69",
+          "cost_adj": "-60%",
+          "disabled": true
+        },
+        {
+          "id": "mZm5bzwrT3xvhAdud",
+          "name": "Passive Only",
+          "reference": "P69",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mb07QGMntf0pF__19",
+          "name": "Dreaming",
+          "reference": "PSI16",
+          "cost_adj": "-70%",
+          "disabled": true
+        },
+        {
+          "id": "mAJSWpn4abHdRNSJk",
+          "name": "Dreaming",
+          "reference": "PSI16",
+          "local_notes": "Combined with Active Only or Can't See Own Death",
+          "cost_adj": "-20%",
+          "disabled": true
+        }
+      ],
+      "base_points": 25
+    },
+    {
+      "id": "tEtWKbOI7dqR7wbib",
+      "name": "Prophetic Dreams",
+      "reference": "MH1:23",
+      "local_notes": "Precognition (Only while dreaming -70%; Passive Only -20%)",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "base_points": 5
+    },
+    {
+      "id": "tVnB_eDVOhn6GK4TA",
+      "name": "Psychometry",
+      "reference": "B78,P69,PSI17",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "mzmzVfl71_gfE2F-d",
+          "name": "Directed",
+          "reference": "P69",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "m0qDCVzu32HTgNMc8",
+          "name": "Immersive",
+          "reference": "P69",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mBMdM247C1tqxdRv_",
+          "name": "Sensitive",
+          "reference": "P69",
+          "cost_adj": "30%",
+          "disabled": true
+        },
+        {
+          "id": "mxl4Je0HrqgVDLsmF",
+          "name": "Active Only",
+          "reference": "P69",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "m8vQ9uisL5DW6DTxk",
+          "name": "Hypersensory",
+          "reference": "P69",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "maItUzOS24gtOzjPE",
+          "name": "Mundane",
+          "reference": "P69",
+          "cost_adj": "-30%",
+          "disabled": true
+        },
+        {
+          "id": "mTHmbqiKtG80KRlJS",
+          "name": "Passive Only",
+          "reference": "P69",
+          "cost_adj": "-60%",
+          "disabled": true
+        },
+        {
+          "id": "mB0lg4UGN8muE-eFn",
+          "name": "Visions",
+          "reference": "PSI17",
+          "cost_adj": "50%",
+          "disabled": true
+        }
+      ],
+      "base_points": 20
+    },
+    {
+      "id": "tGN98HGrQ9jmFHwFj",
+      "name": "Reawakened",
+      "reference": "B80",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "base_points": 10
+    },
+    {
+      "id": "t3qDUpNbtLaujaKd1",
+      "name": "Resist Evil",
+      "reference": "DFA27",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "points_per_level": 1,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tzdEAt9_G4PK2jIRr",
+      "name": "Resist Good",
+      "reference": "DFM11",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Supernatural"
+      ],
+      "points_per_level": 2,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "t-VwHwKsd7UHfaWL2",
+      "name": "Snatcher",
+      "reference": "B86,P76",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "m3ZuxXcOYm1DCwq6h",
+          "name": "Permanent",
+          "reference": "B86",
+          "cost_adj": "300%",
+          "disabled": true
+        },
+        {
+          "id": "mMpFZrmhiR1W8Axh6",
+          "name": "Less Weight",
+          "reference": "B86",
+          "local_notes": "3 lbs",
+          "cost_adj": "-5%",
+          "disabled": true
+        },
+        {
+          "id": "mhpy0yPyFAo9up-9P",
+          "name": "Less Weight",
+          "reference": "B86",
+          "local_notes": "2 lbs",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mvmR42zQneHnkWwRo",
+          "name": "Less Weight",
+          "reference": "B86",
+          "local_notes": "1 lb",
+          "cost_adj": "-15%",
+          "disabled": true
+        },
+        {
+          "id": "m5Ys5m6e-87-CZyVL",
+          "name": "Less Weight",
+          "reference": "B86",
+          "local_notes": "4 oz",
+          "cost_adj": "-25%",
+          "disabled": true
+        },
+        {
+          "id": "m2bTRjnSG2WNWOzpU",
+          "name": "Less Weight",
+          "reference": "B86",
+          "local_notes": "1 oz",
+          "cost_adj": "-30%",
+          "disabled": true
+        },
+        {
+          "id": "mzvbzlPYRSA_epmUt",
+          "name": "Specialized",
+          "reference": "B86",
+          "local_notes": "Only metal",
+          "cost_adj": "-5%",
+          "disabled": true
+        },
+        {
+          "id": "mZrfMq_TTsPaxmdF3",
+          "name": "Specialized",
+          "reference": "B86",
+          "local_notes": "Only money",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mQTcE06j7I8Z9eOx-",
+          "name": "Specialized",
+          "reference": "B86",
+          "local_notes": "Only weapons",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mTpz1iDFVjlojT5I8",
+          "name": "Specialized",
+          "reference": "B86",
+          "local_notes": "Only information",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mAIHLJ0c8d2K7tqa_",
+          "name": "Specialized",
+          "reference": "B86",
+          "local_notes": "No metal",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "m-zQPTAcD61vEjNHc",
+          "name": "Specialized",
+          "reference": "B86",
+          "local_notes": "Only @Color@ things",
+          "cost_adj": "-25%",
+          "disabled": true
+        },
+        {
+          "id": "mJLurcQ-mAtrAXci1",
+          "name": "Stunning",
+          "reference": "B86",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mU3jgzALhgPpQFvc7",
+          "name": "Unpredictable",
+          "reference": "B86",
+          "cost_adj": "-25%",
+          "disabled": true
+        },
+        {
+          "id": "m_-pcbmxomnNRMti6",
+          "name": "Creation",
+          "reference": "P76",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "m84S5E0ou6R0l07PA",
+          "name": "Large Items",
+          "reference": "P76",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "m5rxDXbzjcMr5EZlw",
+          "name": "More Weight",
+          "reference": "P77",
+          "cost_adj": "5%",
+          "levels": 1,
+          "disabled": true
+        },
+        {
+          "id": "mJU-NYmJp0tBUzqLO",
+          "name": "Recall",
+          "reference": "P77",
+          "cost_adj": "-25%",
+          "disabled": true
+        }
+      ],
+      "base_points": 80
+    },
+    {
+      "id": "thC8-IwK8G6VqFTuQ",
+      "name": "Song of Terror",
+      "reference": "DFA18",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "base_points": 21
+    },
+    {
+      "id": "tcTWsNOJwLkNQ1naA",
+      "name": "Special Rapport (@Person@)",
+      "reference": "B88,P77",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "mAu6dee95eKMWMqgc",
+          "name": "One Way",
+          "reference": "P77",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "mxYvLGZrJfVQTqCx4",
+          "name": "Transferable",
+          "reference": "P78",
+          "local_notes": "Own Race",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "moz0MN9hWoGahZS3D",
+          "name": "Transferable",
+          "reference": "P78",
+          "local_notes": "Living Being",
+          "cost_adj": "150%",
+          "disabled": true
+        },
+        {
+          "id": "m68KqhvMfzWOxJtcb",
+          "name": "Transferable",
+          "reference": "P78",
+          "local_notes": "Digital Minds",
+          "cost_adj": "150%",
+          "disabled": true
+        },
+        {
+          "id": "mpMuELZGwQlzGo8kg",
+          "name": "Transferable",
+          "reference": "P78",
+          "local_notes": "Any Sapient mind",
+          "cost_adj": "250%",
+          "disabled": true
+        },
+        {
+          "id": "mTfrjkWRuPlOlf0XQ",
+          "name": "Must be Willing or Helpless",
+          "reference": "P78",
+          "cost_adj": "-50%",
+          "disabled": true
+        }
+      ],
+      "base_points": 5
+    },
+    {
+      "id": "tBZBeP-5goM5gLORI",
+      "name": "Spirit Advisor",
+      "reference": "MYST112",
+      "tags": [
+        "Advantage",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "mU5dthZoQnmWmkgJh",
+          "name": "Appears constantly",
+          "reference": "B36",
+          "local_notes": "No roll required",
+          "cost_adj": "x4",
+          "disabled": true
+        },
+        {
+          "id": "m-atDrzPEKLxRAWrT",
+          "name": "Appears almost all the time",
+          "reference": "B36",
+          "local_notes": "15-",
+          "cost_adj": "x3",
+          "disabled": true
+        },
+        {
+          "id": "mG_V7U3fpTvwRDQNN",
+          "name": "Appears quite often",
+          "reference": "B36",
+          "local_notes": "12-",
+          "cost_adj": "x2",
+          "disabled": true
+        },
+        {
+          "id": "mLb-DSlDScKhlfOwM",
+          "name": "Appears fairly often",
+          "reference": "B36",
+          "local_notes": "9-",
+          "cost_adj": "x1",
+          "disabled": true
+        },
+        {
+          "id": "mZ1MccahLPOeIdpzL",
+          "name": "Appears quite rarely",
+          "reference": "B36",
+          "local_notes": "6-",
+          "cost_adj": "x0.5",
+          "disabled": true
+        }
+      ],
+      "base_points": 10
+    },
+    {
+      "id": "thaiWsCttQ_Z7Ij2v",
+      "name": "Static (@Source@)",
+      "reference": "P98,PSI17",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "m-DWX3ITtCgkHd9jG",
+          "name": "Area Effect",
+          "reference": "P98",
+          "cost_adj": "50%",
+          "levels": 1,
+          "disabled": true
+        },
+        {
+          "id": "mo_9WsA8A-1zVSfOu",
+          "name": "Switchable",
+          "reference": "P98",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mSUc27MPuXU3C92-7",
+          "name": "Resistible",
+          "reference": "P98",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mbYeeJ4Lpem2R_atg",
+          "name": "Discriminatory",
+          "reference": "P98",
+          "cost_adj": "150%",
+          "disabled": true
+        },
+        {
+          "id": "muE4mS4zEBaz-4o2R",
+          "name": "Tiring",
+          "reference": "PSI17",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "meqTbpU4OAcnINPwL",
+          "name": "One Power",
+          "reference": "PSI17",
+          "cost_adj": "-50%",
+          "disabled": true
+        }
+      ],
+      "base_points": 30
+    },
+    {
+      "id": "tAG2cYgTcn9fcZmK8",
+      "name": "Static (Psi)",
+      "reference": "B78",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "mVtlcutpedtoTB4_5",
+          "name": "Area Effect",
+          "reference": "B78",
+          "cost_adj": "50%",
+          "levels": 1,
+          "disabled": true
+        },
+        {
+          "id": "ml2Y0WyqFX5OHIN-Q",
+          "name": "Switchable",
+          "reference": "B78",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mWJe0KWonYmDhl7kV",
+          "name": "Resistible",
+          "reference": "B78",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mYfHWn_1A1QdTqh9G",
+          "name": "Discriminatory",
+          "reference": "P98",
+          "cost_adj": "150%",
+          "disabled": true
+        },
+        {
+          "id": "mCgvtojq6LRn0ivPC",
+          "name": "Tiring",
+          "reference": "PSI17",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mnSleeq66j6Kd_iDF",
+          "name": "One Power",
+          "reference": "PSI17",
+          "cost_adj": "-50%",
+          "disabled": true
+        }
+      ],
+      "base_points": 30
+    },
+    {
+      "id": "tOSoLqoL8h33snOsh",
+      "name": "Super Luck",
+      "reference": "B89,P80",
+      "local_notes": "Dictate one die roll once per hour of play",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "mVhAIG9CtbRAC66RJ",
+          "name": "Aspected",
+          "reference": "B66",
+          "local_notes": "@Aspect@",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "maQ8D1W3IOu_IlFR6",
+          "name": "Defensive",
+          "reference": "B66",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mJLPaa6HgH0CQPCE_",
+          "name": "Wishing",
+          "reference": "P80",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mM6Fbe62ElMqVC3z3",
+          "name": "Alter Reality",
+          "reference": "P80",
+          "cost_adj": "75%",
+          "disabled": true
+        },
+        {
+          "id": "m5nLg2jLGl74qt2fD",
+          "name": "Wishing",
+          "reference": "P80",
+          "local_notes": "Aid Others Only",
+          "disabled": true
+        },
+        {
+          "id": "mklmhWKdIQjzhXnOJ",
+          "name": "Game Time",
+          "reference": "P108",
+          "local_notes": "Uses per game day equal to its maximum possible uses per real hour",
+          "disabled": true
+        }
+      ],
+      "base_points": 100
+    },
+    {
+      "id": "tt85WZFCvxRiDXxQw",
+      "name": "Supernatural Durability",
+      "reference": "B89",
+      "tags": [
+        "Advantage",
+        "Physical",
+        "Supernatural"
+      ],
+      "base_points": 150
+    },
+    {
+      "id": "tCukmBqdhEil-f9eH",
+      "name": "Talent (Beastmaster)",
+      "reference": "PU3:6",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural",
+        "Talent"
+      ],
+      "modifiers": [
+        {
+          "id": "mcT9DhItSQfwLemDR",
+          "name": "Alternative Cost",
+          "cost_adj": "2",
+          "affects": "levels_only",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 10,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Animal Handling"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Disguise"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Animals"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Falconry"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Flight"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Hidden Lore"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Lycanthropes"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Mimicry"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Animal Sounds"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Mimicry"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Bird Calls"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Mount"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Packing"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Riding"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Teamster"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Veterinary"
+          },
+          "amount": 1
+        },
+        {
+          "type": "reaction_bonus",
+          "situation": "From all animals.",
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tAkNJecuViqzfZvTN",
+      "name": "Talent (Chi Talent)",
+      "reference": "PU3:7",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural",
+        "Talent"
+      ],
+      "modifiers": [
+        {
+          "id": "m_F-Uw_JjN00BYiKF",
+          "name": "Alternative Cost",
+          "cost_adj": "5",
+          "affects": "levels_only",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 15,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Autohypnosis"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Blind Fighting"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Body Control"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Breaking Blow"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Breath Control"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Esoteric Medicine"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Flying Leap"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Immovable Stance"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Invisibility Art"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Kiai"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Light Walk"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Mental Strength"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Mind Block"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Parry Missile Weapons"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Power Blow"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Pressure Points"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Pressure Secrets"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Push"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Throwing Art"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Zen Archery"
+          },
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tI_oGfswKcwTJwLXe",
+      "name": "Talent (Close to Heaven)",
+      "reference": "PU3:8",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural",
+        "Talent"
+      ],
+      "modifiers": [
+        {
+          "id": "mI2-iy_47VRES9mD7",
+          "name": "Alternative Cost",
+          "cost_adj": "1",
+          "affects": "levels_only",
+          "disabled": true
+        },
+        {
+          "id": "MDhoZQmzpPBcGLK2-",
+          "name": "Benefits",
+          "children": [
+            {
+              "id": "mjm9vtNxQcpCmTC0E",
+              "name": "Reaction Bonus",
+              "use_level_from_trait": true,
+              "features": [
+                {
+                  "type": "reaction_bonus",
+                  "situation": "From any fellow “religious professional”.",
+                  "amount": 1,
+                  "per_level": true
+                }
+              ]
+            },
+            {
+              "id": "mgwpP2H9TA1hqYXJX",
+              "name": "Alternative Benefit",
+              "use_level_from_trait": true,
+              "features": [
+                {
+                  "type": "conditional_modifier",
+                  "situation": "IQ-4+Level to notice omens and blessed items",
+                  "amount": 1,
+                  "per_level": true
+                }
+              ],
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "points_per_level": 5,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Meditation"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Religious Ritual"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Theology"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Ritual Magic"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Religion@"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Symbol Drawing"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "@Religion@"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Exorcism"
+          },
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tgZYHRhH_XgMYP-xr",
+      "name": "Talent (Close to Hell)",
+      "reference": "PU3:8",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural",
+        "Talent"
+      ],
+      "modifiers": [
+        {
+          "id": "mYGxQQhZ_oi7ptw2u",
+          "name": "Alternative Cost",
+          "cost_adj": "1",
+          "affects": "levels_only",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 5,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Exorcism"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Hidden Lore"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Demons"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Occultism"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Psychology"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Demons"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Religious Ritual"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Theology"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "reaction_bonus",
+          "situation": "From demons.",
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tQljjh0mbNdHJglCK",
+      "name": "Talent (Close to the Earth)",
+      "reference": "PU3:8",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural",
+        "Talent"
+      ],
+      "modifiers": [
+        {
+          "id": "Mw0favKlWchpfT34s",
+          "name": "Benefits",
+          "children": [
+            {
+              "id": "mqXEqaIAgrq-3Ir2i",
+              "name": "Reaction Bonus",
+              "use_level_from_trait": true,
+              "features": [
+                {
+                  "type": "reaction_bonus",
+                  "situation": "From those who respect nature.",
+                  "amount": 1,
+                  "per_level": true
+                }
+              ]
+            },
+            {
+              "id": "mUkEN85QsYAfYxgcW",
+              "name": "Alternative Benefit",
+              "use_level_from_trait": true,
+              "features": [
+                {
+                  "type": "conditional_modifier",
+                  "situation": "IQ-4+Level to notice disturbances in nature",
+                  "amount": 1,
+                  "per_level": true
+                }
+              ],
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "points_per_level": 5,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Hidden Lore"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Elementals"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Naturalist"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Religious Ritual"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Theology"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Weather Sense"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Hidden Lore"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Faeries"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Hidden Lore"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Nature Spirits"
+          },
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tRdPK7ddohaXW4oHT",
+      "name": "Talent (Dungeon Artificer)",
+      "reference": "PU3:10",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural",
+        "Talent"
+      ],
+      "modifiers": [
+        {
+          "id": "mO1fPJohzcLnn50oI",
+          "name": "Alternative Cost",
+          "cost_adj": "1",
+          "affects": "levels_only",
+          "disabled": true
+        },
+        {
+          "id": "MdzkKCjRg_RGT39pR",
+          "name": "Benefits",
+          "children": [
+            {
+              "id": "mSusEUx-lCdVS0T4P",
+              "name": "Reaction Bonus",
+              "use_level_from_trait": true,
+              "features": [
+                {
+                  "type": "reaction_bonus",
+                  "situation": "From potential Buyers.",
+                  "amount": 1,
+                  "per_level": true
+                }
+              ]
+            },
+            {
+              "id": "mwYcaSqTYt_KNXT4s",
+              "name": "Alternative Benefit",
+              "use_level_from_trait": true,
+              "features": [
+                {
+                  "type": "conditional_modifier",
+                  "situation": "Roll appropriate skill to scrounge equipment for other covered skills and apply level against the penalty.  Shift rolls to avoid ill effects from mysterious artifacts by level in either direction.",
+                  "amount": 1,
+                  "per_level": true
+                }
+              ],
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "points_per_level": 5,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Alchemy"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "armoury"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Engineer"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Gadgets"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Fast-Draw"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Gadget"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Scrounging"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Traps"
+          },
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "ta0wXrhEanyH3IEm_",
+      "name": "Talent (Elder Gift)",
+      "reference": "PU3:10",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental",
+        "Supernatural",
+        "Talent"
+      ],
+      "points_per_level": 5,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Alchemy"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Hidden Lore"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Occultism"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Thaumatology"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "reaction_bonus",
+          "situation": "From elder Things.",
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "t3TfZrNTWwnNp6f1Q",
+      "name": "Talent (Forceful Chi)",
+      "reference": "MA47,PU3:7",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural",
+        "Talent"
+      ],
+      "modifiers": [
+        {
+          "id": "mUjLTdPRRTWBhU5Lg",
+          "name": "Reaction Bonus",
+          "local_notes": "Honourable opponents, Hard stylists, Lovers"
+        },
+        {
+          "id": "m1PZccz5_sNY5-hVn",
+          "name": "Alternate Benefit",
+          "local_notes": "Bonus to be heard or to Intimidation after using a covered skill",
+          "disabled": true
+        },
+        {
+          "id": "mPWVaWYcCLQdmWt4e",
+          "name": "Alternative Cost",
+          "cost_adj": "-1",
+          "affects": "levels_only",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 15,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Breaking Blow"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Erotic Art"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Flying Leap"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Hypnotic Hands"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Hypnotism"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Invisibility Art"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Kiai"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Power Blow"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Precognitive Parry"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Pressure Points"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Pressure Secrets"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Push"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Throwing Art"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Zen Archery"
+          },
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tiPbu8Poy7ge2yxRp",
+      "name": "Talent (Forest Guardian)",
+      "reference": "PU3:10, DF3:7, DFA44, FFE18",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental",
+        "Supernatural",
+        "Talent"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "ends_with",
+              "qualifier": "Elf"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "MovcE4Ln6-jhkXAXS",
+          "name": "Benefits",
+          "children": [
+            {
+              "id": "mQrLeK0GC6VRU8PDA",
+              "name": "Reaction Bonus",
+              "use_level_from_trait": true,
+              "features": [
+                {
+                  "type": "reaction_bonus",
+                  "situation": "From druids, Faeries, and bunnies.",
+                  "amount": 1,
+                  "per_level": true
+                }
+              ]
+            },
+            {
+              "id": "m9ux4Orpb-MhwY3HF",
+              "name": "Alternative Benefit",
+              "use_level_from_trait": true,
+              "features": [
+                {
+                  "type": "conditional_modifier",
+                  "situation": "Bonus to notice intruders, etc in woodland where you've lived from 6-level months.",
+                  "amount": 1,
+                  "per_level": true
+                }
+              ],
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "points_per_level": 5,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Bow"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Camouflage"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Fast-Draw"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Arrow"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Stealth"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Survival"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Woodlands"
+          },
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tb9RZbLn-sT_TkuV4",
+      "name": "Talent (Inner Balance)",
+      "reference": "MA47,PU3:7",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural",
+        "Talent"
+      ],
+      "modifiers": [
+        {
+          "id": "mgFjL-x7RxWJ0Ug5Y",
+          "name": "Reaction Bonus",
+          "local_notes": "Pacifists, Ascetics, Soft stylists"
+        },
+        {
+          "id": "mUZ2smjVTWBBiKw3k",
+          "name": "Alternate Benefit",
+          "local_notes": "Bonus to resist mundane disease",
+          "disabled": true
+        },
+        {
+          "id": "mxSvi97QORO46OFGi",
+          "name": "Alternative Cost",
+          "cost_adj": "-1",
+          "affects": "levels_only",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 15,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Autohypnosis"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Blind Fighting"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Body Control"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Body Language"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Body Sense"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Breath Control"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Dreaming"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Immovable Stance"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Light Walk"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Lizard Climb"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Meditation"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Mental Strength"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Mind Block"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Sensitivity"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is"
+          },
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tNJhvWWjQ5_Thmhf5",
+      "name": "Talent (Ninja Talent)",
+      "reference": "PU3:7",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural",
+        "Talent"
+      ],
+      "modifiers": [
+        {
+          "id": "mnGuqQGqgeWoj2576",
+          "name": "Power Talent",
+          "reference": "DF12:4",
+          "cost_adj": "5",
+          "affects": "levels_only",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 5,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Blind Fighting"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Hypnotism"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Invisibility Art"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Light Walk"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Mental Strength"
+          },
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tItdgNunsY1VyKtx6",
+      "name": "Talent (Occultist)",
+      "reference": "H19,PU3:14",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural",
+        "Talent"
+      ],
+      "modifiers": [
+        {
+          "id": "mt7-Qjmid7hAEID9w",
+          "name": "Reaction Bonus",
+          "local_notes": "Students of the arcane, gullible college students, and monster-hunters"
+        },
+        {
+          "id": "mbVJTi1WLvCWz-WfE",
+          "name": "Alternate Benefit",
+          "local_notes": "Bonus to fright checks due to supenatural beings or sanity destroying tomes",
+          "disabled": true
+        },
+        {
+          "id": "mvciokSb_UGLCZ4hH",
+          "name": "Alternative Cost",
+          "cost_adj": "2",
+          "affects": "levels_only",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 10,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Alchemy"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Anthropology"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Archaeology"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Exorcism"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Hidden Lore"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "History"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Linguistics"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Literature"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Occultism"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Research"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Ritual Magic"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Thaumatology"
+          },
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "t0AqIOrcO2CjVPWBn",
+      "name": "Talent (Parapsychologist)",
+      "reference": "PU3:14",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural",
+        "Talent"
+      ],
+      "modifiers": [
+        {
+          "id": "mpjGsW44AdNkFA0aM",
+          "name": "Alternative Cost",
+          "cost_adj": "1",
+          "affects": "levels_only",
+          "disabled": true
+        },
+        {
+          "id": "M0W_TClWCR4CJv_w8",
+          "name": "Benefits",
+          "children": [
+            {
+              "id": "m4J7ojefb9PvXNnqT",
+              "name": "Reaction Bonus",
+              "use_level_from_trait": true,
+              "features": [
+                {
+                  "type": "reaction_bonus",
+                  "situation": "From psis and beleivers.",
+                  "amount": 1,
+                  "per_level": true
+                }
+              ]
+            },
+            {
+              "id": "mWOVcyII1cTYNi_8-",
+              "name": "Alternative Benefit",
+              "use_level_from_trait": true,
+              "features": [
+                {
+                  "type": "conditional_modifier",
+                  "situation": "Bonus to resist powers that have been examined with covered skills",
+                  "amount": 1,
+                  "per_level": true
+                }
+              ],
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "points_per_level": 5,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Electronics Operation"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Medical"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Electronics Operation"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Psychotronics"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Electronics Operation"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Scientific"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Expert Skill"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Psionics"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Hypnotism"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Occultism"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Physics"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Paraphysics"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Psychology"
+          },
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tCTRNlV3Yvd3y1iFV",
+      "name": "Talent (Psientist)",
+      "reference": "PU3:15",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural",
+        "Talent"
+      ],
+      "modifiers": [
+        {
+          "id": "m15H-9T4S1HDEeN4D",
+          "name": "Alternative Cost",
+          "cost_adj": "1",
+          "affects": "levels_only",
+          "disabled": true
+        },
+        {
+          "id": "MTrd-KBC3vV81kVXt",
+          "name": "Benefits",
+          "children": [
+            {
+              "id": "mKiZES8PkZDpySwPk",
+              "name": "Reaction Bonus",
+              "use_level_from_trait": true,
+              "features": [
+                {
+                  "type": "reaction_bonus",
+                  "situation": "From psis.",
+                  "amount": 1,
+                  "per_level": true
+                }
+              ]
+            },
+            {
+              "id": "m08MNTOhi4YDfi6xo",
+              "name": "Alternative Benefit",
+              "use_level_from_trait": true,
+              "features": [
+                {
+                  "type": "conditional_modifier",
+                  "situation": "Bonus to self control rolls after a successful Meditation, Mental Strength, or Mind Block",
+                  "amount": 1,
+                  "per_level": true
+                }
+              ],
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "points_per_level": 5,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Hypnotism"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Meditation"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Mental Strength"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Mind Block"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Psychology"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Expert Skill"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Psionics"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Hidden Lore"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Psionics"
+          },
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tK3umq8PrHSh08KnV",
+      "name": "Talent (Strangler)",
+      "reference": "PU3:15",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural",
+        "Talent"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Throttler"
+            }
+          }
+        ]
+      },
+      "points_per_level": 5,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Brawling"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Stealth"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Tracking"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Wrestling"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "Bonus to Per to notice people sneaking within arms reach of you",
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tk16Y9UiBeFtVIq71",
+      "name": "Talent (Thanatologist)",
+      "reference": "PU3:16",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural",
+        "Talent"
+      ],
+      "modifiers": [
+        {
+          "id": "mWDY8Q2S13Wl48rlZ",
+          "name": "Alternative Cost",
+          "cost_adj": "1",
+          "affects": "levels_only",
+          "disabled": true
+        },
+        {
+          "id": "MPBJW4XopsiAlmRJ8",
+          "name": "Benefits",
+          "children": [
+            {
+              "id": "mWlfbe6Khlnc-PeuC",
+              "name": "Reaction Bonus",
+              "use_level_from_trait": true,
+              "features": [
+                {
+                  "type": "reaction_bonus",
+                  "situation": "From death-worshippers and sapient undead you don’t try to exorcize or banish.",
+                  "amount": 1,
+                  "per_level": true
+                }
+              ]
+            },
+            {
+              "id": "myRY4ArhbnBNos3hI",
+              "name": "Alternative Benefit",
+              "use_level_from_trait": true,
+              "features": [
+                {
+                  "type": "conditional_modifier",
+                  "situation": "Bonus to fright checks from undead and bodies",
+                  "amount": 1,
+                  "per_level": true
+                }
+              ],
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "points_per_level": 5,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Exorcism"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Expert Skill"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Thanatology"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Occultism"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Professional Skill"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Mortician"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Religious Ritual"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Theology"
+          },
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tdFw-2Isr1grZ_8m4",
+      "name": "Talent (Widget-Worker)",
+      "reference": "PU3:16",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural",
+        "Talent"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Gnome"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "Mf2tV-S8nAqxJlrKY",
+          "name": "Benefits",
+          "children": [
+            {
+              "id": "mFaRssOzSYtJaNiKk",
+              "name": "Reaction Bonus",
+              "use_level_from_trait": true,
+              "features": [
+                {
+                  "type": "reaction_bonus",
+                  "situation": "From those who benefit directly from your skills.",
+                  "amount": 1,
+                  "per_level": true
+                }
+              ]
+            },
+            {
+              "id": "myxK4QtsW9LApUGXb",
+              "name": "Alternative Benefit",
+              "use_level_from_trait": true,
+              "features": [
+                {
+                  "type": "conditional_modifier",
+                  "situation": "Success at an appropriate covered skill lets you scround equipment for another skill and eliminates level of the penalty for improvised equipment. Shift rolls by level to avoid harm from tampering with mundane mechanisms.",
+                  "amount": 1,
+                  "per_level": true
+                }
+              ],
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "points_per_level": 5,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Armoury"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Missile Weapons"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Forced Entry"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Lockpicking"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Scrounging"
+          },
+          "amount": 1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Traps"
+          },
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "txTByi-ZCgMXkMepV",
+      "name": "Temporal Inertia",
+      "reference": "B93",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "base_points": 15
+    },
+    {
+      "id": "tO4YUUyynatC38jF6",
+      "name": "Terror",
+      "reference": "B93,P84",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "mfjBMslBlsNrgBg-E",
+          "name": "Always On",
+          "reference": "B93",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mB8FR0frlaAWu1XEw",
+          "name": "Active",
+          "reference": "P84",
+          "disabled": true
+        },
+        {
+          "id": "m5qTwF5KY4izyjNe2",
+          "name": "Presence",
+          "reference": "P84",
+          "cost_adj": "25%",
+          "disabled": true
+        },
+        {
+          "id": "m4pJeTRKKRuvrCfJZ",
+          "name": "Maddening",
+          "reference": "PY103:9",
+          "tags": [
+            "Mad as Bones"
+          ],
+          "cost_adj": "+50%",
+          "disabled": true
+        },
+        {
+          "id": "mFKfsIoflQjeHJ1PB",
+          "name": "Mental Defense Only",
+          "reference": "PY103:8",
+          "tags": [
+            "Mad as Bones"
+          ],
+          "cost_adj": "+250%",
+          "disabled": true
+        },
+        {
+          "id": "mCD_34lIDTS_qSZVU",
+          "name": "Sanity-Blasting",
+          "reference": "PY103:9",
+          "tags": [
+            "Mad as Bones"
+          ],
+          "cost_adj": "+300%",
+          "disabled": true
+        }
+      ],
+      "base_points": 30,
+      "points_per_level": 10,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tAhgxI-pDHWCrAS2m",
+      "name": "Visualization",
+      "reference": "B96,P87",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "myvX_c8a0VdJKfHSB",
+          "name": "Blessing",
+          "reference": "P87",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "m7IYOVtapOPopHv8j",
+          "name": "Blessing",
+          "reference": "P87",
+          "local_notes": "Others Only",
+          "disabled": true
+        },
+        {
+          "id": "m5rvnOuQ1sJMpS_8c",
+          "name": "Cursing",
+          "reference": "P87",
+          "cost_adj": "100%",
+          "disabled": true
+        }
+      ],
+      "base_points": 10
+    },
+    {
+      "id": "tmKKW3TrMHvHMnhEr",
+      "name": "Warp",
+      "reference": "B97,P88,PSI18",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Supernatural"
+      ],
+      "modifiers": [
+        {
+          "id": "m8i2OsJYwVmBj1moi",
+          "name": "Blind",
+          "reference": "B98",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mJzy_vYzfe1YZ8k0x",
+          "name": "Extra Carrying Capacity",
+          "reference": "B98",
+          "local_notes": "Up to Light Encumbrance",
+          "cost_adj": "10%",
+          "disabled": true
+        },
+        {
+          "id": "m7W5CuISCn8pj8PdK",
+          "name": "Extra Carrying Capacity",
+          "reference": "B98",
+          "local_notes": "Up to Medium Encumbrance",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "meIpCpkJEkvHdY_q0",
+          "name": "Extra Carrying Capacity",
+          "reference": "B98",
+          "local_notes": "Up to Heavy Encumbrance",
+          "cost_adj": "30%",
+          "disabled": true
+        },
+        {
+          "id": "mLbGM3-DXxfrGKtVC",
+          "name": "Extra Carrying Capacity",
+          "reference": "B98",
+          "local_notes": "Up to Extra-Heavy Encumbrance",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mEdbA0rQgfHVo26nP",
+          "name": "Reliable",
+          "reference": "B98",
+          "cost_adj": "5%",
+          "levels": 1,
+          "disabled": true
+        },
+        {
+          "id": "mI6jJWGVkV1d-dc-o",
+          "name": "Warp Jump",
+          "reference": "B98",
+          "cost_adj": "10%",
+          "disabled": true
+        },
+        {
+          "id": "mILP_oyIyalJF4vUx",
+          "name": "Hyperjump",
+          "reference": "B98",
+          "local_notes": "Speed of light",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "muXucy2hBFj7Fp3gs",
+          "name": "Hyperjump",
+          "reference": "B98",
+          "local_notes": "One light-year per day",
+          "cost_adj": "-25%",
+          "disabled": true
+        },
+        {
+          "id": "mt8qbl_HJRag0dPIg",
+          "name": "Naked",
+          "reference": "B99",
+          "cost_adj": "-30%",
+          "disabled": true
+        },
+        {
+          "id": "mgxv8yX4m_N06A5lt",
+          "name": "Range Limit",
+          "reference": "B99",
+          "local_notes": "10 yards",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mZX1JZPk0breMqjO_",
+          "name": "Range Limit",
+          "reference": "B99",
+          "local_notes": "20 yards",
+          "cost_adj": "-45%",
+          "disabled": true
+        },
+        {
+          "id": "m00CId7yt79IXt78_",
+          "name": "Range Limit",
+          "reference": "B99",
+          "local_notes": "100 yards",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "mkm2lfcXee6HoOYz6",
+          "name": "Range Limit",
+          "reference": "B99",
+          "local_notes": "500 yards",
+          "cost_adj": "-35%",
+          "disabled": true
+        },
+        {
+          "id": "majC3HQW2jEacSiFj",
+          "name": "Range Limit",
+          "reference": "B99",
+          "local_notes": "2 miles",
+          "cost_adj": "-30%",
+          "disabled": true
+        },
+        {
+          "id": "mlxuqFzvUE7sl8jof",
+          "name": "Range Limit",
+          "reference": "B99",
+          "local_notes": "10 miles",
+          "cost_adj": "-25%",
+          "disabled": true
+        },
+        {
+          "id": "mRB_FVGLIQ-u4mvpt",
+          "name": "Range Limit",
+          "reference": "B99",
+          "local_notes": "100 miles",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "m3seRH4FufEwjt3yq",
+          "name": "Range Limit",
+          "reference": "B99",
+          "local_notes": "1000 miles",
+          "cost_adj": "-15%",
+          "disabled": true
+        },
+        {
+          "id": "maj2IPrISlQEEPseY",
+          "name": "Range Limit",
+          "reference": "B99",
+          "local_notes": "10000 miles",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "m-haJccJ_OKHhLuFU",
+          "name": "Range Limit",
+          "reference": "B99",
+          "local_notes": "100000 miles",
+          "cost_adj": "-5%",
+          "disabled": true
+        },
+        {
+          "id": "m-T1F-dxkuFXyIZ92",
+          "name": "Blink",
+          "reference": "P89",
+          "cost_adj": "25%",
+          "disabled": true
+        },
+        {
+          "id": "mq2p9W9kbBws2ujRL",
+          "name": "No Strain",
+          "reference": "P89",
+          "cost_adj": "25%",
+          "disabled": true
+        },
+        {
+          "id": "mBOPfLe3p1Tx3p4UW",
+          "name": "Tracking",
+          "reference": "P89",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "mV9iNgfaquiIraDe4",
+          "name": "Tunnel",
+          "reference": "P89",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "msLC3SFfzWLVbspJX",
+          "name": "Tunnel",
+          "reference": "P89",
+          "local_notes": "After teleport",
+          "cost_adj": "40%",
+          "disabled": true
+        },
+        {
+          "id": "mORZhZnGtdxGg4lb3",
+          "name": "Anchored",
+          "reference": "P89",
+          "local_notes": "Changable",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "m_eh2SC5wRQLrJPoz",
+          "name": "Anchored",
+          "reference": "P89",
+          "local_notes": "Item",
+          "cost_adj": "-60%",
+          "disabled": true
+        },
+        {
+          "id": "mtrgnVm2sCopNafE_",
+          "name": "Anchored",
+          "reference": "P89",
+          "local_notes": "Fixed Site",
+          "cost_adj": "-80%",
+          "disabled": true
+        },
+        {
+          "id": "mmWxbROIeeo-aA3p-",
+          "name": "Blind Only",
+          "reference": "P89",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mg4fJ5L3h6o37rJgB",
+          "name": "Drift",
+          "reference": "P89",
+          "cost_adj": "-15%",
+          "disabled": true
+        },
+        {
+          "id": "mKG6NYiFERozoFkD4",
+          "name": "Projection",
+          "reference": "P58",
+          "local_notes": "Can't Affect",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mRdLJrqZb-xSM2GgH",
+          "name": "Projection",
+          "reference": "P58",
+          "local_notes": "Can use abilities",
+          "disabled": true
+        },
+        {
+          "id": "mi1XFlMapeKeHQL5L",
+          "name": "Special Portal",
+          "reference": "P89",
+          "local_notes": "@Portal@",
+          "disabled": true
+        },
+        {
+          "id": "mHTvGMlxgVnndJ0np",
+          "name": "Mental Carrying Capacity",
+          "reference": "SU29",
+          "local_notes": "MBL: @MBL@ lb",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "msuhVXmQ67Dw3_Me2",
+          "name": "Rapid Fire",
+          "reference": "SU29",
+          "disabled": true
+        },
+        {
+          "id": "m77l-ipmzc3EB2FFV",
+          "name": "Telekinetic Carrying Capacity",
+          "reference": "SU29",
+          "local_notes": "TBL: @TBL@ lb",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "m3zNIaqkoVrIGBHWv",
+          "name": "Exoteleport",
+          "reference": "SU30",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mOou26cXP1w4_NQAp",
+          "name": "Gyroscopic",
+          "reference": "PSI18",
+          "cost_adj": "10%",
+          "disabled": true
+        },
+        {
+          "id": "m2ob_wKupm16zBesK",
+          "name": "Blink Only",
+          "reference": "PSI18",
+          "cost_adj": "-60%",
+          "disabled": true
+        }
+      ],
+      "base_points": 100
+    }
+  ]
+}

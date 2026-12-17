@@ -1,0 +1,249 @@
+{
+  "file_type": "template",
+  "version": 5,
+  "id": "B1qxgdBF6R8sVTDni",
+  "skills": [
+    {
+      "id": "SzJQoQwqqN_PWbnQO",
+      "name": "Погонич",
+      "local_notes": "Роль «Погонич», 20 очок: веде команду містом і має свої «руки»: віз на вузлі, механічних звірів, духа за угодою чи звірів Рьо.\n\nРоль — це ремесло, за яке тобі платять. Хто ти такий — каже архетип (папка «Архетипи/Погонич», 70 очок і вади на −20): фішка, вибір, вади, стартовий набір. Звідки ти — походження (папка «Походження», 10 очок).\n\nНа справі. Коней у місті немає: вози тягнуть люди, як рикші, а все, що їде само, — на вузлі К'янто й зоряному пилу, тобто на гаманці. До справи — Area Knowledge, Navigation і Cartography: де пройти, де сховатися, як піти, коли все пішло шкереберть. Своїх «рук» обираєш в архетипі, і вони приходять на справу завжди — без кидка, бо вони частина тебе. Gesture — знаки їм без слів, Freight Handling — швидко навантажити, Running — коли бігти доводиться самому.",
+      "children": [
+        {
+          "id": "swVm_RTrSI_8oWX9N",
+          "name": "Area Knowledge",
+          "reference": "B176",
+          "local_notes": "Місто: вулиці, квартали, проходи, де сховатися й як піти.",
+          "tags": [
+            "Everyman",
+            "Knowledge"
+          ],
+          "specialization": "Дайко-Даверк",
+          "difficulty": "iq/e",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Geography"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "@Specialty@"
+              },
+              "modifier": -3
+            }
+          ],
+          "points": 4
+        },
+        {
+          "id": "swM4uUoSPG8oPVG4M",
+          "name": "Navigation",
+          "reference": "B211",
+          "tags": [
+            "Exploration",
+            "Outdoor",
+            "Technical",
+            "Vehicle"
+          ],
+          "specialization": "Land",
+          "difficulty": "iq/a",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Cartography"
+              },
+              "modifier": -4
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Mathematics"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Surveying"
+              },
+              "modifier": -4
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Navigation"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Air"
+              },
+              "modifier": -2
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Navigation"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Sea"
+              },
+              "modifier": -2
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Navigation"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Underground"
+              },
+              "modifier": -2
+            }
+          ],
+          "tech_level": "",
+          "points": 4,
+          "local_notes": "Не заблукати навіть у тумані й на нижніх ярусах."
+        },
+        {
+          "id": "sqgdBRTlpRwwYpeJo",
+          "name": "Running",
+          "reference": "B218",
+          "tags": [
+            "Athletic"
+          ],
+          "difficulty": "ht/a",
+          "defaults": [
+            {
+              "type": "ht",
+              "modifier": -5
+            }
+          ],
+          "points": 4,
+          "local_notes": "Бігти: наздогнати чи втекти."
+        },
+        {
+          "id": "sFFAiO__btiwskb-0",
+          "name": "Gesture",
+          "reference": "B198",
+          "tags": [
+            "Social"
+          ],
+          "difficulty": "iq/e",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -4
+            }
+          ],
+          "points": 2,
+          "local_notes": "Знаки своїм і команді без слів."
+        },
+        {
+          "id": "stt1QruAFRZQVCuk_",
+          "name": "Freight Handling",
+          "reference": "B197",
+          "tags": [
+            "Technical",
+            "Vehicle"
+          ],
+          "difficulty": "iq/a",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -5
+            }
+          ],
+          "tech_level": "",
+          "points": 2,
+          "local_notes": "Швидко навантажити, закріпити, розвантажити."
+        },
+        {
+          "id": "s9BsHnXUojl9Jlqya",
+          "name": "Cartography",
+          "reference": "B183",
+          "tags": [
+            "Exploration",
+            "Humanities",
+            "Outdoor",
+            "Social Sciences"
+          ],
+          "difficulty": "iq/a",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Geography"
+              },
+              "modifier": -2
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Mathematics"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Surveying"
+              },
+              "modifier": -2
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Navigation"
+              },
+              "modifier": -4
+            }
+          ],
+          "tech_level": "",
+          "points": 2,
+          "local_notes": "Мапи кварталів і маршрути відходу."
+        },
+        {
+          "id": "sTXit4MiREiO955RB",
+          "name": "Throwing",
+          "reference": "B226",
+          "tags": [
+            "Athletic",
+            "Combat",
+            "Ranged Combat",
+            "Weapon"
+          ],
+          "difficulty": "dx/a",
+          "defaults": [
+            {
+              "type": "dx",
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Dropping"
+              },
+              "modifier": -4
+            }
+          ],
+          "points": 2,
+          "local_notes": "Кинути мотузку, мішок, пляшку — влучно."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "file_type": "template",
+  "version": 5,
+  "id": "B0Fcqwh9CWPbZP8Mo",
+  "traits": [
+    {
+      "id": "TmDfTGdZ_5cMDqE_9",
+      "name": "ДайСмір",
+      "local_notes": "Расовий шаблон, 26 очок. Не змогли заснути в першу декаду сну; Йісмір дала їм око, що бачить сни.",
+      "children": [
+        {
+          "id": "thCpaVr91CnteESs5",
+          "name": "Less Sleep",
+          "reference": "B65",
+          "local_notes": "Майже не сплять: вистачає чотирьох годин. Звідси мішки під очима.",
+          "tags": [
+            "Advantage",
+            "Physical"
+          ],
+          "points_per_level": 2,
+          "can_level": true,
+          "levels": 4
+        },
+        {
+          "id": "t2SZtQq43xKvUQyBa",
+          "name": "Mind Reading (лише сплячі)",
+          "local_notes": "Йісмірове око бачить сни сплячих, на яких дивиться: Quick Contest IQ проти Will. Побудова: 30 × Accessibility (лише сплячі) −40% = 18.",
+          "tags": [
+            "Advantage",
+            "Exotic",
+            "Mental"
+          ],
+          "reference": "B69",
+          "base_points": 18
+        },
+        {
+          "id": "tzcE8gTvZGYrxkwUF",
+          "name": "Talent (Йісмірів дар)",
+          "reference": "B89",
+          "local_notes": "Сни й інститути: +1 за рівень до Dreaming, тлумачення снів, Psychology, Teaching, Administration. Малий талант, 5 за рівень.",
+          "tags": [
+            "Advantage",
+            "Mental",
+            "Talent"
+          ],
+          "points_per_level": 5,
+          "can_level": true,
+          "levels": 1,
+          "features": [
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Dreaming"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Fortune-Telling"
+              },
+              "amount": 1,
+              "per_level": true,
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Dream Interpretation"
+              }
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Psychology"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Teaching"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Administration"
+              },
+              "amount": 1,
+              "per_level": true
+            }
+          ]
+        },
+        {
+          "id": "tnx9Gi6nkodQLFvcx",
+          "name": "Workaholic",
+          "reference": "B162",
+          "tags": [
+            "Disadvantage",
+            "Physical"
+          ],
+          "base_points": -5,
+          "local_notes": "Будують інститути вночі, доки інші сплять."
+        },
+        {
+          "id": "tGcuzNSedZCoKNVbg",
+          "name": "Йісмірове око",
+          "local_notes": "Третє око на лобі, волосся завжди зачесане назад. Відьмування — чекає системи магії.",
+          "tags": [
+            "Feature",
+            "Physical"
+          ],
+          "reference": "B261"
+        }
+      ],
+      "ancestry": "Human",
+      "container_type": "ancestry"
+    }
+  ]
+}

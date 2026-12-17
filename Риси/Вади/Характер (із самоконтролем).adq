@@ -1,0 +1,388 @@
+{
+  "file_type": "trait_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "t-EXIuZkU5ndElgQ4",
+      "name": "Bad Temper",
+      "reference": "B124",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "cr": 12,
+      "base_points": -10
+    },
+    {
+      "id": "tTG5OaCPaAtHsX5m0",
+      "name": "Battle Rage",
+      "reference": "DFM13",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "cr": 12,
+      "base_points": -15
+    },
+    {
+      "id": "taAKRtNw3sVobT4gp",
+      "name": "Bully",
+      "reference": "B125",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "cr": 12,
+      "base_points": -10,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from others",
+          "amount": -2
+        }
+      ]
+    },
+    {
+      "id": "tocfrGcrMyh2DnBzm",
+      "name": "Chronic Depression",
+      "reference": "B126",
+      "local_notes": "Make a self-control roll to do anything but acquire and consume the minimum necessities for survival, or whenever you must choose between two or more actions",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "cr": 12,
+      "base_points": -15
+    },
+    {
+      "id": "t-2ybvugN1m3zNuuZ",
+      "name": "Cowardice",
+      "reference": "B129",
+      "local_notes": "Make a self-control roll any time you are called on to risk physical danger. Roll at -5 if you must risk death.",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "cr_adj": "fright_check_penalty",
+      "cr": 12,
+      "base_points": -10
+    },
+    {
+      "id": "tLh69yJa5YFArZOIK",
+      "name": "Curious",
+      "reference": "B129",
+      "local_notes": "Make a self-control roll when presented with an interesting item or situation",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "cr": 12,
+      "base_points": -5
+    },
+    {
+      "id": "tDr3fKithRO0RUTlF",
+      "name": "Gluttony",
+      "reference": "B137",
+      "local_notes": "Make a self-control roll when presented with a tempting morsel or good wine that, for some reason, you should resist. If you fail, you partake – regardless of the consequences.",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "cr": 12,
+      "base_points": -5
+    },
+    {
+      "id": "tP5XAVaIZo2Af0uM0",
+      "name": "Greed",
+      "reference": "B137",
+      "local_notes": "Make a self-control roll any time riches are offered – as payment for fair work, gains from adventure, spoils of crime, or just bait. If you fail, you do whatever it takes to get the payoff.",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "cr": 12,
+      "base_points": -15
+    },
+    {
+      "id": "tp63I-yAjJ9ZK07p-",
+      "name": "Gullibility",
+      "reference": "B137",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "detect lies"
+            }
+          }
+        ]
+      },
+      "cr": 12,
+      "base_points": -10,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "merchant"
+          },
+          "amount": -3
+        }
+      ]
+    },
+    {
+      "id": "t71_b1bF450sn4q8Z",
+      "name": "Impulsiveness",
+      "reference": "B139",
+      "local_notes": "Make a self-control roll whenever it would be wise to wait and ponder. If you fail, you must act",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "cr": 12,
+      "base_points": -10
+    },
+    {
+      "id": "tjL58sgeTReOUVf4S",
+      "name": "Incurious",
+      "reference": "B140",
+      "local_notes": "Make a self-control roll when confronted with something strange. If you fail, you ignore it!",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "cr": 12,
+      "base_points": -5,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "to new things",
+          "amount": -1
+        }
+      ]
+    },
+    {
+      "id": "tq-NcM57OI3Uoohus",
+      "name": "Indecisive",
+      "reference": "B140",
+      "local_notes": "Make a self-control roll whenever a choice confronts you, modified downward by 1 for each alternative you can see. If you fail, you do nothing.",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "cr": 12,
+      "base_points": -10
+    },
+    {
+      "id": "t6SZITRhKuw7Gls1K",
+      "name": "Kleptomania",
+      "reference": "B141",
+      "local_notes": "Make a self-control roll whenever you are presented with a chance to steal, at up to -3 if the item is especially interesting to you (not necessarily valuable, unless you are poor or have Greed). If you fail, you must try to steal it. You may keep or sell stolen items, but you may not return or discard them.",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "cr": 12,
+      "base_points": -15
+    },
+    {
+      "id": "t0QpP2MCPslubIbbH",
+      "name": "Lecherousness",
+      "reference": "B142",
+      "local_notes": "Make a self-control roll whenever you have more than the briefest contact with an appealing member of the sex you find attractive, at -5 if this person is Handsome/Beautiful, or at -10 if Very Handsome/Very Beautiful. If you fail, you must make a “pass” using whatever wiles and skills you can bring to bear.",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "cr": 12,
+      "base_points": -15
+    },
+    {
+      "id": "twi8inlZw9zgo0Yx2",
+      "name": "Loner",
+      "reference": "B142",
+      "local_notes": "Make a self-control roll whenever anyone lingers nearby, watches over your shoulder, etc. If you fail, you lash out at that person just as if you had Bad Temper.",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "cr_adj": "reaction_penalty",
+      "cr": 12,
+      "base_points": -5
+    },
+    {
+      "id": "teaLLtJhjiKQe_dU1",
+      "name": "Miserliness",
+      "reference": "B144",
+      "local_notes": "Make a self-control roll any time you are called on to spend money. If the expenditure is large, this roll may be at -5 or worse (GM’s decision). If you fail, you refuse to spend the money.",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "cr": 12,
+      "base_points": -10
+    },
+    {
+      "id": "tZLpLA4xAFAs72D6a",
+      "name": "On the Edge",
+      "reference": "B146",
+      "local_notes": "Make a self-control roll whenever you face a life-threatening situation: piloting a burning vehicle, staring down an entire street gang while armed only with a toothbrush, etc. If you fail, you may not back down from the challenge – but you may roll again after every success roll or reaction roll relating to the situation. In combat, make a self-control roll every time you take your turn. If you fail, you must make an All-Out attack or engage in some other kind of near-insane, suicidal behavior.",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "cr": 12,
+      "base_points": -15,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from others if they witness your On the Edge behavior, unless it is someone who values bravery over self-preservation (GM’s decision), who will react at +2 instead",
+          "amount": -2
+        }
+      ]
+    },
+    {
+      "id": "tewq6E2epISLrq2Ut",
+      "name": "Overconfidence",
+      "reference": "B148",
+      "local_notes": "You must make a self-control roll any time the GM feels you show an unreasonable degree of caution. If you fail, you must go ahead as though you were able to handle the situation!",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "cr": 12,
+      "base_points": -5,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from young or naive individuals who believe you are as good as you say you are",
+          "amount": 2
+        },
+        {
+          "type": "reaction_bonus",
+          "situation": "from experienced NPCs",
+          "amount": -2
+        }
+      ]
+    },
+    {
+      "id": "tTyQDao-LuIsN8WF0",
+      "name": "Post-Combat Shakes",
+      "reference": "B150",
+      "local_notes": "Make a self-control roll at the end of any battle. If you fail, roll 3d, add the amount by which you failed your self-control roll, and look up the result on the Fright Check Table.",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "cr": 12,
+      "base_points": -5
+    },
+    {
+      "id": "tDffhTFSFeA30uiBQ",
+      "name": "Pyromania",
+      "reference": "B150",
+      "local_notes": "Make a self-control roll whenever you have an opportunity to set a fire",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "cr": 12,
+      "base_points": -5
+    },
+    {
+      "id": "tRHco6zD0qxBAeEyc",
+      "name": "Sadism",
+      "reference": "B152",
+      "local_notes": "Make a self-control roll whenever you have an opportunity to indulge your desires and know you shouldn’t (e.g., because the prisoner is one who should be released unharmed). If you fail, you cannot restrain yourself.",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "cr": 12,
+      "base_points": -15,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from those who become aware of your Sadism unless they are from a culture that holds life in little esteem",
+          "amount": -3
+        }
+      ]
+    },
+    {
+      "id": "t0fkzqiFO6CL4nKJ-",
+      "name": "Selfish",
+      "reference": "B153",
+      "local_notes": "Make a self-control roll whenever you experience a clear social slight or “snub.” On a failure, you lash out at the offending party just as if you had Bad Temper.",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "cr": 12,
+      "base_points": -5,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from others when your Selfishness surfaces",
+          "amount": -3
+        }
+      ]
+    },
+    {
+      "id": "tzEnfiIaufcqgUO91",
+      "name": "Short Attention Span",
+      "reference": "B153",
+      "local_notes": "Make a self-control roll whenever you must maintain interest in something for an extended period of time, or whenever a distraction is offered. If you fail, you automatically fail at the task at hand.",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "cr": 12,
+      "base_points": -10
+    },
+    {
+      "id": "tz0RlnoHDNWogE2td",
+      "name": "Sleepwalker",
+      "reference": "B154",
+      "local_notes": "If sleepwalking would matter during an adventure, the GM will make a self-control roll for you whenever you go to sleep. If you fail, you sleepwalk sometime during the night. You wake up after walking for 1d minutes, or if someone awakens you.",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "cr": 12,
+      "base_points": -5
+    },
+    {
+      "id": "tbLqjA-3xznVc91VV",
+      "name": "Trickster",
+      "reference": "B159",
+      "local_notes": "Make a self-control roll each day. If you fail, you must try to trick a dangerous subject: a skilled warrior, a dangerous monster, a whole group of reasonably competent opponents, etc. If you resist, you get a cumulative -1 per day to your self-control roll until you finally fail a roll!",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "cr": 12,
+      "base_points": -15
+    },
+    {
+      "id": "tAeIYyEGcbM4_BN3i",
+      "name": "Xenophilia",
+      "reference": "B162",
+      "tags": [
+        "Disadvantage",
+        "Mental"
+      ],
+      "cr_adj": "fright_check_bonus",
+      "cr": 12,
+      "base_points": -10
+    }
+  ]
+}

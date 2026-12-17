@@ -1,0 +1,121 @@
+{
+  "file_type": "template",
+  "version": 5,
+  "id": "B6e4e_ktpfbcGZxlX",
+  "traits": [
+    {
+      "id": "TGDB9p4-tPVNif4xx",
+      "name": "ДайДейло",
+      "local_notes": "Расовий шаблон, 23 очки. Єдиний морський рід: Дейло змилувався над тими, хто пив солону воду.",
+      "children": [
+        {
+          "id": "tprMPq7SMaNzEkNjX",
+          "name": "Amphibious",
+          "reference": "B40,P42",
+          "tags": [
+            "Advantage",
+            "Exotic",
+            "Physical"
+          ],
+          "base_points": 10,
+          "local_notes": "Перетинки: плавають так само швидко, як ходять, без штрафів у воді."
+        },
+        {
+          "id": "tl_7OkQ4YEHor1fAF",
+          "name": "Doesn't Breathe (Gills)",
+          "local_notes": "Дихають і водою, і повітрям; можуть лишатися під водою скільки завгодно. 20 × (−50%) = 10.",
+          "tags": [
+            "Advantage",
+            "Exotic",
+            "Physical"
+          ],
+          "reference": "B49",
+          "base_points": 10
+        },
+        {
+          "id": "tkeS7WT8shAvJ-R1X",
+          "name": "Pressure Support 1",
+          "local_notes": "Пірнають по Хумранову сіль на дно: витримують тиск до 10 атмосфер.",
+          "tags": [
+            "Advantage",
+            "Exotic",
+            "Physical"
+          ],
+          "reference": "B77",
+          "base_points": 5
+        },
+        {
+          "id": "tSORGs8ZSThpwuBBN",
+          "name": "Nictitating Membrane",
+          "reference": "B71",
+          "tags": [
+            "Advantage",
+            "Exotic",
+            "Physical"
+          ],
+          "points_per_level": 1,
+          "features": [
+            {
+              "type": "conditional_modifier",
+              "situation": "to all HT rolls concerned with eye damage",
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "dr_bonus",
+              "locations": [
+                "eye"
+              ],
+              "amount": 1,
+              "per_level": true
+            }
+          ],
+          "can_level": true,
+          "levels": 1,
+          "local_notes": "Риб'ячі очі з плівкою: захищені від солі й бризок."
+        },
+        {
+          "id": "tPS8bdr_XeQQ0vNri",
+          "name": "П'є солону воду",
+          "local_notes": "Перк: солона вода втамовує спрагу.",
+          "tags": [
+            "Perk",
+            "Physical"
+          ],
+          "reference": "B100",
+          "base_points": 1
+        },
+        {
+          "id": "tKHZuzLs_U0JiSIqb",
+          "name": "Appearance (Unattractive)",
+          "local_notes": "Вирячені риб'ячі очі, плавці замість волосся, перетинки — лякають необізнаних: −1 до реакції.",
+          "tags": [
+            "Disadvantage",
+            "Physical"
+          ],
+          "reference": "B21",
+          "base_points": -4,
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from others",
+              "amount": -1
+            }
+          ]
+        },
+        {
+          "id": "t88MXats-8-RaGBZs",
+          "name": "Плавці й перетинки",
+          "local_notes": "Плавці замість волосся, перетинки на руках.",
+          "tags": [
+            "Feature",
+            "Physical"
+          ],
+          "reference": "B261"
+        }
+      ],
+      "ancestry": "Human",
+      "container_type": "ancestry"
+    }
+  ]
+}

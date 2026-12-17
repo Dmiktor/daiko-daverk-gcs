@@ -1,0 +1,998 @@
+{
+  "file_type": "template",
+  "version": 5,
+  "id": "BhSkpDw1qfknDavST",
+  "traits": [
+    {
+      "id": "TcD9-euiaIIHW3Pvf",
+      "name": "Майстер пристосувань",
+      "local_notes": "Архетип ролі «Тінь», 70 очок і вади на −20. Кишені повні штук: гак-метальник на вузлі, глушники кроків, механічна відмичка. Десь у бідному кварталі в нього схована майстерня, а в майстерні — люди, яких шукають.\n\nЯк граєш. Ти розв'язуєш задачі штуками. Перед справою подивися на ціль і збери під неї пристрій: з Gadgeteer це години, а не тижні (К 475–477). На справі Gizmo двічі за сесію дає «а в мене якраз є…». Mechanic і Scrounging — полагодити те, що зламалося, і знайти деталь будь-де.\n\nФішка. Gadgeteer і Gizmo 2: щосесії дві дрібниці, які «якраз були в кишені», і власні винаходи між справами. І одна спеціальність на вибір.\n\nНабір: нижче, близько 205 совранів; решту докупи зі стартових грошей. У GCS ціни зі знаком $ — це совран.\n\nНа вільні очки: ще Gizmo, Mechanic, Engineer, Climbing; Contacts (свої в нетрях), Ally (той, кого ти ховаєш).",
+      "children": [
+        {
+          "id": "taNBJYYkncdSjAo_Y",
+          "name": "Increased Dexterity",
+          "reference": "B15",
+          "tags": [
+            "Advantage",
+            "Attribute",
+            "Physical"
+          ],
+          "modifiers": [
+            {
+              "id": "mSK-Ee6uiRCpc994m",
+              "name": "No Fine Manipulators",
+              "cost_adj": "-40%",
+              "disabled": true
+            }
+          ],
+          "points_per_level": 20,
+          "features": [
+            {
+              "type": "attribute_bonus",
+              "attribute": "dx",
+              "amount": 1,
+              "per_level": true
+            }
+          ],
+          "can_level": true,
+          "levels": 1,
+          "local_notes": "DX 11."
+        },
+        {
+          "id": "tpVzfkrvHtZQ72G7Z",
+          "name": "Gadgeteer",
+          "reference": "B57",
+          "tags": [
+            "Advantage",
+            "Mental"
+          ],
+          "modifiers": [
+            {
+              "id": "m6_gce436tEcttl_B",
+              "name": "Quick",
+              "reference": "B57",
+              "cost_adj": "25",
+              "disabled": true
+            }
+          ],
+          "base_points": 25,
+          "local_notes": "Винахідник (Х 56): чужий пристрій розумієш за 1d×10 хвилин і переробляєш за 1d годин (К 477); своє винаходиш із малими штрафами (К 475)."
+        },
+        {
+          "id": "t7IgSgienyDtwjPS9",
+          "name": "Gizmo",
+          "reference": "B57,MA45",
+          "tags": [
+            "Advantage",
+            "Mental"
+          ],
+          "points_per_level": 5,
+          "can_level": true,
+          "levels": 2,
+          "local_notes": "Двічі за сесію (Х 57): дістаєш дрібницю, яка могла в тебе бути, або збираєш на місці маленький пристрій. ГМ таємно кидає навичку з −2 і гірше; провал — не спрацювало, але Gizmo витрачено."
+        },
+        {
+          "id": "TYHkTQCZzHgKTInOC",
+          "name": "Вади: вибери на −20 очок",
+          "local_notes": "Познач варіанти на суму рівно −20. Число самоконтролю (CR) 12: коли вада спрацьовує, кидаєш 3d; 12 чи менше — втримався (приблизно 3 рази з 4), більше — піддався (Х 120). Можна не кидати й піддатися одразу — це добрий відіграш. Як працює кожна вада — у її примітці.",
+          "template_picker": {
+            "type": "points",
+            "qualifier": {
+              "compare": "is",
+              "qualifier": -20
+            }
+          },
+          "children": [
+            {
+              "id": "t43AtT6dxUerqPklp",
+              "name": "Code of Honor (Professional)",
+              "reference": "B127",
+              "local_notes": "Кодекс підрядника: не здає замовника, тримає слово за контрактом, не бере двох замовлень одне проти одного. Без кидка: ти просто так чиниш, навіть ризикуючи собою. Порушиш — у місті підуть чутки, а ГМ має право вважати це поганим відіграшем (Х 127).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "base_points": -5
+            },
+            {
+              "id": "tROvAVBVKosg0cimL",
+              "name": "Sense of Duty",
+              "reference": "B153",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "modifiers": [
+                {
+                  "id": "myf2fBfpZYdLs9lc9",
+                  "name": "Friends and Companions",
+                  "reference": "B153",
+                  "cost_adj": "-5"
+                },
+                {
+                  "id": "mbCFOLlWD3u6LC5IL",
+                  "name": "@Small Group@",
+                  "reference": "B153",
+                  "cost_adj": "-5",
+                  "disabled": true
+                },
+                {
+                  "id": "mKliZoENHapCLnBF0",
+                  "name": "@Individual@",
+                  "reference": "B153",
+                  "cost_adj": "-2",
+                  "disabled": true
+                },
+                {
+                  "id": "mb5Ed9WcpCGX7uxJv",
+                  "name": "@Large Group@",
+                  "reference": "B153",
+                  "cost_adj": "-10",
+                  "disabled": true
+                },
+                {
+                  "id": "mtT-5Qyt2mC9hVY04",
+                  "name": "@Entire Race@",
+                  "reference": "B153",
+                  "cost_adj": "-15",
+                  "disabled": true
+                },
+                {
+                  "id": "mqU55VEJMYubGxmBr",
+                  "name": "Every Living Being",
+                  "reference": "B153",
+                  "cost_adj": "-20",
+                  "disabled": true
+                }
+              ],
+              "local_notes": "Своя команда: не кине своїх на справі. Без кидка: ти не зрадиш своїх, не кинеш їх у біді й не даси їм страждати, якщо можеш допомогти (Х 153)."
+            },
+            {
+              "id": "t7Y-JT-I7ZH3Z6vkK",
+              "name": "Overconfidence",
+              "reference": "B148",
+              "local_notes": "Певен, що впорається з чим завгодно. Кидок самоконтролю, коли ГМ вважає, що ти обережничаєш не за характером. Провал — дієш так, ніби впораєшся. Молоді й наївні реагують на тебе +2, досвідчені — −2 (Х 148).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -5,
+              "features": [
+                {
+                  "type": "reaction_bonus",
+                  "situation": "from young or naive individuals who believe you are as good as you say you are",
+                  "amount": 2
+                },
+                {
+                  "type": "reaction_bonus",
+                  "situation": "from experienced NPCs",
+                  "amount": -2
+                }
+              ]
+            },
+            {
+              "id": "tGUoGvOKxFbpv9UO0",
+              "name": "Enemy (@Хто@)",
+              "local_notes": "Дім чи банда, яким ти зірвав справу. Пам'ятають. Перед кожною сесією ГМ кидає 3d: на 6 чи менше ворог з'являється й заважає (Х 135). Ціна: середня група (−20), з'являється на 6 чи менше (×½) = −10.",
+              "tags": [
+                "Disadvantage",
+                "Social"
+              ],
+              "reference": "B135",
+              "base_points": -10
+            },
+            {
+              "id": "tnRBJuiERnBWoPxTs",
+              "name": "Secret (@Таємниця@) — Serious Embarrassment",
+              "local_notes": "Ганебна таємниця: дізнаються — сміятимуться й перестануть наймати. Перед кожною сесією ГМ кидає 3d: на 6 чи менше таємниця загрожує вийти назовні — шантаж, свідок, доказ; у тебе є шанс її зам'яти. Якщо таємниця розкрилася, вона перетворюється на інші вади вдвічі дорожчі: ворога, лиху славу, тавро (Х 152).",
+              "tags": [
+                "Disadvantage",
+                "Social"
+              ],
+              "reference": "B152",
+              "base_points": -5
+            },
+            {
+              "id": "toH-e863OdScAJ9ju",
+              "name": "Secret (@Таємниця@) — Utter Rejection",
+              "local_notes": "Таємниця, через яку від тебе відвернуться всі: працював на Наглядачів, здав своїх, порушив угоду дому. Перед кожною сесією ГМ кидає 3d: на 6 чи менше таємниця загрожує вийти назовні — шантаж, свідок, доказ; у тебе є шанс її зам'яти. Якщо таємниця розкрилася, вона перетворюється на інші вади вдвічі дорожчі: ворога, лиху славу, тавро (Х 152).",
+              "tags": [
+                "Disadvantage",
+                "Social"
+              ],
+              "reference": "B152",
+              "base_points": -10
+            },
+            {
+              "id": "tFZJyp9yuHYHN7mAl",
+              "name": "Compulsive Behaviour (майструвати)",
+              "reference": "B128",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -5,
+              "local_notes": "Не може пройти повз зламану річ. Хоча б годину на день порпаєшся з механізмом. Побачив зламану чи цікаву річ, а час невідповідний, — кидок самоконтролю; провал — сідаєш розбирати. Понад добу без майстерні — поводишся як із Bad Temper (Х 128)."
+            },
+            {
+              "id": "td5kdkI432Ip48blN",
+              "name": "Curious",
+              "reference": "B129",
+              "local_notes": "Пхає носа, куди не просять. Кидок самоконтролю, коли бачиш цікаву річ чи ситуацію. Провал — лізеш розбиратися, навіть якщо це небезпечно (Х 129).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -5
+            },
+            {
+              "id": "tuKO8dlFeTuPqR7NV",
+              "name": "Absent-Mindedness",
+              "reference": "B122",
+              "local_notes": "Неуважний: −5 до всього, що не займає уваги. Без кидка: −5 до всіх кидків на IQ, крім тієї справи, якою зайнятий. Замислившись, помічаєш будь-що, крім прямої загрози тілу, лише за Per−5 (Х 122).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "base_points": -15,
+              "features": [
+                {
+                  "type": "conditional_modifier",
+                  "situation": "to all IQ and IQ-based skill rolls, save those for the task you are currently concentrating on",
+                  "amount": -5
+                }
+              ]
+            },
+            {
+              "id": "tkXeqOJXSqEjE_gHl",
+              "name": "Short Attention Span",
+              "reference": "B153",
+              "local_notes": "Не може встояти на місці. Кидок самоконтролю, коли треба довго тримати увагу на одному або коли щось відволікає. Провал — кидаєш справу й хапаєшся за іншу (Х 155).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -10
+            },
+            {
+              "id": "tDbm4sYSkUlOccIFK",
+              "name": "Impulsiveness",
+              "reference": "B139",
+              "local_notes": "Спершу робить, потім думає. Кидок самоконтролю, коли розумніше почекати й подумати. Провал — дієш одразу (Х 139).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -10
+            },
+            {
+              "id": "t2k9fs_U3iYlx48KS",
+              "name": "Paranoia",
+              "reference": "B148",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "base_points": -10,
+              "features": [
+                {
+                  "type": "reaction_bonus",
+                  "situation": "from others",
+                  "amount": -2
+                },
+                {
+                  "type": "reaction_bonus",
+                  "situation": "toward any stranger and any “legitimate” reaction penalty (e.g., for an unfriendly race or nationality) is doubled",
+                  "amount": -4
+                }
+              ],
+              "local_notes": "Нікому не вірить. Без кидка: нікому не віриш, окрім старих друзів, і за ними теж наглядаєш. Більшість реагує на тебе −2 (Х 148)."
+            },
+            {
+              "id": "tG3jPehiO2Snasylz",
+              "name": "Secret (@Таємниця@) — Imprisonment",
+              "local_notes": "Таємниця, за яку саджають: ховаєш у себе людей, яких шукають доми чи варта. Перед кожною сесією ГМ кидає 3d: на 6 чи менше таємниця загрожує вийти назовні — шантаж, свідок, доказ; у тебе є шанс її зам'яти. Якщо таємниця розкрилася, вона перетворюється на інші вади вдвічі дорожчі: ворога, лиху славу, тавро (Х 152).",
+              "tags": [
+                "Disadvantage",
+                "Social"
+              ],
+              "reference": "B152",
+              "base_points": -20
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "SkSNMa0RXM40H0-Cj",
+      "name": "Майстер пристосувань",
+      "local_notes": "Майстер пристосувань",
+      "children": [
+        {
+          "id": "s_t27OnHwcS7WiECg",
+          "name": "Mechanic",
+          "reference": "B207",
+          "tags": [
+            "Maintenance",
+            "Repair"
+          ],
+          "specialization": "Вузли К'янто",
+          "difficulty": "iq/a",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Engineer"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Вузли К'янто"
+              },
+              "modifier": -4
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Machinist"
+              },
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Mechanic"
+              },
+              "modifier": -4
+            }
+          ],
+          "tech_level": "",
+          "points": 4,
+          "local_notes": "Лагодити й налаштовувати механізми на вузлах К'янто; знайти, що зламано й де слабке місце. Чужинцям −2 за незнайому техніку."
+        },
+        {
+          "id": "sMczUA8MsgX6Wzil9",
+          "name": "Engineer",
+          "reference": "B190",
+          "tags": [
+            "Design",
+            "Engineer",
+            "Invention"
+          ],
+          "specialization": "Вузли К'янто",
+          "difficulty": "iq/h",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -6
+            }
+          ],
+          "tech_level": "",
+          "points": 2,
+          "local_notes": "Розібратися, що це за пристрій і як він працює; вигадати й зібрати механізм на вузлах К'янто, саморобку під задачу (Х 190)."
+        },
+        {
+          "id": "sX5I01g2AHTtkqxVC",
+          "name": "Machinist",
+          "reference": "B206",
+          "tags": [
+            "Maintenance",
+            "Repair"
+          ],
+          "difficulty": "iq/a",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Mechanic"
+              },
+              "modifier": -5
+            }
+          ],
+          "tech_level": "",
+          "points": 2,
+          "local_notes": "Виточити деталь, зробити ключ чи інструмент."
+        },
+        {
+          "id": "szunfinvd4oFvItvn",
+          "name": "Scrounging",
+          "reference": "B218",
+          "tags": [
+            "Criminal",
+            "Street"
+          ],
+          "difficulty": "per/e",
+          "defaults": [
+            {
+              "type": "per",
+              "modifier": -4
+            }
+          ],
+          "points": 2,
+          "local_notes": "Знайти, виміняти чи зібрати з мотлоху деталь (Х 218)."
+        },
+        {
+          "id": "sjaqGI2BXIcjRevS-",
+          "name": "Traps",
+          "reference": "B226",
+          "tags": [
+            "Criminal",
+            "Military",
+            "Street"
+          ],
+          "difficulty": "iq/a",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Lockpicking"
+              },
+              "modifier": -3
+            }
+          ],
+          "tech_level": "",
+          "points": 1,
+          "local_notes": "Поставити й зняти пастку."
+        },
+        {
+          "id": "SuarjVXb1K13yVxLL",
+          "name": "Спеціальність: вибери одне (2 очки)",
+          "local_notes": "Твоя улюблена штука.",
+          "template_picker": {
+            "type": "count",
+            "qualifier": {
+              "compare": "is",
+              "qualifier": 1
+            }
+          },
+          "children": [
+            {
+              "id": "s5obN9SsHLhODyKMO",
+              "name": "Lockpicking",
+              "reference": "B206",
+              "tags": [
+                "Criminal",
+                "Police",
+                "Spy",
+                "Street",
+                "Technical"
+              ],
+              "difficulty": "iq/a",
+              "defaults": [
+                {
+                  "type": "iq",
+                  "modifier": -5
+                }
+              ],
+              "tech_level": "",
+              "points": 2,
+              "local_notes": "Механічна відмичка."
+            },
+            {
+              "id": "slCNyAV9hueBD1PcJ",
+              "name": "Explosives",
+              "reference": "B194",
+              "tags": [
+                "Criminal",
+                "Military",
+                "Street",
+                "Technical"
+              ],
+              "specialization": "Demolition",
+              "difficulty": "iq/a",
+              "defaults": [
+                {
+                  "type": "iq",
+                  "modifier": -5
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Engineer"
+                  },
+                  "specialization": {
+                    "compare": "is",
+                    "qualifier": "Combat"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Engineer"
+                  },
+                  "specialization": {
+                    "compare": "is",
+                    "qualifier": "Mining"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Explosives"
+                  },
+                  "specialization": {
+                    "compare": "is",
+                    "qualifier": "Underwater Demolition"
+                  },
+                  "modifier": -2
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Explosives"
+                  },
+                  "modifier": -4
+                }
+              ],
+              "tech_level": "",
+              "points": 2,
+              "local_notes": "Пилові петарди й димовухи. Пороху немає — тільки пил."
+            },
+            {
+              "id": "ssvzUF_fL9MWB6BYU",
+              "name": "Thrown Weapon",
+              "reference": "B226",
+              "tags": [
+                "Combat",
+                "Ranged Combat",
+                "Weapon"
+              ],
+              "specialization": "Knife",
+              "difficulty": "dx/e",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                }
+              ],
+              "points": 2,
+              "local_notes": "Гак-метальник, ножі."
+            }
+          ]
+        },
+        {
+          "id": "S6REnqJzTumBKmxuz",
+          "name": "Тиха зброя: вибери одну (2 очки)",
+          "local_notes": "Не для бійки, а щоб закінчити її, поки ніхто не почув.",
+          "template_picker": {
+            "type": "count",
+            "qualifier": {
+              "compare": "is",
+              "qualifier": 1
+            }
+          },
+          "children": [
+            {
+              "id": "sWq183kpkPKKGr4S7",
+              "name": "Knife",
+              "reference": "B208",
+              "tags": [
+                "Combat",
+                "Melee Combat",
+                "Weapon"
+              ],
+              "difficulty": "dx/e",
+              "defaults": [
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Force Sword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Main-Gauche"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Shortsword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "dx",
+                  "modifier": -4
+                }
+              ],
+              "points": 2,
+              "local_notes": "Ніж."
+            },
+            {
+              "id": "sBry7gev8nS8rpyX4",
+              "name": "Thrown Weapon",
+              "reference": "B226",
+              "tags": [
+                "Combat",
+                "Ranged Combat",
+                "Weapon"
+              ],
+              "specialization": "Knife",
+              "difficulty": "dx/e",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                }
+              ],
+              "points": 2,
+              "local_notes": "Метальні ножі."
+            },
+            {
+              "id": "sYuGhKoRYK_R8hArr",
+              "name": "Garrote",
+              "reference": "B197",
+              "tags": [
+                "Combat",
+                "Melee Combat",
+                "Weapon"
+              ],
+              "difficulty": "dx/e",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                }
+              ],
+              "points": 2,
+              "local_notes": "Удавка: тихо прибрати вартового."
+            },
+            {
+              "id": "sBge0R5nn8rgfHaei",
+              "name": "Crossbow",
+              "reference": "B186",
+              "tags": [
+                "Combat",
+                "Ranged Combat",
+                "Weapon"
+              ],
+              "difficulty": "dx/e",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                }
+              ],
+              "points": 2,
+              "local_notes": "Арбалет чи арбалет-пістоль."
+            },
+            {
+              "id": "soToNTFYD27FZsFTb",
+              "name": "Shortsword",
+              "reference": "B209",
+              "tags": [
+                "Combat",
+                "Melee Combat",
+                "Weapon"
+              ],
+              "difficulty": "dx/a",
+              "defaults": [
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Broadsword"
+                  },
+                  "modifier": -2
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Force Sword"
+                  },
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Jitte/Sai"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Knife"
+                  },
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Saber"
+                  },
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Smallsword"
+                  },
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Tonfa"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "dx",
+                  "modifier": -5
+                }
+              ],
+              "points": 2,
+              "local_notes": "Короткий клинок."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    {
+      "id": "EvFQxtV1U-xR4ZuhG",
+      "description": "Набір: Майстер пристосувань",
+      "reference": "Дайко-Даверк",
+      "quantity": 1,
+      "local_notes": "Стартовий набір архетипу, близько 205 совранів.",
+      "children": [
+        {
+          "id": "erp2-gwX-3yQKpusq",
+          "description": "Сумка дрібного майстра",
+          "reference": "Дайко-Даверк",
+          "tech_level": "4",
+          "tags": [
+            "Дайко-Даверк"
+          ],
+          "base_value": "100",
+          "base_weight": "4 lb",
+          "quantity": 1,
+          "local_notes": "Викрутки, дріт, пружини, дрібні шестерні."
+        },
+        {
+          "id": "elaZXcZTV1cNlmHtG",
+          "description": "Відмички",
+          "reference": "B289",
+          "tech_level": "3",
+          "tags": [
+            "Law-Enforcement",
+            "Spy Gear",
+            "Thief"
+          ],
+          "base_value": "50",
+          "quantity": 1
+        },
+        {
+          "id": "egK1BBya5gQPuipsr",
+          "description": "Мотузка, 10 ярдів",
+          "reference": "B288",
+          "tech_level": "0",
+          "tags": [
+            "Camping and Survival Gear"
+          ],
+          "base_value": "5",
+          "base_weight": "1.5 lb",
+          "quantity": 1
+        },
+        {
+          "id": "eVmVzyaKNBYMH8dra",
+          "description": "Гак-кішка",
+          "reference": "Дайко-Даверк",
+          "tech_level": "4",
+          "tags": [
+            "Дайко-Даверк"
+          ],
+          "base_value": "20",
+          "base_weight": "2 lb",
+          "quantity": 1,
+          "local_notes": "Закинути на дах і полізти."
+        },
+        {
+          "id": "el_8sYozRsWhz5-M0",
+          "description": "Малий ніж",
+          "reference": "B272",
+          "tech_level": "0",
+          "tags": [
+            "Melee Weapon",
+            "Missile Weapon"
+          ],
+          "base_value": "30",
+          "base_weight": "0.5 lb",
+          "weapons": [
+            {
+              "id": "W7jyI1MmKwJIOs2Oz",
+              "sv": 1,
+              "damage": {
+                "type": "cut",
+                "st": "sw",
+                "base": "-3"
+              },
+              "strength": "5",
+              "usage": "Swung",
+              "reach": "C,1",
+              "parry": "-1",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Knife"
+                  }
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Force Sword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Main-Gauche"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Shortsword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Sword!"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "WOLU3BKJlwQhZfBYa",
+              "sv": 1,
+              "damage": {
+                "type": "imp",
+                "st": "thr",
+                "base": "-1"
+              },
+              "strength": "5",
+              "usage": "Thrust",
+              "reach": "C",
+              "parry": "-1",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Knife"
+                  }
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Force Sword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Main-Gauche"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Shortsword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Sword!"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "WMQXHQgztfMZ7SPw-",
+              "sv": 1,
+              "damage": {
+                "type": "imp",
+                "st": "thr",
+                "base": "-1"
+              },
+              "strength": "5",
+              "usage": "Thrown",
+              "range": "x0.5/x1",
+              "rate_of_fire": "1",
+              "shots": "T",
+              "bulk": "-1",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Thrown Weapon"
+                  },
+                  "specialization": {
+                    "compare": "is",
+                    "qualifier": "Knife"
+                  }
+                }
+              ]
+            }
+          ],
+          "quantity": 1
+        }
+      ]
+    }
+  ]
+}

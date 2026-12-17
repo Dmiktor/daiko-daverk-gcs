@@ -1,0 +1,5742 @@
+{
+  "file_type": "skill_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "qRLm2OI5U4KPRrhA3",
+      "name": "Acrobatic Stand",
+      "reference": "MA65",
+      "tags": [
+        "Technique"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Acrobatics"
+        },
+        "modifier": -6
+      },
+      "limit": 0,
+      "points": 1
+    },
+    {
+      "id": "qaMBaWmuQpIeSJ0uu",
+      "name": "Aggressive Parry",
+      "reference": "MA65",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "parry",
+        "name": {
+          "compare": "is",
+          "qualifier": "Boxing"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qd1CqyMfSVfIG1OrP",
+      "name": "Aging",
+      "reference": "M214",
+      "local_notes": "$300; 3 Weeks",
+      "tags": [
+        "Alchemy: Hostile Elixirs"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qpP438nOO6401H-bq",
+      "name": "Alchemical Antidote",
+      "reference": "M217",
+      "local_notes": "$250; 2 Weeks",
+      "tags": [
+        "Alchemy: Medical Elixirs"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -3
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qKkxc0nz8TJBmhTr5",
+      "name": "Arm Lock",
+      "reference": "B230,MA65",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Judo"
+        }
+      },
+      "limit": 4,
+      "points": 1
+    },
+    {
+      "id": "qYdlShV2_GCIIcWGO",
+      "name": "Arm or Hand Lock",
+      "reference": "MATG38",
+      "tags": [
+        "Technique"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Skill@"
+        }
+      },
+      "limit": 4,
+      "points": 1
+    },
+    {
+      "id": "q7rQ_Vco6OsAVJhD0",
+      "name": "Armed Grapple",
+      "reference": "MA67",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Cloak or Melee Weapon Skill@"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "q69MtWI9pLXZzS9Sd",
+      "name": "Attack from Above",
+      "reference": "MA67",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Unarmed or Melee Weapon Skill@"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 1
+    },
+    {
+      "id": "qefewHwcj7aHuXKf1",
+      "name": "Attractiveness",
+      "reference": "M216",
+      "local_notes": "$100; 3 Weeks",
+      "tags": [
+        "Alchemy: Magical Abilities"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qsr36lnQJyeTn3bz-",
+      "name": "Awakening",
+      "reference": "M217",
+      "local_notes": "$150; 3 Weeks",
+      "tags": [
+        "Alchemy: Medical Elixirs"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qsNbl6nvXJnxyzGtX",
+      "name": "Axe Kick",
+      "reference": "MA67",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Karate"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qsU5yJTkYmMAoOzBk",
+      "name": "Back Kick",
+      "reference": "B230,MA67",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Karate"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Karate"
+            }
+          }
+        ]
+      },
+      "points": 2
+    },
+    {
+      "id": "qz-tJfJbCv84H8lz1",
+      "name": "Back Spray",
+      "reference": "FUR17",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Innate Attack"
+        },
+        "specialization": {
+          "compare": "is",
+          "qualifier": "Spray"
+        },
+        "modifier": -2
+      },
+      "points": 1
+    },
+    {
+      "id": "qPiaMI4xw2-Epgyyq",
+      "name": "Back Strike",
+      "reference": "MA67",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Melee Weapon Skill@"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qEauotl44MjSdyfCI",
+      "name": "Back Tail Strike",
+      "reference": "FUR17",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Brawling"
+        },
+        "modifier": -2
+      },
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "contains",
+              "qualifier": "Striker (Tail)"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "q5xpeQ729zDNtjrSJ",
+      "name": "Backbreaker",
+      "reference": "MA82",
+      "tags": [
+        "Cinematic Techniques",
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "st",
+        "modifier": -3
+      },
+      "limit": 3,
+      "points": 2
+    },
+    {
+      "id": "qaO63O3pC4jE3KCJj",
+      "name": "Balancing",
+      "reference": "ACT3:16",
+      "tags": [
+        "Athletic",
+        "Technique"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Acrobatics"
+        }
+      },
+      "limit": 5,
+      "points": 1
+    },
+    {
+      "id": "qIQ9v0aoaVGVi_FdO",
+      "name": "Battle",
+      "reference": "M214",
+      "local_notes": "$150; 2 Weeks",
+      "tags": [
+        "Alchemy: Combat Abilities"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qLjXMGyJdpZ7H7lqT",
+      "name": "Bear Hug",
+      "reference": "MATG34",
+      "tags": [
+        "Technique"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "st"
+      },
+      "points": 1
+    },
+    {
+      "id": "q1YPBbGbWRKxkWD8S",
+      "name": "Beast-Speech",
+      "reference": "M213",
+      "local_notes": "$300; 3 Weeks",
+      "tags": [
+        "Alchemy: Animal Control"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "q9mcyTlY22rAs3SzU",
+      "name": "Bind Weapon",
+      "reference": "MA67",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Jitte/Sai or Fencing Weapon Skill@"
+        },
+        "modifier": -3
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "q7KWNu-pAV73dw_hY",
+      "name": "Binding",
+      "reference": "MA82",
+      "tags": [
+        "Cinematic Techniques",
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Judo"
+        }
+      },
+      "limit": 4,
+      "points": 2
+    },
+    {
+      "id": "qtokbogRBBBPU0yWP",
+      "name": "Bird Control",
+      "reference": "M213",
+      "local_notes": "$200; 2 Weeks",
+      "tags": [
+        "Alchemy: Animal Control"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qfZUwe9u2VBw_GJWS",
+      "name": "Break Free",
+      "reference": "MATG34",
+      "tags": [
+        "Technique"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "dx"
+      },
+      "limit": 0,
+      "points": 1
+    },
+    {
+      "id": "qK-lvdIYSULLmEoyO",
+      "name": "Breakfall",
+      "reference": "MA68",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Acrobatics"
+        }
+      },
+      "limit": 5,
+      "points": 1
+    },
+    {
+      "id": "quTvlG4-qMsYH7Fwo",
+      "name": "Cavalry Training",
+      "reference": "MA69",
+      "tags": [
+        "Animal",
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Melee Weapon Skill@"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Riding"
+            }
+          }
+        ]
+      },
+      "points": 2
+    },
+    {
+      "id": "qQixvb4Bn6YJGIkK9",
+      "name": "Change Position",
+      "reference": "MATG35",
+      "tags": [
+        "Technique"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Judo"
+        }
+      },
+      "limit": 0,
+      "points": 1
+    },
+    {
+      "id": "q_lZB2YRoqFwh7oCC",
+      "name": "Chariot Archery",
+      "reference": "F136",
+      "tags": [
+        "Animal",
+        "Combat",
+        "Ranged Combat",
+        "Technique",
+        "Vehicle",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Bow"
+        },
+        "modifier": -6
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qD8CCMi3wdCiSMIdf",
+      "name": "Charisma",
+      "reference": "M218",
+      "local_notes": "$100; 3 Weeks",
+      "tags": [
+        "Alchemy: Mental Abilities"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "q5CD6MRdpe5ZDsEz0",
+      "name": "Choke Hold",
+      "reference": "B230,MA69",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Judo"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Judo"
+            }
+          }
+        ]
+      },
+      "points": 2
+    },
+    {
+      "id": "qrSR7GrRjsqjSPiaY",
+      "name": "Choke or Strangle",
+      "reference": "MATG36",
+      "tags": [
+        "Technique"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "st"
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "q6g-EbgS8jd4aOiXJ",
+      "name": "Close Combat",
+      "reference": "MA69",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Reach 1 Weapon Skill@"
+        },
+        "modifier": -4
+      },
+      "limit": -2,
+      "points": 2
+    },
+    {
+      "id": "quEtZMy2xaD0IIw65",
+      "name": "Combat Riding",
+      "reference": "MA69",
+      "tags": [
+        "Animal",
+        "Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Riding"
+        }
+      },
+      "limit": 4,
+      "points": 2
+    },
+    {
+      "id": "qFMkX6GMwxbafYLoQ",
+      "name": "Counterattack",
+      "reference": "MA70",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Unarmed or Melee Weapon Skill@"
+        },
+        "modifier": -5
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "q5u2bEgTDiyiAFBR3",
+      "name": "Crack",
+      "reference": "MA70",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Whip"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "points": 1
+    },
+    {
+      "id": "qA1viqNj0dvHbszjn",
+      "name": "Craftsmanship",
+      "reference": "M219",
+      "local_notes": "$400; 4 Weeks",
+      "tags": [
+        "Alchemy: Skills and Physical Abilities"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qX_OIeOzSS9vjYPDC",
+      "name": "Cutting Out",
+      "reference": "SE81",
+      "tags": [
+        "Social"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Per-based social skill"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Per-based social skill"
+            }
+          }
+        ]
+      },
+      "points": 2
+    },
+    {
+      "id": "q5v4YDiQItjNZzK7s",
+      "name": "Death",
+      "reference": "M215",
+      "local_notes": "$100; 2 Weeks",
+      "tags": [
+        "Alchemy: Hostile Elixirs"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qy_9iZr4XFbbf2dHM",
+      "name": "Deliberate Crippling (Beam)",
+      "reference": "TCEP20",
+      "local_notes": "@Element@",
+      "tags": [
+        "Technique"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Innate Attack"
+        },
+        "specialization": {
+          "compare": "is",
+          "qualifier": "Beam"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qj4-E8DKZMOVROosA",
+      "name": "Deliberate Crippling (Boxing)",
+      "reference": "TCEP20",
+      "local_notes": "@Element@",
+      "tags": [
+        "Technique"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Boxing"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qPXiCOYcw8tIbjCD2",
+      "name": "Deliberate Crippling (Brawling)",
+      "reference": "TCEP20",
+      "local_notes": "@Element@",
+      "tags": [
+        "Technique"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Brawling"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qa-Z6o6QX0jtZY2Sr",
+      "name": "Deliberate Crippling (Breath)",
+      "reference": "TCEP20",
+      "local_notes": "@Element@",
+      "tags": [
+        "Technique"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Innate Attack"
+        },
+        "specialization": {
+          "compare": "is",
+          "qualifier": "Breath"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qO4L5sEVhqHpAdMZf",
+      "name": "Deliberate Crippling (Gaze)",
+      "reference": "TCEP20",
+      "local_notes": "@Element@",
+      "tags": [
+        "Technique"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Innate Attack"
+        },
+        "specialization": {
+          "compare": "is",
+          "qualifier": "Gaze"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qQj_3snrKEVhldEuV",
+      "name": "Deliberate Crippling (Judo)",
+      "reference": "TCEP20",
+      "local_notes": "@Element@",
+      "tags": [
+        "Technique"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Judo"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qAGUukfm0T0N5Uzx6",
+      "name": "Deliberate Crippling (Karate)",
+      "reference": "TCEP20",
+      "local_notes": "@Element@",
+      "tags": [
+        "Technique"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Karate"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qWl7JDF73hpHkn7RK",
+      "name": "Deliberate Crippling (Projectile)",
+      "reference": "TCEP20",
+      "local_notes": "@Element@",
+      "tags": [
+        "Technique"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Innate Attack"
+        },
+        "specialization": {
+          "compare": "is",
+          "qualifier": "Projectile"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qOaCTmYw5mNvycqnk",
+      "name": "Deliberate Crippling (Sumo Wrestling)",
+      "reference": "TCEP20",
+      "local_notes": "@Element@",
+      "tags": [
+        "Technique"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Sumo Wrestling"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "ql_mOmoOk0HARAnm_",
+      "name": "Deliberate Crippling (Wrestling)",
+      "reference": "TCEP20",
+      "local_notes": "@Element@",
+      "tags": [
+        "Technique"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Wrestling"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qWxeEL5sEk2vX9b7j",
+      "name": "Disappear",
+      "reference": "ACT3:16",
+      "tags": [
+        "Cinematic",
+        "Spy"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Stealth"
+        },
+        "modifier": -10
+      },
+      "limit": 0,
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "prereq_list",
+            "all": false,
+            "prereqs": [
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Weapon Master"
+                },
+                "notes": {
+                  "compare": "contains",
+                  "qualifier": "Ninja Weapons"
+                }
+              },
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Trained by a Master"
+                }
+              }
+            ]
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Stealth"
+            }
+          }
+        ]
+      },
+      "points": 2
+    },
+    {
+      "id": "qMlpkAPwNBCrjtwWW",
+      "name": "Disarming",
+      "reference": "B230,MA70",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Unarmed or Melee Weapon Skill@"
+        }
+      },
+      "limit": 5,
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "@Unarmed or Melee Weapon Skill@"
+            }
+          }
+        ]
+      },
+      "points": 2
+    },
+    {
+      "id": "q9leaFbDp03ZsiGk9",
+      "name": "Dive 'n Roll",
+      "reference": "ACT3:16",
+      "tags": [
+        "Cinematic",
+        "Technique"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Acrobatics"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "points": 1
+    },
+    {
+      "id": "qs0zkqq7fFQXPEM9b",
+      "name": "Double Eye-Poke",
+      "reference": "MA88",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Silly Techniques",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Brawling"
+        },
+        "modifier": -5
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qqHunN5gUi-o0iIUX",
+      "name": "Dragonslaying",
+      "reference": "M213",
+      "local_notes": "$100 + Blood from dragon's heart $500; 4 Weeks",
+      "tags": [
+        "Alchemy: Animal Control"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "q_59oNnIFp4tCQfQo",
+      "name": "Drop Kick",
+      "reference": "MA70",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Brawling"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qI_DPHdtQUnZYVqLt",
+      "name": "Drunkenness",
+      "reference": "M219",
+      "local_notes": "100$; 3 Weeks",
+      "tags": [
+        "Alchemy: Mental Control"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qGiDheeaNangXfkxO",
+      "name": "Dual-Weapon Attack",
+      "reference": "B230,MA83",
+      "tags": [
+        "Cinematic Techniques",
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Broadsword"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "q3tGiaBmJOvfOtqt9",
+      "name": "Dual-Weapon Defense",
+      "reference": "MA83",
+      "tags": [
+        "Cinematic Techniques",
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "block",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Combat Skill@"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qvoaCDJ8mAgkNdml8",
+      "name": "Ear Clap",
+      "reference": "MA70",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Unarmed Striking Skill@"
+        },
+        "modifier": -3
+      },
+      "limit": -1,
+      "points": 1
+    },
+    {
+      "id": "q4DAf5DJxLKO6Xmo-",
+      "name": "Elbow Drop",
+      "reference": "MA70",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Brawling"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qpzboOadwoAlQgvS0",
+      "name": "Elbow Strike",
+      "reference": "B230,MA71",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Brawling"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Brawling"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "q8CZNroTowzBwDtWv",
+      "name": "Endurance",
+      "reference": "M214",
+      "local_notes": "$300; 6 Weeks",
+      "tags": [
+        "Alchemy: Combat Abilities"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qnV0oJL3CpYC0qPVm",
+      "name": "Entangle",
+      "reference": "MA71",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Kusari"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qDGDXU8CggQ8JDB-U",
+      "name": "Escaping Parry",
+      "reference": "MATG36",
+      "tags": [
+        "Technique"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "parry",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Skill@"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qqVLo4pK-F-5Pz2ty",
+      "name": "Eternal Rest",
+      "reference": "M217",
+      "local_notes": "$2,000; 4 Weeks",
+      "tags": [
+        "Alchemy: Medical Elixirs"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qmmEI9-3c9gq2ibQc",
+      "name": "Evade",
+      "reference": "MA71",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Acrobatics"
+        }
+      },
+      "limit": 5,
+      "points": 1
+    },
+    {
+      "id": "qvpbReWfX-kJ8ocI7",
+      "name": "Exotic Hand Strike",
+      "reference": "MA71",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Karate"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 1
+    },
+    {
+      "id": "qu7Rqp3gnNo4gC6Q7",
+      "name": "Eye-Gouging",
+      "reference": "MA71",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Brawling"
+        },
+        "modifier": -5
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qXNtjhvADA8YRHj-x",
+      "name": "Eye-Pluck",
+      "reference": "MA72",
+      "tags": [
+        "Cinematic Techniques",
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Brawling"
+        },
+        "modifier": -10
+      },
+      "limit": -4,
+      "points": 2
+    },
+    {
+      "id": "qzLBYUMH8FExvkf36",
+      "name": "Eye-Poke",
+      "reference": "MA72",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Boxing"
+        },
+        "modifier": -9
+      },
+      "limit": -4,
+      "points": 2
+    },
+    {
+      "id": "qa3GaEUzDZKpAA1YY",
+      "name": "Eye-Poke Defense",
+      "reference": "MA88",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Silly Techniques",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "parry",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Unarmed Combat Skill@"
+        }
+      },
+      "limit": 5,
+      "points": 2
+    },
+    {
+      "id": "qet1me5kOW_FItmR0",
+      "name": "Eye-Rake",
+      "reference": "MA72",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Brawling"
+        },
+        "modifier": -5
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qSyvduv2yHrpZ_6Hi",
+      "name": "Fear",
+      "reference": "M215",
+      "local_notes": "$50; 1 Weeks",
+      "tags": [
+        "Alchemy: Hostile Elixirs"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qgl__yqwRdxs9QXgH",
+      "name": "Feint",
+      "reference": "B231,MA73",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Unarmed or Melee Weapon Skill@"
+        }
+      },
+      "limit": 4,
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "@Unarmed or Melee Weapon Skill@"
+            }
+          }
+        ]
+      },
+      "points": 2
+    },
+    {
+      "id": "ql4KaNLttbsG3KjUS",
+      "name": "Fertility",
+      "reference": "M217",
+      "local_notes": "$1,500; 20 Weeks",
+      "tags": [
+        "Alchemy: Medical Elixirs"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -5
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "q2qBQtr6i-zexKL_J",
+      "name": "Fetching and Carrying",
+      "reference": "M214",
+      "local_notes": "$200; 1 Weeks",
+      "tags": [
+        "Alchemy: Combat Abilities"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qfP4Hqop4MkA94y9j",
+      "name": "Fighting While Seated",
+      "reference": "MA83",
+      "tags": [
+        "Cinematic Techniques",
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Unarrmed or Weapon Skill@"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qiaeuU6GNhmREl2ug",
+      "name": "Finger Lock",
+      "reference": "B231,MA73",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Arm Lock"
+        },
+        "modifier": -3
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qej2UFJpCpB6bNYit",
+      "name": "Fire Resistance",
+      "reference": "M216",
+      "local_notes": "$300; 1 Weeks",
+      "tags": [
+        "Alchemy: Magical Abilities"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qgv2DVhpwDDMoBkOz",
+      "name": "Flight",
+      "reference": "M216",
+      "local_notes": "$500; 10 Weeks",
+      "tags": [
+        "Alchemy: Magical Abilities"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -3
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qAbClPo6FDiTYin5l",
+      "name": "Flying Atomic Wedgie",
+      "reference": "MA88",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Silly Techniques",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Brawling"
+        },
+        "modifier": -8
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qSW0kiMkyYE03s9th",
+      "name": "Flying Jump Kick",
+      "reference": "MA83",
+      "tags": [
+        "Cinematic Techniques",
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Karate"
+        },
+        "modifier": -7
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qrMN6MeowbDtlHxBp",
+      "name": "Flying Lunge",
+      "reference": "MA83",
+      "tags": [
+        "Cinematic Techniques",
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Thrusting Weapon Skill@"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "q3usuBWsVs8Ym72PI",
+      "name": "Focus",
+      "reference": "TCEP20",
+      "tags": [
+        "Technique"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Meditation"
+        }
+      },
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Meditation"
+            },
+            "level": {
+              "compare": "at_least"
+            }
+          }
+        ]
+      },
+      "points": 2
+    },
+    {
+      "id": "qM_DIRwjQj03U2NIq",
+      "name": "Foolishness",
+      "reference": "M215",
+      "local_notes": "$150; 2 Weeks",
+      "tags": [
+        "Alchemy: Hostile Elixirs"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qve8GLgiOcZDSwozZ",
+      "name": "Force Posture Change",
+      "reference": "MATG37",
+      "tags": [
+        "Technique"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Skill@"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 1
+    },
+    {
+      "id": "qwNH_I1kdZ_Zmh83S",
+      "name": "Foresight",
+      "reference": "M218",
+      "local_notes": "100$; 10 Weeks",
+      "tags": [
+        "Alchemy: Mental Abilities"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qDbZOyI1aQYukvBCN",
+      "name": "Forgetfulness",
+      "reference": "M219",
+      "local_notes": "$100; 3 Weeks",
+      "tags": [
+        "Alchemy: Mental Control"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "q6Mu830VvgxAkMW6l",
+      "name": "Friendship",
+      "reference": "M219",
+      "local_notes": "$300; 2 Weeks",
+      "tags": [
+        "Alchemy: Mental Control"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qGNmd4Rm5_-rIVW8v",
+      "name": "Frustration",
+      "reference": "M215",
+      "local_notes": "$100; 3 Weeks",
+      "tags": [
+        "Alchemy: Hostile Elixirs"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qCY0DFtmOnKFfTPpd",
+      "name": "Gambling",
+      "reference": "M216",
+      "local_notes": "$200; 4 Weeks",
+      "tags": [
+        "Alchemy: Magical Abilities"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "q_tQh6GPedk0jkgGv",
+      "name": "Going Viral",
+      "reference": "SE81",
+      "tags": [
+        "Social"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Propaganda"
+        }
+      },
+      "limit": 3,
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Propaganda"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Psychology"
+            }
+          }
+        ]
+      },
+      "points": 2
+    },
+    {
+      "id": "qdqBjlpcKdh8-nWFB",
+      "name": "Grabbing Parry",
+      "reference": "MATG42",
+      "tags": [
+        "Technique"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Skill@"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qjgN_zZdLrDamKoET",
+      "name": "Grand Disarm",
+      "reference": "MA84",
+      "tags": [
+        "Cinematic Techniques",
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Fencing Weapon Skill@"
+        },
+        "modifier": -9
+      },
+      "points": 2
+    },
+    {
+      "id": "qqzVFe_9MN3pChUoX",
+      "name": "Ground Fighting",
+      "reference": "B231,MA73",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Combat Skill@"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "@Combat Skill@"
+            }
+          }
+        ]
+      },
+      "points": 2
+    },
+    {
+      "id": "qonTsJaqHgcj5QRFc",
+      "name": "Gullibility",
+      "reference": "M219",
+      "local_notes": "$150; 2 Weeks",
+      "tags": [
+        "Alchemy: Mental Control"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qDKmkhC7vhPDcSu4B",
+      "name": "Halitosis Attack",
+      "reference": "MA88",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Silly Techniques",
+        "Weapon"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "ht",
+        "modifier": -5
+      },
+      "limit": 5,
+      "points": 1
+    },
+    {
+      "id": "q_lpPe_Q4OP0-yzBf",
+      "name": "Hammer Fist (Brawling)",
+      "reference": "MA73",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Brawling"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "weapons": [
+        {
+          "id": "wIe6m4hBI_wzwyuGn",
+          "sv": 1,
+          "damage": {
+            "type": "cr",
+            "st": "thr",
+            "base_leveled": "-2"
+          },
+          "reach": "1",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Hammer Fist (Brawling)"
+              }
+            }
+          ]
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "qTC3GAeR3lI0FKxWQ",
+      "name": "Hammer Fist (Karate)",
+      "reference": "MA73",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Karate"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "weapons": [
+        {
+          "id": "wX6HEUclGF26jvB2M",
+          "sv": 1,
+          "damage": {
+            "type": "cr",
+            "st": "thr",
+            "base_leveled": "-2"
+          },
+          "reach": "1",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Hammer Fist (Karate)"
+              }
+            }
+          ]
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "qa0UIu2ZRjgX96q7B",
+      "name": "Hand Catch",
+      "reference": "MA84",
+      "tags": [
+        "Cinematic Techniques",
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "parry",
+        "name": {
+          "compare": "is",
+          "qualifier": "Judo"
+        },
+        "modifier": -3
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qPy1ah-a77nxKZ-4z",
+      "name": "Hand-Clap Parry",
+      "reference": "MA84",
+      "tags": [
+        "Cinematic Techniques",
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "parry",
+        "name": {
+          "compare": "is",
+          "qualifier": "Judo"
+        },
+        "modifier": -5
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qguXSggcUHkoJ8iWI",
+      "name": "Handcuffing",
+      "reference": "MA73",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Binding"
+        }
+      },
+      "limit": 0,
+      "points": 1
+    },
+    {
+      "id": "qcT6Ch7MhzpLpyH61",
+      "name": "Hands-Free Riding",
+      "reference": "MA73",
+      "tags": [
+        "Animal",
+        "Technique"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Riding"
+        },
+        "modifier": -3
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qU842apHuOZz7VK1Q",
+      "name": "Hang From Saddle",
+      "reference": "F136",
+      "tags": [
+        "Animal",
+        "Technique"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Riding"
+        },
+        "specialization": {
+          "compare": "is",
+          "qualifier": "@Specialty@"
+        },
+        "modifier": -3
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qFK-Q2isIzhxyNwOC",
+      "name": "Hardheartedness",
+      "reference": "M218",
+      "local_notes": "$100; 3 Weeks",
+      "tags": [
+        "Alchemy: Mental Abilities"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qVVOmUagYx9HrmQyh",
+      "name": "Hatred",
+      "reference": "M215",
+      "local_notes": "$125; 1 Weeks",
+      "tags": [
+        "Alchemy: Hostile Elixirs"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qC3MioKpCckO-KFlE",
+      "name": "Head Butt",
+      "reference": "MA74",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Brawling"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "weapons": [
+        {
+          "id": "wfgA4oXUq0_qOfwLR",
+          "sv": 1,
+          "damage": {
+            "type": "",
+            "st": "thr",
+            "base_leveled": "-1"
+          },
+          "usage": "Head Butt",
+          "reach": "C",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Head Butt"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Karate"
+              },
+              "modifier": -1
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Brawling"
+              },
+              "modifier": -1
+            }
+          ]
+        }
+      ],
+      "points": 2
+    },
+    {
+      "id": "qiLlktQq4uc120U7t",
+      "name": "Head Lock",
+      "reference": "MA74",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Judo"
+        },
+        "modifier": -3
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qTCWIZKn5bScc6rPl",
+      "name": "Healing",
+      "reference": "M217",
+      "local_notes": "$50; 1 Week",
+      "tags": [
+        "Alchemy: Medical Elixirs"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "q5nQDdDgXxnrwPtii",
+      "name": "Health",
+      "reference": "M217",
+      "local_notes": "$200; 4 Weeks",
+      "tags": [
+        "Alchemy: Medical Elixirs"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qhgUaJWScmQgxKf6j",
+      "name": "Hearing",
+      "reference": "M219",
+      "local_notes": "$125; 1 Weeks",
+      "tags": [
+        "Alchemy: Skills and Physical Abilities"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qKllRwIbgC7ZDNwNP",
+      "name": "Hinting",
+      "reference": "SE81",
+      "tags": [
+        "Social"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Influence skill"
+        }
+      },
+      "limit": 6,
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Influence skill"
+            }
+          }
+        ]
+      },
+      "points": 2
+    },
+    {
+      "id": "qpTII3Hn_8FdpvJiY",
+      "name": "Hook",
+      "reference": "MA74",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Melee Weapon Skill@"
+        },
+        "modifier": -5
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qZVDZjnRUzf-tp1Bu",
+      "name": "Horse Archery",
+      "reference": "B231,MA74",
+      "tags": [
+        "Animal",
+        "Combat",
+        "Ranged Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Bow"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "riding"
+            }
+          }
+        ]
+      },
+      "points": 2
+    },
+    {
+      "id": "qh0g2gkq7rZLT2RuK",
+      "name": "Horsemanship",
+      "reference": "M214",
+      "local_notes": "$50; 2 Weeks",
+      "tags": [
+        "Alchemy: Animal Control"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qiqsWji575K9YA4BL",
+      "name": "Hybridization",
+      "reference": "M217",
+      "local_notes": "$500; 10 Weeks",
+      "tags": [
+        "Alchemy: Medical Elixirs"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qN8q4nFXncMYnLa1I",
+      "name": "Impersonate",
+      "reference": "B233",
+      "tags": [
+        "Arts",
+        "Entertainment",
+        "Technique"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Mimicry"
+        },
+        "specialization": {
+          "compare": "is",
+          "qualifier": "Speech"
+        },
+        "modifier": -3
+      },
+      "limit": 0,
+      "points": 1
+    },
+    {
+      "id": "qmBaB28dEwUBCL7N0",
+      "name": "Initial Carving",
+      "reference": "MA85",
+      "tags": [
+        "Cinematic Techniques",
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Fencing Weapon Skill@"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qwH2QtnriD1V-yZrp",
+      "name": "Invisibility",
+      "reference": "M216",
+      "local_notes": "$1,000; 16 Weeks",
+      "tags": [
+        "Alchemy: Magical Abilities"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qThZMqak-9T1LKuMm",
+      "name": "Invulnerability",
+      "reference": "M214",
+      "local_notes": "$1,000; 6 Weeks",
+      "tags": [
+        "Alchemy: Combat Abilities"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qk9MNrC47fUxxUlOO",
+      "name": "Irony",
+      "reference": "SE81",
+      "tags": [
+        "Social"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Public Speaking or Writing"
+        }
+      },
+      "limit": 5,
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Writing"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Publick Speaking"
+            }
+          }
+        ]
+      },
+      "points": 2
+    },
+    {
+      "id": "qa76Q4BLCLUcTz27U",
+      "name": "Jam",
+      "reference": "MA74",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "parry",
+        "name": {
+          "compare": "is",
+          "qualifier": "Brawling"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "q7xNVeOyMuHYt3o7G",
+      "name": "Jealousy",
+      "reference": "M215",
+      "local_notes": "$50; 2 Weeks",
+      "tags": [
+        "Alchemy: Hostile Elixirs"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qDOT9BLtjSpILiL4y",
+      "name": "Judo Throw",
+      "reference": "MA75",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Judo"
+        }
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qdHxEK5sJTUWTrvK9",
+      "name": "Jump Kick",
+      "reference": "B231,MA75",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Karate"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "q79wkhjsnqR-8xqau",
+      "name": "Keen Sight",
+      "reference": "M219",
+      "local_notes": "$250; 10 Days",
+      "tags": [
+        "Alchemy: Skills and Physical Abilities"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qDjaXJy1CI2xqQAv4",
+      "name": "Kicking",
+      "reference": "B231,MA75",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Brawling"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qT7xjqJUNzLiMkiyf",
+      "name": "Knee Drop",
+      "reference": "MA76",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Brawling"
+        },
+        "modifier": -3
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qbWBNPHGEuYDZikyO",
+      "name": "Knee Strike",
+      "reference": "B232,MA76",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Brawling"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 1
+    },
+    {
+      "id": "qDu7LuPU9ArzzWNuD",
+      "name": "Leadership",
+      "reference": "M214",
+      "local_notes": "$400; 7 Weeks",
+      "tags": [
+        "Alchemy: Combat Abilities"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qH3kr1oN2AY9iErxU",
+      "name": "Lecherousness",
+      "reference": "M215",
+      "local_notes": "$50; 10 Days",
+      "tags": [
+        "Alchemy: Hostile Elixirs"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qAov0M3J2dq2PcwrL",
+      "name": "Leg Grapple",
+      "reference": "MA76",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "dx"
+      },
+      "limit": 4,
+      "points": 2
+    },
+    {
+      "id": "qJlxUIzwdre7Ae6M4",
+      "name": "Leg Lock",
+      "reference": "MA76",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Judo"
+        }
+      },
+      "limit": 4,
+      "points": 1
+    },
+    {
+      "id": "qzMhawMKuPN7hVWhx",
+      "name": "Leg or Foot Lock",
+      "reference": "MATG39",
+      "tags": [
+        "Technique"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Skill@"
+        }
+      },
+      "limit": 4,
+      "points": 2
+    },
+    {
+      "id": "qzHf-Ho-TvFWhYz25",
+      "name": "Leg Throw",
+      "reference": "MA79",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Judo"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qj5NU5vhkVtsjE9cQ",
+      "name": "Lethal Eye-Poke",
+      "reference": "MA72",
+      "tags": [
+        "Cinematic Techniques",
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Karate"
+        },
+        "modifier": -11
+      },
+      "limit": -5,
+      "points": 2
+    },
+    {
+      "id": "qbXHeQUQADUpmY9UU",
+      "name": "Lethal Kick",
+      "reference": "MA85",
+      "tags": [
+        "Cinematic Techniques",
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Karate"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qqjEWKhDYuG-1n5m3",
+      "name": "Lethal Strike",
+      "reference": "MA85",
+      "tags": [
+        "Cinematic Techniques",
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Karate"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qCBpZqO_KH0b1nvyJ",
+      "name": "Lichdom",
+      "reference": "M160",
+      "local_notes": "$13,500; 50 Weeks",
+      "tags": [
+        "Alchemy: Medical Elixirs"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -7
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qtXlweFeIvfUiFIaB",
+      "name": "Lifesaving",
+      "reference": "B233",
+      "tags": [
+        "Athletic",
+        "Exploration",
+        "Outdoor",
+        "Technique"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Swimming"
+        },
+        "modifier": -5
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qIxndALes-peH5xPQ",
+      "name": "Long Slumber",
+      "reference": "M217",
+      "local_notes": "$4,500; 25 Weeks",
+      "tags": [
+        "Alchemy: Medical Elixirs"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qD7UFKMdQWi83S-2G",
+      "name": "Love",
+      "reference": "M219",
+      "local_notes": "$600; 3 Weeks",
+      "tags": [
+        "Alchemy: Mental Control"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qU27CqOBD72iW39Ty",
+      "name": "Low Fighting",
+      "reference": "MA77",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Combat Skill@"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qzCRruufkCxDCGxxR",
+      "name": "Low-Line Defense",
+      "reference": "MA77",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "parry",
+        "name": {
+          "compare": "is",
+          "qualifier": "Boxing"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qTouiTeD-jCIvyEUA",
+      "name": "Lower-Body Arm Lock",
+      "reference": "MA79",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Judo"
+        },
+        "modifier": -2
+      },
+      "limit": 4,
+      "points": 1
+    },
+    {
+      "id": "qeZJFgLuA-fzArm5A",
+      "name": "Lower-Body Leg Lock",
+      "reference": "MA79",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Judo"
+        },
+        "modifier": -2
+      },
+      "limit": 4,
+      "points": 1
+    },
+    {
+      "id": "q-JTBRQVP1FZ5tAKy",
+      "name": "Luck",
+      "reference": "M216",
+      "local_notes": "$200; 6 Weeks",
+      "tags": [
+        "Alchemy: Magical Abilities"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -3
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qno8hG1kHIQVSRl9F",
+      "name": "Madness",
+      "reference": "M215",
+      "local_notes": "$100; 1 Weeks",
+      "tags": [
+        "Alchemy: Hostile Elixirs"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qM8l_UWphdzcwth1z",
+      "name": "Magic Resistance",
+      "reference": "M216",
+      "local_notes": "$500; 5 Weeks",
+      "tags": [
+        "Alchemy: Magical Abilities"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -3
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qDrqjnsERsVGZ2yE6",
+      "name": "Memory",
+      "reference": "M219",
+      "local_notes": "$400; 6 Weeks",
+      "tags": [
+        "Alchemy: Mental Abilities"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qFuV9KFzBf_FRWd17",
+      "name": "Motion-Picture Camera",
+      "reference": "B233",
+      "tags": [
+        "Arts",
+        "Entertainment",
+        "Spy",
+        "Technical",
+        "Technique"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Photography"
+        },
+        "modifier": -3
+      },
+      "points": 1
+    },
+    {
+      "id": "qcD14oUWy-USfRDfg",
+      "name": "Mounted Shooting",
+      "reference": "MA77",
+      "tags": [
+        "Animal",
+        "Combat",
+        "Ranged Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Ranged Weapon Skill@"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Teamster"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Submarine"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Shiphandling"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Piloting"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Driving"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Boating"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Bicycling"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Riding"
+            }
+          }
+        ]
+      },
+      "points": 2
+    },
+    {
+      "id": "qnCUv4YyqFjS5lBfg",
+      "name": "Music",
+      "reference": "M219",
+      "local_notes": "$150; 4 Days",
+      "tags": [
+        "Alchemy: Skills and Physical Abilities"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qdwAqxoH2-CcrxhyB",
+      "name": "Neck Snap",
+      "reference": "B232,MA77",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "st",
+        "modifier": -4
+      },
+      "limit": 3,
+      "points": 2
+    },
+    {
+      "id": "qQ4XLo-gaZKhhRv4H",
+      "name": "No-Hands Riding",
+      "reference": "F136",
+      "tags": [
+        "Animal",
+        "Technique"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Riding"
+        },
+        "specialization": {
+          "compare": "is",
+          "qualifier": "@Specialty@"
+        },
+        "modifier": -3
+      },
+      "limit": -1,
+      "points": 2
+    },
+    {
+      "id": "qJYg687GeWQXv44Cb",
+      "name": "No-Landing Extraction",
+      "reference": "B233",
+      "tags": [
+        "Technique",
+        "Vehicle"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Piloting"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qrMFalZPXlSaZioXV",
+      "name": "Noogie",
+      "reference": "MA88",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Silly Techniques",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Brawling"
+        },
+        "modifier": -5
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qSV1aOUWuQJtj8Uel",
+      "name": "Nose Slap",
+      "reference": "MA88",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Silly Techniques",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Brawling"
+        },
+        "modifier": -5
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qwkIpOwyP74pkG-l-",
+      "name": "Odium",
+      "reference": "M215",
+      "local_notes": "$300; 4 Weeks",
+      "tags": [
+        "Alchemy: Hostile Elixirs"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "q41qaGd0YnzBhaMme",
+      "name": "Off-Hand Weapon Training",
+      "reference": "B232",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Broadsword"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qkyj6zcj60bR54VeL",
+      "name": "Pain Resistance",
+      "reference": "M216",
+      "local_notes": "$200; 2 Weeks",
+      "tags": [
+        "Alchemy: Magical Abilities"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qzLveqyEBIxFMIlGj",
+      "name": "Piledriver",
+      "reference": "MA85",
+      "tags": [
+        "Cinematic Techniques",
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "st"
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qIYfY2L55puY0m1Fl",
+      "name": "Pole-Vault Kick",
+      "reference": "MA87",
+      "tags": [
+        "Cinematic Techniques",
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Karate"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Jumping"
+            }
+          }
+        ]
+      },
+      "points": 2
+    },
+    {
+      "id": "qIhSNVo7yOgEnZm8O",
+      "name": "Pressure-Point Strike",
+      "reference": "MA87",
+      "tags": [
+        "Cinematic Techniques",
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Combat Skill@"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Pressure Secrets"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Pressure Points"
+            }
+          }
+        ]
+      },
+      "points": 2
+    },
+    {
+      "id": "qWH_MPG2bYxrEZ-P6",
+      "name": "Proxy Fighting",
+      "reference": "ACT3:18",
+      "tags": [
+        "Cinematic",
+        "Technique"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Boxing"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qzr_Z1diZ3yEvSXav",
+      "name": "Purse Cutting",
+      "reference": "F136",
+      "tags": [
+        "Criminal",
+        "Street",
+        "Technique"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Knife"
+        },
+        "modifier": -5
+      },
+      "points": 2
+    },
+    {
+      "id": "q2B1M_5L7dMePUHpD",
+      "name": "Push Kick",
+      "reference": "MA77",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Brawling"
+        },
+        "modifier": -3
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qu_p8i82C5U8KlBP8",
+      "name": "Quick Mount",
+      "reference": "MA77",
+      "tags": [
+        "Animal",
+        "Technique"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Acrobatics"
+        },
+        "modifier": -3
+      },
+      "limit": 0,
+      "points": 1
+    },
+    {
+      "id": "qx9PoZD65QFHDhHaW",
+      "name": "Rappelling",
+      "reference": "ACT3:18",
+      "tags": [
+        "Technique"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Climbing"
+        },
+        "modifier": -1
+      },
+      "limit": 3,
+      "points": 1
+    },
+    {
+      "id": "qXV4I90zv18JK2Meo",
+      "name": "Reanimation",
+      "reference": "M217",
+      "local_notes": "$2,000; 12 Weeks",
+      "tags": [
+        "Alchemy: Medical Elixirs"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "q1hSpIHf8x8kSJNfv",
+      "name": "Regeneration",
+      "reference": "M218",
+      "local_notes": "$300; 20 Weeks",
+      "tags": [
+        "Alchemy: Medical Elixirs"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qJARTljiVHUa891AN",
+      "name": "Resurrection",
+      "reference": "M218",
+      "local_notes": "$12,000; 50 Weeks",
+      "tags": [
+        "Alchemy: Medical Elixirs"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -6
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qGmXJ0vFcYl3rhQzK",
+      "name": "Retain Weapon",
+      "reference": "B232,MA78",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Melee Weapon Skill@"
+        }
+      },
+      "limit": 5,
+      "points": 2
+    },
+    {
+      "id": "qnjVv-M3WDMyDpcQ7",
+      "name": "Retain Weapon (@Ranged Weapon@)",
+      "reference": "B232,MA78",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "dx"
+      },
+      "limit": 5,
+      "points": 2
+    },
+    {
+      "id": "qPe-ewo6mZ4athkQS",
+      "name": "Return Strike",
+      "reference": "MA78",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Flail"
+        },
+        "modifier": -5
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "q1h0DI20A8oNk_lDv",
+      "name": "Reverse Grip",
+      "reference": "MA78",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@One-Handed Weapon Skill@"
+        },
+        "modifier": -6
+      },
+      "limit": 0,
+      "points": 1
+    },
+    {
+      "id": "qCA8Ihudf5nyo5Wfv",
+      "name": "Roll with Blow",
+      "reference": "MA87",
+      "tags": [
+        "Cinematic Techniques",
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Unarmed Combat Skill@"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "q4D4GzGZJsfXmUI6J",
+      "name": "Rolling Slam",
+      "reference": "FUR18",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Brawling"
+        },
+        "modifier": -1
+      },
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "starts_with",
+              "qualifier": "Curls Up"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "qaXAA5f0PhKA9JBfb",
+      "name": "Rope Down",
+      "reference": "B233",
+      "tags": [
+        "Athletic",
+        "Criminal",
+        "Exploration",
+        "Outdoor",
+        "Street",
+        "Technique"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Climbing"
+        },
+        "modifier": -1
+      },
+      "limit": 3,
+      "points": 1
+    },
+    {
+      "id": "qkXgWL27JJmdPMG5P",
+      "name": "Rope Up",
+      "reference": "B233",
+      "tags": [
+        "Athletic",
+        "Criminal",
+        "Exploration",
+        "Outdoor",
+        "Street",
+        "Technique"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Climbing"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 1
+    },
+    {
+      "id": "qmvttTYO46X9ix2qX",
+      "name": "Running Climb",
+      "reference": "ACT3:18",
+      "tags": [
+        "Cinematic",
+        "Technique"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Acrobatics"
+        }
+      },
+      "limit": 6,
+      "points": 1
+    },
+    {
+      "id": "qf6edkzenFIimc6AI",
+      "name": "Sacrifice Throw",
+      "reference": "MA78",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Judo"
+        }
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qm-b__-K6reJbQKoj",
+      "name": "Scaling",
+      "reference": "B233",
+      "tags": [
+        "Athletic",
+        "Criminal",
+        "Exploration",
+        "Outdoor",
+        "Street",
+        "Technique"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Climbing"
+        },
+        "modifier": -3
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qVhp91WuxQOT_uCGu",
+      "name": "Scissors Hold",
+      "reference": "MA79",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Wrestling"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qO_taawEmMuRoCD84",
+      "name": "Secret Lock",
+      "reference": "MATG42",
+      "tags": [
+        "Technique"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Skill@"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qFCTPJqXxvNRUEyfB",
+      "name": "Self-Love",
+      "reference": "M215",
+      "local_notes": "$20; 4 Weeks",
+      "tags": [
+        "Alchemy: Hostile Elixirs"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "q3qy18xM6MwEQZDgx",
+      "name": "Set Trap",
+      "reference": "B233",
+      "tags": [
+        "Criminal",
+        "Military",
+        "Street",
+        "Technique"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Explosives"
+        },
+        "specialization": {
+          "compare": "is",
+          "qualifier": "Demolition"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qXryiU0QPGut9AJK6",
+      "name": "Sharp Turn",
+      "reference": "F136",
+      "tags": [
+        "Animal",
+        "Technique",
+        "Vehicle"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Teamster"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qAyd_DvT98YQLbnJt",
+      "name": "Shoot Backward",
+      "reference": "F136",
+      "tags": [
+        "Animal",
+        "Combat",
+        "Ranged Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Bow"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "starts_with",
+              "qualifier": "riding"
+            }
+          }
+        ]
+      },
+      "points": 2
+    },
+    {
+      "id": "qJk9Sv6QnU3iNDGl-",
+      "name": "Shoot Over Mount",
+      "reference": "F136",
+      "tags": [
+        "Animal",
+        "Combat",
+        "Ranged Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Bow"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "starts_with",
+              "qualifier": "riding"
+            }
+          }
+        ]
+      },
+      "points": 2
+    },
+    {
+      "id": "qM4yFkoddog-T9wHy",
+      "name": "Skidding",
+      "reference": "ACT3:18",
+      "tags": [
+        "Cinematic",
+        "Technique"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "dx",
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 1
+    },
+    {
+      "id": "qcQXkQ4_KnI-Ax6wY",
+      "name": "Sleep",
+      "reference": "M218",
+      "local_notes": "$50; 1 Weeks",
+      "tags": [
+        "Alchemy: Medical Elixirs"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qcL2oQpDcAZfDXPH1",
+      "name": "Sliding",
+      "reference": "ACT3:18",
+      "tags": [
+        "Cinematic",
+        "Technique"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Acrobatics"
+        }
+      },
+      "limit": 6,
+      "points": 1
+    },
+    {
+      "id": "qhdD-SFTgx3C0L2AD",
+      "name": "Slip Handcuffs",
+      "reference": "B233",
+      "tags": [
+        "Criminal",
+        "Street",
+        "Technique"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Escape"
+        },
+        "modifier": -5
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qyuuBFF2piZlWb-fd",
+      "name": "Snap Weapon",
+      "reference": "MA87",
+      "tags": [
+        "Cinematic Techniques",
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Jitte/Sai"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qq9HVfhVSpsOfMkOC",
+      "name": "Sociometry",
+      "tags": [
+        "Social"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Sociology"
+        }
+      },
+      "limit": 5,
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Sociology"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Mathematics"
+            },
+            "specialization": {
+              "compare": "is",
+              "qualifier": "Statistics"
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "qT1DcNs4q38hfSWnf",
+      "name": "Speed",
+      "reference": "M214",
+      "local_notes": "$200; 3 Weeks",
+      "tags": [
+        "Alchemy: Combat Abilities"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "q1JneuTOHhGXR5Njq",
+      "name": "Spinning",
+      "reference": "ACT3:18",
+      "tags": [
+        "Cinematic",
+        "Technique"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Acrobatics"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 1
+    },
+    {
+      "id": "qf9ZkrxLbfocpl45G",
+      "name": "Spinning Kick",
+      "reference": "MA79",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Karate"
+        },
+        "modifier": -3
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qnSWWYgA7icDSf-Wb",
+      "name": "Spinning Punch",
+      "reference": "MA79",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Karate"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qxCaDk0FvdtqWjzJQ",
+      "name": "Spinning Strike",
+      "reference": "MA79",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Melee Weapon Skill@"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qghXfkv8yILCg2y5I",
+      "name": "Sprawling Parry",
+      "reference": "MATG40",
+      "tags": [
+        "Technique"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "parry",
+        "name": {
+          "compare": "is",
+          "qualifier": "Wrestling"
+        }
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qbsjeKngzObPtM_Sa",
+      "name": "Springing Attack",
+      "reference": "MA87",
+      "tags": [
+        "Cinematic Techniques",
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Combat Skill@"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qmuLPqxM3rgMIAYdd",
+      "name": "Stamp Kick",
+      "reference": "MA80",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Brawling"
+        },
+        "modifier": -3
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qzuAJDUuGQxUDLIkP",
+      "name": "Staying Seated",
+      "reference": "MA81",
+      "tags": [
+        "Animal",
+        "Technique"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Riding"
+        }
+      },
+      "limit": 4,
+      "points": 1
+    },
+    {
+      "id": "q0VDZF46vlZKv2zA3",
+      "name": "Stealth",
+      "reference": "M214",
+      "local_notes": "$300; 3 Weeks",
+      "tags": [
+        "Alchemy: Combat Abilities"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qYukqai_ZzhThqO5H",
+      "name": "Strength",
+      "reference": "M214",
+      "local_notes": "$100; 2 Weeks",
+      "tags": [
+        "Alchemy: Combat Abilities"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qnN8uIZobsD2APwas",
+      "name": "Sweep",
+      "reference": "B232,MA81",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Two-Handed Weapon Skill@"
+        },
+        "modifier": -3
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qIq_WJ6dsoKN7iV3X",
+      "name": "Sweeping Kick",
+      "reference": "B232,MA81",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Unarmed Combat Skill@"
+        },
+        "modifier": -3
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qfoLB6L9ElbGtDTZB",
+      "name": "Targeted Attack (@Skill@ @Attack@/Arm)",
+      "reference": "MA68",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Skill@"
+        },
+        "modifier": -2
+      },
+      "limit": -1,
+      "points": 2
+    },
+    {
+      "id": "qQJfXFdDtJNsMFH9_",
+      "name": "Targeted Attack (@Skill@ @Attack@/Eye)",
+      "reference": "MA68",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Skill@"
+        },
+        "modifier": -9
+      },
+      "limit": -4,
+      "points": 2
+    },
+    {
+      "id": "qpH7ZYsRlxerEtyfU",
+      "name": "Targeted Attack (@Skill@ @Attack@/Face)",
+      "reference": "MA68",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Skill@"
+        },
+        "modifier": -5
+      },
+      "limit": -2,
+      "points": 2
+    },
+    {
+      "id": "q2S8sUstxpiXSEzUu",
+      "name": "Targeted Attack (@Skill@ @Attack@/Foot)",
+      "reference": "MA68",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Skill@"
+        },
+        "modifier": -4
+      },
+      "limit": -2,
+      "points": 2
+    },
+    {
+      "id": "qT_YfKgBAGWmoVGyW",
+      "name": "Targeted Attack (@Skill@ @Attack@/Groin)",
+      "reference": "MA68",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Skill@"
+        },
+        "modifier": -3
+      },
+      "limit": -1,
+      "points": 2
+    },
+    {
+      "id": "qoxUDcN_KJz829TkI",
+      "name": "Targeted Attack (@Skill@ @Attack@/Hand)",
+      "reference": "MA68",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Skill@"
+        },
+        "modifier": -4
+      },
+      "limit": -2,
+      "points": 2
+    },
+    {
+      "id": "q3rLW7oRckotzAwHu",
+      "name": "Targeted Attack (@Skill@ @Attack@/Leg)",
+      "reference": "MA68",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Skill@"
+        },
+        "modifier": -2
+      },
+      "limit": -1,
+      "points": 2
+    },
+    {
+      "id": "qRQFyURrqlPDl6pY5",
+      "name": "Targeted Attack (@Skill@ @Attack@/Neck)",
+      "reference": "MA68",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Skill@"
+        },
+        "modifier": -5
+      },
+      "limit": -2,
+      "points": 2
+    },
+    {
+      "id": "qOd4eXql4hVP4EKwv",
+      "name": "Targeted Attack (@Skill@ @Attack@/Skull)",
+      "reference": "MA68",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Skill@"
+        },
+        "modifier": -7
+      },
+      "limit": -3,
+      "points": 2
+    },
+    {
+      "id": "qp_0ubin41iUJEMx4",
+      "name": "Targeted Attack (@Skill@ @Attack@/Vitals)",
+      "reference": "MA68",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Skill@"
+        },
+        "modifier": -3
+      },
+      "limit": -1,
+      "points": 2
+    },
+    {
+      "id": "qu9-2jgkknMntDYzl",
+      "name": "Targeted Attack (@Skill@ @Attack@/Weapon)",
+      "reference": "MA68",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Skill@"
+        },
+        "modifier": -4
+      },
+      "limit": -2,
+      "points": 2
+    },
+    {
+      "id": "qEV6-oE3gcmc99XPG",
+      "name": "Targeted Attack (@Skill@ Grapple/Arm)",
+      "reference": "MA68",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Skill@"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qI8gLqX1jsmror3Vc",
+      "name": "Targeted Attack (@Skill@ Grapple/Face)",
+      "reference": "MA68",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Skill@"
+        },
+        "modifier": -3
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qBh87QvqSs2VRD1BY",
+      "name": "Targeted Attack (@Skill@ Grapple/Foot)",
+      "reference": "MA68",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Skill@"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qD_4qsJzWiJOTJ2XT",
+      "name": "Targeted Attack (@Skill@ Grapple/Groin)",
+      "reference": "MA68",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Skill@"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "q9TbZQFdgSYgR8_Pt",
+      "name": "Targeted Attack (@Skill@ Grapple/Hand)",
+      "reference": "MA68",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Skill@"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qal9Ez7BSILSlK_4t",
+      "name": "Targeted Attack (@Skill@ Grapple/Leg)",
+      "reference": "MA68",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Skill@"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qkyPxxSIncV3dVhsW",
+      "name": "Targeted Attack (@Skill@ Grapple/Neck)",
+      "reference": "MA68",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Skill@"
+        },
+        "modifier": -3
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qc3aTP-W5jqihxvX8",
+      "name": "Targeted Attack (@Skill@ Grapple/Skull)",
+      "reference": "MA68",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Skill@"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qCLmn9Qk4OBsNtbHD",
+      "name": "Testicle Grab",
+      "reference": "MATG40",
+      "tags": [
+        "Technique"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Brawling"
+        },
+        "modifier": -3
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qaAo8PrsV-Z66ns3k",
+      "name": "Timed Defense",
+      "reference": "MA89",
+      "tags": [
+        "Cinematic Techniques",
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "parry",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Combat Skill@"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qcPy_OeGgHmHKeNRt",
+      "name": "Toe Flip (@Melee Weapon Skill@)",
+      "reference": "ACT3:19",
+      "tags": [
+        "Cinematic",
+        "Technique"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "dx",
+        "modifier": -5
+      },
+      "limit": 0,
+      "points": 1
+    },
+    {
+      "id": "qAll6fh8RtlwAO3DT",
+      "name": "Tranquility",
+      "reference": "M218",
+      "local_notes": "$100; 2 Weeks",
+      "tags": [
+        "Alchemy: Medical Elixirs"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "q1di_1-8JikPZWndJ",
+      "name": "Transformation",
+      "reference": "M216",
+      "local_notes": "$800; 12 Weeks",
+      "tags": [
+        "Alchemy: Magical Abilities"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qYOGJ1bJMOdUG8-yj",
+      "name": "Triangle Choke",
+      "reference": "MA79",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Judo"
+        },
+        "modifier": -4
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qGd1yMOmNe-hf3CCj",
+      "name": "Trip",
+      "reference": "MA81",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "parry",
+        "name": {
+          "compare": "is",
+          "qualifier": "Judo"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qxQqaHXeNEGIGJmZ6",
+      "name": "True Sight",
+      "reference": "M216",
+      "local_notes": "$200; 4 Weeks",
+      "tags": [
+        "Alchemy: Magical Abilities"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qTAFtlgiGJe7_dClY",
+      "name": "Truth",
+      "reference": "M219",
+      "local_notes": "$200; 4 Weeks",
+      "tags": [
+        "Alchemy: Mental Control"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "q7fj5ZBSJ0_ecRH64",
+      "name": "Two-Handed Punch",
+      "reference": "MA81",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Brawling"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 1
+    },
+    {
+      "id": "qo-NB2zQ5DFDStvGX",
+      "name": "Universal Antidote",
+      "reference": "M218",
+      "local_notes": "$350; 2 Weeks",
+      "tags": [
+        "Alchemy: Medical Elixirs"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qG1DG4tHbGeR7oBMJ",
+      "name": "Unluckiness",
+      "reference": "M215",
+      "local_notes": "$400; 6 Weeks",
+      "tags": [
+        "Alchemy: Hostile Elixirs"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qrTuDxIy-epBZ5jxS",
+      "name": "Uppercut",
+      "reference": "MA81",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Boxing"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 1
+    },
+    {
+      "id": "qEMWXjBVtrhwBd0qu",
+      "name": "Water Breathing",
+      "reference": "M216",
+      "local_notes": "$50; 5 Weeks",
+      "tags": [
+        "Alchemy: Magical Abilities"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -2
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qbGyBtWIux3xEPfa-",
+      "name": "Water-Walking",
+      "reference": "M216",
+      "local_notes": "$150; 3 Weeks",
+      "tags": [
+        "Alchemy: Magical Abilities"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qKgLacb1dvzK2YV8e",
+      "name": "Weakness",
+      "reference": "M215",
+      "local_notes": "$50; 2 Weeks",
+      "tags": [
+        "Alchemy: Hostile Elixirs"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qJeMhPRlwq1PP-g3n",
+      "name": "Wet Willy",
+      "reference": "MA88",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Silly Techniques",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Brawling"
+        },
+        "modifier": -6
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qIknlaL8DgCcofkjj",
+      "name": "Whirlwind Attack",
+      "reference": "B232,MA89",
+      "tags": [
+        "Cinematic Techniques",
+        "Combat",
+        "Melee Combat",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Melee Weapon Skill@"
+        },
+        "modifier": -5
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qeC4exTwKi9qsQfOK",
+      "name": "Wisdom",
+      "reference": "M219",
+      "local_notes": "$600; 5 Weeks",
+      "tags": [
+        "Alchemy: Mental Abilities"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -1
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qQiA3SPCuf3597fH1",
+      "name": "Work by Touch",
+      "reference": "B233",
+      "tags": [
+        "Criminal",
+        "Street",
+        "Technique"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Lockpicking"
+        },
+        "modifier": -5
+      },
+      "limit": 0,
+      "points": 2
+    },
+    {
+      "id": "qhzuyU0HRM7hoQJBZ",
+      "name": "Wrench @Limb@",
+      "reference": "MA82",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "st",
+        "modifier": -4
+      },
+      "limit": 3,
+      "points": 2
+    },
+    {
+      "id": "qjbg85HLhJr586lJo",
+      "name": "Wrench Spine",
+      "reference": "MA82",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "st",
+        "modifier": -4
+      },
+      "limit": 3,
+      "points": 2
+    },
+    {
+      "id": "qupKXbSvzc1_dPasL",
+      "name": "Wrist Lock",
+      "reference": "MA65",
+      "tags": [
+        "Combat",
+        "Melee Combat",
+        "Technique",
+        "Weapon"
+      ],
+      "difficulty": "a",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "@Grappling or Melee Weapon Skill@"
+        }
+      },
+      "limit": 4,
+      "points": 1
+    },
+    {
+      "id": "qI9uz7_1Jhx7MWwaN",
+      "name": "Youth",
+      "reference": "M218",
+      "local_notes": "$6,000; 50 Weeks",
+      "tags": [
+        "Alchemy: Medical Elixirs"
+      ],
+      "difficulty": "h",
+      "default": {
+        "type": "skill",
+        "name": {
+          "compare": "is",
+          "qualifier": "Alchemy"
+        },
+        "modifier": -9
+      },
+      "limit": 0,
+      "points": 2
+    }
+  ]
+}

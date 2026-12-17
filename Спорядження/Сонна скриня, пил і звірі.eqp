@@ -1,0 +1,214 @@
+{
+  "file_type": "equipment_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "eRhJ-fQ0SsqzHEhLW",
+      "description": "Сонна скриня (звичайна)",
+      "reference": "Дайко-Даверк",
+      "tech_level": "4",
+      "tags": [
+        "Сонна скриня"
+      ],
+      "base_value": "2000",
+      "base_weight": "20 lb",
+      "quantity": 1,
+      "local_notes": "Скриня, схожа на музичну шкатулку: вузол К'янто крутить валик, у камері горить зоряний пил, сноходець лежить у мідному вінці. Три гнізда під валики; міняти лише наяву, хвилина на валик. Через скриню Сноплетіння й Сонна боротьба рахуються від IQ. Одна спроба зламу з'їдає унцію пилу. Стійкість скрині 10: удари Сонної боротьби спершу б'ють по ній; на нулі горить валик. У снах дзвенить (+2 до Per сторожі проти тебе), а виграш сторожа на 5+ дає йому слід до скрині."
+    },
+    {
+      "id": "eSoihnzEW0d_9DNu9",
+      "description": "Сонна скриня (добра, +1)",
+      "reference": "Дайко-Даверк",
+      "tech_level": "4",
+      "tags": [
+        "Сонна скриня"
+      ],
+      "base_value": "10000",
+      "base_weight": "20 lb",
+      "quantity": 1,
+      "local_notes": "Як звичайна, але +1 до всіх кидків через неї: добре знаряддя (К 345)."
+    },
+    {
+      "id": "e23RPPdH9eEf6EepN",
+      "description": "Сонна скриня (чудова, +2)",
+      "reference": "Дайко-Даверк",
+      "tech_level": "4",
+      "tags": [
+        "Сонна скриня"
+      ],
+      "base_value": "40000",
+      "base_weight": "20 lb",
+      "quantity": 1,
+      "local_notes": "Як звичайна, але +2 до всіх кидків через неї: чудове знаряддя (К 345)."
+    },
+    {
+      "id": "eNRiZ8TtGSkJEMwF1",
+      "description": "Другий вінець",
+      "reference": "Дайко-Даверк",
+      "tech_level": "4",
+      "tags": [
+        "Сонна скриня"
+      ],
+      "base_value": "500",
+      "base_weight": "1 lb",
+      "quantity": 1,
+      "local_notes": "Пасажир: союзник засинає поруч і ходить Вирієм разом зі сноходцем, кидаючи свої навички через валики з −2."
+    },
+    {
+      "id": "eUq9bZVnKc-QVsVO9",
+      "description": "Зоряний пил (унція)",
+      "reference": "Дайко-Даверк",
+      "tech_level": "4",
+      "tags": [
+        "Зоряний пил"
+      ],
+      "base_value": "200",
+      "base_weight": "0.0625 lb",
+      "quantity": 1,
+      "local_notes": "Унція зоряного пилу. Легально продає лише дім ДайВайхі, що тримає небо над вежами (близько 200 совранів); на чорному ринку дешевше й брудніше. Хто ловить сам — браконьєр (навичка «Ловля зоряного пилу»). Одна унція — це постріл базового мушкета, одна спроба зламу через скриню, година роботи механічного пса, 8 годин птаха або кілька хвилин бронзового бика."
+    },
+    {
+      "id": "eOvlbodAo0VYy20tj",
+      "description": "Пилова сітка-уловлювач",
+      "reference": "Дайко-Даверк",
+      "tech_level": "4",
+      "tags": [
+        "Зоряний пил"
+      ],
+      "base_value": "300",
+      "base_weight": "6 lb",
+      "quantity": 1,
+      "local_notes": "Розтягують на вершині вежі в безмісячну ніч. Без неї Ловля зоряного пилу з −4. Знайдуть у тебе — питання від дому ДайВайхі."
+    },
+    {
+      "id": "ewViAX_RCQfY_m1Gr",
+      "description": "Валик «Ключ»",
+      "reference": "Дайко-Даверк",
+      "tech_level": "4",
+      "tags": [
+        "Сонна скриня"
+      ],
+      "base_value": "100",
+      "base_weight": "0.5 lb",
+      "quantity": 1,
+      "local_notes": "+2 до Сноходіння, щоб увійти в сон під охороною. Робиться за день: Machinist і Engineer (вузли К'янто)."
+    },
+    {
+      "id": "eDSkCBsq9jY8NhIp3",
+      "description": "Валик «Слідопит»",
+      "reference": "Дайко-Даверк",
+      "tech_level": "4",
+      "tags": [
+        "Сонна скриня"
+      ],
+      "base_value": "100",
+      "base_weight": "0.5 lb",
+      "quantity": 1,
+      "local_notes": "Шукати сплячого через Research чи Area Knowledge замість Сноходіння: знаєш, де він живе, — знайдеш і його сон. Робиться за день: Machinist і Engineer (вузли К'янто)."
+    },
+    {
+      "id": "eny0t9HPDGKpbEL9M",
+      "description": "Валик «Маска»",
+      "reference": "Дайко-Даверк",
+      "tech_level": "4",
+      "tags": [
+        "Сонна скриня"
+      ],
+      "base_value": "100",
+      "base_weight": "0.5 lb",
+      "quantity": 1,
+      "local_notes": "Disguise чи Acting замість Сноплетіння: сон і сторожа вважають тебе своїм. Робиться за день: Machinist і Engineer (вузли К'янто)."
+    },
+    {
+      "id": "etmgdGqsD3UyNHUy0",
+      "description": "Валик «Відмичка»",
+      "reference": "Дайко-Даверк",
+      "tech_level": "4",
+      "tags": [
+        "Сонна скриня"
+      ],
+      "base_value": "100",
+      "base_weight": "0.5 lb",
+      "quantity": 1,
+      "local_notes": "Замкнені двері й скрині сну відчиняє Lockpicking, пастки сну — Traps. Робиться за день: Machinist і Engineer (вузли К'янто)."
+    },
+    {
+      "id": "ey7kDIfXov2UDWNtF",
+      "description": "Валик «Тиша»",
+      "reference": "Дайко-Даверк",
+      "tech_level": "4",
+      "tags": [
+        "Сонна скриня"
+      ],
+      "base_value": "100",
+      "base_weight": "0.5 lb",
+      "quantity": 1,
+      "local_notes": "Stealth проти Per сторожі замість Сонної боротьби, щоб її обійти. Робиться за день: Machinist і Engineer (вузли К'янто)."
+    },
+    {
+      "id": "eVTAY1k8vMdM3_R2e",
+      "description": "Валик «Колискова»",
+      "reference": "Дайко-Даверк",
+      "tech_level": "4",
+      "tags": [
+        "Сонна скриня"
+      ],
+      "base_value": "100",
+      "base_weight": "0.5 lb",
+      "quantity": 1,
+      "local_notes": "+2 до Сноплетіння, щоб приспати глибше чи приспати вартового наяву. Робиться за день: Machinist і Engineer (вузли К'янто)."
+    },
+    {
+      "id": "eG21XaV4wH-oLUE0I",
+      "description": "Валик «Восковий запис»",
+      "reference": "Дайко-Даверк",
+      "tech_level": "4",
+      "tags": [
+        "Сонна скриня"
+      ],
+      "base_value": "100",
+      "base_weight": "0.5 lb",
+      "quantity": 1,
+      "local_notes": "Записує побачене: команда наяву дивиться запис і може кинути Тлумачення снів з +2. Робиться за день: Machinist і Engineer (вузли К'янто)."
+    },
+    {
+      "id": "e0HdIG6AGVhvyaHRw",
+      "description": "Валик «Глушник»",
+      "reference": "Дайко-Даверк",
+      "tech_level": "4",
+      "tags": [
+        "Сонна скриня"
+      ],
+      "base_value": "100",
+      "base_weight": "0.5 lb",
+      "quantity": 1,
+      "local_notes": "Прибирає дзвін скрині: сторожа не отримує +2 до Per проти тебе. Робиться за день: Machinist і Engineer (вузли К'янто)."
+    },
+    {
+      "id": "e7VcrgIXGRPC0-Tip",
+      "description": "Валик «Запобіжник»",
+      "reference": "Дайко-Даверк",
+      "tech_level": "4",
+      "tags": [
+        "Сонна скриня"
+      ],
+      "base_value": "100",
+      "base_weight": "0.5 lb",
+      "quantity": 1,
+      "local_notes": "Одноразовий: при сонному ударі горить валик, а ти втрачаєш 1 FP замість 1d. Робиться за день: Machinist і Engineer (вузли К'янто)."
+    },
+    {
+      "id": "eD_jG2Rg8N9U9ITmt",
+      "description": "Бойовий пес (навчений)",
+      "reference": "Дайко-Даверк",
+      "tech_level": "4",
+      "tags": [
+        "Звірі"
+      ],
+      "base_value": "400",
+      "base_weight": "",
+      "quantity": 1,
+      "local_notes": "Великий сторожовий пес: ST 9, DX 11, IQ 4, HT 12, Per 12, Move 10; укус, нюх, Brawling-13, Tracking-13 (К 458). Навчений пес — щонайменше 200 совранів (К 457)."
+    }
+  ]
+}

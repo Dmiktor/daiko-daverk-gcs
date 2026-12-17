@@ -1,0 +1,1050 @@
+{
+  "file_type": "template",
+  "version": 5,
+  "id": "Btfb7KD4HMDRMe_ib",
+  "traits": [
+    {
+      "id": "TvgVpFy4GP4bwqlb5",
+      "name": "Пактовий",
+      "local_notes": "Архетип ролі «Сноходець», 70 очок і вади на −20. Дух Йісміру водить його Вирієм за угодою; без духа він не пройде. Дух — потойбічний розум, і сторожа снів чує його здалеку.\n\nЯк граєш. Ти ходиш снами за руку з духом. Дух-провідник веде крізь Вирій і попереджає про охорону; без нього Сонний хід не працює. Він помітний: сторожі мають +2 до Per проти тебе, і жоден валик цього не прибере. Зате чорний лід спершу б'ється з духом, а не з тобою. А найстрашніше: зламаного сплячого ти можеш лишити на духа й повернутися у своє тіло. Вартовий, що закуняв на воротах, сам відчинить і проведе команду. Spirit Empathy — ти чуєш, чого дух хоче натомість, і це завжди гачок для сюжету.\n\nФішка. Дух-провідник (завжди з тобою, уміє вселятися в сплячих) і Сонний хід дешевше. І одна фішка на вибір.\n\nНабір: нижче, близько 55 совранів; решту докупи зі стартових грошей. У GCS ціни зі знаком $ — це совран.\n\nНа вільні очки: Medium, Will, Сонна боротьба.",
+      "children": [
+        {
+          "id": "tNmuQoRdvTtcKW9cg",
+          "name": "Increased Intelligence",
+          "reference": "B15",
+          "tags": [
+            "Advantage",
+            "Attribute",
+            "Mental"
+          ],
+          "points_per_level": 20,
+          "features": [
+            {
+              "type": "attribute_bonus",
+              "attribute": "iq",
+              "amount": 1,
+              "per_level": true
+            }
+          ],
+          "can_level": true,
+          "levels": 1,
+          "local_notes": "IQ 11."
+        },
+        {
+          "id": "toeZHKGrSGqkZZ2hb",
+          "name": "Increased Will",
+          "reference": "B16",
+          "tags": [
+            "Advantage",
+            "Attribute",
+            "Mental"
+          ],
+          "points_per_level": 5,
+          "features": [
+            {
+              "type": "attribute_bonus",
+              "attribute": "will",
+              "amount": 1,
+              "per_level": true
+            }
+          ],
+          "can_level": true,
+          "levels": 2,
+          "local_notes": "Will +2."
+        },
+        {
+          "id": "tnqrd4aPHQv2JGhLX",
+          "name": "Сонний хід (лише з провідником)",
+          "local_notes": "Заснувши, виходиш у Вирій — світ снів — і заходиш у сни сплячих. Без цієї переваги з сонних навичок працює лише Dreaming. Домашня перевага, ціна 15 — пропозиція. Ходиш лише тоді, коли поруч дух-провідник: −50%, тобто 8.",
+          "tags": [
+            "Advantage",
+            "Mental",
+            "Supernatural"
+          ],
+          "reference": "Дайко-Даверк",
+          "base_points": 8
+        },
+        {
+          "id": "t-DvQUxN4NLWon0cA",
+          "name": "Ally (дух-провідник)",
+          "local_notes": "Дух Йісміру, що водить тебе Вирієм, затримує чорний лід і вміє вселятися в зламаного сплячого. Ally до 25% твоїх очок. Постійно (×4): кидка появи немає, він завжди з тобою (Х 36). Special Abilities +50%: дух може лишитися в зламаному тілі замість тебе. Ціна: 1 × 4 × 1.5 = 6 (Х 36–38).",
+          "tags": [
+            "Advantage",
+            "Social"
+          ],
+          "reference": "B36",
+          "base_points": 6
+        },
+        {
+          "id": "tyZWRfKkL1qy1OjYD",
+          "name": "Spirit Empathy",
+          "reference": "B88,P48",
+          "tags": [
+            "Advantage",
+            "Mental",
+            "Supernatural"
+          ],
+          "modifiers": [
+            {
+              "id": "memK19c9YsiPHWn6w",
+              "name": "Specialized",
+              "reference": "B87",
+              "local_notes": "@Type: Angels, Demons, Elementals, Faerie, Ghosts, etc.@",
+              "cost_adj": "-50%",
+              "disabled": true
+            },
+            {
+              "id": "mOn3wwWxqg6aBZqip",
+              "name": "Remote",
+              "reference": "P48",
+              "cost_adj": "50%",
+              "disabled": true
+            }
+          ],
+          "base_points": 10,
+          "local_notes": "Відчуває настрій і наміри духів (Х 88)."
+        },
+        {
+          "id": "TnqzzNjJnecSaiId8",
+          "name": "Фішка пактового: вибери одне (5 очок)",
+          "local_notes": "Що ще дає угода.",
+          "template_picker": {
+            "type": "count",
+            "qualifier": {
+              "compare": "is",
+              "qualifier": 1
+            }
+          },
+          "children": [
+            {
+              "id": "TD-fDY4IRPRSMjUik",
+              "name": "Безстрашний",
+              "local_notes": "Дух поруч — не страшно.",
+              "children": [
+                {
+                  "id": "tyL3Rfnga5InDh1L8",
+                  "name": "Fearlessness",
+                  "reference": "B55,MA44",
+                  "tags": [
+                    "Advantage",
+                    "Mental"
+                  ],
+                  "prereqs": {
+                    "type": "prereq_list",
+                    "all": true,
+                    "prereqs": [
+                      {
+                        "type": "trait_prereq",
+                        "has": false,
+                        "name": {
+                          "compare": "is",
+                          "qualifier": "Fearfulness"
+                        }
+                      }
+                    ]
+                  },
+                  "points_per_level": 2,
+                  "features": [
+                    {
+                      "type": "attribute_bonus",
+                      "attribute": "fright_check",
+                      "amount": 1,
+                      "per_level": true
+                    }
+                  ],
+                  "can_level": true,
+                  "levels": 2,
+                  "local_notes": "+2 до Will проти страху."
+                },
+                {
+                  "id": "tycfbOehsEe9-5uXb",
+                  "name": "Autotrance",
+                  "reference": "B101",
+                  "tags": [
+                    "Mental",
+                    "Perk"
+                  ],
+                  "base_points": 1,
+                  "local_notes": "Заснути в транс за хвилину (Х 101)."
+                }
+              ]
+            },
+            {
+              "id": "TzQfTqc0_y7GrV8BA",
+              "name": "Захищений розум",
+              "local_notes": "Тебе не прочитати.",
+              "children": [
+                {
+                  "id": "t3YbtyuEWb47qGaY1",
+                  "name": "Mind Shield",
+                  "reference": "B70,P62,PSI15",
+                  "tags": [
+                    "Advantage",
+                    "Exotic",
+                    "Mental"
+                  ],
+                  "modifiers": [
+                    {
+                      "id": "mPo_XTdmrcsUEYNg5",
+                      "name": "Cybernetic",
+                      "reference": "B70",
+                      "cost_adj": "-50%",
+                      "disabled": true
+                    },
+                    {
+                      "id": "muXlfyENFKZ_8T8YN",
+                      "name": "Limited",
+                      "reference": "P62",
+                      "local_notes": "@Source@",
+                      "cost_adj": "-50%",
+                      "disabled": true
+                    },
+                    {
+                      "id": "mYA2diiCYjOdVv5z7",
+                      "name": "Limited",
+                      "reference": "P62",
+                      "local_notes": "@Power/College/Focus@",
+                      "cost_adj": "-75%",
+                      "disabled": true
+                    },
+                    {
+                      "id": "mU9mSek0pA8RH5MEP",
+                      "name": "Lockdown",
+                      "reference": "PSI15",
+                      "cost_adj": "100%",
+                      "disabled": true
+                    },
+                    {
+                      "id": "mDDbEe9bNLJovFW2t",
+                      "name": "Profiling",
+                      "reference": "PSI15",
+                      "cost_adj": "10%",
+                      "disabled": true
+                    },
+                    {
+                      "id": "mcl3LX6TdaKcRTb_F",
+                      "name": "Reflection",
+                      "reference": "PSI15",
+                      "cost_adj": "100%",
+                      "disabled": true
+                    },
+                    {
+                      "id": "mbYV8Esll2VdSZrff",
+                      "name": "Active",
+                      "reference": "PSI15",
+                      "cost_adj": "-25%",
+                      "disabled": true
+                    },
+                    {
+                      "id": "mPrgeHhI5OkAOKEW7",
+                      "name": "Always On",
+                      "reference": "PSI15",
+                      "cost_adj": "-10%",
+                      "disabled": true
+                    },
+                    {
+                      "id": "m1PpV1qgg2aKEfy1D",
+                      "name": "Feedback",
+                      "reference": "PSI15",
+                      "cost_adj": "-25%",
+                      "disabled": true
+                    },
+                    {
+                      "id": "mGMUXFeiircGNGjQq",
+                      "name": "Feedback",
+                      "reference": "PSI15",
+                      "local_notes": "With Always On",
+                      "cost_adj": "-50%",
+                      "disabled": true
+                    }
+                  ],
+                  "points_per_level": 4,
+                  "can_level": true,
+                  "levels": 1,
+                  "local_notes": "+1 до опору читанню думок (Х 70)."
+                },
+                {
+                  "id": "tIYx7tlXtV7oBImeE",
+                  "name": "Autotrance",
+                  "reference": "B101",
+                  "tags": [
+                    "Mental",
+                    "Perk"
+                  ],
+                  "base_points": 1,
+                  "local_notes": "Заснути в транс за хвилину (Х 101)."
+                }
+              ]
+            },
+            {
+              "id": "TFabA6t_YDpmTrX8v",
+              "name": "Сильна воля",
+              "local_notes": "Дух поважає волю.",
+              "children": [
+                {
+                  "id": "tl7giBMOz_J2_ma-e",
+                  "name": "Increased Will",
+                  "reference": "B16",
+                  "tags": [
+                    "Advantage",
+                    "Attribute",
+                    "Mental"
+                  ],
+                  "points_per_level": 5,
+                  "features": [
+                    {
+                      "type": "attribute_bonus",
+                      "attribute": "will",
+                      "amount": 1,
+                      "per_level": true
+                    }
+                  ],
+                  "can_level": true,
+                  "levels": 1,
+                  "local_notes": "Ще +1 Will."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "TkDt407thSHPFxbfd",
+          "name": "Вади: вибери на −20 очок",
+          "local_notes": "Познач варіанти на суму рівно −20. Число самоконтролю (CR) 12: коли вада спрацьовує, кидаєш 3d; 12 чи менше — втримався (приблизно 3 рази з 4), більше — піддався (Х 120). Можна не кидати й піддатися одразу — це добрий відіграш. Як працює кожна вада — у її примітці.",
+          "template_picker": {
+            "type": "points",
+            "qualifier": {
+              "compare": "is",
+              "qualifier": -20
+            }
+          },
+          "children": [
+            {
+              "id": "t7B4dsfS3MeA--kTA",
+              "name": "Code of Honor (Professional)",
+              "reference": "B127",
+              "local_notes": "Кодекс підрядника: не здає замовника, тримає слово за контрактом, не бере двох замовлень одне проти одного. Без кидка: ти просто так чиниш, навіть ризикуючи собою. Порушиш — у місті підуть чутки, а ГМ має право вважати це поганим відіграшем (Х 127).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "base_points": -5
+            },
+            {
+              "id": "ta4AapiUSFfVHtMN0",
+              "name": "Sense of Duty",
+              "reference": "B153",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "modifiers": [
+                {
+                  "id": "mN14Erj4qSldDr9O7",
+                  "name": "Friends and Companions",
+                  "reference": "B153",
+                  "cost_adj": "-5"
+                },
+                {
+                  "id": "m3nSWPOiA-yZKUdVK",
+                  "name": "@Small Group@",
+                  "reference": "B153",
+                  "cost_adj": "-5",
+                  "disabled": true
+                },
+                {
+                  "id": "mKuRv8enbD90-VjEJ",
+                  "name": "@Individual@",
+                  "reference": "B153",
+                  "cost_adj": "-2",
+                  "disabled": true
+                },
+                {
+                  "id": "m6Z2hyxJzwaDbVbsR",
+                  "name": "@Large Group@",
+                  "reference": "B153",
+                  "cost_adj": "-10",
+                  "disabled": true
+                },
+                {
+                  "id": "m1N-_q637ov-rE31U",
+                  "name": "@Entire Race@",
+                  "reference": "B153",
+                  "cost_adj": "-15",
+                  "disabled": true
+                },
+                {
+                  "id": "mr_cOZUN2o3lKGKLG",
+                  "name": "Every Living Being",
+                  "reference": "B153",
+                  "cost_adj": "-20",
+                  "disabled": true
+                }
+              ],
+              "local_notes": "Своя команда: не кине своїх на справі. Без кидка: ти не зрадиш своїх, не кинеш їх у біді й не даси їм страждати, якщо можеш допомогти (Х 153)."
+            },
+            {
+              "id": "tJWgDKXUxUukXv5Dk",
+              "name": "Overconfidence",
+              "reference": "B148",
+              "local_notes": "Певен, що впорається з чим завгодно. Кидок самоконтролю, коли ГМ вважає, що ти обережничаєш не за характером. Провал — дієш так, ніби впораєшся. Молоді й наївні реагують на тебе +2, досвідчені — −2 (Х 148).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -5,
+              "features": [
+                {
+                  "type": "reaction_bonus",
+                  "situation": "from young or naive individuals who believe you are as good as you say you are",
+                  "amount": 2
+                },
+                {
+                  "type": "reaction_bonus",
+                  "situation": "from experienced NPCs",
+                  "amount": -2
+                }
+              ]
+            },
+            {
+              "id": "taGT1FomUtPB_eT7m",
+              "name": "Enemy (@Хто@)",
+              "local_notes": "Дім чи банда, яким ти зірвав справу. Пам'ятають. Перед кожною сесією ГМ кидає 3d: на 6 чи менше ворог з'являється й заважає (Х 135). Ціна: середня група (−20), з'являється на 6 чи менше (×½) = −10.",
+              "tags": [
+                "Disadvantage",
+                "Social"
+              ],
+              "reference": "B135",
+              "base_points": -10
+            },
+            {
+              "id": "tlk5p0i20Cp27-22F",
+              "name": "Secret (@Таємниця@) — Serious Embarrassment",
+              "local_notes": "Ганебна таємниця: дізнаються — сміятимуться й перестануть наймати. Перед кожною сесією ГМ кидає 3d: на 6 чи менше таємниця загрожує вийти назовні — шантаж, свідок, доказ; у тебе є шанс її зам'яти. Якщо таємниця розкрилася, вона перетворюється на інші вади вдвічі дорожчі: ворога, лиху славу, тавро (Х 152).",
+              "tags": [
+                "Disadvantage",
+                "Social"
+              ],
+              "reference": "B152",
+              "base_points": -5
+            },
+            {
+              "id": "tTX3ecJMw2MRefxOQ",
+              "name": "Secret (@Таємниця@) — Utter Rejection",
+              "local_notes": "Таємниця, через яку від тебе відвернуться всі: працював на Наглядачів, здав своїх, порушив угоду дому. Перед кожною сесією ГМ кидає 3d: на 6 чи менше таємниця загрожує вийти назовні — шантаж, свідок, доказ; у тебе є шанс її зам'яти. Якщо таємниця розкрилася, вона перетворюється на інші вади вдвічі дорожчі: ворога, лиху славу, тавро (Х 152).",
+              "tags": [
+                "Disadvantage",
+                "Social"
+              ],
+              "reference": "B152",
+              "base_points": -10
+            },
+            {
+              "id": "tcZABXN86QuwcIyL9",
+              "name": "Duty (дух Йісміру)",
+              "local_notes": "Дух, що водить тебе снами, теж чогось хоче. Обов'язок кличе на 12 чи менше (Х 133): ГМ кидає перед справою, і на успіху треба щось зробити для того, кому ти винен.",
+              "tags": [
+                "Disadvantage",
+                "Social"
+              ],
+              "reference": "B133",
+              "base_points": -10
+            },
+            {
+              "id": "tvT__E-kITGufbh7D",
+              "name": "Nightmares",
+              "reference": "B144",
+              "local_notes": "Сни приходять і до нього. Щоранку кидок самоконтролю. Провал — уночі були кошмари: −1 FP, який повертається лише сном; на 17–18 ще й −1 до всіх кидків на день (Х 144).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -5
+            },
+            {
+              "id": "tdpZtzWtYzMD2TIuy",
+              "name": "Curious",
+              "reference": "B129",
+              "local_notes": "Пхає носа, куди не просять. Кидок самоконтролю, коли бачиш цікаву річ чи ситуацію. Провал — лізеш розбиратися, навіть якщо це небезпечно (Х 129).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -5
+            },
+            {
+              "id": "t8H9zrpy-tNnDVIeT",
+              "name": "Paranoia",
+              "reference": "B148",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "base_points": -10,
+              "features": [
+                {
+                  "type": "reaction_bonus",
+                  "situation": "from others",
+                  "amount": -2
+                },
+                {
+                  "type": "reaction_bonus",
+                  "situation": "toward any stranger and any “legitimate” reaction penalty (e.g., for an unfriendly race or nationality) is doubled",
+                  "amount": -4
+                }
+              ],
+              "local_notes": "Нікому не вірить. Без кидка: нікому не віриш, окрім старих друзів, і за ними теж наглядаєш. Більшість реагує на тебе −2 (Х 148)."
+            },
+            {
+              "id": "tXsQiN0kXM5NnGuxX",
+              "name": "Obsession (@Мета@)",
+              "reference": "B146",
+              "local_notes": "Чогось хоче від снів. Усе життя крутиться довкола однієї довгої мети. Кидок самоконтролю, коли розумніше від неї відступити; провал — ідеш до мети, хоч би чим це скінчилося (Х 146).\n@Goal@; Make a self-control roll whenever it would be wise to deviate from your goal. If you fail, you continue to pursue your Obsession, regardless of the consequences.",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "modifiers": [
+                {
+                  "id": "msoHG6vQB48KUxbPG",
+                  "name": "Short term",
+                  "reference": "B146",
+                  "cost_adj": "-5",
+                  "disabled": true
+                },
+                {
+                  "id": "mLwnBej_skNYVDMEE",
+                  "name": "Long term",
+                  "reference": "B146",
+                  "cost_adj": "-10"
+                }
+              ],
+              "cr": 12
+            },
+            {
+              "id": "tWPzCyE97y4iWSgUJ",
+              "name": "Stubbornness",
+              "reference": "B157",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "base_points": -5,
+              "features": [
+                {
+                  "type": "reaction_bonus",
+                  "situation": "from others",
+                  "amount": -1
+                }
+              ],
+              "local_notes": "Не поступається в суперечці. Без кидка: завжди хочеш по-своєму, друзям доводиться вмовляти тебе навіть на розумні плани. Довколишні реагують −1 (Х 157)."
+            },
+            {
+              "id": "tuLdigTcrg-GYObS_",
+              "name": "Disciplines of Faith (Ritualism)",
+              "reference": "B132",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "base_points": -5,
+              "local_notes": "Обряд угоди — щоночі. Без кидка: суворо тримаєшся обрядів декад — щоденні молитви, заборони, посвяти. Пропустити обряд — значить зрадити віру (Х 132)."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "Srhqfs4vVAY2OJHPd",
+      "name": "Пактовий",
+      "local_notes": "Пактовий",
+      "children": [
+        {
+          "id": "sfFSdCy0K6Wzj1YPm",
+          "name": "Сноплетіння",
+          "reference": "Дайко-Даверк",
+          "tags": [
+            "Дайко-Даверк"
+          ],
+          "difficulty": "will/h",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Dreaming"
+              },
+              "modifier": -4
+            },
+            {
+              "type": "will",
+              "modifier": -6
+            }
+          ],
+          "points": 4,
+          "local_notes": "Змінити чужий сон: навіяти думку, змусити забути, наслати кошмар, розбудити чи приспати глибше. Швидке змагання проти Will чи Dreaming сплячого (що вище), у нього −3, бо спить. Зламати сплячого: вселитися в нього й вести тіло, як лунатика, — ти сидиш у ньому, твоє тіло порожнє. Прокинувшись, зламаний знає, що лунатив, а хто придивиться (Per чи Body Language проти твого Сноплетіння), бачить, що це не він. Наяву вночі — приспати втомленого вартового (проти HT)."
+        },
+        {
+          "id": "s71fmnOskxcLQh-M6",
+          "name": "Сонна боротьба",
+          "reference": "Дайко-Даверк",
+          "tags": [
+            "Дайко-Даверк"
+          ],
+          "difficulty": "will/a",
+          "defaults": [
+            {
+              "type": "will",
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Dreaming"
+              },
+              "modifier": -4
+            }
+          ],
+          "points": 4,
+          "local_notes": "Битися у Вирії зі сторожею снів, кошмарами й чужими сноходцями. Швидке змагання; хто програв, втрачає 1d сонної стійкості (дорівнює Will). На нулі — викидає зі сну, і сонний удар: −1d FP, оглушення на 1d секунд; чорний лід (кошмар дому) б'є ще й на −1d HP."
+        },
+        {
+          "id": "s_iauESTxIWSTz7nq",
+          "name": "Religious Ritual",
+          "reference": "B217",
+          "tags": [
+            "Magical",
+            "Occult"
+          ],
+          "specialization": "Пакти",
+          "difficulty": "iq/h",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Ritual Magic"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Пакти"
+              },
+              "modifier": -6
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Theology"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Пакти"
+              },
+              "modifier": -4
+            }
+          ],
+          "points": 1,
+          "local_notes": "Обряд угоди з духом."
+        },
+        {
+          "id": "SbrNPVyoIWxt-ISQw",
+          "name": "Зброя самозахисту: вибери одну (2 очки)",
+          "local_notes": "Не твоє ремесло, але без неї на справу не ходять.",
+          "template_picker": {
+            "type": "count",
+            "qualifier": {
+              "compare": "is",
+              "qualifier": 1
+            }
+          },
+          "children": [
+            {
+              "id": "skWuCrVkHjoUKD9Fo",
+              "name": "Knife",
+              "reference": "B208",
+              "tags": [
+                "Combat",
+                "Melee Combat",
+                "Weapon"
+              ],
+              "difficulty": "dx/e",
+              "defaults": [
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Force Sword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Main-Gauche"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Shortsword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "dx",
+                  "modifier": -4
+                }
+              ],
+              "points": 2,
+              "local_notes": "Ніж."
+            },
+            {
+              "id": "s4S1AvIJZQxE2nGMg",
+              "name": "Staff",
+              "reference": "B208",
+              "tags": [
+                "Combat",
+                "Melee Combat",
+                "Weapon"
+              ],
+              "difficulty": "dx/a",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -5
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Polearm"
+                  },
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Spear"
+                  },
+                  "modifier": -2
+                }
+              ],
+              "points": 2,
+              "local_notes": "Палиця чи ціпок."
+            },
+            {
+              "id": "suBsMrrTQRbXWXS2J",
+              "name": "Smallsword",
+              "reference": "B208",
+              "tags": [
+                "Combat",
+                "Melee Combat",
+                "Weapon"
+              ],
+              "difficulty": "dx/a",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -5
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Shortsword"
+                  },
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Main-Gauche"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Rapier"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Saber"
+                  },
+                  "modifier": -3
+                }
+              ],
+              "points": 2,
+              "local_notes": "Легкий клинок, як у знаті."
+            },
+            {
+              "id": "s7301C515R8m4USO1",
+              "name": "Crossbow",
+              "reference": "B186",
+              "tags": [
+                "Combat",
+                "Ranged Combat",
+                "Weapon"
+              ],
+              "difficulty": "dx/e",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                }
+              ],
+              "points": 2,
+              "local_notes": "Арбалет."
+            },
+            {
+              "id": "sIelbIM4LIXl5js0e",
+              "name": "Вогнепальна зброя",
+              "reference": "B179,B205",
+              "tags": [
+                "Combat",
+                "Ranged Combat",
+                "Weapon"
+              ],
+              "difficulty": "dx/e",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Вогнепальна зброя"
+                  },
+                  "specialization": {
+                    "compare": "is",
+                    "qualifier": "Вогнемет"
+                  },
+                  "modifier": -4
+                }
+              ],
+              "points": 2,
+              "local_notes": "Вогняний пістоль ДаЯлтів. Зброя за підпискою: без угоди з майстернею ДаЯлтів пістоля в тебе немає.",
+              "specialization": "Пістоль"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    {
+      "id": "E06yFwZEZher9gZyG",
+      "description": "Набір: Пактовий",
+      "reference": "Дайко-Даверк",
+      "quantity": 1,
+      "local_notes": "Стартовий набір архетипу, близько 55 совранів.",
+      "children": [
+        {
+          "id": "ek6VgskrwPSsME-fe",
+          "description": "Амулет угоди",
+          "reference": "Дайко-Даверк",
+          "tech_level": "4",
+          "tags": [
+            "Дайко-Даверк"
+          ],
+          "base_value": "20",
+          "base_weight": "",
+          "quantity": 1,
+          "local_notes": "Річ, через яку кличеш духа."
+        },
+        {
+          "id": "e1x_35bJi-5GwzKGg",
+          "description": "Свічка",
+          "reference": "B288",
+          "tech_level": "1",
+          "tags": [
+            "Camping and Survival Gear"
+          ],
+          "base_value": "5",
+          "base_weight": "1 lb",
+          "quantity": 1
+        },
+        {
+          "id": "esfiIagYZdVmwSVMc",
+          "description": "Малий ніж",
+          "reference": "B272",
+          "tech_level": "0",
+          "tags": [
+            "Melee Weapon",
+            "Missile Weapon"
+          ],
+          "base_value": "30",
+          "base_weight": "0.5 lb",
+          "weapons": [
+            {
+              "id": "Wms9kwEBr5zzbIhhI",
+              "sv": 1,
+              "damage": {
+                "type": "cut",
+                "st": "sw",
+                "base": "-3"
+              },
+              "strength": "5",
+              "usage": "Swung",
+              "reach": "C,1",
+              "parry": "-1",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Knife"
+                  }
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Force Sword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Main-Gauche"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Shortsword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Sword!"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "W0D8kvRHOSuoNOFBu",
+              "sv": 1,
+              "damage": {
+                "type": "imp",
+                "st": "thr",
+                "base": "-1"
+              },
+              "strength": "5",
+              "usage": "Thrust",
+              "reach": "C",
+              "parry": "-1",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Knife"
+                  }
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Force Sword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Main-Gauche"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Shortsword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Sword!"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "WktETjCGxGn-aV9HR",
+              "sv": 1,
+              "damage": {
+                "type": "imp",
+                "st": "thr",
+                "base": "-1"
+              },
+              "strength": "5",
+              "usage": "Thrown",
+              "range": "x0.5/x1",
+              "rate_of_fire": "1",
+              "shots": "T",
+              "bulk": "-1",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Thrown Weapon"
+                  },
+                  "specialization": {
+                    "compare": "is",
+                    "qualifier": "Knife"
+                  }
+                }
+              ]
+            }
+          ],
+          "quantity": 1
+        }
+      ]
+    }
+  ]
+}

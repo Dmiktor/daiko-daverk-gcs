@@ -1,0 +1,5781 @@
+{
+  "file_type": "trait_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "t5SKq5L8TIuwJDm0n",
+      "name": "Attracting Iron",
+      "reference": "TCEP29",
+      "tags": [
+        "Ability",
+        "External",
+        "Metal"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Metal)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mq-68UJeXTSnv4nWR",
+          "name": "Telekinesis",
+          "reference": "B92",
+          "cost_adj": "50"
+        },
+        {
+          "id": "mAw-C9IWVk3e6JM5z",
+          "name": "Attraction",
+          "reference": "TCEP29,P83",
+          "local_notes": "Action/Reaction",
+          "cost_adj": "-30%"
+        },
+        {
+          "id": "maOvPyPs1WNc9OuYY",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mYmROOR1WZcgjZXnN",
+          "name": "Elemental",
+          "reference": "TCEP9",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mhPfVjMfkpwcJEq8R",
+          "name": "Magnetic",
+          "reference": "B92",
+          "cost_adj": "-50%"
+        }
+      ]
+    },
+    {
+      "id": "ti7OFUILAlawROUo3",
+      "name": "Avalanche",
+      "reference": "TCEP26",
+      "tags": [
+        "Ability",
+        "Earth",
+        "Internal"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Earth)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mdM_N4NWZOCV1oBW7",
+          "name": "Innate Attack",
+          "reference": "B61",
+          "local_notes": "Crushing 2d",
+          "cost_adj": "10"
+        },
+        {
+          "id": "mdXuIPTqO9XcJf6wm",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "m4JKsefJefprVsXL0",
+          "name": "Double Knockback (dkb)",
+          "reference": "B104",
+          "cost_adj": "20%"
+        },
+        {
+          "id": "m9TNdSUsF_-NbOXDb",
+          "name": "Melee Attack",
+          "reference": "B112,P103",
+          "local_notes": "Reach C",
+          "cost_adj": "-30%"
+        },
+        {
+          "id": "mDKI3Y3xl3ZsKKNzl",
+          "name": "ST-Based",
+          "reference": "TCEP17",
+          "cost_adj": "100%"
+        },
+        {
+          "id": "m5XrP4d9U01kK7-Fi",
+          "name": "No Blunt Trauma (nbt)",
+          "reference": "B111",
+          "cost_adj": "-20%"
+        },
+        {
+          "id": "m_jm04APArJ3Ui-nk",
+          "name": "No Wounding (nw)",
+          "reference": "B111",
+          "cost_adj": "-50%"
+        }
+      ],
+      "weapons": [
+        {
+          "id": "wZ2sbfEuhMqN-JBUs",
+          "sv": 1,
+          "damage": {
+            "type": "cr",
+            "st": "thr",
+            "base": "2d"
+          },
+          "usage": "Shove",
+          "reach": "C",
+          "defaults": [
+            {
+              "type": "dx"
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Sumo Wrestling"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t403qKwbOk-5am2GP",
+      "name": "Blowing Leaves",
+      "reference": "TCEP23",
+      "tags": [
+        "Ability",
+        "External",
+        "Wood"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Wood)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mKCJVv6qb80uqidQ3",
+          "name": "Obscure 2",
+          "reference": "B72",
+          "local_notes": "Vision",
+          "cost_adj": "4"
+        },
+        {
+          "id": "m1jDObInbQPwfdmqI",
+          "name": "Blockable",
+          "reference": "P110",
+          "local_notes": "Shield",
+          "cost_adj": "-5%"
+        },
+        {
+          "id": "mQoRSvc61Ba-NzVP_",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "maRmDe4goWAlG7rj0",
+          "name": "Elemental",
+          "reference": "TCEP9",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "miHXwqgYl5bAZkO3x",
+          "name": "Ranged",
+          "reference": "B72",
+          "cost_adj": "50%"
+        }
+      ],
+      "weapons": [
+        {
+          "id": "WJdGFb981tCxfV1vj",
+          "sv": 1,
+          "damage": {
+            "type": ""
+          },
+          "usage": "Projectile",
+          "accuracy": "3",
+          "range": "100",
+          "rate_of_fire": "1",
+          "recoil": "1",
+          "defaults": [
+            {
+              "type": "dx",
+              "modifier": -4
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Innate Attack"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Projectile"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tDuS9jNfwVPbah9DR",
+      "name": "Bones of Iron",
+      "reference": "TCEP28",
+      "tags": [
+        "Ability",
+        "Internal",
+        "Metal"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Metal)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "m5asGGrTBtg78sd7p",
+          "name": "Injury Tolerance",
+          "reference": "P53",
+          "local_notes": "Unbreakable bones",
+          "cost_adj": "10"
+        },
+        {
+          "id": "mOjYfS3idu034dvol",
+          "name": "Accessibility",
+          "reference": "TCEP17",
+          "local_notes": "While conscious",
+          "cost_adj": "-5%"
+        },
+        {
+          "id": "mBNZ1rlSnRs13Fbw0",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        }
+      ],
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to HT rolls to resist crippling per level of Talent (Metal)",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "tDmkPzEArTr6FEO4c",
+      "name": "Catapult Hand",
+      "reference": "TCEP21",
+      "tags": [
+        "Ability",
+        "Internal",
+        "Wood"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Wood)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mkE0z1xKQTZBcklM_",
+          "name": "Super Throw 1",
+          "reference": "TCEP16",
+          "cost_adj": "10"
+        },
+        {
+          "id": "mOmatSusBlXSEmpaS",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        }
+      ],
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to Throwing, Throwing Art or Thrown Weapon rolls to hit per level of Talent (Wood)",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "txKZOhqKXsbgAxCRq",
+      "name": "Club Fist",
+      "reference": "TCEP21",
+      "tags": [
+        "Ability",
+        "Internal",
+        "Wood"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Wood)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mJrdRdrVmfBG-QBU1",
+          "name": "Crushing Attack 1d",
+          "reference": "B61",
+          "cost_adj": "5"
+        },
+        {
+          "id": "mu3YdhVOPlTD9jXRN",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "m5bSP_ZL-XtyysuXJ",
+          "name": "Melee Attack C",
+          "reference": "B112",
+          "cost_adj": "-30%"
+        },
+        {
+          "id": "m2dWbJewHCw9y8PcA",
+          "name": "ST-Based",
+          "reference": "TCEP17",
+          "cost_adj": "100%"
+        }
+      ],
+      "weapons": [
+        {
+          "id": "weJtBkOl3jBOjTNU1",
+          "sv": 1,
+          "damage": {
+            "type": "cr",
+            "st": "thr",
+            "base": "1d"
+          },
+          "usage": "Punch",
+          "reach": "C",
+          "parry": "0",
+          "defaults": [
+            {
+              "type": "dx"
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Boxing"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Brawling"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Karate"
+              }
+            }
+          ]
+        }
+      ],
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to DX or unarmed striking skill rolls to hit per level of Talent (Wood)",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "t_ZVvgIW1XBnoCIq0",
+      "name": "Commanding Earth",
+      "reference": "TCEP27",
+      "tags": [
+        "Ability",
+        "Earth",
+        "External"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Earth)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mfcKvKXIUW0qzAheL",
+          "name": "Control",
+          "reference": "P90",
+          "local_notes": "Earth",
+          "cost_adj": "20"
+        },
+        {
+          "id": "m7h1fODWikvTto0hg",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mhzA1Q9M1bgPcrgU5",
+          "name": "Elemental",
+          "reference": "TCEP9",
+          "cost_adj": "-10%"
+        }
+      ]
+    },
+    {
+      "id": "tNypSSuoJGYiFx6ed",
+      "name": "Commanding Fire",
+      "reference": "TCEP25",
+      "tags": [
+        "Ability",
+        "External",
+        "Fire"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Fire)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mt24wahWP7iLqCRBM",
+          "name": "Control",
+          "reference": "P90",
+          "local_notes": "Fire",
+          "cost_adj": "20"
+        },
+        {
+          "id": "mibZbaTI0EsjKECQG",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mQE7ytkCsIY7p3qAg",
+          "name": "Elemental",
+          "reference": "TCEP9",
+          "cost_adj": "-10%"
+        }
+      ]
+    },
+    {
+      "id": "tMYzEdQOEF--bkmV6",
+      "name": "Commanding Metal",
+      "reference": "TCEP29",
+      "tags": [
+        "Ability",
+        "External",
+        "Metal"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Metal)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mS6xzegDjzsngVYzD",
+          "name": "Control",
+          "reference": "P90",
+          "local_notes": "Metal",
+          "cost_adj": "20"
+        },
+        {
+          "id": "m9PAuTIVtYAaURql6",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mkQ9QRdfHmd0zlILd",
+          "name": "Elemental",
+          "reference": "TCEP9",
+          "cost_adj": "-10%"
+        }
+      ]
+    },
+    {
+      "id": "t2R47x7U4ExnYdBb6",
+      "name": "Commanding Water",
+      "reference": "TCEP32",
+      "tags": [
+        "Ability",
+        "External",
+        "Water"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Water)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mu-v5t0z3N-G9TIr7",
+          "name": "Control",
+          "reference": "P90",
+          "local_notes": "Liquid Water",
+          "cost_adj": "15"
+        },
+        {
+          "id": "mXDujLeXRgtQWpgCU",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mGHvsxBVlu-buGks0",
+          "name": "Elemental",
+          "reference": "TCEP9",
+          "cost_adj": "-10%"
+        }
+      ]
+    },
+    {
+      "id": "tLQ7A0FR6UFo8dLy-",
+      "name": "Commanding Wood",
+      "reference": "TCEP23",
+      "tags": [
+        "Ability",
+        "External",
+        "Wood"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Wood)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mbUR6oOjFIFQpIGJX",
+          "name": "Control",
+          "reference": "P90",
+          "local_notes": "Wood",
+          "cost_adj": "20"
+        },
+        {
+          "id": "msg-OIFShTQXiokBm",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mFCi3k0IRw01lslWz",
+          "name": "Elemental",
+          "reference": "TCEP9",
+          "cost_adj": "-10%"
+        }
+      ]
+    },
+    {
+      "id": "tkfqnCF9Etjg7Nzu4",
+      "name": "Dragon Swiftness",
+      "reference": "TCEP30",
+      "tags": [
+        "Ability",
+        "Internal",
+        "Water"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Water)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "my7A5-xb1nx0SNH77",
+          "name": "Amphibious",
+          "reference": "B39",
+          "cost_adj": "10"
+        },
+        {
+          "id": "mDr_XoKEyfn0vAJni",
+          "name": "Accessibility",
+          "reference": "TCEP17",
+          "local_notes": "While conscious",
+          "cost_adj": "-5%"
+        },
+        {
+          "id": "mzuwaUzgcme-m_bfI",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        }
+      ]
+    },
+    {
+      "id": "tsF1ijZ11bWtWVSmC",
+      "name": "Drowning Embrace",
+      "reference": "TCEP30",
+      "tags": [
+        "Ability",
+        "Internal",
+        "Water"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Water)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "m85A6cqNQcQbtWzwt",
+          "name": "Innate Attack",
+          "reference": "B61",
+          "local_notes": "Fatigue 1d",
+          "cost_adj": "10"
+        },
+        {
+          "id": "mGOHFdHNWfdBJTeYd",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mWiOYxw030L4YVqnA",
+          "name": "Hazard",
+          "reference": "B104",
+          "local_notes": "Drowning"
+        },
+        {
+          "id": "mCRc_3Ha7uhzT-Zen",
+          "name": "Jet",
+          "reference": "B106"
+        },
+        {
+          "id": "mMJwWe3yfX6QGapHO",
+          "name": "Reduced Range",
+          "reference": "B115",
+          "local_notes": "1/10 Range",
+          "cost_adj": "-30%"
+        },
+        {
+          "id": "mf_OUfsV_2RLTQnER",
+          "name": "Respiratory Agent",
+          "reference": "B108",
+          "cost_adj": "50%"
+        }
+      ],
+      "weapons": [
+        {
+          "id": "WUcXnjlMQiIj5Juy-",
+          "sv": 1,
+          "damage": {
+            "type": "fat",
+            "base": "1d"
+          },
+          "usage": "Breath",
+          "range": "1",
+          "rate_of_fire": "1",
+          "defaults": [
+            {
+              "type": "dx",
+              "modifier": -4
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Innate Attack"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Breath"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tOb92bPj6Y984Wy63",
+      "name": "Dust Cloud",
+      "reference": "TCEP27",
+      "tags": [
+        "Ability",
+        "Earth",
+        "External"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Earth)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mY-x4maeEBDz2VbS9",
+          "name": "Obscure 5",
+          "reference": "B72",
+          "local_notes": "Vision",
+          "cost_adj": "10"
+        },
+        {
+          "id": "mmr4R9KKuv-VbafLU",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mT-ygwbmVa2SqT1dg",
+          "name": "Elemental",
+          "reference": "TCEP9",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mvQofODrvEv0G9sRb",
+          "name": "Ranged",
+          "reference": "B72",
+          "cost_adj": "50%"
+        }
+      ],
+      "weapons": [
+        {
+          "id": "Wl91xB48Csq0W4qs7",
+          "sv": 1,
+          "damage": {
+            "type": ""
+          },
+          "usage": "Projectile",
+          "accuracy": "3",
+          "range": "100",
+          "rate_of_fire": "1",
+          "recoil": "1",
+          "defaults": [
+            {
+              "type": "dx",
+              "modifier": -4
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Innate Attack"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Projectile"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t-42JoQHeZSvvew_L",
+      "name": "Endurance of Bamboo",
+      "reference": "TCEP21",
+      "tags": [
+        "Ability",
+        "Internal",
+        "Wood"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Wood)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mY5Mhp6L8MFHVXz2r",
+          "name": "Injury Tolerance (DR 2)",
+          "reference": "B161",
+          "cost_adj": "50"
+        },
+        {
+          "id": "m8zicp2_0QB1KTfEX",
+          "name": "Accessibility (While conscious)",
+          "reference": "B110",
+          "cost_adj": "-5%"
+        },
+        {
+          "id": "mXIR9yEGVjVHTZ9ND",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "m6uqD1pFxJPHWn8SL",
+          "name": "Limited (Impact damage)",
+          "reference": "TCEP17",
+          "cost_adj": "-20%"
+        }
+      ],
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to HT rolls for effects of crippling injury to body parts (not to cripple powers) per level of Talent (Wood)",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "t41HdA3ug2ulYmG8D",
+      "name": "Flame Breath",
+      "reference": "TCEP24",
+      "tags": [
+        "Ability",
+        "Fire",
+        "Internal"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Fire)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mpXVjpD3qptGOHplU",
+          "name": "Innate Attack (Burn)",
+          "reference": "B61",
+          "cost_adj": "5"
+        },
+        {
+          "id": "meatdpIm4eyKlvQZ5",
+          "name": "Damage 1d-1",
+          "reference": "B62",
+          "cost_adj": "x0.7"
+        },
+        {
+          "id": "mhfBQkijV7XzTuL7t",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mlHEb14QIoMfqqZuf",
+          "name": "Costs Fatigue",
+          "reference": "B111,P101",
+          "cost_adj": "-5%",
+          "levels": 1
+        },
+        {
+          "id": "mjVRAb-YgtIXbRceS",
+          "name": "Reduced Range",
+          "reference": "B115,P105",
+          "local_notes": "Range Divisor 2",
+          "cost_adj": "-10%"
+        }
+      ],
+      "weapons": [
+        {
+          "id": "WkTjZ4U7I415Z8SWj",
+          "sv": 1,
+          "damage": {
+            "type": "cr",
+            "base": "1d"
+          },
+          "usage": "Breath",
+          "accuracy": "3",
+          "range": "5/50",
+          "rate_of_fire": "1",
+          "recoil": "1"
+        }
+      ]
+    },
+    {
+      "id": "tP-Jhc3Lh8sp2hMj5",
+      "name": "Forge",
+      "reference": "TCEP24",
+      "tags": [
+        "Ability",
+        "Fire",
+        "Internal"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Fire)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mAb-5_j0ZTq5LwSYb",
+          "name": "Affliction 2",
+          "reference": "B35",
+          "cost_adj": "20"
+        },
+        {
+          "id": "mNw5ondcjQsQrzZB9",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mGVLANSErGNMPCFPa",
+          "name": "Accessibility",
+          "reference": "B110",
+          "local_notes": "Only metal",
+          "cost_adj": "-20%"
+        },
+        {
+          "id": "mADz1RnqaKdwCGjch",
+          "name": "Malediction",
+          "reference": "B106,P103",
+          "local_notes": "-1 per yard of range",
+          "cost_adj": "100%"
+        },
+        {
+          "id": "mPbQVm1yLERo3sp3c",
+          "name": "Melee Attack",
+          "reference": "B112,P103",
+          "local_notes": "Reach C, No Parry",
+          "cost_adj": "-35%"
+        },
+        {
+          "id": "m-hOk54nJoPXDMYo9",
+          "name": "Negated Advantage",
+          "reference": "B36",
+          "local_notes": "DR 5",
+          "cost_adj": "25%"
+        },
+        {
+          "id": "m4afxgunWWiw0Aad5",
+          "name": "Requires Concentrate",
+          "reference": "P112",
+          "cost_adj": "-15%"
+        },
+        {
+          "id": "mKMQWEc16QqhLAf1Y",
+          "name": "Takes Extra Time",
+          "reference": "B115,P106",
+          "cost_adj": "-10%",
+          "levels": 2
+        }
+      ],
+      "weapons": [
+        {
+          "id": "WI03UVbRLppT16S9I",
+          "sv": 1,
+          "damage": {
+            "type": "cr",
+            "base": "1d"
+          },
+          "usage": "Breath",
+          "accuracy": "3",
+          "range": "50",
+          "rate_of_fire": "1",
+          "recoil": "1"
+        }
+      ]
+    },
+    {
+      "id": "twsnmmqdfeHyKDyY5",
+      "name": "Glinting Edge",
+      "reference": "TCEP28",
+      "tags": [
+        "Ability",
+        "Internal",
+        "Metal"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Metal)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mCOmHF5ceoNcG1E61",
+          "name": "Cutting Attack 1d-1",
+          "reference": "B61",
+          "cost_adj": "5"
+        },
+        {
+          "id": "m-ePRmbGqr5tMqOAO",
+          "name": "Accessibility",
+          "reference": "B110,P99",
+          "local_notes": "Only versus organic matter",
+          "cost_adj": "-20%"
+        },
+        {
+          "id": "mDKY6i-DQnwfTUKV8",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mbVIqBVqmPMAR-rgQ",
+          "name": "Melee Attack C",
+          "reference": "B112",
+          "cost_adj": "-30%"
+        },
+        {
+          "id": "mPvNkiIL5Tp5JRkZ5",
+          "name": "ST-Based",
+          "reference": "TCEP17",
+          "cost_adj": "100%"
+        }
+      ],
+      "weapons": [
+        {
+          "id": "wPfy2HIO6N5USaJlf",
+          "sv": 1,
+          "damage": {
+            "type": "cut",
+            "st": "thr",
+            "base": "1d-1"
+          },
+          "usage": "Kick vs organic",
+          "reach": "C,1",
+          "parry": "0",
+          "defaults": [
+            {
+              "type": "dx"
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Brawling"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Karate"
+              }
+            }
+          ]
+        },
+        {
+          "id": "wRmnuICLcRf0-kEsm",
+          "sv": 1,
+          "damage": {
+            "type": "cut",
+            "st": "thr",
+            "base": "1d-2"
+          },
+          "usage": "Punch vs organic",
+          "reach": "C",
+          "parry": "0",
+          "defaults": [
+            {
+              "type": "dx"
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Boxing"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Brawling"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Karate"
+              }
+            }
+          ]
+        }
+      ],
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to DX or unarmed striking skill rolls to hit per level of Talent (Metal)",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "tw5zjgP6l-0vvlxE5",
+      "name": "Herding Clouds",
+      "reference": "TCEP32",
+      "tags": [
+        "Ability",
+        "External",
+        "Water"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Water)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "m0DtOZ9ILSUghFBNo",
+          "name": "Control",
+          "reference": "P90",
+          "local_notes": "Clouds 3",
+          "cost_adj": "30"
+        },
+        {
+          "id": "mrDGaOsBfSafiRJJz",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mdJcwfINdOMbN0bEA",
+          "name": "Elemental",
+          "reference": "TCEP9",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mERTYJE5dOEI2z-zk",
+          "name": "Natural Phenomena",
+          "reference": "P92",
+          "cost_adj": "100%"
+        }
+      ]
+    },
+    {
+      "id": "t2URwFmQmgLSlbqPd",
+      "name": "Immobility (Greater)",
+      "reference": "TCEP28",
+      "tags": [
+        "Ability",
+        "Internal",
+        "Metal"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Metal)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "m-ulU-HKfoOAHAUHL",
+          "name": "Resistant",
+          "reference": "B80",
+          "local_notes": "Knockback",
+          "cost_adj": "10"
+        },
+        {
+          "id": "muwVHlY-7scTz0ftv",
+          "name": "Five times as heavy while on",
+          "reference": "TCEP28"
+        },
+        {
+          "id": "mPsuTASdC4IsVKxGg",
+          "name": "Greater",
+          "reference": "B81",
+          "local_notes": "+8 to resist",
+          "cost_adj": "x0.5"
+        },
+        {
+          "id": "m9wLVOZ7KkudGWTrr",
+          "name": "Accessibility",
+          "reference": "TCEP17",
+          "local_notes": "While conscious",
+          "cost_adj": "-5%"
+        },
+        {
+          "id": "mNE4zv3MWrtYncTAv",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "maVbpI3qAQudmO1bS",
+          "name": "Switchable",
+          "reference": "TCEP17",
+          "local_notes": "Inconvenient trait",
+          "cost_adj": "10%"
+        }
+      ],
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to DX or unarmed striking skill rolls to hit per level of Talent (Metal)",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "toPRaOi9pE3Eueuwr",
+      "name": "Immobility (Lesser)",
+      "reference": "TCEP28",
+      "local_notes": "TCEP lists as 3pts",
+      "tags": [
+        "Ability",
+        "Internal",
+        "Metal"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Metal)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "m7Ts51eLVmK4AOMWd",
+          "name": "Resistant",
+          "reference": "B80",
+          "local_notes": "Knockback",
+          "cost_adj": "10"
+        },
+        {
+          "id": "mEcdeyKILayDyfM4U",
+          "name": "Twice has heavy while on",
+          "reference": "TCEP28"
+        },
+        {
+          "id": "mQiyk0tFWTA6XOXW5",
+          "name": "Lesser",
+          "reference": "B81",
+          "local_notes": "+3 to resist",
+          "cost_adj": "x0.3333"
+        },
+        {
+          "id": "mnHRaS04WcFChB9KJ",
+          "name": "Accessibility",
+          "reference": "TCEP17",
+          "local_notes": "While conscious",
+          "cost_adj": "-5%"
+        },
+        {
+          "id": "mPFvIdfdOYffnujBe",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mBy2Vo01QnjhKdMLj",
+          "name": "Switchable",
+          "reference": "TCEP17",
+          "local_notes": "Inconvenient trait",
+          "cost_adj": "10%"
+        }
+      ],
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to DX or unarmed striking skill rolls to hit per level of Talent (Metal)",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "tk-GwF7h_jbE1cMoV",
+      "name": "Incendiary",
+      "reference": "TCEP25",
+      "tags": [
+        "Ability",
+        "External",
+        "Fire"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Fire)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "msZ5wEuIhsxw4R2sP",
+          "name": "Innate Attack 1 (burn)",
+          "reference": "B61",
+          "cost_adj": "5"
+        },
+        {
+          "id": "mHTK8_RV19UpdvPWn",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "macf0NRrGXxpHLPvx",
+          "name": "Elemental",
+          "reference": "TCEP9",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "m6eIJrGSGfMWofBNS",
+          "name": "Malediction",
+          "reference": "B106,P103",
+          "local_notes": "Use SSRT range penalties",
+          "cost_adj": "150%"
+        },
+        {
+          "id": "m9pzkoLOv0G8UzQe2",
+          "name": "No Wounding (nw)",
+          "reference": "B111",
+          "cost_adj": "-50%"
+        }
+      ],
+      "weapons": [
+        {
+          "id": "WlStOMN_BYMat5ka_",
+          "sv": 1,
+          "damage": {
+            "type": "burn",
+            "base": "1d"
+          },
+          "usage": "Will",
+          "accuracy": "3",
+          "range": "10/100",
+          "rate_of_fire": "1",
+          "recoil": "1",
+          "defaults": [
+            {
+              "type": "will"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tYQU5HWnQ2yC5DOEB",
+      "name": "Inner Awareness",
+      "reference": "TCEP21",
+      "tags": [
+        "Ability",
+        "Elemental",
+        "External"
+      ],
+      "modifiers": [
+        {
+          "id": "mrDpidF4gr2dNZJoT",
+          "name": "Detect (Chi)",
+          "reference": "B48",
+          "cost_adj": "20"
+        },
+        {
+          "id": "mP4SLZa9G7jJwXWQb",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        }
+      ]
+    },
+    {
+      "id": "tyrBZ1APTfDSHlh-h",
+      "name": "Inner Discrimination",
+      "reference": "TCEP33",
+      "tags": [
+        "Ability",
+        "Elemental",
+        "External"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "prereq_list",
+            "all": true,
+            "prereqs": [
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Elemental)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "Internal Only"
+                }
+              }
+            ]
+          },
+          {
+            "type": "prereq_list",
+            "all": true,
+            "prereqs": [
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Wood)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "Internal Only"
+                }
+              },
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Fire)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "Internal Only"
+                }
+              },
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Earth)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "Internal Only"
+                }
+              },
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Metal)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "Internal Only"
+                }
+              },
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Water)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "Internal Only"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mGhgPc8L9loT-E5OS",
+          "name": "Detect",
+          "reference": "B48",
+          "local_notes": "Chi",
+          "cost_adj": "20"
+        },
+        {
+          "id": "mWCRkrdvsHU9xwWJx",
+          "name": "Analyzing",
+          "reference": "P47",
+          "cost_adj": "100%"
+        },
+        {
+          "id": "mR4YlmaGuDvAkYIiN",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mcMeiuka_VXwml3OB",
+          "name": "Preparation Required",
+          "reference": "B114",
+          "local_notes": "1 minute",
+          "cost_adj": "-20%"
+        }
+      ]
+    },
+    {
+      "id": "tuKdVSu6zaoa8Yz4g",
+      "name": "Ivy Climb",
+      "reference": "TCEP22",
+      "tags": [
+        "Ability",
+        "Internal",
+        "Wood"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Wood)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "muNXXKVY0qIE2M3e0",
+          "name": "Clinging",
+          "reference": "B43",
+          "cost_adj": "20"
+        },
+        {
+          "id": "mTSngHIesFLSXsSk0",
+          "name": "Accessibility",
+          "reference": "TCEP17",
+          "local_notes": "While conscious",
+          "cost_adj": "-5%"
+        },
+        {
+          "id": "mJEdro3cu5jJoLWnp",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mUHe0gXfDTziTkQFG",
+          "name": "Specific (Not glass or metal)",
+          "reference": "B43,P112",
+          "cost_adj": "-10%"
+        }
+      ],
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to ST, DX or skill rolls to stop a fall or negotiate obstacles per level of Talent (Wood)",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "t8SdGEUg8g0qJ0qrY",
+      "name": "Knowing Hidden Fire",
+      "reference": "TCEP25",
+      "tags": [
+        "Ability",
+        "External",
+        "Fire"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Fire)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mf4k3IqML0d-ElxZo",
+          "name": "Detect",
+          "reference": "B48",
+          "local_notes": "Fire",
+          "cost_adj": "20"
+        },
+        {
+          "id": "mrJobvxI6RzcC1Nl-",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        }
+      ]
+    },
+    {
+      "id": "tvORbcSSp979htcyj",
+      "name": "Knowing Hidden Metal",
+      "reference": "TCEP30",
+      "tags": [
+        "Ability",
+        "External",
+        "Metal"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Metal)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mo0GQPdliM4mkJdRV",
+          "name": "Detect",
+          "reference": "B48",
+          "local_notes": "Metal",
+          "cost_adj": "20"
+        },
+        {
+          "id": "mszZwUj5lFCVdkM-v",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        }
+      ]
+    },
+    {
+      "id": "t3NKGW0cwEEAPp--n",
+      "name": "Knowing Hidden Stone",
+      "reference": "TCEP27",
+      "tags": [
+        "Ability",
+        "Earth",
+        "External"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Earth)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mQ0bwFdTCnNk16qNQ",
+          "name": "Detect",
+          "reference": "B48",
+          "local_notes": "Nonmetallic minerals",
+          "cost_adj": "20"
+        },
+        {
+          "id": "mXKDITL_YvMMJYXTu",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        }
+      ]
+    },
+    {
+      "id": "tACLgJ_IovIUEBOvv",
+      "name": "Knowing Hidden Vegetation",
+      "reference": "TCEP23",
+      "tags": [
+        "Ability",
+        "External",
+        "Wood"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Wood)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mNZOT_k-UUHKFNvVv",
+          "name": "Detect",
+          "reference": "B48",
+          "local_notes": "Plant matter",
+          "cost_adj": "20"
+        },
+        {
+          "id": "mwNLQgEOidEXgBp-d",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        }
+      ]
+    },
+    {
+      "id": "t6bnetJVqMrKs6VwZ",
+      "name": "Knowing Hidden Water",
+      "reference": "TCEP32",
+      "tags": [
+        "Ability",
+        "External",
+        "Water"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Water)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mKTGdtYS10LlLj6TC",
+          "name": "Detect",
+          "reference": "B48",
+          "local_notes": "Water",
+          "cost_adj": "10"
+        },
+        {
+          "id": "muT9bYb9v-cQ1G13L",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        }
+      ]
+    },
+    {
+      "id": "tI6C947GcDP2gMPuW",
+      "name": "Life of the Tortoise",
+      "reference": "TCEP33",
+      "tags": [
+        "Ability",
+        "Elemental",
+        "Internal"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "prereq_list",
+            "all": true,
+            "prereqs": [
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Elemental)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "External Only"
+                }
+              }
+            ]
+          },
+          {
+            "type": "prereq_list",
+            "all": true,
+            "prereqs": [
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Wood)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "External Only"
+                }
+              },
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Fire)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "External Only"
+                }
+              },
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Earth)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "External Only"
+                }
+              },
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Metal)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "External Only"
+                }
+              },
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Water)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "External Only"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mrXf1bw_JoS4kqeOQ",
+          "name": "Unaging",
+          "reference": "B95",
+          "cost_adj": "15"
+        },
+        {
+          "id": "mxCaK0-C_ayrTCpKd",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "m5USgXm6u4UP8Ai6G",
+          "name": "Not immune to aging attacks",
+          "cost_adj": "-35%"
+        }
+      ]
+    },
+    {
+      "id": "tl9rOJ5uWQ4WGFVY3",
+      "name": "Lightened Body",
+      "reference": "TCEP24",
+      "tags": [
+        "Ability",
+        "Fire",
+        "Internal"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Fire)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mWNV8Huf4s3xGi87h",
+          "name": "Super Jump 1",
+          "reference": "B89",
+          "cost_adj": "10"
+        },
+        {
+          "id": "m6I-PFUrijcg0F6tY",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "m4AfYuyS1rdUea-lx",
+          "name": "Lighter than air",
+          "reference": "P80",
+          "cost_adj": "-10%"
+        }
+      ]
+    },
+    {
+      "id": "tqAAul8Sl7goBUluv",
+      "name": "Metal Frame",
+      "reference": "TCEP28",
+      "tags": [
+        "Ability",
+        "Internal",
+        "Metal"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Metal)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mJEP19s8dl1Y2JPBr",
+          "name": "Lifting ST 10",
+          "reference": "B65",
+          "cost_adj": "30"
+        },
+        {
+          "id": "m8IYuSANTfn1QxIIv",
+          "name": "Accessibility",
+          "reference": "TCEP17",
+          "local_notes": "While conscious",
+          "cost_adj": "-5%"
+        },
+        {
+          "id": "mYt9xSPd5_7-10vpT",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "movRAfSbdY3wAOWRM",
+          "name": "Overlapping: Stone Frame",
+          "reference": "TCEP21",
+          "cost_adj": "x0.2",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tXwJ0OGiC6ohz66OG",
+      "name": "Resistance to Fire",
+      "reference": "TCEP31",
+      "tags": [
+        "Ability",
+        "Internal",
+        "Water"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Water)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mF6yeZO4P0LvJalr4",
+          "name": "Damage Resistance 3",
+          "reference": "B46",
+          "cost_adj": "15"
+        },
+        {
+          "id": "m9aOnTMmssSSCDBca",
+          "name": "Accessibility",
+          "reference": "TCEP17",
+          "local_notes": "While conscious",
+          "cost_adj": "-5%"
+        },
+        {
+          "id": "m1Y44pgQH6iwmpLiX",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mVPkzH6QGLtvQWmwH",
+          "name": "Force Field",
+          "reference": "B47",
+          "cost_adj": "20%"
+        },
+        {
+          "id": "maUIVY1S--1s16cC0",
+          "name": "Limited",
+          "reference": "B47",
+          "local_notes": "Fire",
+          "cost_adj": "-60%"
+        }
+      ]
+    },
+    {
+      "id": "tBoN1keurqoEO3qrq",
+      "name": "Restoring the Body's Water",
+      "reference": "TCEP31",
+      "tags": [
+        "Ability",
+        "Internal",
+        "Water"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "prereq_list",
+            "all": true,
+            "prereqs": [
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Inner Fountain"
+                },
+                "level": {
+                  "compare": "at_least"
+                }
+              }
+            ]
+          },
+          {
+            "type": "prereq_list",
+            "all": false,
+            "prereqs": [
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Water)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "External Only"
+                }
+              },
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Talent (Chinese Elemental)"
+                },
+                "level": {
+                  "compare": "at_least",
+                  "qualifier": 1
+                },
+                "notes": {
+                  "compare": "does_not_contain",
+                  "qualifier": "External Only"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mrcMVoojw4lXLeahg",
+          "name": "Healing",
+          "reference": "B59",
+          "cost_adj": "30"
+        },
+        {
+          "id": "m67UwDLDX2oC3_X6X",
+          "name": "Accessibility",
+          "reference": "TCEP31",
+          "local_notes": "Only dehydration-caused FP",
+          "cost_adj": "-40%"
+        },
+        {
+          "id": "m5RlUINv4R3-2DBAY",
+          "name": "Capped",
+          "reference": "P51",
+          "local_notes": "2 FP",
+          "cost_adj": "-25%"
+        },
+        {
+          "id": "m361pQutJfzXOUWvu",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "my0e0EKnZTqFJ0UkY",
+          "name": "Contact Agent",
+          "reference": "B111",
+          "cost_adj": "-30%"
+        },
+        {
+          "id": "m0aV3VUOsG0zOZo3L",
+          "name": "Heals Fatigue only"
+        },
+        {
+          "id": "mPAkXTLqxZljor5RS",
+          "name": "Immediate Preparation Required",
+          "reference": "PSI20",
+          "local_notes": "1 minute",
+          "cost_adj": "-30%"
+        },
+        {
+          "id": "mGFkFLKLQmGzfQgHJ",
+          "name": "Once per subject per day",
+          "reference": "TCEP31",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mtkINMkbv49TR9r1z",
+          "name": "Reduced Fatigue Cost",
+          "reference": "B108,P105",
+          "cost_adj": "20%",
+          "levels": 2
+        },
+        {
+          "id": "mssG41Qn5whyDKQeK",
+          "name": "Xenohealing",
+          "reference": "B59",
+          "local_notes": "All water-dependent land animals",
+          "cost_adj": "40%"
+        }
+      ]
+    },
+    {
+      "id": "tlk6Su7sTTPXZ5ZdS",
+      "name": "Root Grip",
+      "reference": "TCEP22",
+      "tags": [
+        "Ability",
+        "Internal",
+        "Wood"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Wood)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "m98_cRA-vztNMi14q",
+          "name": "Innate Attack 2 (corrosion)",
+          "reference": "B61",
+          "cost_adj": "20"
+        },
+        {
+          "id": "mYup3eXyNGNKnfZax",
+          "name": "Accessibility (Only against earth)",
+          "reference": "B110",
+          "cost_adj": "-40%"
+        },
+        {
+          "id": "m_SSGCHFXM8iiEEmd",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mV8Vkcb9yLhQD7FCJ",
+          "name": "Melee Attack",
+          "reference": "B112",
+          "local_notes": "Reach C, cannot parry",
+          "cost_adj": "-35%"
+        }
+      ],
+      "weapons": [
+        {
+          "id": "wrmClFe4jzsq6CkOH",
+          "sv": 1,
+          "damage": {
+            "type": "cor",
+            "base": "2d"
+          },
+          "usage": "Grab",
+          "reach": "C",
+          "defaults": [
+            {
+              "type": "dx"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tDTCKPs7l47xXfWYu",
+      "name": "Ruling Lakes and Seas",
+      "reference": "TCEP32",
+      "tags": [
+        "Ability",
+        "External",
+        "Water"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Water)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "matohESkpMYiL9PPX",
+          "name": "Control",
+          "reference": "P90",
+          "local_notes": "Oceans and Lakes 3",
+          "cost_adj": "60"
+        },
+        {
+          "id": "m4XgfuC9FrTFOc4vx",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mBIrr64oPmal8SVwU",
+          "name": "Elemental",
+          "reference": "TCEP9",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mA4itxuxiqq7Hs8ev",
+          "name": "Natural Phenomena",
+          "reference": "P92",
+          "cost_adj": "100%"
+        }
+      ]
+    },
+    {
+      "id": "to7xaAmAvXw5grjYD",
+      "name": "Shaking the Ground",
+      "reference": "TCEP28",
+      "tags": [
+        "Ability",
+        "Earth",
+        "External"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Earth)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mVl-KIileQh8yPq0I",
+          "name": "Control",
+          "reference": "P90",
+          "local_notes": "Seismic vibrations",
+          "cost_adj": "30"
+        },
+        {
+          "id": "mS0W5qKTZe_sUNYpe",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mo-UIdONxK4k721db",
+          "name": "Elemental",
+          "reference": "TCEP9",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mDaYYBai-e5-vE36I",
+          "name": "Natural Phenomena",
+          "reference": "P92",
+          "cost_adj": "100%"
+        }
+      ]
+    },
+    {
+      "id": "tlqhAgDuInOOGQK8k",
+      "name": "Skin of Bronze",
+      "reference": "TCEP29",
+      "tags": [
+        "Ability",
+        "Internal",
+        "Metal"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Metal)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mBB8ehYVH1HSBbUQK",
+          "name": "Damage Resistance 10",
+          "reference": "B46",
+          "cost_adj": "50"
+        },
+        {
+          "id": "mg1ejFM6Fwxnst43a",
+          "name": "Accessibility",
+          "reference": "TCEP17",
+          "local_notes": "While conscious",
+          "cost_adj": "-5%"
+        },
+        {
+          "id": "mUFomm8MnPROmPxZo",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mP98JOQxiVaDYRLR3",
+          "name": "Tough Skin",
+          "reference": "B47",
+          "local_notes": "Effects that just require skin contact or a scratch ignore this DR",
+          "cost_adj": "-40%"
+        }
+      ],
+      "features": [
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "skull"
+          ],
+          "amount": 10
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "face"
+          ],
+          "amount": 10
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "neck"
+          ],
+          "amount": 10
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "torso"
+          ],
+          "amount": 10
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "vitals"
+          ],
+          "amount": 10
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "groin"
+          ],
+          "amount": 10
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "arm"
+          ],
+          "amount": 10
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "hand"
+          ],
+          "amount": 10
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "leg"
+          ],
+          "amount": 10
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "foot"
+          ],
+          "amount": 10
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "tail"
+          ],
+          "amount": 10
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "wing"
+          ],
+          "amount": 10
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "fin"
+          ],
+          "amount": 10
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "brain"
+          ],
+          "amount": 10
+        }
+      ]
+    },
+    {
+      "id": "twNwR8QZ1U41SIPs9",
+      "name": "Skin of Earth",
+      "reference": "TCEP26",
+      "tags": [
+        "Ability",
+        "Earth",
+        "Internal"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Earth)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "muj94UzzvflMnRe1O",
+          "name": "Damage Resistance 6",
+          "reference": "B46",
+          "cost_adj": "30"
+        },
+        {
+          "id": "mvaQDGeuOW8ayiLad",
+          "name": "Accessibility",
+          "reference": "TCEP17",
+          "local_notes": "While conscious",
+          "cost_adj": "-5%"
+        },
+        {
+          "id": "msX-goZFwIMxmiHQt",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "m7TojR2UzZejkcONa",
+          "name": "Flexible",
+          "reference": "B47",
+          "cost_adj": "-20%"
+        },
+        {
+          "id": "mZGsZ-3Cb-uVJG4aT",
+          "name": "Nuisance Effect",
+          "reference": "B112",
+          "local_notes": "Covered in dirt",
+          "cost_adj": "-5%"
+        },
+        {
+          "id": "mi9J_6f2IlUBJPqKl",
+          "name": "Semi-Ablative",
+          "reference": "B47",
+          "cost_adj": "-20%"
+        },
+        {
+          "id": "m0sQPC45q-UsvX6-W",
+          "name": "Switchable",
+          "reference": "TCEP17",
+          "local_notes": "Inconvenient trait",
+          "cost_adj": "10%"
+        }
+      ]
+    },
+    {
+      "id": "ttuNUKvqfLYDYqx-F",
+      "name": "Skin of Oak",
+      "reference": "TCEP22",
+      "tags": [
+        "Ability",
+        "Internal",
+        "Wood"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Wood)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mlNnWPh3e1IfmgzXB",
+          "name": "Damage Resistance 3",
+          "reference": "B46",
+          "cost_adj": "15"
+        },
+        {
+          "id": "mk84MIeadNCl942em",
+          "name": "Accessibility",
+          "reference": "TCEP17",
+          "local_notes": "While conscious",
+          "cost_adj": "-5%"
+        },
+        {
+          "id": "mZVUpYRp9Yf_eRoTc",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "m5DzGlQb8PlrSrhM3",
+          "name": "Tough Skin",
+          "reference": "B47",
+          "local_notes": "Effects that just require skin contact or a scratch ignore this DR",
+          "cost_adj": "-40%"
+        }
+      ],
+      "features": [
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "skull"
+          ],
+          "amount": 3
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "face"
+          ],
+          "amount": 3
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "neck"
+          ],
+          "amount": 3
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "torso"
+          ],
+          "amount": 3
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "vitals"
+          ],
+          "amount": 3
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "groin"
+          ],
+          "amount": 3
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "arm"
+          ],
+          "amount": 3
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "hand"
+          ],
+          "amount": 3
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "leg"
+          ],
+          "amount": 3
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "foot"
+          ],
+          "amount": 3
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "tail"
+          ],
+          "amount": 3
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "wing"
+          ],
+          "amount": 3
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "fin"
+          ],
+          "amount": 3
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "brain"
+          ],
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "id": "txYFh3Cg3Un85Ug2F",
+      "name": "Smoke Veil",
+      "reference": "TCEP25",
+      "tags": [
+        "Ability",
+        "External",
+        "Fire"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Fire)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "ma-fmXL-wJnQiJXBc",
+          "name": "Obscure 5",
+          "reference": "B72",
+          "local_notes": "Vision",
+          "cost_adj": "10"
+        },
+        {
+          "id": "m48QckrKbwsf5wLTD",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mlVt6xT-04DVkS7OE",
+          "name": "Elemental",
+          "reference": "TCEP9",
+          "cost_adj": "-10%"
+        }
+      ]
+    },
+    {
+      "id": "tOXvR5UD-AVVDIE1E",
+      "name": "Stone Frame",
+      "reference": "TCEP26",
+      "tags": [
+        "Ability",
+        "Earth",
+        "Internal"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Earth)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mMCJzFuQacMDZ_wgG",
+          "name": "Lifting ST 10",
+          "reference": "B65",
+          "cost_adj": "30"
+        },
+        {
+          "id": "mlLGoSqW0pqPAWIUW",
+          "name": "Accessibility",
+          "reference": "TCEP17",
+          "local_notes": "While conscious",
+          "cost_adj": "-5%"
+        },
+        {
+          "id": "m_-x5O3gizZdWa633",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        }
+      ]
+    },
+    {
+      "id": "tlHrCbUaKomcsZaFJ",
+      "name": "Storm of Fire",
+      "reference": "TCEP26",
+      "tags": [
+        "Ability",
+        "External",
+        "Fire"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Fire)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mOw2KcHW8cTWymEpb",
+          "name": "Innate Attack",
+          "reference": "B61",
+          "local_notes": "Burning 1d+1",
+          "cost_adj": "7"
+        },
+        {
+          "id": "miXNgNxidaoFyVp1U",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "maF-VYwHsPWRmVKHo",
+          "name": "Elemental",
+          "reference": "TCEP9",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "MgHY1NFbz9MDE82qX",
+          "name": "Elemental Storm",
+          "reference": "TCEP17",
+          "children": [
+            {
+              "id": "mqBWuBjc9ylAvchvP",
+              "name": "Accessibility",
+              "reference": "TCEP17",
+              "local_notes": "Requires dramatic gesture",
+              "cost_adj": "-10%"
+            },
+            {
+              "id": "m5sSF5YVQdzvbLD94",
+              "name": "Area effect",
+              "reference": "TCEP17",
+              "local_notes": "16 yards",
+              "cost_adj": "200%"
+            },
+            {
+              "id": "m2Nnlf5f_8eXivfd-",
+              "name": "Bombardment",
+              "reference": "TCEP17",
+              "local_notes": "Skill 14",
+              "cost_adj": "-5%"
+            },
+            {
+              "id": "mbSfbe2hcS1MsrshO",
+              "name": "Emanation",
+              "reference": "TCEP17",
+              "cost_adj": "-20%"
+            },
+            {
+              "id": "m8XffVIXw7gS9JYAm",
+              "name": "Limited use",
+              "reference": "TCEP17",
+              "local_notes": "1 / day",
+              "cost_adj": "-40%"
+            },
+            {
+              "id": "mg_1toM83XyfLE_5J",
+              "name": "Nuisance effect",
+              "reference": "TCEP17",
+              "local_notes": "Exploitable hole in center",
+              "cost_adj": "-5%"
+            },
+            {
+              "id": "mXPmiCQx5PjNOyBuT",
+              "name": "Overhead",
+              "reference": "TCEP17",
+              "cost_adj": "30%"
+            },
+            {
+              "id": "mOuoQVfxYlh6FfCEE",
+              "name": "Persistent",
+              "reference": "TCEP17",
+              "cost_adj": "40%"
+            }
+          ]
+        },
+        {
+          "id": "mOgo6HZFKIkyUyyRx",
+          "name": "Extended Duration",
+          "reference": "B105",
+          "local_notes": "3x duration",
+          "cost_adj": "20%"
+        }
+      ]
+    },
+    {
+      "id": "tYL_PF6BD6Aob7Lvi",
+      "name": "Storm of Metal",
+      "reference": "TCEP30",
+      "tags": [
+        "Ability",
+        "External",
+        "Metal"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Metal)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mpTbI9kRbqhAM1OGI",
+          "name": "Innate Attack",
+          "reference": "B61",
+          "local_notes": "Cutting 1d",
+          "cost_adj": "7"
+        },
+        {
+          "id": "mlhCOuRpZVjBZDnLm",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mevrXUr2JlVtbnYw-",
+          "name": "Elemental",
+          "reference": "TCEP9",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "MtDfpJu4MJG2DaQip",
+          "name": "Elemental Storm",
+          "reference": "TCEP17",
+          "children": [
+            {
+              "id": "maUbLcMWFy0KjOMIG",
+              "name": "Accessibility",
+              "reference": "TCEP17",
+              "local_notes": "Requires dramatic gesture",
+              "cost_adj": "-10%"
+            },
+            {
+              "id": "mo0jxQErvv9HTYAwB",
+              "name": "Area effect",
+              "reference": "TCEP17",
+              "local_notes": "16 yards",
+              "cost_adj": "200%"
+            },
+            {
+              "id": "m6b9lk4mpVzalrzEs",
+              "name": "Bombardment",
+              "reference": "TCEP17",
+              "local_notes": "Skill 14",
+              "cost_adj": "-5%"
+            },
+            {
+              "id": "m99Bdpx8QCj7CEOsk",
+              "name": "Emanation",
+              "reference": "TCEP17",
+              "cost_adj": "-20%"
+            },
+            {
+              "id": "my3Cr_B1AHzS-38Bl",
+              "name": "Limited use",
+              "reference": "TCEP17",
+              "local_notes": "1 / day",
+              "cost_adj": "-40%"
+            },
+            {
+              "id": "mM2JTv02vfAMOcVsp",
+              "name": "Nuisance effect",
+              "reference": "TCEP17",
+              "local_notes": "Exploitable hole in center",
+              "cost_adj": "-5%"
+            },
+            {
+              "id": "mIL2HwV9tiVHKtcZX",
+              "name": "Overhead",
+              "reference": "TCEP17",
+              "cost_adj": "30%"
+            },
+            {
+              "id": "m03Ro8Z3s6vN7jGAU",
+              "name": "Persistent",
+              "reference": "TCEP17",
+              "cost_adj": "40%"
+            }
+          ]
+        },
+        {
+          "id": "myYwtu0Z9LZkwA10D",
+          "name": "Extended Duration",
+          "reference": "B105",
+          "local_notes": "3x duration",
+          "cost_adj": "20%"
+        }
+      ]
+    },
+    {
+      "id": "td_q6TkRG24XQ7zLY",
+      "name": "Storm of Stones",
+      "reference": "TCEP28",
+      "tags": [
+        "Ability",
+        "Earth",
+        "External"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Earth)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mUfReMTJzzTrfFmuD",
+          "name": "Innate Attack",
+          "reference": "B61",
+          "local_notes": "Crushing 1d+1",
+          "cost_adj": "7"
+        },
+        {
+          "id": "mPDZDyKuJdTEQWdSI",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "msLdRL_nQoXRZTjfy",
+          "name": "Elemental",
+          "reference": "TCEP9",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "MJJdhLPpL4P-W2S2b",
+          "name": "Elemental Storm",
+          "reference": "TCEP17",
+          "children": [
+            {
+              "id": "mCTb0J6lqeMZcPqzq",
+              "name": "Accessibility",
+              "reference": "TCEP17",
+              "local_notes": "Requires dramatic gesture",
+              "cost_adj": "-10%"
+            },
+            {
+              "id": "mVrgICpFajNL7kfiw",
+              "name": "Area effect",
+              "reference": "TCEP17",
+              "local_notes": "16 yards",
+              "cost_adj": "200%"
+            },
+            {
+              "id": "mwd98pEHir5O6ZPkx",
+              "name": "Bombardment",
+              "reference": "TCEP17",
+              "local_notes": "Skill 14",
+              "cost_adj": "-5%"
+            },
+            {
+              "id": "mem9FAsG7RmES6ypc",
+              "name": "Emanation",
+              "reference": "TCEP17",
+              "cost_adj": "-20%"
+            },
+            {
+              "id": "mRhhTXS7Vp7eiZP0R",
+              "name": "Limited use",
+              "reference": "TCEP17",
+              "local_notes": "1 / day",
+              "cost_adj": "-40%"
+            },
+            {
+              "id": "mS_euGZIoYrhRbLJQ",
+              "name": "Nuisance effect",
+              "reference": "TCEP17",
+              "local_notes": "Exploitable hole in center",
+              "cost_adj": "-5%"
+            },
+            {
+              "id": "mzSqF3Q2GCfGmMdd8",
+              "name": "Overhead",
+              "reference": "TCEP17",
+              "cost_adj": "30%"
+            },
+            {
+              "id": "mFPg6NHTAjcyRRTq6",
+              "name": "Persistent",
+              "reference": "TCEP17",
+              "cost_adj": "40%"
+            }
+          ]
+        },
+        {
+          "id": "mFy1ySMa3TKsz6Rxs",
+          "name": "Extended Duration",
+          "reference": "B105",
+          "local_notes": "3x duration",
+          "cost_adj": "20%"
+        },
+        {
+          "id": "mKTrI9dHcmu55xn5M",
+          "name": "Overhead",
+          "reference": "B107",
+          "local_notes": "From below"
+        },
+        {
+          "id": "mdnzB5D9P3JDBNEfV",
+          "name": "Side Effect",
+          "reference": "B109,B141",
+          "local_notes": "Crippled legs",
+          "cost_adj": "60%"
+        }
+      ]
+    },
+    {
+      "id": "t--8rZ9S9Ez2-OrPc",
+      "name": "Storm of Wind",
+      "reference": "TCEP23",
+      "tags": [
+        "Ability",
+        "External",
+        "Wood"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Wood)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mYE-4l9y3MNJ3E8Es",
+          "name": "Innate Attack",
+          "reference": "B61",
+          "local_notes": "Crushing 1d+1",
+          "cost_adj": "7"
+        },
+        {
+          "id": "mmuEhM94AT5mnYosQ",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mYUgyERe9TOdrNN_m",
+          "name": "Double Knockback (dkb)",
+          "reference": "B104",
+          "cost_adj": "20%"
+        },
+        {
+          "id": "mTmtGdNhlCsvS-gsZ",
+          "name": "Elemental",
+          "reference": "TCEP9",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "MJ8NgK6QEd8r-qk1V",
+          "name": "Elemental Storm",
+          "reference": "TCEP17",
+          "children": [
+            {
+              "id": "mN9wgzSZ6WX32A0P8",
+              "name": "Accessibility",
+              "reference": "TCEP17",
+              "local_notes": "Requires dramatic gesture",
+              "cost_adj": "-10%"
+            },
+            {
+              "id": "mokk0p81ljVF6cDem",
+              "name": "Area effect",
+              "reference": "TCEP17",
+              "local_notes": "16 yards",
+              "cost_adj": "200%"
+            },
+            {
+              "id": "moDZEUSE2-M3WgVmg",
+              "name": "Bombardment",
+              "reference": "TCEP17",
+              "local_notes": "Skill 14",
+              "cost_adj": "-5%"
+            },
+            {
+              "id": "mi_ptuW_74wwYJ_3M",
+              "name": "Emanation",
+              "reference": "TCEP17",
+              "cost_adj": "-20%"
+            },
+            {
+              "id": "mUMkFqnHr-7UEtiV2",
+              "name": "Limited use",
+              "reference": "TCEP17",
+              "local_notes": "1 / day",
+              "cost_adj": "-40%"
+            },
+            {
+              "id": "mPEHmXjRYbqS3YR-q",
+              "name": "Nuisance effect",
+              "reference": "TCEP17",
+              "local_notes": "Exploitable hole in center",
+              "cost_adj": "-5%"
+            },
+            {
+              "id": "mBrowYD70LnD6pz7S",
+              "name": "Overhead",
+              "reference": "TCEP17",
+              "cost_adj": "30%"
+            },
+            {
+              "id": "mwPFQPQD3MIeft8Hr",
+              "name": "Persistent",
+              "reference": "TCEP17",
+              "cost_adj": "40%"
+            }
+          ]
+        },
+        {
+          "id": "m5Z1s6cdRmXhe8xr8",
+          "name": "Extended Duration",
+          "reference": "B105",
+          "local_notes": "3x duration",
+          "cost_adj": "20%"
+        },
+        {
+          "id": "m9ASCbEBEtTjYSOdZ",
+          "name": "No Wounding (nw)",
+          "reference": "B111",
+          "cost_adj": "-50%"
+        },
+        {
+          "id": "mOw0koHhWo817PnGb",
+          "name": "Side Effect",
+          "reference": "B109,B138",
+          "local_notes": "Hard of hearing",
+          "cost_adj": "60%"
+        }
+      ]
+    },
+    {
+      "id": "tiid0846lRoJkBxHU",
+      "name": "Stream of Needles",
+      "reference": "TCEP30",
+      "tags": [
+        "Ability",
+        "External",
+        "Metal"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Metal)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mdqsOFTb6S92YKCO0",
+          "name": "Innate Attack",
+          "reference": "B61",
+          "local_notes": "impaling 1d-1",
+          "cost_adj": "6"
+        },
+        {
+          "id": "mKz8SaYLLrpTyVDWu",
+          "name": "Blockable",
+          "reference": "P110",
+          "local_notes": "Shield",
+          "cost_adj": "-5%"
+        },
+        {
+          "id": "mDEEi_2mxTizL_V83",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mzGFFEkKmhMCfEZCf",
+          "name": "Elemental",
+          "reference": "TCEP9",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mYfbYd7poDeV9FD-h",
+          "name": "Increased 1/2D 10x",
+          "reference": "B106",
+          "cost_adj": "15%"
+        },
+        {
+          "id": "mkFlaBnT9qTLecqIE",
+          "name": "Rapid Fire",
+          "reference": "B108",
+          "local_notes": "RoF 4",
+          "cost_adj": "70%"
+        }
+      ],
+      "weapons": [
+        {
+          "id": "WPNcOrl_Ouz3GUfcM",
+          "sv": 1,
+          "damage": {
+            "type": "imp",
+            "base": "1d-1"
+          },
+          "usage": "Projectile",
+          "accuracy": "3",
+          "range": "100",
+          "rate_of_fire": "4",
+          "recoil": "1",
+          "defaults": [
+            {
+              "type": "dx",
+              "modifier": -4
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Innate Attack"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Projectile"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t6MnQ1jgjems6dj7b",
+      "name": "Summoning Fog",
+      "reference": "TCEP33",
+      "tags": [
+        "Ability",
+        "External",
+        "Water"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Water)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "m6OLACEobUXvhn15_",
+          "name": "Obscure",
+          "reference": "B72",
+          "local_notes": "Vision 5",
+          "cost_adj": "10"
+        },
+        {
+          "id": "memjhqvcXuPL5uv11",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "m_Y4JUZYC1mK_GsNT",
+          "name": "Elemental",
+          "reference": "TCEP9",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mwhawQnKmXgy3RU1J",
+          "name": "Extended Duration",
+          "reference": "B105",
+          "local_notes": "30x duration",
+          "cost_adj": "60%"
+        },
+        {
+          "id": "mmHLpc8o0O67W1o91",
+          "name": "Ranged",
+          "reference": "B72",
+          "cost_adj": "50%"
+        },
+        {
+          "id": "mDR6Ace58uCJvK-Am",
+          "name": "Takes Extra Time",
+          "reference": "B115,P106",
+          "cost_adj": "-10%",
+          "levels": 2
+        }
+      ],
+      "weapons": [
+        {
+          "id": "WsuOImqDNEF6JFBHP",
+          "sv": 1,
+          "damage": {
+            "type": "spec"
+          },
+          "usage": "Beam",
+          "accuracy": "3",
+          "range": "100",
+          "rate_of_fire": "1",
+          "recoil": "1",
+          "defaults": [
+            {
+              "type": "dx",
+              "modifier": -4
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Innate Attack"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Beam"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tloOB5VVnHB_7MaQ_",
+      "name": "Tangling Vines and Branches",
+      "reference": "TCEP24",
+      "tags": [
+        "Ability",
+        "External",
+        "Wood"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Wood)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "ma81BCtEW47IEpA11",
+          "name": "Binding 5",
+          "reference": "B40",
+          "cost_adj": "10"
+        },
+        {
+          "id": "mjTLXXGRtRIdA9e0a",
+          "name": "Area Effect",
+          "reference": "B102,P100",
+          "local_notes": "2^Lvl yard radius",
+          "cost_adj": "50%",
+          "levels": 3
+        },
+        {
+          "id": "mG1NZ6ajuRmhw5po5",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "m0vr20ljOOffXBvmU",
+          "name": "Elemental",
+          "reference": "TCEP9",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mXerorhmE6FNqQAX7",
+          "name": "Environmental (Dense Vegetation)",
+          "reference": "P110",
+          "cost_adj": "-40%"
+        },
+        {
+          "id": "m0JfAuoPNgxPC-CY0",
+          "name": "Persistent",
+          "reference": "B107,P104",
+          "cost_adj": "40%"
+        },
+        {
+          "id": "miPT8cZqwE1ndxITE",
+          "name": "Underwater",
+          "reference": "B109,P107",
+          "cost_adj": "20%"
+        }
+      ],
+      "weapons": [
+        {
+          "id": "W-zOq2rAusTE2vLRW",
+          "sv": 1,
+          "damage": {
+            "type": "spec"
+          },
+          "usage": "Beam",
+          "accuracy": "3",
+          "range": "100",
+          "rate_of_fire": "1",
+          "recoil": "1",
+          "defaults": [
+            {
+              "type": "dx",
+              "modifier": -4
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Innate Attack"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Beam"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tSccFUcggDbi74VKy",
+      "name": "Touching the Heart",
+      "reference": "TCEP31",
+      "tags": [
+        "Ability",
+        "Internal",
+        "Water"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Water)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mA95SF8oZUKQn9B6n",
+          "name": "Innate Attack",
+          "reference": "B61",
+          "local_notes": "Fatigue 4d",
+          "cost_adj": "40"
+        },
+        {
+          "id": "mvPmE-XbEsTNusco-",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "m3f08qNygGuoI3YOz",
+          "name": "Contact Agent",
+          "reference": "B111",
+          "cost_adj": "-30%"
+        },
+        {
+          "id": "mVjnJwhezFIwN973f",
+          "name": "Melee Attack",
+          "reference": "B112",
+          "local_notes": "Reach C, cannot parry",
+          "cost_adj": "-35%"
+        }
+      ],
+      "weapons": [
+        {
+          "id": "wwPWvy-UwWbxLyYiB",
+          "sv": 1,
+          "damage": {
+            "type": "fat",
+            "base": "4d"
+          },
+          "usage": "Touch",
+          "reach": "C",
+          "defaults": [
+            {
+              "type": "dx"
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Boxing"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Brawling"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Judo"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Karate"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Sumo Wrestling"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Wrestling"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tcYkUzGmjAXp471JP",
+      "name": "Touching the Kidneys",
+      "reference": "TCEP27",
+      "tags": [
+        "Ability",
+        "Earth",
+        "Internal"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Earth)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mcsGWgtglwEAfNt9Z",
+          "name": "Innate Attack",
+          "reference": "B61",
+          "local_notes": "Fatigue 2d",
+          "cost_adj": "20"
+        },
+        {
+          "id": "mzV-JhcY9F55bqXkE",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mGEjERFFyL6qz90ye",
+          "name": "Contact Agent",
+          "reference": "B111",
+          "cost_adj": "-30%"
+        },
+        {
+          "id": "mC7eC6luWz5BX2bhO",
+          "name": "Hazard",
+          "reference": "B104",
+          "local_notes": "Dehydration",
+          "cost_adj": "20%"
+        },
+        {
+          "id": "mqIU8Jsev9uxqeoSa",
+          "name": "Melee Attack",
+          "reference": "B112",
+          "local_notes": "Reach C, cannot parry",
+          "cost_adj": "-35%"
+        }
+      ],
+      "weapons": [
+        {
+          "id": "wIAPiyjtLzZsgPmZs",
+          "sv": 1,
+          "damage": {
+            "type": "fat",
+            "base": "2d"
+          },
+          "usage": "Touch",
+          "reach": "C",
+          "defaults": [
+            {
+              "type": "dx"
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Boxing"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Brawling"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Judo"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Karate"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Sumo Wrestling"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Wrestling"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t8rrMPQyh08aYXnCc",
+      "name": "Touching the Liver",
+      "reference": "TCEP29",
+      "tags": [
+        "Ability",
+        "Internal",
+        "Metal"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Metal)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mwbEF5mxa_on3Kf9e",
+          "name": "Affliction 2",
+          "reference": "B35",
+          "cost_adj": "20"
+        },
+        {
+          "id": "mZMjdpbrj7HXY6a0z",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "m6ykoh_RBq8vBmbcc",
+          "name": "Contact Agent",
+          "reference": "B111",
+          "cost_adj": "-30%"
+        },
+        {
+          "id": "m9SHb1F_z8UVBVUZD",
+          "name": "Melee Attack",
+          "reference": "B112",
+          "local_notes": "Reach C, cannot parry",
+          "cost_adj": "-35%"
+        },
+        {
+          "id": "mi6Sv3Eo-C6r68rKE",
+          "name": "Severe Pain",
+          "reference": "B36",
+          "cost_adj": "40%"
+        }
+      ],
+      "weapons": [
+        {
+          "id": "wOeIw59pgxZq0P39s",
+          "sv": 1,
+          "damage": {
+            "type": "aff"
+          },
+          "usage": "Touch",
+          "reach": "C",
+          "defaults": [
+            {
+              "type": "dx"
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Boxing"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Brawling"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Judo"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Karate"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Sumo Wrestling"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Wrestling"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tDhmhpofMgrolv54B",
+      "name": "Touching the Lungs",
+      "reference": "TCEP25",
+      "tags": [
+        "Ability",
+        "Fire",
+        "Internal"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Fire)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mauyZwHQzCZE2Ziu-",
+          "name": "Affliction 2",
+          "reference": "B35",
+          "cost_adj": "20"
+        },
+        {
+          "id": "mTcaFOEkd-k_ybkaw",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "m7iGlhVQeomaWMiAh",
+          "name": "Contact Agent",
+          "reference": "B111",
+          "cost_adj": "-30%"
+        },
+        {
+          "id": "mVvI1cE23tKDBwOVG",
+          "name": "Coughing",
+          "reference": "B36",
+          "cost_adj": "20%"
+        },
+        {
+          "id": "mJGj4STgS8mMYRIhw",
+          "name": "Melee Attack",
+          "reference": "B112",
+          "local_notes": "Reach C, cannot parry",
+          "cost_adj": "-35%"
+        }
+      ],
+      "weapons": [
+        {
+          "id": "wduCL8sQV0p6F4UEe",
+          "sv": 1,
+          "damage": {
+            "type": "aff"
+          },
+          "usage": "Touch",
+          "reach": "C",
+          "defaults": [
+            {
+              "type": "dx"
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Boxing"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Brawling"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Judo"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Karate"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Sumo Wrestling"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Wrestling"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thFyuKdYYyrGOF9Tv",
+      "name": "Touching the Spleen",
+      "reference": "TCEP22",
+      "tags": [
+        "Ability",
+        "Internal",
+        "Wood"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Wood)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mfhVdAj-pMikEuXJD",
+          "name": "Affliction 2",
+          "reference": "B35",
+          "cost_adj": "20"
+        },
+        {
+          "id": "mKw43nGSxhfgnwWvA",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mMxBVmjbSt9h6CM4P",
+          "name": "Contact Agent",
+          "reference": "B111",
+          "cost_adj": "-30%"
+        },
+        {
+          "id": "m3qZnXr43Kr3yc1tV",
+          "name": "Melee Attack",
+          "reference": "B112",
+          "local_notes": "Reach C, cannot parry",
+          "cost_adj": "-35%"
+        },
+        {
+          "id": "meSjqsgb2ieWt7VCl",
+          "name": "Nauseated",
+          "reference": "B36",
+          "cost_adj": "30%"
+        }
+      ],
+      "weapons": [
+        {
+          "id": "wsMhSRp4oH6nCwOTE",
+          "sv": 1,
+          "damage": {
+            "type": "aff"
+          },
+          "usage": "Touch",
+          "reach": "C",
+          "defaults": [
+            {
+              "type": "dx"
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Boxing"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Brawling"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Judo"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Karate"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Sumo Wrestling"
+              }
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Wrestling"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thu2NJBDNTOomeRIp",
+      "name": "Water Spear",
+      "reference": "TCEP33",
+      "tags": [
+        "Ability",
+        "External",
+        "Water"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Water)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "Internal Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mG_a-F0r-GFjVMqqn",
+          "name": "Innate Attack",
+          "reference": "B61",
+          "local_notes": "Crushing 1d+2",
+          "cost_adj": "8"
+        },
+        {
+          "id": "mxq9yVMhKwW6_Des3",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mA_cGwrvu_IofsBOI",
+          "name": "Double Knockback (dkb)",
+          "reference": "B104",
+          "cost_adj": "20%"
+        },
+        {
+          "id": "mp2Ijnl97H9WZl1hw",
+          "name": "Elemental",
+          "reference": "TCEP9",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mM9m4b5vm587bejyZ",
+          "name": "Jet",
+          "reference": "B106"
+        },
+        {
+          "id": "mE-UQUeCBvvrFmajo",
+          "name": "No Wounding (nw)",
+          "reference": "B111",
+          "cost_adj": "-50%"
+        }
+      ],
+      "weapons": [
+        {
+          "id": "WKyv2rNOCJUVdomrs",
+          "sv": 1,
+          "damage": {
+            "type": "cr dkb nw",
+            "base": "1d+2"
+          },
+          "usage": "Beam",
+          "range": "5/10",
+          "rate_of_fire": "1",
+          "recoil": "1",
+          "defaults": [
+            {
+              "type": "dx",
+              "modifier": -4
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Innate Attack"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Beam"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tipJIiZ4IpKST8UtM",
+      "name": "Wood Frame",
+      "reference": "TCEP23",
+      "tags": [
+        "Ability",
+        "Internal",
+        "Wood"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Wood)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Talent (Chinese Elemental)"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 1
+            },
+            "notes": {
+              "compare": "does_not_contain",
+              "qualifier": "External Only"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mxv4jZkKpMuYES_Pq",
+          "name": "Lifting ST 5",
+          "reference": "B65",
+          "cost_adj": "15"
+        },
+        {
+          "id": "mri9E53-hSM_aGw7i",
+          "name": "Accessibility",
+          "reference": "TCEP17",
+          "local_notes": "While conscious",
+          "cost_adj": "-5%"
+        },
+        {
+          "id": "mPtOKieVs3J4F3nZ6",
+          "name": "Chi",
+          "reference": "TCEP9,P26",
+          "cost_adj": "-10%"
+        },
+        {
+          "id": "mfexcYaxOm7h7HJDA",
+          "name": "Overlapping: Metal Frame or Stone Frame",
+          "reference": "TCEP21",
+          "cost_adj": "x0.2",
+          "disabled": true
+        }
+      ]
+    }
+  ]
+}

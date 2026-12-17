@@ -1,0 +1,545 @@
+{
+  "file_type": "equipment_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "eGvj4iCJuSPep4MQA",
+      "description": "@Name@ Tile Game Set Large (31+ Tiles)",
+      "reference": "LT39",
+      "local_notes": "Double-Twelve Dominos, Mah Jong and similar games",
+      "tech_level": "1",
+      "tags": [
+        "Entertainment",
+        "Gambling",
+        "Game",
+        "Recreation"
+      ],
+      "base_value": "44",
+      "base_weight": "3 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eNaF6wgDjfxTkEv45",
+      "description": "@Name@ Tile Game Set Small (30- Tiles)",
+      "reference": "LT39",
+      "local_notes": "Double-Six dominos and similar games",
+      "tech_level": "1",
+      "tags": [
+        "Entertainment",
+        "Gambling",
+        "Game",
+        "Recreation"
+      ],
+      "base_value": "22",
+      "base_weight": "1.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eRrA37Z5hlqtqDGdI",
+      "description": "Bagpipe",
+      "reference": "LT49",
+      "tech_level": "3",
+      "tags": [
+        "Musical Instruments"
+      ],
+      "base_value": "150",
+      "base_weight": "8 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eRhL9EKmgrj85IzVU",
+      "description": "Bagpipes",
+      "reference": "DFA112",
+      "local_notes": "Requires two hands",
+      "tags": [
+        "Musical Instruments"
+      ],
+      "base_value": "270",
+      "base_weight": "3 lb",
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "Hearing to those within 10 yards of the bagpipes when played",
+          "amount": -2
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "ewPn6SvEkUGbcIWti",
+      "description": "Board Game (@Name@)",
+      "reference": "LT39",
+      "tech_level": "1",
+      "tags": [
+        "Entertainment",
+        "Game",
+        "Recreation"
+      ],
+      "base_value": "40",
+      "base_weight": "3 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e78yQvdA_EgD-r9PK",
+      "description": "Board Games",
+      "reference": "LT39",
+      "tech_level": "1",
+      "tags": [
+        "Games and Toys"
+      ],
+      "base_value": "40",
+      "base_weight": "3 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eyGdJdwKhTwJ5kEh1",
+      "description": "Cards",
+      "reference": "LT40",
+      "tech_level": "3",
+      "tags": [
+        "Games and Toys"
+      ],
+      "base_value": "50",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ed_TpFjr1IvTk-PUS",
+      "description": "Cittern",
+      "reference": "DFA112",
+      "local_notes": "Requires two hands",
+      "tags": [
+        "Musical Instruments"
+      ],
+      "base_value": "150",
+      "base_weight": "5 lb",
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "etosBsp6bXLPeLblC",
+      "description": "Deck of Cards",
+      "reference": "LT39",
+      "tech_level": "3",
+      "tags": [
+        "Entertainment",
+        "Gambling",
+        "Game",
+        "Recreation"
+      ],
+      "base_value": "400",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "evzLnQUCtwb94mJPB",
+      "description": "Dice",
+      "reference": "LT39",
+      "tech_level": "1",
+      "tags": [
+        "Games and Toys"
+      ],
+      "base_value": "6",
+      "quantity": 1
+    },
+    {
+      "id": "ezY5-9hLjbZj-T4yq",
+      "description": "Dice Set (1-5)",
+      "reference": "LT39",
+      "tech_level": "1",
+      "tags": [
+        "Entertainment",
+        "Gambling",
+        "Recreation"
+      ],
+      "base_value": "6",
+      "quantity": 1
+    },
+    {
+      "id": "eXWZG7vjOPiybucdT",
+      "description": "Doll, Clay",
+      "reference": "LT39",
+      "tech_level": "0",
+      "tags": [
+        "Games and Toys"
+      ],
+      "base_value": "4",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eiO2-cz0k6kRNVoqX",
+      "description": "Doll, Cloth",
+      "reference": "LT39",
+      "tech_level": "0",
+      "tags": [
+        "Games and Toys"
+      ],
+      "base_value": "4",
+      "quantity": 1
+    },
+    {
+      "id": "eDgWhyToiW4oeeAs9",
+      "description": "Dominos, 30 tiles",
+      "reference": "LT39",
+      "tech_level": "1",
+      "tags": [
+        "Games and Toys"
+      ],
+      "base_value": "22",
+      "base_weight": "1.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eDc3y0UJww5F6eaEJ",
+      "description": "Drum",
+      "reference": "DFA112",
+      "local_notes": "Requires two hands",
+      "tags": [
+        "Musical Instruments"
+      ],
+      "base_value": "40",
+      "base_weight": "2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eNL9qY1_uUJrjxSDd",
+      "description": "Fife",
+      "reference": "LT49",
+      "tech_level": "2",
+      "tags": [
+        "Musical Instruments"
+      ],
+      "base_value": "100",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "exoloCPZuyaWp2vzB",
+      "description": "Flute",
+      "reference": "LTC1:17",
+      "tech_level": "1",
+      "tags": [
+        "Entertainment",
+        "Musical Instrument",
+        "Recreation"
+      ],
+      "base_value": "60",
+      "base_weight": "1.5 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Musical Instrument"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Musical Instrument"
+            },
+            "specialization": {
+              "compare": "is",
+              "qualifier": "Flute"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Musical Instrument"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "e1oJIQ--4ejA9C_8i",
+      "description": "Harp",
+      "reference": "LT49",
+      "tech_level": "1",
+      "tags": [
+        "Musical Instruments"
+      ],
+      "base_value": "600",
+      "base_weight": "7 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eq2bcqS6UrYtoB0zT",
+      "description": "Harp",
+      "reference": "DFA112",
+      "local_notes": "Requires two hands; Not audible through a door",
+      "tags": [
+        "Musical Instruments"
+      ],
+      "base_value": "250",
+      "base_weight": "3 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eJ5ILYwBUysNixpXf",
+      "description": "Harp (Lyre)",
+      "reference": "LT49,LTC1:18",
+      "tech_level": "1",
+      "tags": [
+        "Musical Instrument"
+      ],
+      "base_value": "600",
+      "base_weight": "5 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Musical Instrument"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 8
+            },
+            "specialization": {
+              "compare": "is",
+              "qualifier": "Lyre"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Musical Instrument"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 8
+            },
+            "specialization": {
+              "compare": "is",
+              "qualifier": "Harp"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "eglIE_YYT17QGmjQX",
+      "description": "Horn",
+      "reference": "DFA112",
+      "local_notes": "Requires two hands; Cannot speak while playing",
+      "tags": [
+        "Musical Instruments"
+      ],
+      "base_value": "100",
+      "base_weight": "2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eECqez82eGOaNMh8D",
+      "description": "Hunting Horn, Brass",
+      "reference": "LT49",
+      "tech_level": "3",
+      "tags": [
+        "Musical Instruments"
+      ],
+      "base_value": "200",
+      "base_weight": "2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ekg2Q5Z9GPbijiu3a",
+      "description": "Kettledrums, Cavalry",
+      "reference": "LT49",
+      "tech_level": "3",
+      "tags": [
+        "Musical Instruments"
+      ],
+      "base_value": "250",
+      "base_weight": "28 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ekY9FXDseRhm1MKAh",
+      "description": "Kite",
+      "reference": "LT40",
+      "tech_level": "2",
+      "tags": [
+        "Games and Toys"
+      ],
+      "base_value": "33",
+      "base_weight": "2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eyndepT1DdnTDhMPa",
+      "description": "Lute",
+      "reference": "DFA112",
+      "local_notes": "Requires two hands",
+      "tags": [
+        "Musical Instruments"
+      ],
+      "base_value": "150",
+      "base_weight": "5 lb",
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "ec-hKrDHb6PAfDqtf",
+      "description": "Oud",
+      "reference": "DFA112",
+      "local_notes": "Requires two hands",
+      "tags": [
+        "Musical Instruments"
+      ],
+      "base_value": "150",
+      "base_weight": "5 lb",
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "eiewxIScjNU8uqKEK",
+      "description": "Panpipes",
+      "reference": "LTC1:17",
+      "tech_level": "1",
+      "tags": [
+        "Entertainment",
+        "Musical Instrument",
+        "Recreation"
+      ],
+      "base_value": "12",
+      "base_weight": "0.5 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Musical Instrument"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Musical Instrument"
+            },
+            "specialization": {
+              "compare": "is",
+              "qualifier": "Flute"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Musical Instrument"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "e9owyAqMTtQEA4cZ8",
+      "description": "Recorder",
+      "reference": "LTC1:17",
+      "tech_level": "1",
+      "tags": [
+        "Entertainment",
+        "Musical Instrument",
+        "Recreation"
+      ],
+      "base_value": "12",
+      "base_weight": "0.5 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": false,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Musical Instrument"
+            },
+            "specialization": {
+              "compare": "is",
+              "qualifier": "Flute"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Musical Instrument"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "eW6zs26msq9hLOrPX",
+      "description": "Trumpet",
+      "reference": "LT49",
+      "tech_level": "2",
+      "tags": [
+        "Musical Instruments"
+      ],
+      "base_value": "200",
+      "base_weight": "2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ebWplasf3Aae1a2B7",
+      "description": "Whistle",
+      "reference": "DFA112",
+      "local_notes": "For signaling",
+      "tags": [
+        "Musical Instruments"
+      ],
+      "base_value": "5",
+      "base_weight": "0.1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "egcULayRytk4526Vn",
+      "description": "Zither",
+      "reference": "DFA112",
+      "local_notes": "Requires two hands; Not audible through a door",
+      "tags": [
+        "Musical Instruments"
+      ],
+      "base_value": "250",
+      "base_weight": "3 lb",
+      "quantity": 1
+    }
+  ]
+}

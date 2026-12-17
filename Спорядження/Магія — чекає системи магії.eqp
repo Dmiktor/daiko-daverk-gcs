@@ -1,0 +1,448 @@
+{
+  "file_type": "equipment_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "eYGXki5kPbvoECLS2",
+      "description": "1 pt Powerstone",
+      "reference": "M20",
+      "tags": [
+        "Powerstone"
+      ],
+      "base_value": "70",
+      "base_weight": "0.001 lb",
+      "max_uses": 1,
+      "quantity": 1,
+      "uses": 1
+    },
+    {
+      "id": "e1Axd23p266LmyF0v",
+      "description": "10 pt Powerstone",
+      "reference": "M20",
+      "tags": [
+        "Powerstone"
+      ],
+      "base_value": "1900",
+      "base_weight": "0.004 lb",
+      "max_uses": 10,
+      "quantity": 1,
+      "uses": 10
+    },
+    {
+      "id": "ey3CNXeTPAeUHE-NQ",
+      "description": "100 pt Powerstone",
+      "reference": "M20",
+      "tags": [
+        "Powerstone"
+      ],
+      "base_value": "675000",
+      "base_weight": "0.04 lb",
+      "max_uses": 100,
+      "quantity": 1,
+      "uses": 100
+    },
+    {
+      "id": "eGqQIk_yvVGRCOXNE",
+      "description": "15 pt Powerstone",
+      "reference": "M20",
+      "tags": [
+        "Powerstone"
+      ],
+      "base_value": "4050",
+      "base_weight": "0.006 lb",
+      "max_uses": 15,
+      "quantity": 1,
+      "uses": 15
+    },
+    {
+      "id": "eKzwqIgT7nPMNF_Xb",
+      "description": "2 pt Powerstone",
+      "reference": "M20",
+      "tags": [
+        "Powerstone"
+      ],
+      "base_value": "165",
+      "base_weight": "0.001 lb",
+      "max_uses": 2,
+      "quantity": 1,
+      "uses": 2
+    },
+    {
+      "id": "eXWsSqnoL6MvaU7jT",
+      "description": "20 pt Powerstone",
+      "reference": "M20",
+      "tags": [
+        "Powerstone"
+      ],
+      "base_value": "7350",
+      "base_weight": "0.008 lb",
+      "max_uses": 20,
+      "quantity": 1,
+      "uses": 20
+    },
+    {
+      "id": "e0A775gnLJiU_b5Hy",
+      "description": "3 pt Powerstone",
+      "reference": "M20",
+      "tags": [
+        "Powerstone"
+      ],
+      "base_value": "280",
+      "base_weight": "0.001 lb",
+      "max_uses": 3,
+      "quantity": 1,
+      "uses": 3
+    },
+    {
+      "id": "eNb65RveMIpUmltx_",
+      "description": "30 pt Powerstone",
+      "reference": "M20",
+      "tags": [
+        "Powerstone"
+      ],
+      "base_value": "18500",
+      "base_weight": "0.012 lb",
+      "max_uses": 30,
+      "quantity": 1,
+      "uses": 30
+    },
+    {
+      "id": "eime52z7Cf19cwUDX",
+      "description": "5 pt Powerstone",
+      "reference": "M20",
+      "tags": [
+        "Powerstone"
+      ],
+      "base_value": "595",
+      "base_weight": "0.002 lb",
+      "max_uses": 5,
+      "quantity": 1,
+      "uses": 5
+    },
+    {
+      "id": "eCIkDOZvyfWCjRC9f",
+      "description": "50 pt Powerstone",
+      "reference": "M20",
+      "tags": [
+        "Powerstone"
+      ],
+      "base_value": "69500",
+      "base_weight": "0.02 lb",
+      "max_uses": 50,
+      "quantity": 1,
+      "uses": 50
+    },
+    {
+      "id": "EWhVuH2ICQaD3YrVT",
+      "description": "Bottomless Purse",
+      "reference": "DFA118",
+      "tags": [
+        "Container",
+        "Magic Items"
+      ],
+      "base_value": "12010",
+      "base_weight": "0.2 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "9 lb"
+            }
+          }
+        ]
+      },
+      "features": [
+        {
+          "type": "contained_weight_reduction",
+          "reduction": "6 lb"
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "eRRh9szwYk4suKBQA",
+      "description": "Cornucopia Quiver",
+      "reference": "DFA118",
+      "local_notes": "Unlimited ordinary arrows, one at a time",
+      "tags": [
+        "Magic Items"
+      ],
+      "base_value": "2010",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eKtX7eG7aJg-q6xOy",
+      "description": "Gem of Healing",
+      "reference": "DFA118",
+      "local_notes": "Heals 8 HP when crushed in one hand",
+      "tags": [
+        "Magic Items"
+      ],
+      "base_value": "400",
+      "max_uses": 1,
+      "quantity": 1
+    },
+    {
+      "id": "e8NkqHRp2B4kJOaw3",
+      "description": "Ironskin Amulet",
+      "reference": "DFA118",
+      "tags": [
+        "Magic Items"
+      ],
+      "base_value": "28720",
+      "base_weight": "0.25 lb",
+      "features": [
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "arm"
+          ],
+          "amount": 3
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "eye"
+          ],
+          "amount": 3
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "face"
+          ],
+          "amount": 3
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "foot"
+          ],
+          "amount": 3
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "groin"
+          ],
+          "amount": 3
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "hand"
+          ],
+          "amount": 3
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "leg"
+          ],
+          "amount": 3
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "neck"
+          ],
+          "amount": 3
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "skull"
+          ],
+          "amount": 3
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "torso"
+          ],
+          "amount": 3
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "vitals"
+          ],
+          "amount": 3
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "wing"
+          ],
+          "amount": 3
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "tail"
+          ],
+          "amount": 3
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "ebGuQDih1B8fCx4i2",
+      "description": "Moly Amulet",
+      "reference": "DFA118",
+      "local_notes": "Grants Magic Resistance 5",
+      "tags": [
+        "Magic Items"
+      ],
+      "base_value": "23600",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eMM4fP9P58La9EuIh",
+      "description": "Necklace of Fireballs",
+      "reference": "DFA118",
+      "local_notes": "Rubies can be removed (Ready) and hurled (Attack) as fireballs",
+      "tags": [
+        "Magic Items"
+      ],
+      "base_value": "7200",
+      "base_weight": "0.25 lb",
+      "max_uses": 10,
+      "weapons": [
+        {
+          "id": "Wo5mSdsVkKv1laVHr",
+          "sv": 1,
+          "damage": {
+            "type": "burn ex",
+            "base": "3d"
+          },
+          "usage": "Throw",
+          "range": "25/50",
+          "shots": "10",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Innate Attack"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Projectile"
+              }
+            },
+            {
+              "type": "dx",
+              "modifier": -4
+            }
+          ]
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "e-T7-yAKhf1GAPSf_",
+      "description": "Salamander Amulet",
+      "reference": "DFA118",
+      "local_notes": "Grants immunity to normal fire and fire spells",
+      "tags": [
+        "Magic Items"
+      ],
+      "base_value": "4920",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e1qtiE-TMw0Eadozb",
+      "description": "Scroll of @Spell Name@ (@FP Cost@ FP)",
+      "reference": "DFA117",
+      "tags": [
+        "Magic Items",
+        "Scrolls"
+      ],
+      "base_value": "const fpCostText = \"@FP Cost@\";\nlet fpCost = parseInt(fpCostText);\nif (isNaN(fpCost)) fpCost = 0;\n\nfpCost * 20",
+      "base_weight": "0.05 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "script_prereq",
+            "script": "const fpCostText = \"@FP Cost@\";\nlet fpCost = parseInt(fpCostText);\nif (isNaN(fpCost)) {\n  `Invalid FP cost: ${fpCostText}`;\n} else {\n  \"\";\n}\n"
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "fGGUaAn41b3nQwOsY",
+          "name": "Charged",
+          "reference": "DFA117",
+          "cost_type": "to_base_cost",
+          "cost": "+1.5 CF",
+          "disabled": true
+        },
+        {
+          "id": "FpodnFnNeinRUe1Qk",
+          "name": "Pick one:",
+          "children": [
+            {
+              "id": "feZj9xslpgCkaOKuj",
+              "name": "Universal",
+              "reference": "DFA117",
+              "cost_type": "to_base_cost",
+              "cost": "+1 CF",
+              "disabled": true
+            },
+            {
+              "id": "fD8gzISTDThu0ImJy",
+              "name": "Clerical",
+              "disabled": true
+            },
+            {
+              "id": "fFU-VC78jGKn6eZXE",
+              "name": "Druidic",
+              "disabled": true
+            },
+            {
+              "id": "fw6HHpwdXoqWdrPy6",
+              "name": "Wizardly",
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "eT4UKRhFBmukorFdC",
+      "description": "Serpent’s Amulet",
+      "reference": "DFA118",
+      "local_notes": "Grants immunity to poison",
+      "tags": [
+        "Magic Items"
+      ],
+      "base_value": "9590",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eC0GFfF_58KQVI3eP",
+      "description": "Siege Stone",
+      "reference": "DFA118",
+      "local_notes": "Struck by a hammer, ram, etc., this flint stone adds 5d damage to that one blow vs an inanimate object",
+      "tags": [
+        "Magic Items"
+      ],
+      "base_value": "550",
+      "max_uses": 1,
+      "quantity": 1
+    }
+  ]
+}

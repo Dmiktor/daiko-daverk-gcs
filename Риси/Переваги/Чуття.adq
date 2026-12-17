@@ -1,0 +1,361 @@
+{
+  "file_type": "trait_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "tYmNFM8pl2ht753Hh",
+      "name": "Absolute Direction",
+      "reference": "B34",
+      "tags": [
+        "Advantage",
+        "Mental",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mJOE1m3K-mucOtnSt",
+          "name": "Requires signal",
+          "reference": "B34",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mA3OcaWT8D0-3KKc0",
+          "name": "3D Spatial Sense",
+          "reference": "B34",
+          "cost_adj": "5",
+          "features": [
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "starts_with",
+                "qualifier": "piloting"
+              },
+              "amount": 1
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "aerobatics"
+              },
+              "amount": 2
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "free fall"
+              },
+              "amount": 2
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "navigation"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "hyperspace"
+              },
+              "amount": 2
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "navigation"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "space"
+              },
+              "amount": 2
+            }
+          ],
+          "disabled": true
+        }
+      ],
+      "base_points": 5,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "body sense"
+          },
+          "amount": 3
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "navigation"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "air"
+          },
+          "amount": 3
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "navigation"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "land"
+          },
+          "amount": 3
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "navigation"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "sea"
+          },
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "id": "tdLeU8gK4jWYn4eGO",
+      "name": "Absolute Timing",
+      "reference": "B35",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mgJFf6eQqCVMGGsQn",
+          "name": "Chronolocation",
+          "cost_adj": "3",
+          "disabled": true
+        }
+      ],
+      "base_points": 2
+    },
+    {
+      "id": "tSyr_8WLqX83qzEWA",
+      "name": "Acute Hearing",
+      "reference": "B35",
+      "tags": [
+        "Advantage",
+        "Physical"
+      ],
+      "points_per_level": 2,
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "hearing",
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "t-lHUKeQTOX4RZrh-",
+      "name": "Acute Sense (@Special Sense@)",
+      "reference": "B35",
+      "tags": [
+        "Advantage",
+        "Physical"
+      ],
+      "points_per_level": 2,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tjQmn_BsJ4KogXYqA",
+      "name": "Acute Taste & Smell",
+      "reference": "B35",
+      "tags": [
+        "Advantage",
+        "Physical"
+      ],
+      "points_per_level": 2,
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "taste_smell",
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "teG0A-T-yzvbygqHW",
+      "name": "Acute Touch",
+      "reference": "B35",
+      "tags": [
+        "Advantage",
+        "Physical"
+      ],
+      "points_per_level": 2,
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "touch",
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tiTTfY8idqgTmtzi3",
+      "name": "Acute Vision",
+      "reference": "B35",
+      "tags": [
+        "Advantage",
+        "Physical"
+      ],
+      "points_per_level": 2,
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "vision",
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tFibJESfhNZ4AtxhU",
+      "name": "Danger Sense",
+      "reference": "B47,P46",
+      "tags": [
+        "Advantage",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mH0xv2EJrR2xjFf0Y",
+          "name": "Hypersensory",
+          "reference": "FUR12",
+          "cost_adj": "-50%",
+          "disabled": true
+        }
+      ],
+      "base_points": 15
+    },
+    {
+      "id": "tymXAG4WFcfHPvcJa",
+      "name": "Night Vision",
+      "reference": "B71,P87",
+      "tags": [
+        "Advantage",
+        "Physical"
+      ],
+      "points_per_level": 1,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tvDLrTIFdf8PVnz2X",
+      "name": "Penetrating Vision",
+      "reference": "B74,P66",
+      "tags": [
+        "Advantage",
+        "Physical Exotic"
+      ],
+      "modifiers": [
+        {
+          "id": "mEVSYEBMzCb1KbYp7",
+          "name": "Blockable",
+          "reference": "B74",
+          "local_notes": "@Common substance: Plastic, Stone, Wood, etc.@",
+          "cost_adj": "-30%",
+          "disabled": true
+        },
+        {
+          "id": "mcd5-8Dflev2AQiqb",
+          "name": "Blockable",
+          "reference": "B74",
+          "local_notes": "@Less common substance: Brick, Asphalt, etc.@",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "m87LPsciuvu9BrIgR",
+          "name": "Blockable",
+          "reference": "B74",
+          "local_notes": "@One specific material: Lead, etc.@",
+          "cost_adj": "-10%",
+          "disabled": true
+        },
+        {
+          "id": "mnG93rhIBUkAvM2ys",
+          "name": "Specific",
+          "reference": "B74",
+          "local_notes": "@Common substance: Brick, Metal, Wood, etc.@",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "mridhbeCLi9k7N9ms",
+          "name": "Specific",
+          "reference": "B74",
+          "local_notes": "@Uncommon substance: ice, adobe, etc.@",
+          "cost_adj": "-60%",
+          "disabled": true
+        },
+        {
+          "id": "mn5_lFWBitJsH5pj3",
+          "name": "Specific",
+          "reference": "B74",
+          "local_notes": "@Absurd substance: chocolate, silk, etc.@",
+          "cost_adj": "-80%",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 10,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "t4JhsEBb3NtbuZymD",
+      "name": "Peripheral Vision",
+      "reference": "B74,P87",
+      "tags": [
+        "Advantage",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "muwURP9HHzJerIcNj",
+          "name": "Easy to Hit",
+          "reference": "B75",
+          "local_notes": "Others can target your eyes at only -6 to hit",
+          "cost_adj": "-20%",
+          "disabled": true
+        }
+      ],
+      "base_points": 15
+    }
+  ]
+}

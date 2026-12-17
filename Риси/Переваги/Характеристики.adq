@@ -1,0 +1,322 @@
+{
+  "file_type": "trait_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "tt6pxTJ1nVAfxd1zr",
+      "name": "Extra Fatigue Points",
+      "reference": "B16",
+      "tags": [
+        "Advantage",
+        "Attribute",
+        "Physical"
+      ],
+      "points_per_level": 3,
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "fp",
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tavD49FJ46pm92W6F",
+      "name": "Extra Hit Points",
+      "reference": "B16",
+      "tags": [
+        "Advantage",
+        "Attribute",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mJb29pS4ZqRE12OKB",
+          "name": "Size",
+          "cost_adj": "-10%",
+          "levels": 1,
+          "disabled": true
+        }
+      ],
+      "points_per_level": 2,
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "hp",
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tJD2c4paKbGvtNTb_",
+      "name": "Increased Air Move",
+      "reference": "B18",
+      "reference_highlight": "Move in Other Environments",
+      "tags": [
+        "Advantage",
+        "Attribute",
+        "Physical"
+      ],
+      "points_per_level": 2,
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "basic_move",
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tuMX6IUKLaCJlJZoo",
+      "name": "Increased Basic Move",
+      "reference": "B17",
+      "tags": [
+        "Advantage",
+        "Attribute",
+        "Physical"
+      ],
+      "points_per_level": 5,
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "basic_move",
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tbdy9kpysWtjwPy9C",
+      "name": "Increased Basic Speed",
+      "reference": "B17",
+      "tags": [
+        "Advantage",
+        "Attribute",
+        "Physical"
+      ],
+      "points_per_level": 5,
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "basic_speed",
+          "amount": 0.25,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "topuPgDGl6yzpfzSB",
+      "name": "Increased Dexterity",
+      "reference": "B15",
+      "tags": [
+        "Advantage",
+        "Attribute",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mXd-1VJDwYASsl4xZ",
+          "name": "No Fine Manipulators",
+          "cost_adj": "-40%",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 20,
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "dx",
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tOcTu6TO3I420_BtV",
+      "name": "Increased Health",
+      "reference": "B14",
+      "tags": [
+        "Advantage",
+        "Attribute",
+        "Physical"
+      ],
+      "points_per_level": 10,
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "ht",
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tVzLggbbJfHUZg9rE",
+      "name": "Increased Intelligence",
+      "reference": "B15",
+      "tags": [
+        "Advantage",
+        "Attribute",
+        "Mental"
+      ],
+      "points_per_level": 20,
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "iq",
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "ticfqJ0iIEAdcwX-n",
+      "name": "Increased Perception",
+      "reference": "B16",
+      "tags": [
+        "Advantage",
+        "Attribute",
+        "Mental",
+        "Physical"
+      ],
+      "points_per_level": 5,
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "per",
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tzEPyrzkRjkc9i-FW",
+      "name": "Increased Size Modifier",
+      "reference": "B19",
+      "tags": [
+        "Advantage",
+        "Attribute",
+        "Physical"
+      ],
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "sm",
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tGbP1x3R77PAWzHD0",
+      "name": "Increased Strength",
+      "reference": "B14",
+      "tags": [
+        "Advantage",
+        "Attribute",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mvoB18RaZ6CAC6PPm",
+          "name": "No Fine Manipulators",
+          "reference": "B15",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "m6pdXF1CSGXg4TQTN",
+          "name": "Size",
+          "reference": "B15",
+          "cost_adj": "-10%",
+          "levels": 1,
+          "disabled": true
+        },
+        {
+          "id": "mNJudx0agiT0UXKn6",
+          "name": "Super-Effort",
+          "reference": "SU24",
+          "cost_adj": "300%",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 10,
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "st",
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "ty8zjstdULhnGdDM2",
+      "name": "Increased Water Move",
+      "reference": "B18",
+      "reference_highlight": "Move in Other Environments",
+      "tags": [
+        "Advantage",
+        "Attribute",
+        "Physical"
+      ],
+      "points_per_level": 5,
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "basic_move",
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tJDnTptKHu6DohNl2",
+      "name": "Increased Will",
+      "reference": "B16",
+      "tags": [
+        "Advantage",
+        "Attribute",
+        "Mental"
+      ],
+      "points_per_level": 5,
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "will",
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    }
+  ]
+}

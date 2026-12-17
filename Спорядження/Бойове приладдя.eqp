@@ -1,0 +1,455 @@
+{
+  "file_type": "equipment_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "eVsNNl0yKCWD63m17",
+      "description": "Arbalest Tripod",
+      "reference": "LT83",
+      "tech_level": "3",
+      "tags": [
+        "Heavy Weapons Accessories"
+      ],
+      "base_value": "800",
+      "base_weight": "32 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e1tD331T-QtG53u5d",
+      "description": "Ballista, 1-lb. Tripod",
+      "reference": "LT83",
+      "tech_level": "2",
+      "tags": [
+        "Heavy Weapons Accessories"
+      ],
+      "base_value": "1500",
+      "base_weight": "60 lb",
+      "quantity": 1
+    },
+    {
+      "id": "emw7VFNRKya0Hkk6e",
+      "description": "Ballista, 10-lb. Tripod",
+      "reference": "LT83",
+      "tech_level": "2",
+      "tags": [
+        "Heavy Weapons Accessories"
+      ],
+      "base_value": "6800",
+      "base_weight": "270 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eInOeLMIO-yT1thos",
+      "description": "Ballista, 15-lb. Tripod",
+      "reference": "LT83",
+      "tech_level": "2",
+      "tags": [
+        "Heavy Weapons Accessories"
+      ],
+      "base_value": "8400",
+      "base_weight": "340 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ercw0Fiycx8dIdgcm",
+      "description": "Ballista, 180-lb. Tripod",
+      "reference": "LT83",
+      "tech_level": "2",
+      "tags": [
+        "Heavy Weapons Accessories"
+      ],
+      "base_value": "50000",
+      "base_weight": "2,000 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e2hhF9FMfsSITa2do",
+      "description": "Ballista, 2-lb. Tripod",
+      "reference": "LT83",
+      "tech_level": "2",
+      "tags": [
+        "Heavy Weapons Accessories"
+      ],
+      "base_value": "2300",
+      "base_weight": "95 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eEV9xSscs0SDyXhpT",
+      "description": "Ballista, 20-lb. Tripod",
+      "reference": "LT83",
+      "tech_level": "2",
+      "tags": [
+        "Heavy Weapons Accessories"
+      ],
+      "base_value": "10000",
+      "base_weight": "410 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eY6bXWR135SeOKOrI",
+      "description": "Ballista, 30-lb. Tripod",
+      "reference": "LT83",
+      "tech_level": "2",
+      "tags": [
+        "Heavy Weapons Accessories"
+      ],
+      "base_value": "14000",
+      "base_weight": "570 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ewYAKSFzMXyXH1FDy",
+      "description": "Ballista, 5-lb. Tripod",
+      "reference": "LT83",
+      "tech_level": "2",
+      "tags": [
+        "Heavy Weapons Accessories"
+      ],
+      "base_value": "4100",
+      "base_weight": "165 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eEHDuHFyoaYlrJA4c",
+      "description": "Ballista, 60-lb. Tripod",
+      "reference": "LT83",
+      "tech_level": "2",
+      "tags": [
+        "Heavy Weapons Accessories"
+      ],
+      "base_value": "23000",
+      "base_weight": "930 lb",
+      "quantity": 1
+    },
+    {
+      "id": "EyYUzCoqwXWJY8yUm",
+      "description": "Belt",
+      "reference": "DFA111",
+      "tags": [
+        "Combat Accessories"
+      ],
+      "base_value": "15",
+      "base_weight": "0.5 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_quantity_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "egdB2th1EpaX5Mre3",
+      "description": "Crossbow Rest",
+      "reference": "DFA113",
+      "local_notes": "Brace while standing; Ready maneuver to set up",
+      "tags": [
+        "Combat Accessories",
+        "Special Orders"
+      ],
+      "base_value": "40",
+      "base_weight": "2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e1x6WPyz0-jh0kPED",
+      "description": "Dwarven Whetstone",
+      "reference": "DFA113",
+      "local_notes": "Gives cutting or impaling weapons +1 damage for sharpness with first blow that connects after sharpening; Takes 1 minute per weapon",
+      "tags": [
+        "Combat Accessories",
+        "Special Orders"
+      ],
+      "base_value": "500",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ecNigqJrLLeKHraOm",
+      "description": "Gastraphetes, Double Tripod",
+      "reference": "LT83",
+      "tech_level": "2",
+      "tags": [
+        "Heavy Weapons Accessories"
+      ],
+      "base_value": "6800",
+      "base_weight": "270 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eGZxg-V8enqBYzTCY",
+      "description": "Gastraphetes, Mountain Tripod",
+      "reference": "LT83",
+      "tech_level": "2",
+      "tags": [
+        "Heavy Weapons Accessories"
+      ],
+      "base_value": "1900",
+      "base_weight": "75 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e13wQeHbyM7DSTc2q",
+      "description": "Goat’s Foot",
+      "reference": "DFA113",
+      "local_notes": "Needed to cock crossbow with ST 3 or 4 greater than yours",
+      "tags": [
+        "Combat Accessories",
+        "Special Orders"
+      ],
+      "base_value": "50",
+      "base_weight": "2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "EiivFVnnvjN_1iyOw",
+      "description": "Hip Quiver",
+      "reference": "DFA111",
+      "tags": [
+        "Combat Accessories"
+      ],
+      "base_value": "15",
+      "base_weight": "1 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "2 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "E83bA3bdVyJ9pRiTo",
+      "description": "Hip Quiver, Large",
+      "reference": "DFA111",
+      "tags": [
+        "Combat Accessories"
+      ],
+      "base_value": "30",
+      "base_weight": "2 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "5 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "EyXNmglq1fSouYdHe",
+      "description": "Lanyard, Chain",
+      "reference": "DFA111",
+      "local_notes": "DR 4; HP 6; Lets you retrieve a dropped weapon on a DX roll; Each attempt requires a Ready maneuver; Can be cut: -6 to hit",
+      "tags": [
+        "Combat Accessories"
+      ],
+      "base_value": "15",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ECqAFYnYoyI2nMZiK",
+      "description": "Lanyard, Leather",
+      "reference": "DFA111",
+      "local_notes": "DR 2; HP 2; Lets you retrieve a dropped weapon on a DX roll; Each attempt requires a Ready maneuver; Can be cut: -6 to hit",
+      "tags": [
+        "Combat Accessories"
+      ],
+      "base_value": "1",
+      "base_weight": "0.1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eBxUaPaS-j2BCr-hz",
+      "description": "Petrobolos, 40-lb. Tripod",
+      "reference": "LT83",
+      "tech_level": "2",
+      "tags": [
+        "Heavy Weapons Accessories"
+      ],
+      "base_value": "20000",
+      "base_weight": "800 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eyUCheLT2YZwWQ3XG",
+      "description": "Petrobolos, 5-lb. Tripod",
+      "reference": "LT83",
+      "tech_level": "2",
+      "tags": [
+        "Heavy Weapons Accessories"
+      ],
+      "base_value": "4100",
+      "base_weight": "165 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eUKa7Yr5UVu19UNEg",
+      "description": "Polybolos Tripod",
+      "reference": "LT83",
+      "tech_level": "2",
+      "tags": [
+        "Heavy Weapons Accessories"
+      ],
+      "base_value": "1000",
+      "base_weight": "42 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eKgKZVaEWi_SWh_Ii",
+      "description": "Scorpion, 27” Tripod",
+      "reference": "LT83",
+      "tech_level": "2",
+      "tags": [
+        "Heavy Weapons Accessories"
+      ],
+      "base_value": "1000",
+      "base_weight": "42 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eXsgypW-DcnUjtSw_",
+      "description": "Scorpion, 36” Tripod",
+      "reference": "LT83",
+      "tech_level": "2",
+      "tags": [
+        "Heavy Weapons Accessories"
+      ],
+      "base_value": "1700",
+      "base_weight": "67 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eg5LE4o8uq0k3Hpw_",
+      "description": "Scorpion, 45” Tripod",
+      "reference": "LT83",
+      "tech_level": "2",
+      "tags": [
+        "Heavy Weapons Accessories"
+      ],
+      "base_value": "2300",
+      "base_weight": "93 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eGICjp-BZUPf690HW",
+      "description": "Scorpion, 54” Tripod",
+      "reference": "LT83",
+      "tech_level": "2",
+      "tags": [
+        "Heavy Weapons Accessories"
+      ],
+      "base_value": "3500",
+      "base_weight": "140 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eJjwM7P3PuRomFxn6",
+      "description": "Scorpion, 72” Tripod",
+      "reference": "LT83",
+      "tech_level": "2",
+      "tags": [
+        "Heavy Weapons Accessories"
+      ],
+      "base_value": "6300",
+      "base_weight": "250 lb",
+      "quantity": 1
+    },
+    {
+      "id": "E4BSyb42Hc10aCXVK",
+      "description": "Shield Lamp",
+      "reference": "DFA113",
+      "local_notes": "DR 6; HP 12; Clamps to any medium or large shield; Throws a 5 yard beam, hands-free; Burns for 12 hours on 1 pint of oil",
+      "tags": [
+        "Combat Accessories",
+        "Special Orders"
+      ],
+      "base_value": "200",
+      "base_weight": "4 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_quantity_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": 1
+            }
+          },
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "1 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "ElzLWgHAIPVUJIt7v",
+      "description": "Shoulder Quiver",
+      "reference": "DFA111",
+      "tags": [
+        "Combat Accessories"
+      ],
+      "base_value": "10",
+      "base_weight": "0.5 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "1.2 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "e_-Vxpjv1_GuylItm",
+      "description": "Whetstone",
+      "reference": "DFA111",
+      "tags": [
+        "Combat Accessories"
+      ],
+      "base_value": "5",
+      "base_weight": "1 lb",
+      "quantity": 1
+    }
+  ]
+}

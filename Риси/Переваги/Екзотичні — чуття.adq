@@ -1,0 +1,1434 @@
+{
+  "file_type": "trait_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "tTM1gErhdKodLkUGU",
+      "name": "360° Vision",
+      "reference": "B34,P39",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mqJeape_zpjFqNULr",
+          "name": "Easy to hit ",
+          "reference": "B34",
+          "local_notes": "Others can target your eyes at -6",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mLLcwuNIXZVN0oviD",
+          "name": "Panoptic 1",
+          "reference": "P39",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "md2dY-vpbwcJ6wfaK",
+          "name": "Panoptic 2",
+          "reference": "P39",
+          "cost_adj": "60%",
+          "disabled": true
+        }
+      ],
+      "base_points": 25
+    },
+    {
+      "id": "ty3O9Dw-1erl5WmIL",
+      "name": "Acute Mana Sense",
+      "reference": "F128",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental"
+      ],
+      "points_per_level": 2,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tQZVih7nUVYJlV3RA",
+      "name": "Dark Vision",
+      "reference": "B47,P46",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "myK8ywd_r4zXsboRz",
+          "name": "Can see colors in the dark",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "muOXczT_hs4t-Aeuo",
+          "name": "Hypersensory",
+          "reference": "P46",
+          "cost_adj": "40%",
+          "disabled": true
+        }
+      ],
+      "base_points": 25
+    },
+    {
+      "id": "t38UMuPEJapnesceK",
+      "name": "Detect",
+      "reference": "B48,P47,PSI14",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mzkB54ARczKb6oqTV",
+          "name": "@Rare Substance/Condition@",
+          "reference": "B48",
+          "cost_adj": "5",
+          "disabled": true
+        },
+        {
+          "id": "mnFqqMQ4U3FQ3BkuX",
+          "name": "@Occasional Substance/Condition@",
+          "reference": "B48",
+          "cost_adj": "10",
+          "disabled": true
+        },
+        {
+          "id": "mti2e5IrzNliHzg_5",
+          "name": "@Common Substance/Condition@",
+          "reference": "B48",
+          "cost_adj": "20",
+          "disabled": true
+        },
+        {
+          "id": "mn7EZSNOhAN2TZJEi",
+          "name": "@Very Common Substance/Condition@",
+          "reference": "B48",
+          "cost_adj": "30",
+          "disabled": true
+        },
+        {
+          "id": "m8fZlrLmrjX7hft5M",
+          "name": "Precise",
+          "reference": "B48",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mHJxtzuVTPBOfMcVe",
+          "name": "Signal Detection",
+          "reference": "B48",
+          "disabled": true
+        },
+        {
+          "id": "mO1pcjGubmbdD_LjM",
+          "name": "Vague",
+          "reference": "B48",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mv2bgZlt0Utnj6LIL",
+          "name": "Analyzing",
+          "reference": "P47",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "m7vj2Ou2JOTmqEjZ4",
+          "name": "Lock-On",
+          "reference": "PSI14",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mlXPVybPpkCHS3pT9",
+          "name": "Precise, Nontargeting",
+          "reference": "PSI14",
+          "cost_adj": "90%",
+          "disabled": true
+        },
+        {
+          "id": "mFN8PM2jtI8alQbHv",
+          "name": "Analysis Only",
+          "reference": "PSI14",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mN5IoysV6nPrw9VZm",
+          "name": "Cannot Analyze",
+          "reference": "PSI14",
+          "cost_adj": "-10%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "ttqFoeMt70iQ-119c",
+      "name": "Detect Evil",
+      "reference": "DFA20",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental",
+        "Physical"
+      ],
+      "base_points": 18
+    },
+    {
+      "id": "tR44vrpJVXqsh0WgM",
+      "name": "Detect Good",
+      "reference": "DFA20",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental",
+        "Physical"
+      ],
+      "base_points": 9
+    },
+    {
+      "id": "tIJS_Yt03guarESOy",
+      "name": "Discriminatory Hearing",
+      "reference": "B49,P47",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mVSh4GIVl9L9XlLIW",
+          "name": "Only underwater",
+          "reference": "B49",
+          "cost_adj": "-30%",
+          "disabled": true
+        },
+        {
+          "id": "mvhdH15eTrHKwsVkR",
+          "name": "Profiling",
+          "reference": "P47",
+          "cost_adj": "50%",
+          "disabled": true
+        }
+      ],
+      "base_points": 15,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to Shadowing skill when following a noisy target",
+          "amount": 4
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "on any task that utilizes hearing",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "id": "tS1NhNgZZWY6_LVdR",
+      "name": "Discriminatory Smell",
+      "reference": "B49,P47",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mcQo4kMJVpcF-TmLo",
+          "name": "Emotion Sense",
+          "reference": "B49",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "m3NsZxfzK-IeRTo3d",
+          "name": "Profiling",
+          "reference": "P47",
+          "cost_adj": "50%",
+          "disabled": true
+        }
+      ],
+      "base_points": 15,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Tracking"
+          },
+          "amount": 4
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "on any task that utilizes sense of smell",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "id": "t1EEqEu4tasnmFplr",
+      "name": "Discriminatory Taste",
+      "reference": "B49,P47",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mL8gsT1eRaofZHXAN",
+          "name": "Profiling",
+          "reference": "P47",
+          "cost_adj": "50%",
+          "disabled": true
+        }
+      ],
+      "base_points": 10,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "on any task that utilizes the sense of taste",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "id": "t4449pD4P684yvxoq",
+      "name": "Enhanced Time Sense",
+      "reference": "B52,MA44",
+      "local_notes": "You immediately act in combat before those without Enhanced Time Sense; Never freeze",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Combat Reflexes"
+            }
+          }
+        ]
+      },
+      "base_points": 45,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "contains",
+            "qualifier": "fast-draw"
+          },
+          "amount": 1
+        },
+        {
+          "type": "attribute_bonus",
+          "attribute": "dodge",
+          "amount": 1
+        },
+        {
+          "type": "attribute_bonus",
+          "attribute": "parry",
+          "amount": 1
+        },
+        {
+          "type": "attribute_bonus",
+          "attribute": "block",
+          "amount": 1
+        },
+        {
+          "type": "attribute_bonus",
+          "attribute": "fright_check",
+          "amount": 2
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "on all IQ rolls to wake up or to recover from surprise or mental stun",
+          "amount": 6
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "to your side on initiative rolls (+2 if you're the leader)",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "tikVDZPyL9HaKk4GU",
+      "name": "Enhanced Tracking",
+      "reference": "B53,P49",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mCIL0ntJReXUk0SXP",
+          "name": "Multiple Lock-Ons",
+          "reference": "P49",
+          "cost_adj": "20%",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tnIF30hbE7EWn8ztl",
+      "name": "Hyperspectral Vision",
+      "reference": "B60,P51",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "infravision"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "ultravision"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "micc7hnocAtNTn98A",
+          "name": "Extended Low-Band",
+          "reference": "B60",
+          "cost_adj": "30%",
+          "disabled": true
+        },
+        {
+          "id": "mER12o5vaajZpxvMv",
+          "name": "Extended High-Band",
+          "reference": "B60",
+          "cost_adj": "30%",
+          "disabled": true
+        },
+        {
+          "id": "mXzl8JxGJWBpblwk0",
+          "name": "Extended",
+          "reference": "P52",
+          "local_notes": "@Special@",
+          "cost_adj": "30%",
+          "disabled": true
+        }
+      ],
+      "base_points": 25,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "spot hidden clues or objects with Forensics, Observation or Search",
+          "amount": 3
+        },
+        {
+          "type": "attribute_bonus",
+          "attribute": "vision",
+          "amount": 3
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Tracking"
+          },
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "id": "tvfChlJIoRrjOsaTM",
+      "name": "Infravision",
+      "reference": "B60,P87",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mS3eu-v7t2RwXO4kv",
+          "name": "No normal vision",
+          "reference": "B60",
+          "cost_adj": "-10",
+          "disabled": true
+        }
+      ],
+      "base_points": 10
+    },
+    {
+      "id": "tn_aDCKAPCl5Dm_Wi",
+      "name": "Microscopic Vision",
+      "reference": "B68,P60",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tan6BOe-Im3v9TVRg",
+      "name": "Obscure (@Sense@)",
+      "reference": "B72,P64,PSI16",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "m1nfErrDYl2HOnt5Q",
+          "name": "Defensive",
+          "reference": "B72",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "m7M4CwBNGaVXXI7qV",
+          "name": "Extended",
+          "reference": "B72",
+          "local_notes": "@Sense@",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "m_DdrYBthmS0gZejr",
+          "name": "Ranged",
+          "reference": "B72",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mizNnLEmOHN53HY8-",
+          "name": "Stealthy",
+          "reference": "B72",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mJDBeVJwLrOSMAurd",
+          "name": "Always On",
+          "reference": "B72",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mSKWbAAzztqCvmQe7",
+          "name": "Limited",
+          "reference": "P65",
+          "local_notes": "@Source@",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mUM-2ZAgBpk9Iwmtj",
+          "name": "Limited",
+          "reference": "P65",
+          "local_notes": "@Power@",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "m5iV5TVmDUIeLJ8BA",
+          "name": "Anti-Targeting",
+          "reference": "PSI16",
+          "cost_adj": "-20%",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 2,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tJCVLKgNa0UuNbbjT",
+      "name": "Parabolic Hearing",
+      "reference": "B72,P51",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "points_per_level": 4,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "t5sGGYr3EjevV7bhQ",
+      "name": "Protected Sense (@Sense@)",
+      "reference": "B78,P69",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": 5
+    },
+    {
+      "id": "t42qdPg_py-HuKhHM",
+      "name": "Scanning Sense",
+      "reference": "B81,P72,PSI17",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mdaNSWHDRhAWzfmRZ",
+          "name": "Imaging Radar",
+          "reference": "B81",
+          "cost_adj": "20",
+          "disabled": true
+        },
+        {
+          "id": "mI7HwLhFDZJBdeCbj",
+          "name": "Radar",
+          "reference": "B81",
+          "cost_adj": "20",
+          "disabled": true
+        },
+        {
+          "id": "mUVsDreHBaORu84OB",
+          "name": "Ladar",
+          "reference": "B81",
+          "cost_adj": "20",
+          "disabled": true
+        },
+        {
+          "id": "m83C-L_pv4Z6Vdtfq",
+          "name": "Para-Radar",
+          "reference": "B81",
+          "cost_adj": "40",
+          "disabled": true
+        },
+        {
+          "id": "mGNHwILVaYcuF7qWn",
+          "name": "Sonar",
+          "reference": "B81",
+          "cost_adj": "20",
+          "disabled": true
+        },
+        {
+          "id": "mXsKmKWnc-VLtbaaN",
+          "name": "Extended Arc",
+          "reference": "B82",
+          "local_notes": "240°",
+          "cost_adj": "75%",
+          "disabled": true
+        },
+        {
+          "id": "mwhhSbtA4ZK7k5LaO",
+          "name": "Extended Arc",
+          "reference": "B82",
+          "local_notes": "360°",
+          "cost_adj": "125%",
+          "disabled": true
+        },
+        {
+          "id": "mw9ejR6TioUbMAMGI",
+          "name": "Low-Probability Intercept",
+          "reference": "B82",
+          "cost_adj": "10%",
+          "disabled": true
+        },
+        {
+          "id": "mzuTQB0XGtr0ppt_m",
+          "name": "Multi-Mode",
+          "reference": "B82",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "m-REz_kk7hIjbD251",
+          "name": "Penetrating",
+          "reference": "B82",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mQOj12-lMKNk2nqdD",
+          "name": "Targeting",
+          "reference": "B82",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "mgOK9bdC-Xg1pR2V5",
+          "name": "Targeting Only",
+          "reference": "B82",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "m2R4EgMtBz7q9RDQ0",
+          "name": "Active IR",
+          "reference": "P72",
+          "cost_adj": "20",
+          "disabled": true
+        },
+        {
+          "id": "mWA6UTC1SgC7Rx4le",
+          "name": "T-Ray Vision",
+          "reference": "P72",
+          "cost_adj": "25",
+          "disabled": true
+        },
+        {
+          "id": "mmN4E9aN8owLJZPtH",
+          "name": "Bio-Scan",
+          "reference": "P72",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "m-aoAbG0QgekEqM8q",
+          "name": "No Intercept",
+          "reference": "P72",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "msxbxFwFucCLgq8EG",
+          "name": "Scanner",
+          "reference": "P72",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "m6zqsfL24Jx2SVH49",
+          "name": "Field Sense",
+          "reference": "SU27",
+          "cost_adj": "10",
+          "disabled": true
+        },
+        {
+          "id": "mfwrOWyNCHiCYKu6j",
+          "name": "Extra-Sensory Awareness",
+          "reference": "PSI17",
+          "cost_adj": "20",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "thPTYmsFlE7KguPYv",
+      "name": "See Invisible",
+      "reference": "B83,P72,PSI17",
+      "local_notes": "@Type@",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mZDTOd1eoeLqHOww5",
+          "name": "True Sight",
+          "reference": "P73",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mGMfrDu_tRyYVggwO",
+          "name": "Partially Exclusive",
+          "reference": "PSI17",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mHGWInwXCiEqPxuOw",
+          "name": "Completely Exclusive",
+          "reference": "PSI17",
+          "cost_adj": "-50%",
+          "disabled": true
+        }
+      ],
+      "base_points": 15
+    },
+    {
+      "id": "t8ChFvpf-0rzLEl81",
+      "name": "Sensitive Touch",
+      "reference": "B83,P73",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mc9pRuxYG1GAzQa8D",
+          "name": "Stethoscopic",
+          "reference": "P73",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mknmm9PfpVvFJohZc",
+          "name": "Ultra-Fine",
+          "reference": "P73",
+          "cost_adj": "30%",
+          "disabled": true
+        }
+      ],
+      "base_points": 10
+    },
+    {
+      "id": "tDILR2KoVCylSmDh0",
+      "name": "Signals (@Method@)",
+      "reference": "TT2:44",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": 15
+    },
+    {
+      "id": "tWdJpSAxcvsEIhSva",
+      "name": "Signals (Blinker)",
+      "reference": "TT2:44",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Illumination"
+            }
+          }
+        ]
+      },
+      "base_points": 15
+    },
+    {
+      "id": "teQOlM98sfI5z68yx",
+      "name": "Signals (Chemical Messengers)",
+      "reference": "TT2:44",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Discriminatory Smell"
+            }
+          }
+        ]
+      },
+      "base_points": 15
+    },
+    {
+      "id": "tGcksSwGPwBmPSzAW",
+      "name": "Signals (Color Changes)",
+      "reference": "TT2:44",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Chameleon"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mnfIBPB1gbhK9OI6a",
+          "name": "Video",
+          "reference": "TT2:44",
+          "cost_adj": "40%",
+          "disabled": true
+        }
+      ],
+      "base_points": 15
+    },
+    {
+      "id": "tp6xhkTZOx0oPVTT5",
+      "name": "Signals (Electrical Pulses)",
+      "reference": "TT2:45",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Vibration Sense"
+            }
+          }
+        ]
+      },
+      "base_points": 15
+    },
+    {
+      "id": "tuZJzhIX853RCV7Ws",
+      "name": "Sonar",
+      "reference": "DFM12",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "base_points": 20
+    },
+    {
+      "id": "tJJRRKhr4uGr9k7Ak",
+      "name": "Speak Underwater",
+      "reference": "B87,P78",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "m-yaNQDzg4ZW3iLk4",
+          "name": "Interface Crossing",
+          "reference": "B87",
+          "cost_adj": "50%",
+          "disabled": true
+        }
+      ],
+      "base_points": 5
+    },
+    {
+      "id": "tIqzptVQsb8KYobNg",
+      "name": "Speak With Animals",
+      "reference": "B87,P77",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mryT36oED5SDP-Ifw",
+          "name": "Specialized",
+          "reference": "B87",
+          "local_notes": "All aquatic animals",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "mGaFbwHAcpi8iDZ3F",
+          "name": "Specialized",
+          "reference": "B87",
+          "local_notes": "All land animals",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "mK76we9oCz7YxDGw3",
+          "name": "Specialized",
+          "reference": "B87",
+          "local_notes": "@One class: Mammals, Birds, etc.@",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mO6-y78Vq3AhRn_YM",
+          "name": "Specialized",
+          "reference": "B87",
+          "local_notes": "@One family: Felines, Parrots, etc.@",
+          "cost_adj": "-60%",
+          "disabled": true
+        },
+        {
+          "id": "mhuMAUUP7BOz30Jw_",
+          "name": "Specialized",
+          "reference": "B87",
+          "local_notes": "@One species: House Cats, Macaws, etc.@",
+          "cost_adj": "-80%",
+          "disabled": true
+        },
+        {
+          "id": "me_Z3zmSJSHjWF4ir",
+          "name": "Sapience",
+          "reference": "P77",
+          "cost_adj": "40%",
+          "disabled": true
+        },
+        {
+          "id": "mYWQjrhwHlIImeS4Z",
+          "name": "Universal",
+          "reference": "P77",
+          "cost_adj": "20%",
+          "disabled": true
+        }
+      ],
+      "base_points": 25
+    },
+    {
+      "id": "tTtnPIqqUdfMoYQHH",
+      "name": "Speak With Plants",
+      "reference": "B87,P77",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental"
+      ],
+      "modifiers": [
+        {
+          "id": "mXZ8Obyq4A1cZXNkV",
+          "name": "Specialized",
+          "reference": "P77",
+          "local_notes": "All terrestrial plants",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "mEfud8y_31D69uRqj",
+          "name": "Specialized",
+          "reference": "P77",
+          "local_notes": "All aquatic plants",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "mqORoYLFersBPYR5_",
+          "name": "Specialized",
+          "reference": "P77",
+          "local_notes": "@Large Subset: Herbs, Trees@",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mHR-HnIHNKpOLKPru",
+          "name": "Specialized",
+          "reference": "P77",
+          "local_notes": "@Small Subset: Evergreens, Medicinals@",
+          "cost_adj": "-60%",
+          "disabled": true
+        },
+        {
+          "id": "mWpSmQSZbSOQr3KEP",
+          "name": "Sapience",
+          "reference": "P77",
+          "cost_adj": "40%",
+          "disabled": true
+        }
+      ],
+      "base_points": 15
+    },
+    {
+      "id": "tXUr1fJ21r76_l5HK",
+      "name": "Subsonic Hearing",
+      "reference": "B89,P51",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mcauS3owAaOK0svvj",
+          "name": "No normal hearing",
+          "reference": "B89",
+          "cost_adj": "-5",
+          "disabled": true
+        }
+      ],
+      "base_points": 5
+    },
+    {
+      "id": "tsaTeSzEgzocZJ0SP",
+      "name": "Subsonic Speech",
+      "reference": "B89,P78",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "m_7V2dKLWNdrUtfQd",
+          "name": "No normal speech",
+          "reference": "B89",
+          "cost_adj": "-10",
+          "disabled": true
+        }
+      ],
+      "base_points": 10
+    },
+    {
+      "id": "teeveV-DrS8W_mrr3",
+      "name": "Telecommunication",
+      "reference": "B91,P81,PSI17",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Mental",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mtItKDfSY0tv1ZFwQ",
+          "name": "Infrared Communication",
+          "reference": "B91",
+          "cost_adj": "10",
+          "disabled": true
+        },
+        {
+          "id": "mr8nsjxD6ebyCe_IP",
+          "name": "Laser Communication",
+          "reference": "B91",
+          "cost_adj": "15",
+          "disabled": true
+        },
+        {
+          "id": "mvRwa3k5RTKd818Ub",
+          "name": "Radio",
+          "reference": "B91",
+          "cost_adj": "10",
+          "disabled": true
+        },
+        {
+          "id": "mHem-VMws9n88Cs1r",
+          "name": "Telesend",
+          "reference": "B91",
+          "cost_adj": "30",
+          "disabled": true
+        },
+        {
+          "id": "mrDQyQtxZyPV91G69",
+          "name": "Broadcast",
+          "reference": "B91",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mPQxVj1xQyRd9Aqtn",
+          "name": "Short Wave",
+          "reference": "B91",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "m-5XzlMCaXOcfKjOD",
+          "name": "Universal",
+          "reference": "B91",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "mjjJvoLI-aou8exT9",
+          "name": "Video",
+          "reference": "B91",
+          "cost_adj": "40%",
+          "disabled": true
+        },
+        {
+          "id": "m19TkA-Ai9Qy58T9c",
+          "name": "Racial",
+          "reference": "B91",
+          "cost_adj": "-20%",
+          "disabled": true
+        },
+        {
+          "id": "mOy_Ug9GG-xHaYqau",
+          "name": "Receive Only",
+          "reference": "B91",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mcFNSd_54_vbyTKg3",
+          "name": "Send Only",
+          "reference": "B91",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mK9uULUMYHUtYTGGP",
+          "name": "Vague",
+          "reference": "B91",
+          "cost_adj": "-50%",
+          "disabled": true
+        },
+        {
+          "id": "mxu8YkXw2lcqbxqqk",
+          "name": "Directional Sound",
+          "reference": "P81",
+          "cost_adj": "5",
+          "disabled": true
+        },
+        {
+          "id": "mUfi7-h9WwCyzhicx",
+          "name": "Gravity Ripple",
+          "reference": "P81",
+          "cost_adj": "20",
+          "disabled": true
+        },
+        {
+          "id": "mkwXExV9XI6xSX_CL",
+          "name": "Neutrino",
+          "reference": "P81",
+          "cost_adj": "25",
+          "disabled": true
+        },
+        {
+          "id": "mFbV0eG2Kj6vU7kf8",
+          "name": "Sonar",
+          "reference": "P81",
+          "cost_adj": "10",
+          "disabled": true
+        },
+        {
+          "id": "mCX2Kx8L8bxMX1S6F",
+          "name": "Burst",
+          "reference": "P81",
+          "cost_adj": "30%",
+          "levels": 1,
+          "disabled": true
+        },
+        {
+          "id": "mfvlQBgH9cfos59BR",
+          "name": "FTL",
+          "reference": "P82",
+          "cost_adj": "120%",
+          "disabled": true
+        },
+        {
+          "id": "mvkO7Dk_Mxsl6Akaj",
+          "name": "Secure",
+          "reference": "P82",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "mRXQ8g03F8DRYJL-y",
+          "name": "Sensie",
+          "reference": "P82",
+          "cost_adj": "80%",
+          "disabled": true
+        },
+        {
+          "id": "mWDOGyOH1KRHt1MQ2",
+          "name": "Cable Jack",
+          "reference": "UT31",
+          "cost_adj": "5",
+          "disabled": true
+        },
+        {
+          "id": "m9vsGMYUcWL86HJua",
+          "name": "Full Communion",
+          "reference": "PSI17",
+          "cost_adj": "20%",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tKP5AjqrTeSzveL5s",
+      "name": "Telescopic Vision",
+      "reference": "B92,P87",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "m_tdbDsjvdMm7ryX6",
+          "name": "No Targeting",
+          "reference": "B92",
+          "cost_adj": "-60%",
+          "disabled": true
+        }
+      ],
+      "points_per_level": 5,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tirpAVhsxqdjkWAoe",
+      "name": "Thermal Infrared Vision",
+      "reference": "PES8",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "m7ZI44ZEfuWqfrjVw",
+          "name": "No normal vision",
+          "reference": "B60",
+          "cost_adj": "-10",
+          "disabled": true
+        }
+      ],
+      "base_points": 10
+    },
+    {
+      "id": "tFKI82HQvsK0Y5ar_",
+      "name": "Ultrahearing",
+      "reference": "B94,P51",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "m4V1Khi7V_QNFubBf",
+          "name": "No normal hearing",
+          "reference": "B94",
+          "cost_adj": "-5",
+          "disabled": true
+        }
+      ],
+      "base_points": 5
+    },
+    {
+      "id": "t1kNhDx8YogGOucxH",
+      "name": "Ultrasonic Speech",
+      "reference": "B94,P78",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mUcSMYfJ194MV4XKs",
+          "name": "No normal speech",
+          "reference": "B94",
+          "cost_adj": "-10",
+          "disabled": true
+        }
+      ],
+      "base_points": 10
+    },
+    {
+      "id": "tkYo8ThwDJPJd5TAc",
+      "name": "Ultravision",
+      "reference": "B94,P87",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mKZ3WzPwrqhym0B6L",
+          "name": "No normal vision",
+          "reference": "B94",
+          "cost_adj": "-10",
+          "disabled": true
+        }
+      ],
+      "base_points": 10
+    },
+    {
+      "id": "tW0wzQ30Koj_qJ8FR",
+      "name": "Vibration Sense",
+      "reference": "B96,P86",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mdWXm_hGFG9uP08zT",
+          "name": "Universal",
+          "reference": "B96",
+          "cost_adj": "50%",
+          "disabled": true
+        },
+        {
+          "id": "muBxoOhfwwET4TAK0",
+          "name": "Sense of Perception",
+          "reference": "P86",
+          "cost_adj": "100%",
+          "disabled": true
+        },
+        {
+          "id": "mAbi07P1l-uEYKj4m",
+          "name": "Targeting",
+          "reference": "P86",
+          "cost_adj": "20%",
+          "disabled": true
+        },
+        {
+          "id": "m_VDUVlZjwVaDpgPZ",
+          "name": "@Air or Water@"
+        }
+      ],
+      "base_points": 10
+    }
+  ]
+}

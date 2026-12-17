@@ -1,0 +1,1478 @@
+{
+  "file_type": "template",
+  "version": 5,
+  "id": "B6nPqlazfNNjN6QUE",
+  "traits": [
+    {
+      "id": "TCrY1hbuQXnxQtLeZ",
+      "name": "Канонір",
+      "local_notes": "Архетип ролі «Боєць», 70 очок і вади на −20. Важкий мушкет на зоряному пилу, зроблений під одну руку — твою. Постріл коштує унцію пилу, а унція — двісті совранів, тож ти не стріляєш абикуди.\n\nЯк граєш. Ти маєш один постріл, але який. Прицілюйся (Aim, К 364): секунда прицілювання дає бонус Acc мушкета, кожна наступна — ще +1. Влучання в корпус 4d pi++ кладе звичайну людину, а далі 15 секунд заряджання, тож вибирай, у кого стріляти. Потім — ніж і відхід, поки Таран тримає двері. Пил легально продає лише дім ДайВайхі, що літає над вежами; хто ловить сам — браконьєр (Ловля зоряного пилу). Модулі мушкета зручніше збирати на сторінці «Конструктори».\n\nФішка. Зоряний мушкет із модулями: риса, яку збираєш сам — познач модулі в GCS чи на сторінці конструктора й купи вільними очками. Тут вибери набої на 5 очок.\n\nНабір: нижче, близько 490 совранів; решту докупи зі стартових грошей. У GCS ціни зі знаком $ — це совран.\n\nНа вільні очки: модулі мушкета (у самій рисі), ще набої, Per, Acute Vision, Fast-Draw (Ammo), Climbing і Stealth для вежі.",
+      "children": [
+        {
+          "id": "t3D8qge3pIQmZSL2V",
+          "name": "Increased Dexterity",
+          "reference": "B15",
+          "tags": [
+            "Advantage",
+            "Attribute",
+            "Physical"
+          ],
+          "modifiers": [
+            {
+              "id": "mLeEVoFoN5PxGnXPd",
+              "name": "No Fine Manipulators",
+              "cost_adj": "-40%",
+              "disabled": true
+            }
+          ],
+          "points_per_level": 20,
+          "features": [
+            {
+              "type": "attribute_bonus",
+              "attribute": "dx",
+              "amount": 1,
+              "per_level": true
+            }
+          ],
+          "can_level": true,
+          "levels": 1,
+          "local_notes": "DX 11."
+        },
+        {
+          "id": "tAqcm-lzjrpxo9h4S",
+          "name": "Зоряний мушкет",
+          "reference": "B61,B116,Дайко-Даверк",
+          "tags": [
+            "Advantage",
+            "Physical",
+            "Дайко-Даверк"
+          ],
+          "modifiers": [
+            {
+              "id": "mYJLSWM2x8Myjhr_J",
+              "name": "Ствол",
+              "reference": "B106",
+              "cost_adj": "30%",
+              "features": [
+                {
+                  "type": "weapon_half_damage_range_bonus",
+                  "percent": true,
+                  "selection_type": "this_weapon",
+                  "name": {
+                    "compare": "is"
+                  },
+                  "level": {
+                    "compare": "at_least"
+                  },
+                  "amount": 900
+                },
+                {
+                  "type": "weapon_max_range_bonus",
+                  "percent": true,
+                  "selection_type": "this_weapon",
+                  "name": {
+                    "compare": "is"
+                  },
+                  "level": {
+                    "compare": "at_least"
+                  },
+                  "amount": 900
+                }
+              ],
+              "local_notes": "Дальність ×10: 100/1000 ярдів. [10x Increased Range]"
+            },
+            {
+              "id": "mlJJ5Ed6NftPf2inn",
+              "name": "Грубий приціл",
+              "reference": "B112",
+              "cost_adj": "-5%",
+              "features": [
+                {
+                  "type": "weapon_acc_bonus",
+                  "selection_type": "this_weapon",
+                  "name": {
+                    "compare": "is"
+                  },
+                  "level": {
+                    "compare": "at_least"
+                  },
+                  "amount": -1,
+                  "leveled": true
+                }
+              ],
+              "levels": 1,
+              "local_notes": "Acc 2 замість 3. [Inaccurate]"
+            },
+            {
+              "id": "mzuQvn6zA9yDszsiq",
+              "name": "Одна куля",
+              "reference": "B112,P103",
+              "local_notes": "Після пострілу треба зарядити: 15 секунд (з касетою — 3–5). [Limited Use, Once per day, Slow Reload]",
+              "cost_adj": "-35%"
+            },
+            {
+              "id": "mLKa0GqbtG_3MKO_h",
+              "name": "Капризний пил",
+              "reference": "B116",
+              "local_notes": "Осічка на 14 і більше (К 407), як у мушкетів TL4. [Unreliable Gadget, Malf 14]",
+              "cost_adj": "-15%"
+            },
+            {
+              "id": "mWCp-cBYCyGsrqaZt",
+              "name": "Налаштований під власника",
+              "reference": "B117",
+              "local_notes": "У чужих руках не стріляє, тож відібрати його сенсу мало: Can Be Stolen (забрати в змаганні ST) −30%, удвічі менше, бо злодію не працює (Х 117).",
+              "cost_adj": "-15%"
+            },
+            {
+              "id": "mk3peG7TsdVBWZkzo",
+              "name": "Модуль: кришталевий приціл",
+              "reference": "B102,P99",
+              "cost_adj": "5%",
+              "features": [
+                {
+                  "type": "weapon_acc_bonus",
+                  "selection_type": "this_weapon",
+                  "name": {
+                    "compare": "is"
+                  },
+                  "level": {
+                    "compare": "at_least"
+                  },
+                  "amount": 1,
+                  "leveled": true
+                }
+              ],
+              "levels": 1,
+              "local_notes": "+1 до Acc. [Accurate]",
+              "disabled": true
+            },
+            {
+              "id": "mjKIfSDYU3YXz38oW",
+              "name": "Модуль: довгий ствол",
+              "reference": "B106",
+              "cost_adj": "40%",
+              "features": [
+                {
+                  "type": "weapon_half_damage_range_bonus",
+                  "percent": true,
+                  "selection_type": "this_weapon",
+                  "name": {
+                    "compare": "is"
+                  },
+                  "level": {
+                    "compare": "at_least"
+                  },
+                  "amount": 1900
+                },
+                {
+                  "type": "weapon_max_range_bonus",
+                  "percent": true,
+                  "selection_type": "this_weapon",
+                  "name": {
+                    "compare": "is"
+                  },
+                  "level": {
+                    "compare": "at_least"
+                  },
+                  "amount": 1900
+                }
+              ],
+              "local_notes": "Дальність ×20 замість ×10 (200/2000). Зніми галочку з «Ствол», коли ставиш цю. [20x Increased Range]",
+              "disabled": true
+            },
+            {
+              "id": "mJhEI5SnE_sgHsMZE",
+              "name": "Модуль: швидкозарядна касета",
+              "reference": "B112",
+              "local_notes": "Заряджати 3–5 секунд замість 15: Slow Reload → Fast Reload, з −35% до −20% (Х 112).",
+              "cost_adj": "15%",
+              "disabled": true
+            },
+            {
+              "id": "mWw3XOIUuOxUOmWFK",
+              "name": "Модуль: два стволи",
+              "reference": "B112",
+              "local_notes": "Два постріли до перезаряджання: Limited Use 2 замість 1, з −35% до −25% (Х 112).",
+              "cost_adj": "10%",
+              "disabled": true
+            },
+            {
+              "id": "mOD5OyRZ7D2uTH0cu",
+              "name": "Модуль: надійний вузол",
+              "reference": "B116",
+              "local_notes": "Осічка лише на 16+: з −15% до −5% (Х 116).",
+              "cost_adj": "10%",
+              "disabled": true
+            },
+            {
+              "id": "m_5-uIU2niK5FZms2",
+              "name": "Модуль: бронебійна куля",
+              "reference": "B102",
+              "cost_adj": "50%",
+              "features": [
+                {
+                  "type": "selector_override",
+                  "field": "weapon_armor_divisor",
+                  "value": "2",
+                  "selection_type": "this_weapon",
+                  "name": {
+                    "compare": "is"
+                  }
+                }
+              ],
+              "local_notes": "Дільник броні (2): DR ворога ділиться навпіл. [Armor Divisor (2)]",
+              "disabled": true
+            },
+            {
+              "id": "mgYco_urWRxgYWTss",
+              "name": "Модуль: запальний пил",
+              "reference": "B105",
+              "cost_adj": "10%",
+              "local_notes": "Куля підпалює горюче (К 433). [Incendiary (inc)]",
+              "disabled": true
+            },
+            {
+              "id": "mnQbJHE60lZmSCLbN",
+              "name": "Модуль: глушник",
+              "reference": "B106,P103",
+              "cost_adj": "20%",
+              "local_notes": "Постріл майже не чути й не видно. [No Signature]",
+              "disabled": true
+            },
+            {
+              "id": "mFZ78uhRgl8pL7v3o",
+              "name": "Вада мушкета: розкрутити вузол",
+              "reference": "B115,P106",
+              "cost_adj": "-10%",
+              "levels": 1,
+              "local_notes": "Перед пострілом секунда Ready, поки вузол розкручується. [Takes Extra Time]",
+              "disabled": true
+            },
+            {
+              "id": "mNVSop20IjjXDQVxu",
+              "name": "Вада мушкета: гучний і сяє",
+              "reference": "B112",
+              "local_notes": "Постріл чути за квартал і видно з дахів: Nuisance Effect (помітний) (Х 112).",
+              "cost_adj": "-5%",
+              "disabled": true
+            },
+            {
+              "id": "mCzmcJDWQSncup7hJ",
+              "name": "Вада мушкета: ламкий (DR 6–15)",
+              "reference": "B117",
+              "local_notes": "Ворог може його розбити; лагодиш Armoury чи Mechanic. Разом із двома наступними (Х 117). [Gadget Limitations - Breakable, DR 6-15]",
+              "cost_adj": "-10%",
+              "disabled": true
+            },
+            {
+              "id": "mcM9cuNIE6agYnKw9",
+              "name": "Вада мушкета: ламкий (механізм)",
+              "reference": "B117",
+              "local_notes": "Може зламатися сам. [Gadget Limitations - Breakable (Machine), If the object is a machine that can break down]",
+              "cost_adj": "-5%",
+              "disabled": true
+            },
+            {
+              "id": "mI41vG76fqz8ZjIRq",
+              "name": "Вада мушкета: ламкий (розмір)",
+              "reference": "B117",
+              "local_notes": "Мушкет великий, влучити в нього легко. [Gadget Limitations - Breakable (Size), -1 or -2]",
+              "cost_adj": "-20%",
+              "disabled": true
+            },
+            {
+              "id": "m4yqRon6On-I0imu7",
+              "name": "Вада мушкета: єдиний",
+              "cost_adj": "-25%",
+              "local_notes": "Зламали чи вкрали назавжди — нового не зробиш, бали пропали (Х 117). [Unique]",
+              "disabled": true
+            }
+          ],
+          "points_per_level": 8,
+          "weapons": [
+            {
+              "id": "Wag-RBA8V6UZGGQnL",
+              "sv": 1,
+              "damage": {
+                "type": "pi++",
+                "base_leveled": "1d"
+              },
+              "accuracy": "3",
+              "range": "10/100",
+              "rate_of_fire": "1",
+              "recoil": "4",
+              "defaults": [
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Зоряна зброя"
+                  },
+                  "specialization": {
+                    "compare": "is",
+                    "qualifier": "Мушкет"
+                  }
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Вогнепальна зброя"
+                  },
+                  "modifier": -4
+                },
+                {
+                  "type": "dx",
+                  "modifier": -4
+                }
+              ],
+              "shots": "1(15)",
+              "bulk": "-6",
+              "strength": "10†"
+            }
+          ],
+          "can_level": true,
+          "levels": 4,
+          "local_notes": "Твій мушкет на зоряному пилу. Пороху в місті немає, кожен зоряний мушкет роблять під свого стрільця, тож він не продається — тому це риса, а не спорядження (Х 116). Базово: 4d pi++, Acc 2, 100/1000, одна куля, заряджати 15 секунд, осічка на 14+. Більше урону — підніми рівень (+1d за 8 балів до модифікаторів). Модулі нижче вимкнені: познач потрібні, і ціна з характеристиками перерахуються. Обмеження теж можна додати, вони здешевлюють мушкет, але ГМ має їх схвалити. Інші набої — окремі риси «Набій: …» по 1/5 ціни (Х 61, Alternative Attacks). Постріл з'їдає унцію пилу — близько 200 совранів. Модулі зручніше збирати на сторінці «Конструктори»."
+        },
+        {
+          "id": "tz9Vrs0R4_patdDgm",
+          "name": "Increased Perception",
+          "reference": "B16",
+          "tags": [
+            "Advantage",
+            "Attribute",
+            "Mental",
+            "Physical"
+          ],
+          "points_per_level": 5,
+          "features": [
+            {
+              "type": "attribute_bonus",
+              "attribute": "per",
+              "amount": 1,
+              "per_level": true
+            }
+          ],
+          "can_level": true,
+          "levels": 2,
+          "local_notes": "Per +2: бачити ціль."
+        },
+        {
+          "id": "tEcYdS-GXPXFmAMYW",
+          "name": "Acute Vision",
+          "reference": "B35",
+          "tags": [
+            "Advantage",
+            "Physical"
+          ],
+          "points_per_level": 2,
+          "features": [
+            {
+              "type": "attribute_bonus",
+              "attribute": "vision",
+              "amount": 1,
+              "per_level": true
+            }
+          ],
+          "can_level": true,
+          "levels": 1,
+          "local_notes": "+1 до зору."
+        },
+        {
+          "id": "TLSZxkNEngImlBXna",
+          "name": "Набої: вибери на 5 очок",
+          "local_notes": "Познач варіанти так, щоб сума вийшла рівно вказаною. Решта не береться.",
+          "template_picker": {
+            "type": "points",
+            "qualifier": {
+              "compare": "is",
+              "qualifier": 5
+            }
+          },
+          "children": [
+            {
+              "id": "ty8H3GT8VmTPWf5RX",
+              "name": "Набій: сонна куля",
+              "reference": "B61,B116,Дайко-Даверк",
+              "tags": [
+                "Advantage",
+                "Physical",
+                "Дайко-Даверк"
+              ],
+              "modifiers": [
+                {
+                  "id": "milR4kafpHc50BSbf",
+                  "name": "Ствол",
+                  "reference": "B106",
+                  "cost_adj": "30%",
+                  "features": [
+                    {
+                      "type": "weapon_half_damage_range_bonus",
+                      "percent": true,
+                      "selection_type": "this_weapon",
+                      "name": {
+                        "compare": "is"
+                      },
+                      "level": {
+                        "compare": "at_least"
+                      },
+                      "amount": 900
+                    },
+                    {
+                      "type": "weapon_max_range_bonus",
+                      "percent": true,
+                      "selection_type": "this_weapon",
+                      "name": {
+                        "compare": "is"
+                      },
+                      "level": {
+                        "compare": "at_least"
+                      },
+                      "amount": 900
+                    }
+                  ],
+                  "local_notes": "Дальність ×10: 100/1000 ярдів. [10x Increased Range]"
+                },
+                {
+                  "id": "mAsf0IDIwAoGilOG5",
+                  "name": "Грубий приціл",
+                  "reference": "B112",
+                  "cost_adj": "-5%",
+                  "features": [
+                    {
+                      "type": "weapon_acc_bonus",
+                      "selection_type": "this_weapon",
+                      "name": {
+                        "compare": "is"
+                      },
+                      "level": {
+                        "compare": "at_least"
+                      },
+                      "amount": -1,
+                      "leveled": true
+                    }
+                  ],
+                  "levels": 1,
+                  "local_notes": "Acc 2 замість 3. [Inaccurate]"
+                },
+                {
+                  "id": "mZw_K5CALyWShS08L",
+                  "name": "Одна куля",
+                  "reference": "B112,P103",
+                  "local_notes": "Після пострілу треба зарядити: 15 секунд (з касетою — 3–5). [Limited Use, Once per day, Slow Reload]",
+                  "cost_adj": "-35%"
+                },
+                {
+                  "id": "mvshk-ymV0snKToh3",
+                  "name": "Капризний пил",
+                  "reference": "B116",
+                  "local_notes": "Осічка на 14 і більше (К 407), як у мушкетів TL4. [Unreliable Gadget, Malf 14]",
+                  "cost_adj": "-15%"
+                },
+                {
+                  "id": "mPbbOQZQa_rA6_80P",
+                  "name": "Налаштований під власника",
+                  "reference": "B117",
+                  "local_notes": "У чужих руках не стріляє, тож відібрати його сенсу мало: Can Be Stolen (забрати в змаганні ST) −30%, удвічі менше, бо злодію не працює (Х 117).",
+                  "cost_adj": "-15%"
+                },
+                {
+                  "id": "m-VNsTFj5XsUVtUg8",
+                  "name": "Альтернативна атака",
+                  "reference": "B61",
+                  "local_notes": "Сонна куля. Платиш 1/5, бо стріляє тим самим мушкетом: разом не працюють, і якщо мушкет відібрали чи зламали, зникають усі набої (Х 61).",
+                  "cost_adj": "x0.2"
+                }
+              ],
+              "points_per_level": 10,
+              "weapons": [
+                {
+                  "id": "W9zk8oPUQ6n_BZijR",
+                  "sv": 1,
+                  "damage": {
+                    "type": "fat",
+                    "base_leveled": "1d"
+                  },
+                  "accuracy": "3",
+                  "range": "10/100",
+                  "rate_of_fire": "1",
+                  "recoil": "4",
+                  "defaults": [
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Зоряна зброя"
+                      },
+                      "specialization": {
+                        "compare": "is",
+                        "qualifier": "Мушкет"
+                      }
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Вогнепальна зброя"
+                      },
+                      "modifier": -4
+                    },
+                    {
+                      "type": "dx",
+                      "modifier": -4
+                    }
+                  ],
+                  "shots": "1(15)",
+                  "bulk": "-6",
+                  "strength": "10†"
+                }
+              ],
+              "can_level": true,
+              "levels": 2,
+              "local_notes": "Пил, що присипляє: 2d FP замість ран. Взяти живим."
+            },
+            {
+              "id": "tMvd1QPH7z920M1Ss",
+              "name": "Набій: розривний заряд",
+              "reference": "B61,B116,Дайко-Даверк",
+              "tags": [
+                "Advantage",
+                "Physical",
+                "Дайко-Даверк"
+              ],
+              "modifiers": [
+                {
+                  "id": "m5_tDsVFuHy2T7Lea",
+                  "name": "Ствол",
+                  "reference": "B106",
+                  "cost_adj": "30%",
+                  "features": [
+                    {
+                      "type": "weapon_half_damage_range_bonus",
+                      "percent": true,
+                      "selection_type": "this_weapon",
+                      "name": {
+                        "compare": "is"
+                      },
+                      "level": {
+                        "compare": "at_least"
+                      },
+                      "amount": 900
+                    },
+                    {
+                      "type": "weapon_max_range_bonus",
+                      "percent": true,
+                      "selection_type": "this_weapon",
+                      "name": {
+                        "compare": "is"
+                      },
+                      "level": {
+                        "compare": "at_least"
+                      },
+                      "amount": 900
+                    }
+                  ],
+                  "local_notes": "Дальність ×10: 100/1000 ярдів. [10x Increased Range]"
+                },
+                {
+                  "id": "miEr-uC7i_7L1qyVy",
+                  "name": "Грубий приціл",
+                  "reference": "B112",
+                  "cost_adj": "-5%",
+                  "features": [
+                    {
+                      "type": "weapon_acc_bonus",
+                      "selection_type": "this_weapon",
+                      "name": {
+                        "compare": "is"
+                      },
+                      "level": {
+                        "compare": "at_least"
+                      },
+                      "amount": -1,
+                      "leveled": true
+                    }
+                  ],
+                  "levels": 1,
+                  "local_notes": "Acc 2 замість 3. [Inaccurate]"
+                },
+                {
+                  "id": "mgZ-O6W19HyzEfhf6",
+                  "name": "Одна куля",
+                  "reference": "B112,P103",
+                  "local_notes": "Після пострілу треба зарядити: 15 секунд (з касетою — 3–5). [Limited Use, Once per day, Slow Reload]",
+                  "cost_adj": "-35%"
+                },
+                {
+                  "id": "mcfsrKXtK1EHHgNvb",
+                  "name": "Капризний пил",
+                  "reference": "B116",
+                  "local_notes": "Осічка на 14 і більше (К 407), як у мушкетів TL4. [Unreliable Gadget, Malf 14]",
+                  "cost_adj": "-15%"
+                },
+                {
+                  "id": "mqRAqiot00o0aSVHU",
+                  "name": "Налаштований під власника",
+                  "reference": "B117",
+                  "local_notes": "У чужих руках не стріляє, тож відібрати його сенсу мало: Can Be Stolen (забрати в змаганні ST) −30%, удвічі менше, бо злодію не працює (Х 117).",
+                  "cost_adj": "-15%"
+                },
+                {
+                  "id": "mi_-dykJNESUIOZJW",
+                  "name": "Вибух",
+                  "reference": "B104",
+                  "cost_adj": "50%",
+                  "levels": 1,
+                  "local_notes": "Удар по всіх поруч (К 414). [Explosion (exp)]"
+                },
+                {
+                  "id": "m91CKAQfF9npWOXJQ",
+                  "name": "Альтернативна атака",
+                  "reference": "B61",
+                  "local_notes": "Розривний заряд. Платиш 1/5, бо стріляє тим самим мушкетом: разом не працюють, і якщо мушкет відібрали чи зламали, зникають усі набої (Х 61).",
+                  "cost_adj": "x0.2"
+                }
+              ],
+              "points_per_level": 5,
+              "weapons": [
+                {
+                  "id": "We7TU4xYcfIWOBeWP",
+                  "sv": 1,
+                  "damage": {
+                    "type": "cr",
+                    "base_leveled": "1d"
+                  },
+                  "accuracy": "3",
+                  "range": "10/100",
+                  "rate_of_fire": "1",
+                  "recoil": "4",
+                  "defaults": [
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Зоряна зброя"
+                      },
+                      "specialization": {
+                        "compare": "is",
+                        "qualifier": "Мушкет"
+                      }
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Вогнепальна зброя"
+                      },
+                      "modifier": -4
+                    },
+                    {
+                      "type": "dx",
+                      "modifier": -4
+                    }
+                  ],
+                  "shots": "1(15)",
+                  "bulk": "-6",
+                  "strength": "10†"
+                }
+              ],
+              "can_level": true,
+              "levels": 4,
+              "local_notes": "Куля вибухає: 4d cr і вибух довкола (К 414). Добре по групі й по дверях."
+            },
+            {
+              "id": "tn-G7MaWeHCFEdEoy",
+              "name": "Набій: картеч",
+              "reference": "B61,B116,Дайко-Даверк",
+              "tags": [
+                "Advantage",
+                "Physical",
+                "Дайко-Даверк"
+              ],
+              "modifiers": [
+                {
+                  "id": "m_zdewO0202UsoTV8",
+                  "name": "Грубий приціл",
+                  "reference": "B112",
+                  "cost_adj": "-5%",
+                  "features": [
+                    {
+                      "type": "weapon_acc_bonus",
+                      "selection_type": "this_weapon",
+                      "name": {
+                        "compare": "is"
+                      },
+                      "level": {
+                        "compare": "at_least"
+                      },
+                      "amount": -1,
+                      "leveled": true
+                    }
+                  ],
+                  "levels": 1,
+                  "local_notes": "Acc 2 замість 3. [Inaccurate]"
+                },
+                {
+                  "id": "mv58-7LV4phDkVKTS",
+                  "name": "Одна куля",
+                  "reference": "B112,P103",
+                  "local_notes": "Після пострілу треба зарядити: 15 секунд (з касетою — 3–5). [Limited Use, Once per day, Slow Reload]",
+                  "cost_adj": "-35%"
+                },
+                {
+                  "id": "mVrTLNS2m2bafb2_r",
+                  "name": "Капризний пил",
+                  "reference": "B116",
+                  "local_notes": "Осічка на 14 і більше (К 407), як у мушкетів TL4. [Unreliable Gadget, Malf 14]",
+                  "cost_adj": "-15%"
+                },
+                {
+                  "id": "mkzbWBlp0sMJQkHv6",
+                  "name": "Налаштований під власника",
+                  "reference": "B117",
+                  "local_notes": "У чужих руках не стріляє, тож відібрати його сенсу мало: Can Be Stolen (забрати в змаганні ST) −30%, удвічі менше, бо злодію не працює (Х 117).",
+                  "cost_adj": "-15%"
+                },
+                {
+                  "id": "mPRxRws_bNmELNmYk",
+                  "name": "Ще грубіший приціл",
+                  "reference": "B112",
+                  "cost_adj": "-5%",
+                  "features": [
+                    {
+                      "type": "weapon_acc_bonus",
+                      "selection_type": "this_weapon",
+                      "name": {
+                        "compare": "is"
+                      },
+                      "level": {
+                        "compare": "at_least"
+                      },
+                      "amount": -1,
+                      "leveled": true
+                    }
+                  ],
+                  "levels": 1,
+                  "local_notes": "Acc 1. [Inaccurate]"
+                },
+                {
+                  "id": "msdq6GoOz_wlRm-px",
+                  "name": "Картеч",
+                  "reference": "B108",
+                  "local_notes": "RoF 1×9: дев'ять кульок за постріл (Rapid Fire, Multiple Projectile, Х 108).",
+                  "cost_adj": "100%"
+                },
+                {
+                  "id": "mGLgZONsWZgPFSsDy",
+                  "name": "Альтернативна атака",
+                  "reference": "B61",
+                  "local_notes": "Картеч. Платиш 1/5, бо стріляє тим самим мушкетом: разом не працюють, і якщо мушкет відібрали чи зламали, зникають усі набої (Х 61).",
+                  "cost_adj": "x0.2"
+                }
+              ],
+              "points_per_level": 5,
+              "weapons": [
+                {
+                  "id": "WJvpOlKRILWGR_n92",
+                  "sv": 1,
+                  "damage": {
+                    "type": "pi",
+                    "base_leveled": "1d"
+                  },
+                  "accuracy": "3",
+                  "range": "10/100",
+                  "rate_of_fire": "1×9",
+                  "recoil": "4",
+                  "defaults": [
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Зоряна зброя"
+                      },
+                      "specialization": {
+                        "compare": "is",
+                        "qualifier": "Мушкет"
+                      }
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Вогнепальна зброя"
+                      },
+                      "modifier": -4
+                    },
+                    {
+                      "type": "dx",
+                      "modifier": -4
+                    }
+                  ],
+                  "shots": "1(15)",
+                  "bulk": "-6",
+                  "strength": "10†"
+                }
+              ],
+              "can_level": true,
+              "levels": 1,
+              "local_notes": "Жменя пилових кульок: 1d pi, RoF 1×9, близько. Важко промахнутися."
+            }
+          ]
+        },
+        {
+          "id": "TDIVMeXxEQ-u3meuE",
+          "name": "Вади: вибери на −20 очок",
+          "local_notes": "Познач варіанти на суму рівно −20. Число самоконтролю (CR) 12: коли вада спрацьовує, кидаєш 3d; 12 чи менше — втримався (приблизно 3 рази з 4), більше — піддався (Х 120). Можна не кидати й піддатися одразу — це добрий відіграш. Як працює кожна вада — у її примітці.",
+          "template_picker": {
+            "type": "points",
+            "qualifier": {
+              "compare": "is",
+              "qualifier": -20
+            }
+          },
+          "children": [
+            {
+              "id": "tvPFTGpbLWR46xSBi",
+              "name": "Code of Honor (Professional)",
+              "reference": "B127",
+              "local_notes": "Кодекс підрядника: не здає замовника, тримає слово за контрактом, не бере двох замовлень одне проти одного. Без кидка: ти просто так чиниш, навіть ризикуючи собою. Порушиш — у місті підуть чутки, а ГМ має право вважати це поганим відіграшем (Х 127).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "base_points": -5
+            },
+            {
+              "id": "tWk0h04kb4eRBwZa8",
+              "name": "Sense of Duty",
+              "reference": "B153",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "modifiers": [
+                {
+                  "id": "mjyq1tsiU5ubkfv4o",
+                  "name": "Friends and Companions",
+                  "reference": "B153",
+                  "cost_adj": "-5"
+                },
+                {
+                  "id": "mpYqL5QkboX8Ajpbw",
+                  "name": "@Small Group@",
+                  "reference": "B153",
+                  "cost_adj": "-5",
+                  "disabled": true
+                },
+                {
+                  "id": "mhvcGD5DfdQpz4qYj",
+                  "name": "@Individual@",
+                  "reference": "B153",
+                  "cost_adj": "-2",
+                  "disabled": true
+                },
+                {
+                  "id": "mHIQ78mGQ7jodn2wr",
+                  "name": "@Large Group@",
+                  "reference": "B153",
+                  "cost_adj": "-10",
+                  "disabled": true
+                },
+                {
+                  "id": "miKf-EAJlulSz8AjG",
+                  "name": "@Entire Race@",
+                  "reference": "B153",
+                  "cost_adj": "-15",
+                  "disabled": true
+                },
+                {
+                  "id": "mpaUOOOTOoU9ZgNRV",
+                  "name": "Every Living Being",
+                  "reference": "B153",
+                  "cost_adj": "-20",
+                  "disabled": true
+                }
+              ],
+              "local_notes": "Своя команда: не кине своїх на справі. Без кидка: ти не зрадиш своїх, не кинеш їх у біді й не даси їм страждати, якщо можеш допомогти (Х 153)."
+            },
+            {
+              "id": "tF3qXMgsIXQ0PXbLZ",
+              "name": "Overconfidence",
+              "reference": "B148",
+              "local_notes": "Певен, що впорається з чим завгодно. Кидок самоконтролю, коли ГМ вважає, що ти обережничаєш не за характером. Провал — дієш так, ніби впораєшся. Молоді й наївні реагують на тебе +2, досвідчені — −2 (Х 148).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -5,
+              "features": [
+                {
+                  "type": "reaction_bonus",
+                  "situation": "from young or naive individuals who believe you are as good as you say you are",
+                  "amount": 2
+                },
+                {
+                  "type": "reaction_bonus",
+                  "situation": "from experienced NPCs",
+                  "amount": -2
+                }
+              ]
+            },
+            {
+              "id": "te9Kg2zBRHLdh7wbQ",
+              "name": "Enemy (@Хто@)",
+              "local_notes": "Дім чи банда, яким ти зірвав справу. Пам'ятають. Перед кожною сесією ГМ кидає 3d: на 6 чи менше ворог з'являється й заважає (Х 135). Ціна: середня група (−20), з'являється на 6 чи менше (×½) = −10.",
+              "tags": [
+                "Disadvantage",
+                "Social"
+              ],
+              "reference": "B135",
+              "base_points": -10
+            },
+            {
+              "id": "tAT8H8Ehfhvu7Rl_X",
+              "name": "Secret (@Таємниця@) — Serious Embarrassment",
+              "local_notes": "Ганебна таємниця: дізнаються — сміятимуться й перестануть наймати. Перед кожною сесією ГМ кидає 3d: на 6 чи менше таємниця загрожує вийти назовні — шантаж, свідок, доказ; у тебе є шанс її зам'яти. Якщо таємниця розкрилася, вона перетворюється на інші вади вдвічі дорожчі: ворога, лиху славу, тавро (Х 152).",
+              "tags": [
+                "Disadvantage",
+                "Social"
+              ],
+              "reference": "B152",
+              "base_points": -5
+            },
+            {
+              "id": "tAOoAmvkR4xKTUKdo",
+              "name": "Secret (@Таємниця@) — Utter Rejection",
+              "local_notes": "Таємниця, через яку від тебе відвернуться всі: працював на Наглядачів, здав своїх, порушив угоду дому. Перед кожною сесією ГМ кидає 3d: на 6 чи менше таємниця загрожує вийти назовні — шантаж, свідок, доказ; у тебе є шанс її зам'яти. Якщо таємниця розкрилася, вона перетворюється на інші вади вдвічі дорожчі: ворога, лиху славу, тавро (Х 152).",
+              "tags": [
+                "Disadvantage",
+                "Social"
+              ],
+              "reference": "B152",
+              "base_points": -10
+            },
+            {
+              "id": "tzNHX3y-gw8ibqYZF",
+              "name": "Hard of Hearing",
+              "reference": "B138",
+              "tags": [
+                "Disadvantage",
+                "Physical"
+              ],
+              "base_points": -10,
+              "features": [
+                {
+                  "type": "attribute_bonus",
+                  "attribute": "hearing",
+                  "amount": -4
+                },
+                {
+                  "type": "conditional_modifier",
+                  "situation": "to any skill roll where it is important that you understand someone speaking",
+                  "amount": -4
+                }
+              ],
+              "local_notes": "Оглух від пострілів. Без кидка: −4 до кидків на слух і до кожного кидка, де треба розчути, що кажуть (Х 138)."
+            },
+            {
+              "id": "tedjqt-wQfXd74XqY",
+              "name": "Callous",
+              "reference": "B125",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "base_points": -5,
+              "features": [
+                {
+                  "type": "skill_bonus",
+                  "selection_type": "skills_with_name",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "psychology"
+                  },
+                  "amount": -3
+                },
+                {
+                  "type": "skill_bonus",
+                  "selection_type": "skills_with_name",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "teaching"
+                  },
+                  "amount": -3
+                },
+                {
+                  "type": "reaction_bonus",
+                  "situation": "from past victims and anyone with Empathy",
+                  "amount": -1
+                },
+                {
+                  "type": "conditional_modifier",
+                  "situation": "to Interrogation and Intimidation rolls when you use threats or torture",
+                  "amount": 1
+                }
+              ],
+              "local_notes": "Чужий біль його не зачіпає. Без кидка: чужий біль тобі байдужий. −3 до Teaching і до Psychology, коли допомагаєш; колишні жертви реагують −1. Зате +1 до Interrogation та Intimidation, коли погрожуєш (Х 125)."
+            },
+            {
+              "id": "tAwdy0Zaf8n427Eif",
+              "name": "Bloodlust",
+              "reference": "B125",
+              "local_notes": "Добиває, навіть коли не треба. Кидок самоконтролю, коли треба прийняти здачу, обійти вартового чи взяти полоненого. Провал — убиваєш, навіть якщо ворог здається чи вже лежить (Х 125).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -10
+            },
+            {
+              "id": "tzBp7TEhd9mrYTI06",
+              "name": "Greed",
+              "reference": "B137",
+              "local_notes": "Гроші вирішують усе. Кидок самоконтролю щоразу, коли на кону гроші: плата за чесну роботу, здобич, крадене чи просто принада. Провал — робиш усе, щоб їх отримати. Вороги можуть ловити тебе на цьому (Х 137).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -15
+            },
+            {
+              "id": "tacP2eq8IQ6QJU_n6",
+              "name": "Bad Temper",
+              "reference": "B124",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -10,
+              "local_notes": "Запальний. Кидок самоконтролю в будь-якій стресовій ситуації. Провал — зриваєшся: ображаєш, нападаєш чи інакше дієш проти того, хто тебе вивів (Х 124)."
+            },
+            {
+              "id": "tVtGI73CNpIjhkLw-",
+              "name": "Impulsiveness",
+              "reference": "B139",
+              "local_notes": "Спершу робить, потім думає. Кидок самоконтролю, коли розумніше почекати й подумати. Провал — дієш одразу (Х 139).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -10
+            },
+            {
+              "id": "t4RHHrVxcjtsBcSGU",
+              "name": "Compulsive Behaviour (майструвати)",
+              "reference": "B128",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -5,
+              "local_notes": "Не може не перебирати свій мушкет. Хоча б годину на день порпаєшся з механізмом. Побачив зламану чи цікаву річ, а час невідповідний, — кидок самоконтролю; провал — сідаєш розбирати. Понад добу без майстерні — поводишся як із Bad Temper (Х 128)."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "SJSc8aiExZdjXc-iN",
+      "name": "Канонір",
+      "local_notes": "Канонір",
+      "children": [
+        {
+          "id": "sOKg93xBbRhH7g6BD",
+          "name": "Зоряна зброя",
+          "reference": "B198",
+          "tags": [
+            "Combat",
+            "Ranged Combat",
+            "Weapon"
+          ],
+          "difficulty": "dx/e",
+          "defaults": [
+            {
+              "type": "dx",
+              "modifier": -4
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Вогнепальна зброя"
+              },
+              "modifier": -4
+            }
+          ],
+          "points": 8,
+          "local_notes": "Твій мушкет: рівень DX+2.",
+          "specialization": "Мушкет"
+        },
+        {
+          "id": "sjahSSsv2Yr4Okx9p",
+          "name": "Armoury",
+          "reference": "B178",
+          "tags": [
+            "Maintenance",
+            "Military",
+            "Repair"
+          ],
+          "specialization": "Missile Weapons",
+          "difficulty": "iq/a",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Engineer"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Missile Weapons"
+              },
+              "modifier": -4
+            }
+          ],
+          "tech_level": "",
+          "points": 2,
+          "local_notes": "Доглядати й лагодити свій мушкет."
+        },
+        {
+          "id": "s_iV1RZJ8LzTG8YtC",
+          "name": "Mechanic",
+          "reference": "B207",
+          "tags": [
+            "Maintenance",
+            "Repair"
+          ],
+          "specialization": "Вузли К'янто",
+          "difficulty": "iq/a",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Engineer"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Вузли К'янто"
+              },
+              "modifier": -4
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Machinist"
+              },
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Mechanic"
+              },
+              "modifier": -4
+            }
+          ],
+          "tech_level": "",
+          "points": 1,
+          "local_notes": "Вузол і камера мушкета: прочистити, налаштувати."
+        },
+        {
+          "id": "sgJIS39Z1a5t3Rvkj",
+          "name": "Ловля зоряного пилу",
+          "reference": "Дайко-Даверк",
+          "tags": [
+            "Дайко-Даверк"
+          ],
+          "difficulty": "per/a",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Prospecting"
+              },
+              "modifier": -2
+            },
+            {
+              "type": "per",
+              "modifier": -5
+            }
+          ],
+          "points": 1,
+          "local_notes": "Ловля зоряного пилу: ніч на вежі з сіткою-уловлювачем, кидок навички. Новий місяць +2, вища вежа +1…+3, без сітки −4. Успіх — пилу на 1d×10 совранів, запас 5+ — на унцію. Потрібні ще Climbing і Stealth: небо над вежами належить дому ДайВайхі, і ловити без ліцензії — браконьєрство. Провал на 5+ — варта дому, падіння чи зламана сітка."
+        },
+        {
+          "id": "skoUBtauNJeOJJNav",
+          "name": "Knife",
+          "reference": "B208",
+          "tags": [
+            "Combat",
+            "Melee Combat",
+            "Weapon"
+          ],
+          "difficulty": "dx/e",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Force Sword"
+              },
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Main-Gauche"
+              },
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Shortsword"
+              },
+              "modifier": -3
+            },
+            {
+              "type": "dx",
+              "modifier": -4
+            }
+          ],
+          "points": 1,
+          "local_notes": "Ніж, коли ворог уже поруч."
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    {
+      "id": "EATy9ViECkdGHvp_R",
+      "description": "Набір: Канонір",
+      "reference": "Дайко-Даверк",
+      "quantity": 1,
+      "local_notes": "Стартовий набір архетипу, близько 490 совранів.",
+      "children": [
+        {
+          "id": "eD65ji9-x6a5SNItO",
+          "description": "Зоряний пил (унція)",
+          "reference": "Дайко-Даверк",
+          "tech_level": "4",
+          "tags": [
+            "Зоряна зброя"
+          ],
+          "base_value": "200",
+          "base_weight": "0.0625 lb",
+          "quantity": 2,
+          "local_notes": "Один постріл базового мушкета. Легально — лише в дому ДайВайхі, що тримає вежі."
+        },
+        {
+          "id": "eRIeprZmV1TzNn6KX",
+          "description": "Шкіряна куртка",
+          "reference": "B283",
+          "tech_level": "1",
+          "tags": [
+            "Body Armor"
+          ],
+          "base_value": "50",
+          "base_weight": "4 lb",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "locations": [
+                "arm",
+                "torso",
+                "vitals"
+              ],
+              "amount": 1
+            }
+          ],
+          "quantity": 1
+        },
+        {
+          "id": "eVmYO_A8gAI-5cIOh",
+          "description": "Великий ніж",
+          "reference": "B272",
+          "tech_level": "0",
+          "tags": [
+            "Melee Weapon",
+            "Missile Weapon"
+          ],
+          "base_value": "40",
+          "base_weight": "1 lb",
+          "weapons": [
+            {
+              "id": "Wf8K7GCkhoUJYxVIM",
+              "sv": 1,
+              "damage": {
+                "type": "cut",
+                "st": "sw",
+                "base": "-2"
+              },
+              "strength": "6",
+              "usage": "Swung",
+              "reach": "C,1",
+              "parry": "-1",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Knife"
+                  }
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Force Sword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Main-Gauche"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Shortsword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Sword!"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "WsXwiFo0aFzl56pPr",
+              "sv": 1,
+              "damage": {
+                "type": "imp",
+                "st": "thr"
+              },
+              "strength": "6",
+              "usage": "Thrust",
+              "reach": "C",
+              "parry": "-1",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Knife"
+                  }
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Force Sword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Main-Gauche"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Shortsword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Sword!"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "WN5nrAbkUIJukmaV4",
+              "sv": 1,
+              "damage": {
+                "type": "imp",
+                "st": "thr"
+              },
+              "strength": "6",
+              "usage": "Thrown",
+              "range": "x0.8/x1.5",
+              "rate_of_fire": "1",
+              "shots": "T",
+              "bulk": "-2",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Thrown Weapon"
+                  },
+                  "specialization": {
+                    "compare": "is",
+                    "qualifier": "Knife"
+                  }
+                }
+              ]
+            }
+          ],
+          "quantity": 1
+        }
+      ]
+    }
+  ]
+}

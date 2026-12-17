@@ -1,0 +1,226 @@
+{
+  "file_type": "template",
+  "version": 5,
+  "id": "BdvJoWWmLp-YK-DoU",
+  "traits": [
+    {
+      "id": "T8oroXJRtC5zulsHs",
+      "name": "ДайНаор",
+      "local_notes": "Расовий шаблон, 19 очок. Фактично безсмертні: відроджуються з паростка у Священному гаю.",
+      "children": [
+        {
+          "id": "t-2GDDNyWyECqdfzy",
+          "name": "Fearlessness",
+          "reference": "B55,MA44",
+          "tags": [
+            "Advantage",
+            "Mental"
+          ],
+          "prereqs": {
+            "type": "prereq_list",
+            "all": true,
+            "prereqs": [
+              {
+                "type": "trait_prereq",
+                "has": false,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Fearfulness"
+                }
+              }
+            ]
+          },
+          "points_per_level": 2,
+          "features": [
+            {
+              "type": "attribute_bonus",
+              "attribute": "fright_check",
+              "amount": 1,
+              "per_level": true
+            }
+          ],
+          "can_level": true,
+          "levels": 2,
+          "local_notes": "Широка усмішка того, хто без страху дивиться в очі смерті: +2 проти страху й залякування."
+        },
+        {
+          "id": "tWAbBH_vfJupUaFs7",
+          "name": "Plant Empathy",
+          "reference": "B75,P48",
+          "tags": [
+            "Advantage",
+            "Mental"
+          ],
+          "modifiers": [
+            {
+              "id": "m_BLMgqR5Rn9JXfPM",
+              "name": "Remote",
+              "reference": "P48",
+              "cost_adj": "50%",
+              "disabled": true
+            },
+            {
+              "id": "mUFcOQiJMyRm0KSdm",
+              "name": "Specialized",
+              "reference": "P77",
+              "local_notes": "All terrestrial plants",
+              "cost_adj": "-40%",
+              "disabled": true
+            },
+            {
+              "id": "mxMi_-7nB3s6TkQSe",
+              "name": "Specialized",
+              "reference": "P77",
+              "local_notes": "All aquatic plants",
+              "cost_adj": "-40%",
+              "disabled": true
+            },
+            {
+              "id": "mW6DOBNmlXjtoJdp8",
+              "name": "Specialized",
+              "reference": "P77",
+              "local_notes": "@Large Subset: Herbs, Trees@",
+              "cost_adj": "-50%",
+              "disabled": true
+            },
+            {
+              "id": "mVnbqBIrXBYbC_ylp",
+              "name": "Specialized",
+              "reference": "P77",
+              "local_notes": "@Small Subset: Evergreens, Medicinals@",
+              "cost_adj": "-60%",
+              "disabled": true
+            }
+          ],
+          "base_points": 5,
+          "local_notes": "Наор — декада рослин: відчуває рослини, навички впливу діють на них."
+        },
+        {
+          "id": "tVz6Tw26g5L4aGBID",
+          "name": "Talent (Green Thumb)",
+          "reference": "B90,PU3:11",
+          "tags": [
+            "Advantage",
+            "Mental",
+            "Talent"
+          ],
+          "modifiers": [
+            {
+              "id": "m8RAY_IpVj5F2MA3q",
+              "name": "Alternate Benefit",
+              "local_notes": "Bonus to rolls to survive made by plants in your care.",
+              "disabled": true
+            }
+          ],
+          "points_per_level": 5,
+          "features": [
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Biology"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Farming"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Gardening"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Herb Lore"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "Naturalist"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "reaction_bonus",
+              "situation": "from gardeners and sentient plants",
+              "amount": 1,
+              "per_level": true
+            }
+          ],
+          "can_level": true,
+          "levels": 1,
+          "local_notes": "Вирощують сади: +1 до навичок рослинництва."
+        },
+        {
+          "id": "tj2qlX_HvuxJz-kPN",
+          "name": "Reawakened",
+          "reference": "B80",
+          "tags": [
+            "Advantage",
+            "Mental",
+            "Supernatural"
+          ],
+          "base_points": 10,
+          "local_notes": "Пам'ятає навички минулих життів: може знати те, чого його ніхто не вчив у цьому."
+        },
+        {
+          "id": "tfp-MzrAp4ZMx_EEA",
+          "name": "Flashbacks (Mild)",
+          "local_notes": "Розум страждає від смерті й відродження: у стресі (3d ≤ 6) — видіння посмертя й мук народження, 2d секунд, −2 до всього.",
+          "tags": [
+            "Disadvantage",
+            "Mental"
+          ],
+          "reference": "B136",
+          "base_points": -5
+        },
+        {
+          "id": "thu1xMHJjzK4laE_I",
+          "name": "Відродження",
+          "local_notes": "Після смерті відроджується з паростка у Священному гаю. За місяць доростає до п'ятирічної дитини з розумом того, хто прожив життя, і застрягає так на десятки років (лінза «Відроджений»). Доки цілий паросток — ДайНаор повернеться. У ваншоті смерть однаково виводить персонажа з гри.",
+          "tags": [
+            "Feature",
+            "Physical"
+          ],
+          "reference": "B261"
+        },
+        {
+          "id": "tYDHhN35VzpSwy0lh",
+          "name": "Візерунки-коріння, яскраві очі",
+          "local_notes": "Зеленкуватий візерунок коріння на грудях і спині; очі зелені, багряні чи жовті.",
+          "tags": [
+            "Feature",
+            "Physical"
+          ],
+          "reference": "B261"
+        }
+      ],
+      "ancestry": "Human",
+      "container_type": "ancestry"
+    }
+  ]
+}

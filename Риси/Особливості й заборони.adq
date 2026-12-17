@@ -1,0 +1,357 @@
+{
+  "file_type": "trait_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "tQX9_SouUqJMwBt7y",
+      "name": "Body of Swarm",
+      "reference": "TT2:12",
+      "tags": [
+        "Exotic",
+        "Feature",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Injury Tolerance"
+            },
+            "notes": {
+              "compare": "contains",
+              "qualifier": "Diffuse"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "tnyg4bsY2HraDsqSQ",
+      "name": "Carrier",
+      "reference": "TT2:12",
+      "tags": [
+        "Exotic",
+        "Feature",
+        "Physical",
+        "Supernatural"
+      ]
+    },
+    {
+      "id": "tQ26j5Ih6bXau2lUB",
+      "name": "Complexity-Limited IQ",
+      "reference": "TT2:12",
+      "tags": [
+        "Exotic",
+        "Mental",
+        "Taboo Trait"
+      ]
+    },
+    {
+      "id": "tqI2EDWh4ZQS5tuMo",
+      "name": "Early Maturation",
+      "reference": "TT2:12",
+      "tags": [
+        "Exotic",
+        "Feature",
+        "Physical",
+        "Supernatural"
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tIOWjvfNmN7ssr2U_",
+      "name": "Fuel Supply",
+      "reference": "TT2:12",
+      "tags": [
+        "Exotic",
+        "Feature",
+        "Physical"
+      ]
+    },
+    {
+      "id": "tdS9B0mnoy0sHLmSi",
+      "name": "Gracile",
+      "reference": "TT2:14",
+      "local_notes": "+5% average height per level",
+      "tags": [
+        "Exotic",
+        "Feature",
+        "Physical"
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tvRB5hCISel23bhKB",
+      "name": "Insensate",
+      "reference": "TT2:12",
+      "tags": [
+        "Exotic",
+        "Feature",
+        "Physical"
+      ]
+    },
+    {
+      "id": "tOmPgq9nALkdbiMcp",
+      "name": "Native Illumination @Level@",
+      "reference": "TT2:16",
+      "tags": [
+        "Exotic",
+        "Feature",
+        "Physical"
+      ]
+    },
+    {
+      "id": "tRpcty5VwBAVYhn-z",
+      "name": "Nonautonomous",
+      "reference": "TT2:12",
+      "tags": [
+        "Exotic",
+        "Feature",
+        "Mental"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Compartmentalized Mind"
+            },
+            "notes": {
+              "compare": "contains",
+              "qualifier": "Controls"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "t4vQIpMP2QBRsFaaT",
+      "name": "Not Pressurized",
+      "reference": "TT2:12",
+      "tags": [
+        "Exotic",
+        "Feature",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "prereq_list",
+            "all": false,
+            "prereqs": [
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Machine"
+                }
+              },
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Injury Tolerance"
+                },
+                "notes": {
+                  "compare": "contains",
+                  "qualifier": "Unliving"
+                }
+              }
+            ]
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Immunity to Metabolic Hazards"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "tuS8pRbSb6KZhL6XX",
+      "name": "Not Subject to Aging",
+      "reference": "TT2:12",
+      "tags": [
+        "Exotic",
+        "Feature",
+        "Physical"
+      ]
+    },
+    {
+      "id": "t9WU-hBeGkCIKAHhR",
+      "name": "Not Subject to Fatigue",
+      "reference": "TT2:12",
+      "tags": [
+        "Exotic",
+        "Feature",
+        "Physical"
+      ]
+    },
+    {
+      "id": "thnO2BnXnYLWhbAv5",
+      "name": "Potential Form (@Form@)",
+      "reference": "TT2:12",
+      "local_notes": "If new form is worth more points, treat as Heir.",
+      "tags": [
+        "Exotic",
+        "Feature",
+        "Physical",
+        "Supernatural"
+      ],
+      "points_per_level": 1,
+      "can_level": true
+    },
+    {
+      "id": "t1fH1MVtS9bgNPMQZ",
+      "name": "Radiation Hardened",
+      "reference": "TT2:12",
+      "tags": [
+        "Exotic",
+        "Feature",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "prereq_list",
+            "all": false,
+            "prereqs": [
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Machine"
+                }
+              },
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Injury Tolerance"
+                },
+                "notes": {
+                  "compare": "is",
+                  "qualifier": "Unliving"
+                }
+              }
+            ]
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Electrical"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "t5XMMHh6JXHaHci7S",
+      "name": "Robust",
+      "reference": "TT2:14",
+      "local_notes": "-5% average height per level",
+      "tags": [
+        "Exotic",
+        "Feature",
+        "Physical"
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tocWGUiJKwL9PZEUL",
+      "name": "Sterile",
+      "reference": "TT2:12",
+      "tags": [
+        "Feature",
+        "Physical"
+      ]
+    },
+    {
+      "id": "tMONbr9aXen7YlB-C",
+      "name": "Strongly Acid",
+      "reference": "TT2:19",
+      "tags": [
+        "Exotic",
+        "Feature",
+        "Physical"
+      ]
+    },
+    {
+      "id": "t2LwsSJwYLxliJvUl",
+      "name": "Strongly Alkaline",
+      "reference": "TT2:19",
+      "tags": [
+        "Exotic",
+        "Feature",
+        "Physical"
+      ]
+    },
+    {
+      "id": "tlz657xegou5CaPT8",
+      "name": "Taboo Trait (@Trait@)",
+      "reference": "B261",
+      "tags": [
+        "Exotic",
+        "Mental",
+        "Physical",
+        "Taboo Trait"
+      ]
+    },
+    {
+      "id": "t-s8wKzktPWc8fLJ4",
+      "name": "Taboo Trait (Fixed @Attribute or Skill@)",
+      "reference": "TT2:12",
+      "tags": [
+        "Exotic",
+        "Mental",
+        "Physical",
+        "Taboo Trait"
+      ]
+    },
+    {
+      "id": "tvbuUk_TXmrgQTLom",
+      "name": "Tail",
+      "reference": "TT2:12",
+      "tags": [
+        "Exotic",
+        "Feature",
+        "Physical"
+      ]
+    },
+    {
+      "id": "tZ_K3KRRQ7uhNCI-6",
+      "name": "Thermal Comfort Zone @Low@°F to @High@°F",
+      "reference": "TT2:17",
+      "tags": [
+        "Exotic",
+        "Feature",
+        "Physical"
+      ]
+    }
+  ]
+}

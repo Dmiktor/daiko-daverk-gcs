@@ -1,0 +1,1059 @@
+{
+  "file_type": "template",
+  "version": 5,
+  "id": "BnTdDA_HaCKikyaLJ",
+  "traits": [
+    {
+      "id": "TPqp_PyrPBgL0-BGl",
+      "name": "Звіролов",
+      "local_notes": "Архетип ролі «Погонич», 70 очок і вади на −20. Звірі в місті — дрібні духи Рьо, і їх скрізь повно. Звіролов не тягає за собою зграю: він бере звіра там, де стоїть, — щура, голуба, кота, бездомного пса.\n\nЯк граєш. Тобі не треба кликати своїх: свої всюди. Знайти звіра на місці — Animal Handling (звірі міста), хвилина-дві: щур, голуб, кіт — +2, бездомний пес — 0, щось рідкісне — −4. Звір робить одну просту справу: пролізти, принести, нагавкати, відволікти — і тікає. Звірі норовливі: у вогонь не підуть, туповаті — лише прості команди, зброї їм не даси. Animal Empathy — розумієш, чого звір боїться, Mimicry — кличеш його голосом. Бойового пса купують за совран: він єдиний, хто з тобою постійно. Пакт із «тупими» духами Рьо — на потім.\n\nФішка. Звірі всюди: Animal Empathy і Talent (Animal Friend) 2 — +2 до Animal Handling і Veterinary. І куплений бойовий пес у наборі.\n\nНабір: нижче, близько 520 совранів; решту докупи зі стартових грошей. У GCS ціни зі знаком $ — це совран.\n\nНа вільні очки: ще пси (за гроші), Per, Stealth, Survival; Ally (пес, якого вже не продаси) за очки.",
+      "children": [
+        {
+          "id": "tvLlc5JichPqVEtxM",
+          "name": "Increased Dexterity",
+          "reference": "B15",
+          "tags": [
+            "Advantage",
+            "Attribute",
+            "Physical"
+          ],
+          "modifiers": [
+            {
+              "id": "mNiCzJkfJKLqaQE61",
+              "name": "No Fine Manipulators",
+              "cost_adj": "-40%",
+              "disabled": true
+            }
+          ],
+          "points_per_level": 20,
+          "features": [
+            {
+              "type": "attribute_bonus",
+              "attribute": "dx",
+              "amount": 1,
+              "per_level": true
+            }
+          ],
+          "can_level": true,
+          "levels": 1,
+          "local_notes": "DX 11."
+        },
+        {
+          "id": "t3YmiSdnUPrAmtGRo",
+          "name": "Increased Perception",
+          "reference": "B16",
+          "tags": [
+            "Advantage",
+            "Attribute",
+            "Mental",
+            "Physical"
+          ],
+          "points_per_level": 5,
+          "features": [
+            {
+              "type": "attribute_bonus",
+              "attribute": "per",
+              "amount": 1,
+              "per_level": true
+            }
+          ],
+          "can_level": true,
+          "levels": 2,
+          "local_notes": "Per +2."
+        },
+        {
+          "id": "tw7QasiP2bMmMuE2K",
+          "name": "Animal Empathy",
+          "reference": "B40,P48",
+          "tags": [
+            "Advantage",
+            "Mental"
+          ],
+          "modifiers": [
+            {
+              "id": "mcPZKrfysZp8lcLXL",
+              "name": "Remote",
+              "reference": "P48",
+              "cost_adj": "50%",
+              "disabled": true
+            },
+            {
+              "id": "mtrW2ueJn8noU0RNY",
+              "name": "Specialized",
+              "reference": "B87",
+              "local_notes": "All aquatic animals",
+              "cost_adj": "-40%",
+              "disabled": true
+            },
+            {
+              "id": "mg75McKjSeDp_n3Iy",
+              "name": "Specialized",
+              "reference": "B87",
+              "local_notes": "All land animals",
+              "cost_adj": "-40%",
+              "disabled": true
+            },
+            {
+              "id": "mon6mVE62EIo_eVZz",
+              "name": "Specialized",
+              "reference": "B87",
+              "local_notes": "@One class: Mammals, Birds, etc.@",
+              "cost_adj": "-50%",
+              "disabled": true
+            },
+            {
+              "id": "mbVqED3lmGLdffTTd",
+              "name": "Specialized",
+              "reference": "B87",
+              "local_notes": "@One family: Felines, Parrots, etc.@",
+              "cost_adj": "-60%",
+              "disabled": true
+            },
+            {
+              "id": "mrBxWbT0SdDh1DsLl",
+              "name": "Specialized",
+              "reference": "B87",
+              "local_notes": "@One species: House Cats, Macaws, etc.@",
+              "cost_adj": "-80%",
+              "disabled": true
+            }
+          ],
+          "base_points": 5,
+          "local_notes": "Розуміє звірів (Х 40). Якщо ти ДайРьо, вона вже є від раси — візьми замість неї ще Animal Handling."
+        },
+        {
+          "id": "tDLgR3d9Sn8Gc40p3",
+          "name": "Talent (Animal Friend)",
+          "reference": "B90,PU3:6",
+          "tags": [
+            "Advantage",
+            "Mental",
+            "Talent"
+          ],
+          "modifiers": [
+            {
+              "id": "mkBv9YsLoJzMS0NDn",
+              "name": "Alternative Cost",
+              "cost_adj": "1",
+              "affects": "levels_only",
+              "disabled": true
+            }
+          ],
+          "points_per_level": 5,
+          "features": [
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "contains",
+                "qualifier": "animal handling"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "is",
+                "qualifier": "falconry"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "contains",
+                "qualifier": "packing"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "contains",
+                "qualifier": "riding"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "contains",
+                "qualifier": "teamster"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "skill_bonus",
+              "selection_type": "skills_with_name",
+              "name": {
+                "compare": "contains",
+                "qualifier": "veterinary"
+              },
+              "amount": 1,
+              "per_level": true
+            },
+            {
+              "type": "reaction_bonus",
+              "situation": "from ordinary animals",
+              "amount": 1,
+              "per_level": true
+            }
+          ],
+          "can_level": true,
+          "levels": 2,
+          "local_notes": "+2 до Animal Handling, Riding, Veterinary."
+        },
+        {
+          "id": "TyHNQBhkjFhnkOFLz",
+          "name": "Вади: вибери на −20 очок",
+          "local_notes": "Познач варіанти на суму рівно −20. Число самоконтролю (CR) 12: коли вада спрацьовує, кидаєш 3d; 12 чи менше — втримався (приблизно 3 рази з 4), більше — піддався (Х 120). Можна не кидати й піддатися одразу — це добрий відіграш. Як працює кожна вада — у її примітці.",
+          "template_picker": {
+            "type": "points",
+            "qualifier": {
+              "compare": "is",
+              "qualifier": -20
+            }
+          },
+          "children": [
+            {
+              "id": "t5m9UdqGn2Se_hSSe",
+              "name": "Code of Honor (Professional)",
+              "reference": "B127",
+              "local_notes": "Кодекс підрядника: не здає замовника, тримає слово за контрактом, не бере двох замовлень одне проти одного. Без кидка: ти просто так чиниш, навіть ризикуючи собою. Порушиш — у місті підуть чутки, а ГМ має право вважати це поганим відіграшем (Х 127).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "base_points": -5
+            },
+            {
+              "id": "trrBcyzIcu-0a18Ey",
+              "name": "Sense of Duty",
+              "reference": "B153",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "modifiers": [
+                {
+                  "id": "mLHJr5fhe5jbQEHep",
+                  "name": "Friends and Companions",
+                  "reference": "B153",
+                  "cost_adj": "-5"
+                },
+                {
+                  "id": "mg9nV5X0AQTfEIfK9",
+                  "name": "@Small Group@",
+                  "reference": "B153",
+                  "cost_adj": "-5",
+                  "disabled": true
+                },
+                {
+                  "id": "mijOcqye457sBjF4C",
+                  "name": "@Individual@",
+                  "reference": "B153",
+                  "cost_adj": "-2",
+                  "disabled": true
+                },
+                {
+                  "id": "mZ5r4zEMfqeC5GNib",
+                  "name": "@Large Group@",
+                  "reference": "B153",
+                  "cost_adj": "-10",
+                  "disabled": true
+                },
+                {
+                  "id": "mxGlyLhanUQu0ps-Q",
+                  "name": "@Entire Race@",
+                  "reference": "B153",
+                  "cost_adj": "-15",
+                  "disabled": true
+                },
+                {
+                  "id": "mjcOe8p1t7amcz6qn",
+                  "name": "Every Living Being",
+                  "reference": "B153",
+                  "cost_adj": "-20",
+                  "disabled": true
+                }
+              ],
+              "local_notes": "Своя команда: не кине своїх на справі. Без кидка: ти не зрадиш своїх, не кинеш їх у біді й не даси їм страждати, якщо можеш допомогти (Х 153)."
+            },
+            {
+              "id": "tsagh7dXQ30V4fLaz",
+              "name": "Overconfidence",
+              "reference": "B148",
+              "local_notes": "Певен, що впорається з чим завгодно. Кидок самоконтролю, коли ГМ вважає, що ти обережничаєш не за характером. Провал — дієш так, ніби впораєшся. Молоді й наївні реагують на тебе +2, досвідчені — −2 (Х 148).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -5,
+              "features": [
+                {
+                  "type": "reaction_bonus",
+                  "situation": "from young or naive individuals who believe you are as good as you say you are",
+                  "amount": 2
+                },
+                {
+                  "type": "reaction_bonus",
+                  "situation": "from experienced NPCs",
+                  "amount": -2
+                }
+              ]
+            },
+            {
+              "id": "t58tHpVPoACbOyLfI",
+              "name": "Enemy (@Хто@)",
+              "local_notes": "Дім чи банда, яким ти зірвав справу. Пам'ятають. Перед кожною сесією ГМ кидає 3d: на 6 чи менше ворог з'являється й заважає (Х 135). Ціна: середня група (−20), з'являється на 6 чи менше (×½) = −10.",
+              "tags": [
+                "Disadvantage",
+                "Social"
+              ],
+              "reference": "B135",
+              "base_points": -10
+            },
+            {
+              "id": "tM6Oa96ol3sO6MJ5C",
+              "name": "Secret (@Таємниця@) — Serious Embarrassment",
+              "local_notes": "Ганебна таємниця: дізнаються — сміятимуться й перестануть наймати. Перед кожною сесією ГМ кидає 3d: на 6 чи менше таємниця загрожує вийти назовні — шантаж, свідок, доказ; у тебе є шанс її зам'яти. Якщо таємниця розкрилася, вона перетворюється на інші вади вдвічі дорожчі: ворога, лиху славу, тавро (Х 152).",
+              "tags": [
+                "Disadvantage",
+                "Social"
+              ],
+              "reference": "B152",
+              "base_points": -5
+            },
+            {
+              "id": "tZf3LhEZKDz9M8S0f",
+              "name": "Secret (@Таємниця@) — Utter Rejection",
+              "local_notes": "Таємниця, через яку від тебе відвернуться всі: працював на Наглядачів, здав своїх, порушив угоду дому. Перед кожною сесією ГМ кидає 3d: на 6 чи менше таємниця загрожує вийти назовні — шантаж, свідок, доказ; у тебе є шанс її зам'яти. Якщо таємниця розкрилася, вона перетворюється на інші вади вдвічі дорожчі: ворога, лиху славу, тавро (Х 152).",
+              "tags": [
+                "Disadvantage",
+                "Social"
+              ],
+              "reference": "B152",
+              "base_points": -10
+            },
+            {
+              "id": "tyCdSFkS4Jqg-fIhu",
+              "name": "Loner",
+              "reference": "B142",
+              "local_notes": "Працює сам, у команді важко. Кидок самоконтролю, коли хтось стирчить поруч чи зазирає через плече. Провал — зриваєшся на ньому, як при Bad Temper (Х 142).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr_adj": "reaction_penalty",
+              "cr": 12,
+              "base_points": -5
+            },
+            {
+              "id": "tqV5qxQcD3QmLj7M-",
+              "name": "Bad Temper",
+              "reference": "B124",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -10,
+              "local_notes": "Запальний. Кидок самоконтролю в будь-якій стресовій ситуації. Провал — зриваєшся: ображаєш, нападаєш чи інакше дієш проти того, хто тебе вивів (Х 124)."
+            },
+            {
+              "id": "tw56_wXcqm02fDbKa",
+              "name": "Stubbornness",
+              "reference": "B157",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "base_points": -5,
+              "features": [
+                {
+                  "type": "reaction_bonus",
+                  "situation": "from others",
+                  "amount": -1
+                }
+              ],
+              "local_notes": "Не поступається в суперечці. Без кидка: завжди хочеш по-своєму, друзям доводиться вмовляти тебе навіть на розумні плани. Довколишні реагують −1 (Х 157)."
+            },
+            {
+              "id": "taKnYa1rlODVEhNuT",
+              "name": "Impulsiveness",
+              "reference": "B139",
+              "local_notes": "Спершу робить, потім думає. Кидок самоконтролю, коли розумніше почекати й подумати. Провал — дієш одразу (Х 139).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -10
+            },
+            {
+              "id": "t5sNvBMDVZ8i_LSWt",
+              "name": "Curious",
+              "reference": "B129",
+              "local_notes": "Пхає носа, куди не просять. Кидок самоконтролю, коли бачиш цікаву річ чи ситуацію. Провал — лізеш розбиратися, навіть якщо це небезпечно (Х 129).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -5
+            },
+            {
+              "id": "t4Hx_bz5igh0CJB_O",
+              "name": "Charitable",
+              "reference": "B125",
+              "local_notes": "Не може пройти повз пораненого звіра. Кидок самоконтролю, коли бачиш, що комусь потрібна допомога. Провал — допомагаєш, навіть якщо це небезпечно чи невигідно (Х 125).",
+              "tags": [
+                "Disadvantage",
+                "Mental"
+              ],
+              "cr": 12,
+              "base_points": -15
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "SWVmSTm5AHqN8NFMB",
+      "name": "Звіролов",
+      "local_notes": "Звіролов",
+      "children": [
+        {
+          "id": "siYaZ2dIZPkbBg_Yv",
+          "name": "Animal Handling",
+          "reference": "B175",
+          "tags": [
+            "Animal"
+          ],
+          "specialization": "Звірі міста",
+          "difficulty": "iq/a",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -5
+            }
+          ],
+          "points": 8,
+          "local_notes": "Звірі міста: приманити, навчити, послати (Х 175)."
+        },
+        {
+          "id": "s6IkujVuLRPwKphON",
+          "name": "Tracking",
+          "reference": "B226",
+          "tags": [
+            "Exploration",
+            "Outdoor"
+          ],
+          "difficulty": "per/a",
+          "defaults": [
+            {
+              "type": "per",
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Naturalist"
+              },
+              "modifier": -5
+            }
+          ],
+          "points": 4,
+          "local_notes": "Іти слідом."
+        },
+        {
+          "id": "sqPNFr9jY7QavMn0k",
+          "name": "Mimicry",
+          "reference": "B210",
+          "tags": [
+            "Animal",
+            "Arts",
+            "Entertainment",
+            "Exploration",
+            "Outdoor"
+          ],
+          "specialization": "Animal Sounds",
+          "difficulty": "iq/h",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -6
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Naturalist"
+              },
+              "modifier": -6
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Mimicry"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Bird Calls"
+              },
+              "modifier": -6
+            }
+          ],
+          "points": 4,
+          "local_notes": "Кликати звіра його голосом."
+        },
+        {
+          "id": "sqayE7Y5iL7ZrcqPf",
+          "name": "Naturalist",
+          "reference": "B211",
+          "tags": [
+            "Animal",
+            "Exploration",
+            "Natural Science",
+            "Outdoor",
+            "Plant"
+          ],
+          "specialization": "Earthlike",
+          "difficulty": "iq/h",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -6
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Biology"
+              },
+              "modifier": -3
+            }
+          ],
+          "points": 2,
+          "local_notes": "Які звірі де живуть і чого бояться."
+        },
+        {
+          "id": "sh9gYRBUgMUXVJTyl",
+          "name": "Whip",
+          "reference": "B209",
+          "tags": [
+            "Combat",
+            "Melee Combat",
+            "Weapon"
+          ],
+          "difficulty": "dx/a",
+          "defaults": [
+            {
+              "type": "dx",
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Force Whip"
+              },
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Kusari"
+              },
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Monowire Whip"
+              },
+              "modifier": -3
+            }
+          ],
+          "points": 2,
+          "local_notes": "Батіг."
+        },
+        {
+          "id": "swpgxOV-nklAGdX1E",
+          "name": "Veterinary",
+          "reference": "B228",
+          "tags": [
+            "Animal",
+            "Medical"
+          ],
+          "difficulty": "iq/h",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Animal Handling"
+              },
+              "modifier": -6
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Physician"
+              },
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Surgery"
+              },
+              "modifier": -5
+            }
+          ],
+          "tech_level": "",
+          "points": 2,
+          "local_notes": "Лікувати звірів."
+        },
+        {
+          "id": "sXUDhxA5tC10k6lK1",
+          "name": "Stealth",
+          "reference": "B222",
+          "tags": [
+            "Criminal",
+            "Police",
+            "Spy",
+            "Street"
+          ],
+          "difficulty": "dx/a",
+          "encumbrance_penalty_multiplier": 1,
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -5
+            },
+            {
+              "type": "dx",
+              "modifier": -5
+            }
+          ],
+          "points": 2,
+          "local_notes": "Підкрастися до звіра й до вартового."
+        },
+        {
+          "id": "srmFhog2yBOFRCc3e",
+          "name": "Survival",
+          "reference": "B223",
+          "tags": [
+            "Exploration",
+            "Outdoor"
+          ],
+          "specialization": "Околиці міста",
+          "difficulty": "per/a",
+          "defaults": [
+            {
+              "type": "per",
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Naturalist"
+              },
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Survival"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Arctic"
+              },
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Survival"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Desert"
+              },
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Survival"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Island/Beach"
+              },
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Survival"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Jungle"
+              },
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Survival"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Mountain"
+              },
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Survival"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Plains"
+              },
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Survival"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Swamplands"
+              },
+              "modifier": -3
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Survival"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Woodlands"
+              },
+              "modifier": -3
+            }
+          ],
+          "points": 1,
+          "local_notes": "Околиці міста."
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    {
+      "id": "Epik0W1TLmlpeehhT",
+      "description": "Набір: Звіролов",
+      "reference": "Дайко-Даверк",
+      "quantity": 1,
+      "local_notes": "Стартовий набір архетипу, близько 520 совранів.",
+      "children": [
+        {
+          "id": "eH9J4vnXh0ez95NRF",
+          "description": "Бойовий пес (навчений)",
+          "reference": "Дайко-Даверк",
+          "tech_level": "4",
+          "tags": [
+            "Звірі"
+          ],
+          "base_value": "400",
+          "base_weight": "",
+          "quantity": 1,
+          "local_notes": "Великий сторожовий пес: ST 9, DX 11, IQ 4, HT 12, Per 12, Move 10; укус, нюх, Brawling-13, Tracking-13 (К 458). Купують за совран: навчений пес — щонайменше 200 (К 457)."
+        },
+        {
+          "id": "ey0R4S-TD2C1AnR97",
+          "description": "Батіг",
+          "reference": "B274",
+          "tech_level": "1",
+          "tags": [
+            "Melee Weapon"
+          ],
+          "base_value": "40",
+          "base_weight": "4 lb",
+          "weapons": [
+            {
+              "id": "WI_AWv87l_VLP9JPI",
+              "sv": 1,
+              "damage": {
+                "type": "cr",
+                "st": "sw",
+                "base": "-2",
+                "armor_divisor": 0.5
+              },
+              "strength": "7",
+              "reach": "1-2*",
+              "parry": "-2U",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -5
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Whip"
+                  }
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Kusari"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Monowire Whip"
+                  },
+                  "modifier": -3
+                }
+              ]
+            }
+          ],
+          "quantity": 1
+        },
+        {
+          "id": "eMPIATqcOZGoKtvXg",
+          "description": "Шкіряні рукавички",
+          "reference": "B284",
+          "tech_level": "1",
+          "tags": [
+            "Gloves"
+          ],
+          "base_value": "30",
+          "features": [
+            {
+              "type": "dr_bonus",
+              "locations": [
+                "hand"
+              ],
+              "amount": 2
+            }
+          ],
+          "quantity": 1
+        },
+        {
+          "id": "eEIFSuoCwtE9JLQhc",
+          "description": "Великий ніж",
+          "reference": "B272",
+          "tech_level": "0",
+          "tags": [
+            "Melee Weapon",
+            "Missile Weapon"
+          ],
+          "base_value": "40",
+          "base_weight": "1 lb",
+          "weapons": [
+            {
+              "id": "WUvrWZ7ZGxbPmoWKj",
+              "sv": 1,
+              "damage": {
+                "type": "cut",
+                "st": "sw",
+                "base": "-2"
+              },
+              "strength": "6",
+              "usage": "Swung",
+              "reach": "C,1",
+              "parry": "-1",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Knife"
+                  }
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Force Sword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Main-Gauche"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Shortsword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Sword!"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "W1ojOsy-H4JZNEA1U",
+              "sv": 1,
+              "damage": {
+                "type": "imp",
+                "st": "thr"
+              },
+              "strength": "6",
+              "usage": "Thrust",
+              "reach": "C",
+              "parry": "-1",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Knife"
+                  }
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Force Sword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Main-Gauche"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Shortsword"
+                  },
+                  "modifier": -3
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Sword!"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "WmK7dRJEMOHdRupfy",
+              "sv": 1,
+              "damage": {
+                "type": "imp",
+                "st": "thr"
+              },
+              "strength": "6",
+              "usage": "Thrown",
+              "range": "x0.8/x1.5",
+              "rate_of_fire": "1",
+              "shots": "T",
+              "bulk": "-2",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Thrown Weapon"
+                  },
+                  "specialization": {
+                    "compare": "is",
+                    "qualifier": "Knife"
+                  }
+                }
+              ]
+            }
+          ],
+          "quantity": 1
+        },
+        {
+          "id": "ee8OHnp4xpacJ-gZF",
+          "description": "Торба з приманкою",
+          "reference": "Дайко-Даверк",
+          "tech_level": "4",
+          "tags": [
+            "Дайко-Даверк"
+          ],
+          "base_value": "10",
+          "base_weight": "2 lb",
+          "quantity": 1,
+          "local_notes": "Зерно, сало, сушена риба."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,511 @@
+{
+  "file_type": "equipment_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "eUEtslT2Z0lvEjGWF",
+      "description": "Backpack Alchemy Lab",
+      "reference": "DFA114",
+      "local_notes": "Basic equipment to identify potions and magic items with Alchemy skill; -2 to brew",
+      "tags": [
+        "Esoteric Supplies",
+        "Special Orders"
+      ],
+      "base_value": "1000",
+      "base_weight": "10 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e0VAcvTk50243QGrO",
+      "description": "Burning Glass",
+      "reference": "DFA114",
+      "local_notes": "Sets fires with sunlight",
+      "tags": [
+        "Optics",
+        "Special Orders"
+      ],
+      "base_value": "40",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eInrIAxrtafevppIR",
+      "description": "Delver’s Periscope",
+      "reference": "DFA114",
+      "local_notes": "Those being observed roll Vision at -6 to notice the end poking out",
+      "tags": [
+        "Optics",
+        "Special Orders"
+      ],
+      "base_value": "50",
+      "base_weight": "4 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eCHfXq7bpziOyMFPk",
+      "description": "Faerie Ink",
+      "reference": "DFA114",
+      "local_notes": "Invisible until exposed to Faerie Ink Developer",
+      "tags": [
+        "Scholarly Gear",
+        "Special Orders"
+      ],
+      "base_value": "75",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ecgU2O1SM2PrlsNcy",
+      "description": "Faerie Ink Developer",
+      "reference": "DFA114",
+      "local_notes": "Reveals Faerie Ink writing",
+      "tags": [
+        "Scholarly Gear",
+        "Special Orders"
+      ],
+      "base_value": "75",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eq3psUF_0hYnQCT_o",
+      "description": "Hand Mirror",
+      "reference": "DFA114",
+      "tags": [
+        "Optics",
+        "Special Orders"
+      ],
+      "base_value": "15",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eOBsVrfFhYGxmk8zo",
+      "description": "Healer’s Kit",
+      "reference": "DFA114",
+      "local_notes": "Basic equipment for Esoteric Medicine (@Specialty@)",
+      "tags": [
+        "Esoteric Supplies",
+        "Special Orders"
+      ],
+      "base_value": "200",
+      "base_weight": "10 lb",
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "First Aid"
+          },
+          "amount": 1
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "eCSuxCylUUeZKGLhM",
+      "description": "Holy Symbol",
+      "reference": "DFA114",
+      "local_notes": "@Deity@",
+      "tags": [
+        "Esoteric Supplies",
+        "Special Orders"
+      ],
+      "base_value": "50",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eg1i76kMYbcZ8yPPr",
+      "description": "Holy Symbol, Blessed",
+      "reference": "DFA114",
+      "local_notes": "@Deity@",
+      "tags": [
+        "Esoteric Supplies",
+        "Special Orders"
+      ],
+      "base_value": "250",
+      "base_weight": "1 lb",
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to Exorcism, Turning, and other tests of faith",
+          "amount": 1
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "eed1KuRUo8mssr-5n",
+      "description": "Holy Symbol, High",
+      "reference": "DFA114",
+      "local_notes": "@Deity@",
+      "tags": [
+        "Esoteric Supplies",
+        "Special Orders"
+      ],
+      "base_value": "1000",
+      "base_weight": "1 lb",
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to Exorcism, Turning, and other tests of faith",
+          "amount": 2
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "eQFE84ch25Y55fFrf",
+      "description": "Holy Water",
+      "reference": "DFA114",
+      "tags": [
+        "Esoteric Supplies",
+        "Grenade",
+        "Special Orders"
+      ],
+      "base_value": "15",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "epLEy2RlZ4Y2rLo5U",
+      "description": "Manual",
+      "reference": "DFA114",
+      "local_notes": "Allows default rolls for one IQ-based \"information\" skill that normally has no default",
+      "tags": [
+        "Scholarly Gear",
+        "Special Orders"
+      ],
+      "base_value": "100",
+      "base_weight": "6 lb",
+      "modifiers": [
+        {
+          "id": "Fu8cOabzhSckLwR2v",
+          "name": "Pick one:",
+          "children": [
+            {
+              "id": "fik9Fx3sDnzTx36ew",
+              "name": "Alchemy",
+              "local_notes": "IQ-7",
+              "disabled": true
+            },
+            {
+              "id": "fq9quad_RzgNRhdwS",
+              "name": "Herb Lore",
+              "local_notes": "IQ-7",
+              "disabled": true
+            },
+            {
+              "id": "frMxlS-sOd8yUSncT",
+              "name": "Hidden Lore (Demons)",
+              "local_notes": "IQ-5",
+              "disabled": true
+            },
+            {
+              "id": "fJGWwKR_v83nxaK4f",
+              "name": "Hidden Lore (Divine Servitors)",
+              "local_notes": "IQ-5",
+              "disabled": true
+            },
+            {
+              "id": "flTMtX1z8bUv8TrdI",
+              "name": "Hidden Lore (Elder Things)",
+              "local_notes": "IQ-5",
+              "disabled": true
+            },
+            {
+              "id": "fiTO0r3H06eVexA9X",
+              "name": "Hidden Lore (Elementals)",
+              "local_notes": "IQ-5",
+              "disabled": true
+            },
+            {
+              "id": "fbiAN_dQzu66phKkA",
+              "name": "Hidden Lore (Faeries)",
+              "local_notes": "IQ-5",
+              "disabled": true
+            },
+            {
+              "id": "fjnVqstO1kBeGf1tG",
+              "name": "Hidden Lore (Lost Civilizations)",
+              "local_notes": "IQ-5",
+              "disabled": true
+            },
+            {
+              "id": "ffMQATbLPDA8ACcMN",
+              "name": "Hidden Lore (Magic Items)",
+              "local_notes": "IQ-5",
+              "disabled": true
+            },
+            {
+              "id": "fgdeIYN75VzwdF5Ak",
+              "name": "Hidden Lore (Magical Writings)",
+              "local_notes": "IQ-5",
+              "disabled": true
+            },
+            {
+              "id": "fZzu5hCga5UT7-y6s",
+              "name": "Hidden Lore (Nature Spirits)",
+              "local_notes": "IQ-5",
+              "disabled": true
+            },
+            {
+              "id": "faRehGiN-oIqZP62p",
+              "name": "Hidden Lore (Spirits)",
+              "local_notes": "IQ-5",
+              "disabled": true
+            },
+            {
+              "id": "fOw-Pc-hwD5h-2NG9",
+              "name": "Hidden Lore (Undead)",
+              "local_notes": "IQ-5",
+              "disabled": true
+            },
+            {
+              "id": "fCZ89b6SwVUUGtiVE",
+              "name": "Hidden Lore (@Subject@)",
+              "local_notes": "IQ-5",
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "eLJnN-wqFllFrOosY",
+      "description": "Map",
+      "reference": "DFA114",
+      "local_notes": "Rugged, foldable, and reliable map of @Name of explored dungeon, city, or wilderness@",
+      "tags": [
+        "Scholarly Gear",
+        "Special Orders"
+      ],
+      "base_value": "100",
+      "base_weight": "0.1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eWLLGbRxLnvQq4HkK",
+      "description": "Mapping Kit",
+      "reference": "DFA114",
+      "tags": [
+        "Scholarly Gear",
+        "Special Orders"
+      ],
+      "base_value": "50",
+      "base_weight": "2 lb",
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to Cartography rolls to make maps",
+          "amount": 1
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "eYCgBoe4SXnZsNWXj",
+      "description": "Reflector",
+      "reference": "DFA114",
+      "local_notes": "Allows unpenalized reading, lockpicking, trap removal, etc. when darkness penalty is no worse than -3",
+      "tags": [
+        "Optics",
+        "Special Orders"
+      ],
+      "base_value": "75",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e0Kb6t2ag0xy19Ejp",
+      "description": "Self-Righting Hourglass",
+      "reference": "DFA114",
+      "local_notes": "Measures one hour with marks for minutes; Weights and floats keep it upright in water jar",
+      "tags": [
+        "Scholarly Gear",
+        "Special Orders"
+      ],
+      "base_value": "160",
+      "base_weight": "4 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eGCmdkJqf38YCuG-B",
+      "description": "Tall Mirror",
+      "reference": "DFA114",
+      "tags": [
+        "Optics",
+        "Special Orders"
+      ],
+      "base_value": "125",
+      "base_weight": "10 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e9HSdotRypqj6t73e",
+      "description": "Telescope",
+      "reference": "DFA114",
+      "local_notes": "Ignore -1 in range penalties to Vision rolls to locate a distant target, or -2 in range penalties if observing an already-located target",
+      "tags": [
+        "Optics",
+        "Special Orders"
+      ],
+      "base_value": "500",
+      "base_weight": "6 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eTX9iBg6UT-5AnhUS",
+      "description": "Tinted Goggles",
+      "reference": "DFA114",
+      "local_notes": "Break if penetrated",
+      "tags": [
+        "Optics",
+        "Special Orders"
+      ],
+      "base_value": "150",
+      "base_weight": "0.5 lb",
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to resist dazzling or blindness from flashes or glare",
+          "amount": 5
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "eye"
+          ],
+          "amount": 1
+        },
+        {
+          "type": "attribute_bonus",
+          "attribute": "vision",
+          "amount": -5
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "ej4jrWh5iGimi43vF",
+      "description": "Tome",
+      "reference": "DFA114",
+      "local_notes": "Allows default rolls for one IQ-based \"information\" skill that normally has no default; Gives those that know the skill +1 to use it to identify items and do research",
+      "tags": [
+        "Scholarly Gear",
+        "Special Orders"
+      ],
+      "base_value": "500",
+      "base_weight": "12 lb",
+      "modifiers": [
+        {
+          "id": "FlYOF2AaURp6KzPOm",
+          "name": "Pick one:",
+          "children": [
+            {
+              "id": "fZlddlmpw3FkCNbbn",
+              "name": "Alchemy",
+              "local_notes": "IQ-7",
+              "disabled": true
+            },
+            {
+              "id": "fvKL3KFzK_z5luJwO",
+              "name": "Herb Lore",
+              "local_notes": "IQ-7",
+              "disabled": true
+            },
+            {
+              "id": "f6qebgIW4Z1uKY5a4",
+              "name": "Hidden Lore (Demons)",
+              "local_notes": "IQ-5",
+              "disabled": true
+            },
+            {
+              "id": "fuyrTctPoWjpBpDFK",
+              "name": "Hidden Lore (Divine Servitors)",
+              "local_notes": "IQ-5",
+              "disabled": true
+            },
+            {
+              "id": "f1eMaWzLZYw610zxp",
+              "name": "Hidden Lore (Elder Things)",
+              "local_notes": "IQ-5",
+              "disabled": true
+            },
+            {
+              "id": "f1A5smT70L9qbTjvm",
+              "name": "Hidden Lore (Elementals)",
+              "local_notes": "IQ-5",
+              "disabled": true
+            },
+            {
+              "id": "fWGCKAYQcjqlOMfcd",
+              "name": "Hidden Lore (Faeries)",
+              "local_notes": "IQ-5",
+              "disabled": true
+            },
+            {
+              "id": "fmasnyrWgabrqCLWH",
+              "name": "Hidden Lore (Lost Civilizations)",
+              "local_notes": "IQ-5",
+              "disabled": true
+            },
+            {
+              "id": "fDtnY5zvJeKhry3L7",
+              "name": "Hidden Lore (Magic Items)",
+              "local_notes": "IQ-5",
+              "disabled": true
+            },
+            {
+              "id": "fLqhj5yElrL-7-JKJ",
+              "name": "Hidden Lore (Magical Writings)",
+              "local_notes": "IQ-5",
+              "disabled": true
+            },
+            {
+              "id": "fvb24mGzuRWMlY6nJ",
+              "name": "Hidden Lore (Nature Spirits)",
+              "local_notes": "IQ-5",
+              "disabled": true
+            },
+            {
+              "id": "fx8d6LoVTGFCVeWJb",
+              "name": "Hidden Lore (Spirits)",
+              "local_notes": "IQ-5",
+              "disabled": true
+            },
+            {
+              "id": "fQwUzdKOqs_DzM4eK",
+              "name": "Hidden Lore (Undead)",
+              "local_notes": "IQ-5",
+              "disabled": true
+            },
+            {
+              "id": "fAjhMv-rBRRAeq0BF",
+              "name": "Hidden Lore (@Subject@)",
+              "local_notes": "IQ-5",
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "eBwlgaB3WsjRRKcZl",
+      "description": "Wax Tablet",
+      "reference": "DFA114",
+      "local_notes": "Erasable, reusable, waterproof writing surface",
+      "tags": [
+        "Communications and Information Gear",
+        "Special Orders"
+      ],
+      "base_value": "10",
+      "base_weight": "2 lb",
+      "quantity": 1
+    }
+  ]
+}

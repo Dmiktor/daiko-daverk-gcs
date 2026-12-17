@@ -1,0 +1,256 @@
+{
+  "file_type": "template",
+  "version": 5,
+  "id": "BrwpZSntbb13YMNx0",
+  "skills": [
+    {
+      "id": "SaLLcz3JiXdRslWQk",
+      "name": "Знавець",
+      "local_notes": "Роль «Знавець», 20 очок: з'ясовує, що відбувається, хто за цим стоїть і де в нього слабке місце.\n\nРоль — це ремесло, за яке тобі платять. Хто ти такий — каже архетип (папка «Архетипи/Знавець», 70 очок і вади на −20): фішка, вибір, вади, стартовий набір. Звідки ти — походження (папка «Походження», 10 очок).\n\nНа справі. Правду в Дайко-Даверку не розповідають — її видирають: з архіву дому, з язика рикші, з духа, що стояв поруч, із чужого сну. Кожна справа — п'ять питань: хто, що, де, коли, чому. Слід дає +1 до одного з них (критичний успіх — +2), і щойно маєш хоч один слід, ГМ кидає здогадку. Запас 0–2 — туман, 3–4 — конкретно, 5+ — ім'я, місце, дата. Research — архіви (година на кидок), Search — місце справи, Criminology — докази й почерк, Intelligence Analysis — скласти шматки в «коли» і «чому», Occultism — що освічені знають про духів і декади. Той самий свідок удруге — −4, той самий архів — −2. Де в тебе найкращі сліди — каже архетип. Повні правила — «Як Знавець видирає правду» (Monster Hunters 2, с. 5–11).",
+      "children": [
+        {
+          "id": "sFVDt0yRazmtgrfoA",
+          "name": "Research",
+          "reference": "B217",
+          "tags": [
+            "Scholarly",
+            "Spy"
+          ],
+          "difficulty": "iq/a",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Writing"
+              },
+              "modifier": -3
+            }
+          ],
+          "prereqs": {
+            "type": "prereq_list",
+            "all": true,
+            "prereqs": [
+              {
+                "type": "prereq_list",
+                "all": true,
+                "when_tl": {
+                  "compare": "at_least",
+                  "qualifier": 8
+                },
+                "prereqs": [
+                  {
+                    "type": "skill_prereq",
+                    "has": true,
+                    "name": {
+                      "compare": "is",
+                      "qualifier": "Computer Operation"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "prereq_list",
+                "all": false,
+                "when_tl": {
+                  "compare": "at_most",
+                  "qualifier": 4
+                },
+                "prereqs": [
+                  {
+                    "type": "trait_prereq",
+                    "has": true,
+                    "name": {
+                      "compare": "starts_with",
+                      "qualifier": "Language"
+                    },
+                    "notes": {
+                      "compare": "contains",
+                      "qualifier": "Written (Native"
+                    }
+                  },
+                  {
+                    "type": "trait_prereq",
+                    "has": true,
+                    "name": {
+                      "compare": "starts_with",
+                      "qualifier": "Language"
+                    },
+                    "notes": {
+                      "compare": "contains",
+                      "qualifier": "Written (Accented)"
+                    }
+                  },
+                  {
+                    "type": "trait_prereq",
+                    "has": true,
+                    "name": {
+                      "compare": "starts_with",
+                      "qualifier": "Language"
+                    },
+                    "notes": {
+                      "compare": "contains",
+                      "qualifier": "Written (Broken)"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "tech_level": "",
+          "points": 4,
+          "local_notes": "Знайти потрібне в архівах і бібліотеках: година на кидок (Х 217)."
+        },
+        {
+          "id": "s_5gRUcH-NItKXeus",
+          "name": "Search",
+          "reference": "B219",
+          "tags": [
+            "Police",
+            "Spy"
+          ],
+          "difficulty": "per/a",
+          "defaults": [
+            {
+              "type": "per",
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Criminology"
+              },
+              "modifier": -5
+            }
+          ],
+          "points": 4,
+          "local_notes": "Обшукати людину, кімнату, тайник."
+        },
+        {
+          "id": "sm020Ag34uTyB009C",
+          "name": "Criminology",
+          "reference": "B186",
+          "tags": [
+            "Humanities",
+            "Police",
+            "Social Sciences"
+          ],
+          "difficulty": "iq/a",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Psychology"
+              },
+              "modifier": -4
+            }
+          ],
+          "tech_level": "",
+          "points": 4,
+          "local_notes": "Докази, почерк злочинця, хто міг це зробити."
+        },
+        {
+          "id": "sCfn-j8Ur0C9htCeJ",
+          "name": "Intelligence Analysis",
+          "reference": "B201",
+          "tags": [
+            "Military",
+            "Police",
+            "Spy"
+          ],
+          "difficulty": "iq/h",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Intelligence Analysis"
+              },
+              "modifier": -2
+            },
+            {
+              "type": "iq",
+              "modifier": -6
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Strategy"
+              },
+              "modifier": -6
+            }
+          ],
+          "tech_level": "",
+          "points": 4,
+          "local_notes": "Скласти сліди докупи: «коли вдарять» і «чому», а з трьома слідами з паперів — і «хто» (Х 201)."
+        },
+        {
+          "id": "smGU7pM-41cYvmQdW",
+          "name": "Occultism",
+          "reference": "B212",
+          "tags": [
+            "Magical",
+            "Occult"
+          ],
+          "difficulty": "iq/a",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -5
+            }
+          ],
+          "points": 2,
+          "local_notes": "Що освічені знають про духів, декади й обряди."
+        },
+        {
+          "id": "s0XxypsYbn8NQG6xs",
+          "name": "Current Affairs",
+          "reference": "B186",
+          "tags": [
+            "Everyman",
+            "Knowledge",
+            "Social"
+          ],
+          "specialization": "Regional",
+          "difficulty": "iq/e",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -4
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Research"
+              },
+              "modifier": -4
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Current Affairs"
+              },
+              "modifier": -4
+            }
+          ],
+          "tech_level": "",
+          "points": 2,
+          "local_notes": "Новини міста: хто з ким воює, хто що купив."
+        }
+      ]
+    }
+  ]
+}

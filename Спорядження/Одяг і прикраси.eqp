@@ -1,0 +1,1217 @@
+{
+  "file_type": "equipment_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "eIEmsOg2sDIfzFq5F",
+      "description": "Alchemist’s Garb",
+      "reference": "DFA112",
+      "tags": [
+        "Adventure-Wear",
+        "Clothing",
+        "Special Orders"
+      ],
+      "base_value": "225",
+      "base_weight": "5 lb",
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "DX if Alchemist's Garb is worn over armor",
+          "amount": -1
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "e33SzRFOQth75zdJz",
+      "description": "Apron, Leather",
+      "reference": "LT99",
+      "tech_level": "1",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "60",
+      "base_weight": "3 lb",
+      "features": [
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "torso"
+          ],
+          "amount": 1
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "vitals"
+          ],
+          "amount": 1
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "efTJd-gC_Sa_o8XAe",
+      "description": "Beads, copper, per foot",
+      "reference": "LT38",
+      "tech_level": "0",
+      "tags": [
+        "Jewelry"
+      ],
+      "base_value": "3",
+      "base_weight": "0.3 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ecdI-oQ0XfpjGvgSs",
+      "description": "Beads, gold, per foot",
+      "reference": "LT38",
+      "tech_level": "0",
+      "tags": [
+        "Jewelry"
+      ],
+      "base_value": "12000",
+      "base_weight": "0.6 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e05CtMlkZfZNwAbq9",
+      "description": "Beads, silver, per foot",
+      "reference": "LT38",
+      "tech_level": "0",
+      "tags": [
+        "Jewelry"
+      ],
+      "base_value": "350",
+      "base_weight": "0.35 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e960TFrRPsmW0FCbf",
+      "description": "Boots, leather",
+      "reference": "LT98",
+      "tech_level": "2",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "80",
+      "base_weight": "3 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e5Po-JxcURDKfneEj",
+      "description": "Bracelet, copper",
+      "reference": "LT38",
+      "tech_level": "0",
+      "tags": [
+        "Jewelry"
+      ],
+      "base_value": "7",
+      "base_weight": "0.3 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e2YyF9F0OWKCfOk4N",
+      "description": "Bracelet, gold",
+      "reference": "LT38",
+      "tech_level": "0",
+      "tags": [
+        "Jewelry"
+      ],
+      "base_value": "12000",
+      "base_weight": "0.6 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e4RqnA9Cfd3ixy_N9",
+      "description": "Bracelet, silver",
+      "reference": "LT38",
+      "tech_level": "0",
+      "tags": [
+        "Jewelry"
+      ],
+      "base_value": "350",
+      "base_weight": "0.35 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ecIa35pTz4STrgPaG",
+      "description": "Chain, copper, per foot",
+      "reference": "LT38",
+      "tech_level": "0",
+      "tags": [
+        "Jewelry"
+      ],
+      "base_value": "4",
+      "base_weight": "0.03 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ebX-TtrT-nqDcluyh",
+      "description": "Chain, gold, per foot",
+      "reference": "LT38",
+      "tech_level": "0",
+      "tags": [
+        "Jewelry"
+      ],
+      "base_value": "1200",
+      "base_weight": "0.06 lb",
+      "quantity": 1
+    },
+    {
+      "id": "epGJ4Fm90RHN1tMGz",
+      "description": "Chain, silver, per foot",
+      "reference": "LT38",
+      "tech_level": "0",
+      "tags": [
+        "Jewelry"
+      ],
+      "base_value": "35",
+      "base_weight": "0.035 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e_B-GDWVR0zOQB-EH",
+      "description": "Clothing",
+      "reference": "DFA110",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "120",
+      "base_weight": "2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ezdc1WYJ9myUK2q9p",
+      "description": "Clothing, Ordinary",
+      "reference": "LT98",
+      "tech_level": "0",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "120",
+      "base_weight": "2 lb",
+      "modifiers": [
+        {
+          "id": "fENOZRu4cYORiws6R",
+          "name": "Status -2",
+          "local_notes": "Serf, street person",
+          "cost_type": "to_final_cost",
+          "cost": "x0.2",
+          "disabled": true
+        },
+        {
+          "id": "fNfnHV8Urvlh6o7uu",
+          "name": "Status -1",
+          "local_notes": "Bondsman, poor citizen",
+          "cost_type": "to_final_cost",
+          "cost": "x0.5",
+          "disabled": true
+        },
+        {
+          "id": "fANWpUk5FsooUIr8u",
+          "name": "Status 0",
+          "local_notes": "Freeman, apprentice, ordinary citizen",
+          "cost": "+0"
+        },
+        {
+          "id": "fvdRbQMU_KAgTGZ9I",
+          "name": "Status 1",
+          "local_notes": "Squire, merchant, priest, doctor, councilor",
+          "cost_type": "to_final_cost",
+          "cost": "x2",
+          "disabled": true
+        },
+        {
+          "id": "f3Exfgrfsoak5Y-1G",
+          "name": "Status 2",
+          "local_notes": "Landless knight, mayor, business leader",
+          "cost_type": "to_final_cost",
+          "cost": "x5",
+          "disabled": true
+        },
+        {
+          "id": "fCIcuv0DjGH1QiC5n",
+          "name": "Status 3",
+          "local_notes": "Landed knight, guild master, big city mayor",
+          "cost_type": "to_final_cost",
+          "cost": "x20",
+          "disabled": true
+        },
+        {
+          "id": "fzh8H3FSSwtpRJtV1",
+          "name": "Status 4",
+          "local_notes": "Lesser noble, congressional representative",
+          "cost_type": "to_final_cost",
+          "cost": "x100",
+          "disabled": true
+        },
+        {
+          "id": "fNeVCUVAWHAtLxlmI",
+          "name": "Status 5",
+          "local_notes": "Great noble, multinational corporate boss",
+          "cost_type": "to_final_cost",
+          "cost": "x1000",
+          "disabled": true
+        },
+        {
+          "id": "f025-TtRKzvJvbySo",
+          "name": "Status 6",
+          "local_notes": "Royal family, governor",
+          "cost_type": "to_final_cost",
+          "cost": "x10000",
+          "disabled": true
+        },
+        {
+          "id": "fC6OBpQ5iqhGYphJP",
+          "name": "Status 7",
+          "local_notes": "King, pope, president",
+          "cost_type": "to_final_cost",
+          "cost": "x100000",
+          "disabled": true
+        },
+        {
+          "id": "f4UTgFeAsjUXfOEIU",
+          "name": "Status 8",
+          "local_notes": "Emperor, god-king, overlord",
+          "cost_type": "to_final_cost",
+          "cost": "x1000000",
+          "disabled": true
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "eTyOokf6xEs9V_bnx",
+      "description": "Clothing, Summer",
+      "reference": "LT98",
+      "tech_level": "0",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "60",
+      "base_weight": "1 lb",
+      "modifiers": [
+        {
+          "id": "fdv4hEtZ1T13gIrEx",
+          "name": "Status -2",
+          "local_notes": "Serf, street person",
+          "cost_type": "to_final_cost",
+          "cost": "x0.2",
+          "disabled": true
+        },
+        {
+          "id": "fVOS9MBmyZxQRXXip",
+          "name": "Status -1",
+          "local_notes": "Bondsman, poor citizen",
+          "cost_type": "to_final_cost",
+          "cost": "x0.5",
+          "disabled": true
+        },
+        {
+          "id": "fO7jah-YI8vcbExLy",
+          "name": "Status 0",
+          "local_notes": "Freeman, apprentice, ordinary citizen",
+          "cost": "+0"
+        },
+        {
+          "id": "fyfnOzNxiZcjqDRfi",
+          "name": "Status 1",
+          "local_notes": "Squire, merchant, priest, doctor, councilor",
+          "cost_type": "to_final_cost",
+          "cost": "x2",
+          "disabled": true
+        },
+        {
+          "id": "foj3NVaxh2NrsT5Na",
+          "name": "Status 2",
+          "local_notes": "Landless knight, mayor, business leader",
+          "cost_type": "to_final_cost",
+          "cost": "x5",
+          "disabled": true
+        },
+        {
+          "id": "fpr3av6KPZeOM1ocx",
+          "name": "Status 3",
+          "local_notes": "Landed knight, guild master, big city mayor",
+          "cost_type": "to_final_cost",
+          "cost": "x20",
+          "disabled": true
+        },
+        {
+          "id": "fdtHYcm4ygFc6_Frn",
+          "name": "Status 4",
+          "local_notes": "Lesser noble, congressional representative",
+          "cost_type": "to_final_cost",
+          "cost": "x100",
+          "disabled": true
+        },
+        {
+          "id": "fF8--T5O2Vjl3v7os",
+          "name": "Status 5",
+          "local_notes": "Great noble, multinational corporate boss",
+          "cost_type": "to_final_cost",
+          "cost": "x1000",
+          "disabled": true
+        },
+        {
+          "id": "f9sLFSSOTLkymKreR",
+          "name": "Status 6",
+          "local_notes": "Royal family, governor",
+          "cost_type": "to_final_cost",
+          "cost": "x10000",
+          "disabled": true
+        },
+        {
+          "id": "fN1zCe7jftexiUAWK",
+          "name": "Status 7",
+          "local_notes": "King, pope, president",
+          "cost_type": "to_final_cost",
+          "cost": "x100000",
+          "disabled": true
+        },
+        {
+          "id": "fqxIzwIZdfYJgY6FX",
+          "name": "Status 8",
+          "local_notes": "Emperor, god-king, overlord",
+          "cost_type": "to_final_cost",
+          "cost": "x1000000",
+          "disabled": true
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "eEf9-GfNrokUKa81A",
+      "description": "Clothing, Winter",
+      "reference": "LT98",
+      "tech_level": "0",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "180",
+      "base_weight": "5 lb",
+      "features": [
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "arm"
+          ],
+          "specialization": "cutting",
+          "amount": 1
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "groin"
+          ],
+          "specialization": "cutting",
+          "amount": 1
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "leg"
+          ],
+          "specialization": "cutting",
+          "amount": 1
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "torso"
+          ],
+          "specialization": "cutting",
+          "amount": 1
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "vitals"
+          ],
+          "specialization": "cutting",
+          "amount": 1
+        }
+      ],
+      "modifiers": [
+        {
+          "id": "fyX9i5mHisDGODFte",
+          "name": "Status -2",
+          "local_notes": "Serf, street person",
+          "cost_type": "to_final_cost",
+          "cost": "x0.2",
+          "disabled": true
+        },
+        {
+          "id": "fJC_bVBPjO0SAeCea",
+          "name": "Status -1",
+          "local_notes": "Bondsman, poor citizen",
+          "cost_type": "to_final_cost",
+          "cost": "x0.5",
+          "disabled": true
+        },
+        {
+          "id": "fsIpco3X_qCjEHns-",
+          "name": "Status 0",
+          "local_notes": "Freeman, apprentice, ordinary citizen",
+          "cost": "+0"
+        },
+        {
+          "id": "fsWyhGA7eVGCUw0v0",
+          "name": "Status 1",
+          "local_notes": "Squire, merchant, priest, doctor, councilor",
+          "cost_type": "to_final_cost",
+          "cost": "x2",
+          "disabled": true
+        },
+        {
+          "id": "fAtylfi2wOmqq1lsH",
+          "name": "Status 2",
+          "local_notes": "Landless knight, mayor, business leader",
+          "cost_type": "to_final_cost",
+          "cost": "x5",
+          "disabled": true
+        },
+        {
+          "id": "fvHJcbVc7UEB8rIUn",
+          "name": "Status 3",
+          "local_notes": "Landed knight, guild master, big city mayor",
+          "cost_type": "to_final_cost",
+          "cost": "x20",
+          "disabled": true
+        },
+        {
+          "id": "fVPt_rWESWUBqKeoG",
+          "name": "Status 4",
+          "local_notes": "Lesser noble, congressional representative",
+          "cost_type": "to_final_cost",
+          "cost": "x100",
+          "disabled": true
+        },
+        {
+          "id": "fwHk9PKLfrY2RKU1i",
+          "name": "Status 5",
+          "local_notes": "Great noble, multinational corporate boss",
+          "cost_type": "to_final_cost",
+          "cost": "x1000",
+          "disabled": true
+        },
+        {
+          "id": "fJH09V3iGtwY6yvPu",
+          "name": "Status 6",
+          "local_notes": "Royal family, governor",
+          "cost_type": "to_final_cost",
+          "cost": "x10000",
+          "disabled": true
+        },
+        {
+          "id": "f7DZ85zIcLm85fppD",
+          "name": "Status 7",
+          "local_notes": "King, pope, president",
+          "cost_type": "to_final_cost",
+          "cost": "x100000",
+          "disabled": true
+        },
+        {
+          "id": "fqBkH1G9-HpbUF_Dv",
+          "name": "Status 8",
+          "local_notes": "Emperor, god-king, overlord",
+          "cost_type": "to_final_cost",
+          "cost": "x1000000",
+          "disabled": true
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "egROhZyWV26DZyuKx",
+      "description": "Coat, Long",
+      "reference": "LT99",
+      "tech_level": "1",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "50",
+      "base_weight": "5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e3al8aCAplZJAblk8",
+      "description": "Coat, Long, Heavy",
+      "reference": "LT99",
+      "tech_level": "1",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "250",
+      "base_weight": "10 lb",
+      "features": [
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "torso"
+          ],
+          "amount": 1
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "vitals"
+          ],
+          "amount": 1
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "eMH7Vgi4Jy7Ct8ZFR",
+      "description": "Cosmetics",
+      "reference": "B266",
+      "local_notes": "One month's supply, Status -2",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "10",
+      "base_weight": "2",
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "eGUGjod62U9q49bEt",
+      "description": "Cosmetics",
+      "reference": "B266",
+      "local_notes": "One month's supply, Status -1",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "30",
+      "base_weight": "2",
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "epgX8EzUNsQbFDFPa",
+      "description": "Cosmetics",
+      "reference": "B266",
+      "local_notes": "One month's supply, Status 0",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "60",
+      "base_weight": "2",
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "eVY4ffw-EyTYDy_iJ",
+      "description": "Cosmetics",
+      "reference": "B266",
+      "local_notes": "One month's supply, Status 3",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "1200",
+      "base_weight": "2",
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "eYiIPFQ1qIGZ24xq6",
+      "description": "Cosmetics",
+      "reference": "B266",
+      "local_notes": "One month's supply, Status 1",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "120",
+      "base_weight": "2",
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "euyc9wKicvSyO2VZD",
+      "description": "Cosmetics",
+      "reference": "B266",
+      "local_notes": "One month's supply, Status 2",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "300",
+      "base_weight": "2",
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "eP9tbuzTxMSRemhe1",
+      "description": "Crown, copper",
+      "reference": "LT38",
+      "tech_level": "0",
+      "tags": [
+        "Jewelry"
+      ],
+      "base_value": "7",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ea5y6IgJFzzFbvpXe",
+      "description": "Crown, gold",
+      "reference": "LT38",
+      "tech_level": "0",
+      "tags": [
+        "Jewelry"
+      ],
+      "base_value": "20000",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eWvZOp5K1sjtcjBUB",
+      "description": "Crown, silver",
+      "reference": "LT38",
+      "tech_level": "0",
+      "tags": [
+        "Jewelry"
+      ],
+      "base_value": "600",
+      "base_weight": "0.6 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eLRzD22T-I9-bok4y",
+      "description": "Fibula, copper",
+      "reference": "LT38",
+      "tech_level": "0",
+      "tags": [
+        "Jewelry"
+      ],
+      "base_value": "6",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eAlG9XzBWJlB5rHCy",
+      "description": "Fibula, gold",
+      "reference": "LT38",
+      "tech_level": "0",
+      "tags": [
+        "Jewelry"
+      ],
+      "base_value": "8000",
+      "base_weight": "0.4 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eGSCFd8YlOa5ikYQ-",
+      "description": "Fibula, silver",
+      "reference": "LT38",
+      "tech_level": "0",
+      "tags": [
+        "Jewelry"
+      ],
+      "base_value": "230",
+      "base_weight": "0.23 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e1mQX9FxdKTde9Tx2",
+      "description": "Foot Wrappings",
+      "reference": "LT98",
+      "tech_level": "0",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "2",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eXEyEP8AMV0Qi1Dy3",
+      "description": "Foot Wrappings, Boot",
+      "reference": "LT98",
+      "tech_level": "0",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "10",
+      "base_weight": "2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ekWsyUweI87aHgPPj",
+      "description": "Formal Wear",
+      "reference": "B266",
+      "local_notes": "Status -2",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "40",
+      "base_weight": "2 lb",
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "eQE4uOR0a4ScxtsrN",
+      "description": "Formal Wear",
+      "reference": "B266",
+      "local_notes": "Status -1",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "120",
+      "base_weight": "2 lb",
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "e2ww_nUTOVCKTW91C",
+      "description": "Formal Wear",
+      "reference": "B266",
+      "local_notes": "Status 0",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "240",
+      "base_weight": "2 lb",
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "eBI5M_APXnhEw-9pm",
+      "description": "Formal Wear",
+      "reference": "B266",
+      "local_notes": "Status 1",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "480",
+      "base_weight": "2 lb",
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "erRFnQhoqht0Dw1oi",
+      "description": "Formal Wear",
+      "reference": "B266",
+      "local_notes": "Status 2",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "1200",
+      "base_weight": "2 lb",
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "eY7HwAAlaZDpxve-5",
+      "description": "Formal Wear",
+      "reference": "B266",
+      "local_notes": "Status 3",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "4800",
+      "base_weight": "2 lb",
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "efHgvyIIooAK7Odgi",
+      "description": "Hunting Shirt, Dyed",
+      "reference": "LT126",
+      "tech_level": "1",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "100",
+      "base_weight": "5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ezpd1teLBrNH60ZDp",
+      "description": "Hunting Shirt, Plain",
+      "reference": "LT126",
+      "tech_level": "1",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "50",
+      "base_weight": "5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e5wGcNfWDCOOFNGrh",
+      "description": "Long Coat, Light",
+      "reference": "LT99",
+      "local_notes": "Duster, Kaftan, Overcoat, Raglan, Trench Coat",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "50",
+      "base_weight": "5 lb",
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Holdout"
+          },
+          "amount": 4
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "eXgNhua1cUp0_-P5x",
+      "description": "Mittens",
+      "reference": "LT98",
+      "local_notes": "DR1 vs. cutting",
+      "tech_level": "0",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "8",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e_m8Zq8XRe4VOfdSk",
+      "description": "Ordinary Clothes",
+      "reference": "B266",
+      "local_notes": "Status -2",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "20",
+      "base_weight": "2 lb",
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "ezJlAbqYIVPDBGZ1m",
+      "description": "Ordinary Clothes",
+      "reference": "B266",
+      "local_notes": "Status -1",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "60",
+      "base_weight": "2 lb",
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "eN6gWfpgU_4BxFbc9",
+      "description": "Ordinary Clothes",
+      "reference": "B266",
+      "local_notes": "Status 0",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "120",
+      "base_weight": "2 lb",
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "e7bem6KbwsN6TBvFA",
+      "description": "Ordinary Clothes",
+      "reference": "B266",
+      "local_notes": "Status 1",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "240",
+      "base_weight": "2 lb",
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "eEBPxTvK5oMTdon1M",
+      "description": "Ordinary Clothes",
+      "reference": "B266",
+      "local_notes": "Status 2",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "600",
+      "base_weight": "2 lb",
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "ePR01P9FkV38_ovlk",
+      "description": "Ordinary Clothes",
+      "reference": "B266",
+      "local_notes": "Status 3",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "2400",
+      "base_weight": "2 lb",
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "eNPicW1Hrk0-45oGe",
+      "description": "Piercing, copper",
+      "reference": "LT38",
+      "tech_level": "0",
+      "tags": [
+        "Jewelry"
+      ],
+      "base_value": "2",
+      "base_weight": "0.01 lb",
+      "quantity": 1
+    },
+    {
+      "id": "epitz8GFgL89SjECf",
+      "description": "Piercing, gold",
+      "reference": "LT38",
+      "tech_level": "0",
+      "tags": [
+        "Jewelry"
+      ],
+      "base_value": "400",
+      "base_weight": "0.02 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eT30GoRb2b62w4VRS",
+      "description": "Piercing, silver",
+      "reference": "LT38",
+      "tech_level": "0",
+      "tags": [
+        "Jewelry"
+      ],
+      "base_value": "10",
+      "base_weight": "0.01 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eEMW8t8331P-FvAO5",
+      "description": "Plug, copper",
+      "reference": "LT38",
+      "tech_level": "0",
+      "tags": [
+        "Jewelry"
+      ],
+      "base_value": "2",
+      "base_weight": "0.05 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eSk0jC5NGXQTonHql",
+      "description": "Plug, gold",
+      "reference": "LT38",
+      "tech_level": "0",
+      "tags": [
+        "Jewelry"
+      ],
+      "base_value": "2000",
+      "base_weight": "0.1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eKCG--FY9Q9FsD6aH",
+      "description": "Plug, silver",
+      "reference": "LT38",
+      "tech_level": "0",
+      "tags": [
+        "Jewelry"
+      ],
+      "base_value": "60",
+      "base_weight": "0.06 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e76UREJhSdvZ48DDL",
+      "description": "Ring, copper",
+      "reference": "LT38",
+      "tech_level": "0",
+      "tags": [
+        "Jewelry"
+      ],
+      "base_value": "3",
+      "base_weight": "0.1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eTTWyWRV2MDH0nska",
+      "description": "Ring, gold",
+      "reference": "LT38",
+      "tech_level": "0",
+      "tags": [
+        "Jewelry"
+      ],
+      "base_value": "4000",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "exZQ_QQVj_8TEM59X",
+      "description": "Ring, silver",
+      "reference": "LT38",
+      "tech_level": "0",
+      "tags": [
+        "Jewelry"
+      ],
+      "base_value": "120",
+      "base_weight": "0.12 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eBJYIXK3hck4xRxgN",
+      "description": "Shoes, leather",
+      "reference": "LT98",
+      "tech_level": "1",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "40",
+      "base_weight": "2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eLYC1-6bPTgmiFL8U",
+      "description": "Signet Ring (Base Metal)",
+      "reference": "LT46",
+      "tech_level": "2",
+      "tags": [
+        "Jewelry",
+        "Writing"
+      ],
+      "base_value": "30",
+      "quantity": 1
+    },
+    {
+      "id": "e7lNpE19FGSt-9S9t",
+      "description": "Signet Ring (Gold)",
+      "reference": "LT46,LT39",
+      "local_notes": "In Repuplican and Imperial Rome this is an LC2 item (Knight's Privledge)",
+      "tech_level": "2",
+      "tags": [
+        "Jewelry",
+        "Writing"
+      ],
+      "base_value": "1342.5",
+      "base_weight": "0.03 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ep3DRqXNTKTRFiyRh",
+      "description": "Torc, copper",
+      "reference": "LT38",
+      "tech_level": "0",
+      "tags": [
+        "Jewelry"
+      ],
+      "base_value": "7",
+      "base_weight": "0.4 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eJyTsoCTmLIGRv1OB",
+      "description": "Torc, gold",
+      "reference": "LT38",
+      "tech_level": "0",
+      "tags": [
+        "Jewelry"
+      ],
+      "base_value": "17000",
+      "base_weight": "0.85 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ez_9wfRbe2KS7Gb1e",
+      "description": "Torc, silver",
+      "reference": "LT38",
+      "tech_level": "0",
+      "tags": [
+        "Jewelry"
+      ],
+      "base_value": "500",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eDfXDGRcr45bTwORq",
+      "description": "Winter Clothes",
+      "reference": "B266",
+      "local_notes": "Status -2",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "30",
+      "base_weight": "4 lb",
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "edCxjF_4j4SAtzP93",
+      "description": "Winter Clothes",
+      "reference": "B266",
+      "local_notes": "Status -1",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "90",
+      "base_weight": "4 lb",
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "eQSjD1yItQD_ZKd9k",
+      "description": "Winter Clothes",
+      "reference": "B266",
+      "local_notes": "Status 0",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "180",
+      "base_weight": "4 lb",
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "eUo_3CG-E7xfuZO9z",
+      "description": "Winter Clothes",
+      "reference": "B266",
+      "local_notes": "Status 1",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "360",
+      "base_weight": "4 lb",
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "e2Drh3F3WdkMD7vx4",
+      "description": "Winter Clothes",
+      "reference": "B266",
+      "local_notes": "Status 2",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "900",
+      "base_weight": "4 lb",
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "eq_H2d44KGWrvXFNA",
+      "description": "Winter Clothes",
+      "reference": "B266",
+      "local_notes": "Status 3",
+      "tags": [
+        "Clothing"
+      ],
+      "base_value": "3600",
+      "base_weight": "4 lb",
+      "quantity": 1,
+      "equipped": true
+    }
+  ]
+}

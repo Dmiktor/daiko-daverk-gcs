@@ -1,0 +1,1983 @@
+{
+  "file_type": "trait_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "tT9cnOOxpkDgC7pRf",
+      "name": "@Racial@ Gifts",
+      "reference": "PU2:12",
+      "local_notes": "May purchase @Traits@",
+      "tags": [
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tgMSJAcdpzrtU_H16",
+      "name": "Acceleration Tolerance",
+      "reference": "PU2:13",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tO0W4xI8oo7_gJEYg",
+      "name": "Accent (@Language@; @Region@)",
+      "reference": "PU2:5",
+      "tags": [
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Language: @Language@"
+            }
+          }
+        ]
+      },
+      "base_points": 1
+    },
+    {
+      "id": "tzBn_EIdWwEKt9PsM",
+      "name": "Accessory (@Accessory@)",
+      "reference": "PU2:10",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tP_ZtA3SXTP9vgfQ8",
+      "name": "Acrobatic Feints",
+      "reference": "PU2:5",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tRgyOE-HJesTduCVi",
+      "name": "Acrobatic Kicks",
+      "reference": "ACT3:15",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tAO99UsfYD6wXeUdD",
+      "name": "Air Jet",
+      "reference": "PU2:10",
+      "tags": [
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tyRSBdpQTRRp-58lG",
+      "name": "Akimbo (@Weapon Skill@)",
+      "reference": "PU2:5",
+      "tags": [
+        "Cinematic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tbsTWhd_4cdZNsWxY",
+      "name": "Armor Familiarity (@Combat Skill@)",
+      "reference": "PU2:5",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "points_per_level": 1,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tEChPyCnA48CgeSFS",
+      "name": "Armor Familiarity (@Skill@)",
+      "reference": "MA49",
+      "local_notes": "Let you ignore one encumbrance level",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tzGLwFjVnOpZInnKa",
+      "name": "Armorer’s Gift (@Weapon Skill@)",
+      "reference": "PU2:5",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tx_NTBwzzJiga372y",
+      "name": "Biting Mastery",
+      "reference": "MA50",
+      "local_notes": "Let you use Karate skill when biting",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "ti6fhy4ICA6_4gnRi",
+      "name": "Burrower",
+      "reference": "PU2:10",
+      "tags": [
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t6vCxX0n3-qkTQGd6",
+      "name": "Carrier (@Disease@)",
+      "reference": "PU2:13",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "teuc0Pf5vXc_8tHOB",
+      "name": "Chi Resistance (@Attack@)",
+      "reference": "MA50",
+      "local_notes": "+3 to withstand chi-based attacks",
+      "tags": [
+        "Cinematic",
+        "Mental",
+        "Perk",
+        "Supernatural"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "th0h3fR1Eab44IIbh",
+      "name": "Chi Resistance (@Chi-based Effect@)",
+      "reference": "PU2:19",
+      "tags": [
+        "Cinematic",
+        "Perk",
+        "Supernatural"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tlMHTSW_4vcL84fe4",
+      "name": "Chisel Teeth",
+      "reference": "FUR13",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tu7DOcLVbneO4rtN_",
+      "name": "Classic Features (@Features@)",
+      "reference": "PU2:4",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tWBWRtC0VOjqZUxx1",
+      "name": "Climbing Line",
+      "reference": "PU2:10",
+      "tags": [
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tkM7LQRJzPOWMQohN",
+      "name": "Clinch (Boxing)",
+      "reference": "PU2:5",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tu7HMWb6_RGYHdHer",
+      "name": "Clinch (Brawling)",
+      "reference": "PU2:5",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tGz-u71XK1OLhaYZ8",
+      "name": "Clinch (Karate)",
+      "reference": "PU2:5",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tb2BlyBSqvk6IwCgv",
+      "name": "Cloaked",
+      "reference": "PU2:14",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "thnFNcagKA_eQQVSP",
+      "name": "Combat Vaulting (@Reach 2+ Polearm Skill@)",
+      "reference": "PU2:5",
+      "tags": [
+        "Cinematic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tT5ii0hfuuaAlkQUA",
+      "name": "Compact Frame",
+      "reference": "PU2:13",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tkcxhkCA4l0w-zgz5",
+      "name": "Cotton Stomach",
+      "reference": "MA50",
+      "local_notes": "Lets you catch attacker's incoming hand or feed with your abdominal muscles",
+      "tags": [
+        "Cinematic",
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tHrvJBcr0SAi9SBgS",
+      "name": "Cross-Species Surrogacy (@Species@)",
+      "reference": "PU2:10",
+      "tags": [
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "teRNu7S1pN0kuHnib",
+      "name": "Cross-Trained (@Skill@)",
+      "reference": "PU2:16",
+      "tags": [
+        "Cinematic",
+        "Mental",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tJPOO2fJRdXRg68JE",
+      "name": "Crossbow Finesse",
+      "reference": "PU2:7",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tqC_unbqbxVdQX1Wx",
+      "name": "Cutting Edge Training (@Skill@)",
+      "reference": "PU2:16",
+      "tags": [
+        "Mental",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tHhEp_fwV4pE_juFx",
+      "name": "Deadly Pose",
+      "reference": "ACT3:15",
+      "local_notes": "Free Intimidation attempt upon takedown. -5 in combat. +2 for knockout. +5 for fatality.",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tunfgX2H1Gnv5GNX6",
+      "name": "Dirty Fighting",
+      "reference": "PU2:5",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tsSeqhlg9PSHfNIIv",
+      "name": "Doodad",
+      "reference": "PU2:9",
+      "tags": [
+        "Cinematic",
+        "Perk"
+      ],
+      "points_per_level": 1,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "t7XDkGRM5a3Jq-iKm",
+      "name": "Dramatic Death",
+      "reference": "PU2:19",
+      "tags": [
+        "Cinematic",
+        "Perk",
+        "Supernatural"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tXOOhvGkm398jW4CV",
+      "name": "Drunken Fighting",
+      "reference": "MA50",
+      "local_notes": "Let you fight effectively when intoxicated",
+      "tags": [
+        "Cinematic",
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tzdyKwV5byIZYVeij",
+      "name": "Dual Ready (@Single Handed Weapon Skill@)",
+      "reference": "PU2:5",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tQKnc1axaIPMU6xM9",
+      "name": "Equipment Bond (@Specific Non-Combat Tool@)",
+      "reference": "PU2:9",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "equipped_equipment",
+            "name": {
+              "compare": "is",
+              "qualifier": "@Specific Non-Combat Tool@"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "MZ9mTYKO4F6zRI_eO",
+          "name": "Add one:",
+          "children": [
+            {
+              "id": "mQO-8lKMJs0fhDw2q",
+              "name": "As conditional modifier",
+              "features": [
+                {
+                  "type": "conditional_modifier",
+                  "situation": "to all skill rolls using your @Specific Non-Combat Tool@",
+                  "amount": 1
+                }
+              ]
+            },
+            {
+              "id": "MWStDpFWdwmKBFqlJ",
+              "name": "Add one per skill that uses this equipment",
+              "children": [
+                {
+                  "id": "m2jS7AXSJ-2BOkcC_",
+                  "name": "As skill bonus to @skill@",
+                  "features": [
+                    {
+                      "type": "skill_bonus",
+                      "selection_type": "skills_with_name",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "@skill@"
+                      },
+                      "amount": 1
+                    }
+                  ],
+                  "disabled": true
+                },
+                {
+                  "id": "mn7sj3DxWFYVg0eOj",
+                  "name": "As skill bonus to @skill 2@",
+                  "features": [
+                    {
+                      "type": "skill_bonus",
+                      "selection_type": "skills_with_name",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "@skill 2@"
+                      },
+                      "amount": 1
+                    }
+                  ],
+                  "disabled": true
+                },
+                {
+                  "id": "m-rB-FsEpkzmpYCSE",
+                  "name": "As skill bonus to @skill 3@",
+                  "features": [
+                    {
+                      "type": "skill_bonus",
+                      "selection_type": "skills_with_name",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "@skill 3@"
+                      },
+                      "amount": 1
+                    }
+                  ],
+                  "disabled": true
+                },
+                {
+                  "id": "m_VGYIAjwWi1WfnUP",
+                  "name": "As skill bonus to @skill 4@",
+                  "features": [
+                    {
+                      "type": "skill_bonus",
+                      "selection_type": "skills_with_name",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "@skill 4@"
+                      },
+                      "amount": 1
+                    }
+                  ],
+                  "disabled": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t6o_C59sXnEK4mtAU",
+      "name": "Exotic Equipment Training (@Equipment@)",
+      "reference": "PU2:9",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tb_95LXmnfILaZtpF",
+      "name": "Exotic Weapon Training (@Weapon@)",
+      "reference": "MA50",
+      "local_notes": "Lets you ignore built-in penalties for a particular weapon",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "teIz3O8faoJ9Tfulc",
+      "name": "Extended Hearing (High)",
+      "reference": "PU2:14",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "teGul2kmDA1CB3iV-",
+      "name": "Extended Hearing (Low)",
+      "reference": "PU2:14",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tByymV5SKMUO3Pt03",
+      "name": "Extra Option (@Rule@)",
+      "reference": "PU2:20",
+      "tags": [
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t1z-fCaHGKO8TpBmY",
+      "name": "Extreme Sexual Dimorphism",
+      "reference": "PU2:10",
+      "local_notes": "+1 to attempts to identify you, -1 to attempts to remain anonymous.",
+      "tags": [
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Sex Appeal"
+          },
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "tZpolWdkrRlVHTnYD",
+      "name": "Feathers",
+      "reference": "PU2:10",
+      "tags": [
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tHpnLmdzajw4c2kwm",
+      "name": "Finishing Move (@Attack@)",
+      "reference": "ACT3:15",
+      "local_notes": "+1 per die of damage, but only upon disabled foes.",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tcuDtwXYAF5nYh2Ij",
+      "name": "Flourish (@Weapon Skill@)",
+      "reference": "PU2:15",
+      "local_notes": "Intimidate at +4 with ready after kill/knockdown",
+      "tags": [
+        "Mental",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tO8IFm3r2o06yACwG",
+      "name": "Fly-Whisk",
+      "reference": "FUR13",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t_Pf-NWijKkCY89VC",
+      "name": "Focused Fury",
+      "reference": "PU2:5",
+      "local_notes": "Combine Mighty Blows and All Out Attack",
+      "tags": [
+        "Cinematic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tYzKetyQEBuJODFgJ",
+      "name": "Follow-Through (@Weapon Skill@)",
+      "reference": "PU2:15",
+      "local_notes": "Intimidate as free action after kill/knockdown",
+      "tags": [
+        "Mental",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tbk7w0_o5729WY25W",
+      "name": "Form Mastery (@Weapon@)",
+      "reference": "MA50",
+      "local_notes": "Let you switch skill at any time",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tDlJ5jywc6cLJmJiV",
+      "name": "Generator",
+      "reference": "PU2:10",
+      "tags": [
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tDcdmMKLebfKlQNVz",
+      "name": "Grip Mastery (@Weapon@)",
+      "reference": "MA50",
+      "local_notes": "Lets you change grip as a free action",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tYUv-sZHvD2d-lPM4",
+      "name": "Ground Guard",
+      "reference": "MA50",
+      "local_notes": "+1 to quick contests when lying down",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tc0uz3Rr71-b9kRdY",
+      "name": "High-Heeled Heroine",
+      "reference": "PU2:14",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t3I9Z5RRuVLfiLpCz",
+      "name": "Huge Weapons (SM)",
+      "reference": "PU2:6",
+      "tags": [
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "points_per_level": 1,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tuJyToX_tbGHT_AVZ",
+      "name": "Huge Weapons (ST)",
+      "reference": "PU2:6",
+      "tags": [
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "points_per_level": 1,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "traBibPA_eW04hquU",
+      "name": "Ignition",
+      "reference": "PU2:10",
+      "tags": [
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tdi3L9r05FVvPXBoS",
+      "name": "Illumination",
+      "reference": "PU2:10",
+      "tags": [
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tHdQwkj2PFhDx-IIW",
+      "name": "Immunity to (@Specific Hazard/Poison/Disease@)",
+      "reference": "PU2:11",
+      "tags": [
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "txIKaGeSvacabd_sr",
+      "name": "Immunity to @Specific Disease@",
+      "reference": "PU2:14",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tfsxCphVQ6pYA5uU4",
+      "name": "Improvised Weapons (@Combat Skill@)",
+      "reference": "PU2:6",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tTFMBlrKG8ZaGU3aD",
+      "name": "Improvised Weapons (@Weapon Skill@)",
+      "reference": "MH1:25",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tDhi1SULYeh-CqjWQ",
+      "name": "Improvised Weapons (@Weapon@)",
+      "reference": "MA50",
+      "local_notes": "Ignore skill penalties when wielding an improvised weapon",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t9VBcnJc_d57ojINw",
+      "name": "Iron Arms",
+      "reference": "MA50",
+      "local_notes": "May add up to 2 levels, granting up to 2 DR to arms OR Striker (manually add striker and increase cost by 4 points)",
+      "tags": [
+        "Cinematic",
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1,
+      "points_per_level": 2,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to ST and HT to resist injury from Arm Lock, Wrench Arm and similar techniques",
+          "amount": 3
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "arm"
+          ],
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true
+    },
+    {
+      "id": "tQjaWAW_MwCyk3OU9",
+      "name": "Iron Body Parts (Iron Arms)",
+      "reference": "PU2:6",
+      "tags": [
+        "Cinematic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t5nbjif9ejH6eW7lm",
+      "name": "Iron Body Parts (Iron Hands)",
+      "reference": "PU2:6",
+      "tags": [
+        "Cinematic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tt92qtnRKfb1S_ui_",
+      "name": "Iron Body Parts (Iron Legs)",
+      "reference": "PU2:6",
+      "tags": [
+        "Cinematic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tLCSJLDFxFJQ_Xp7D",
+      "name": "Iron Body Parts (Iron Neck)",
+      "reference": "PU2:6",
+      "tags": [
+        "Cinematic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t3M-jyOFl5Oc-gPvc",
+      "name": "Iron Hands",
+      "reference": "MA50",
+      "local_notes": "May add 1 level, granting an additional DR to hands\nMay also purchase Blunt Claws for 3 points",
+      "tags": [
+        "Cinematic",
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1,
+      "points_per_level": 1,
+      "features": [
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "hand"
+          ],
+          "amount": 1
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "hand"
+          ],
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true
+    },
+    {
+      "id": "tnxJfXCpXYMpKn_mh",
+      "name": "Iron Legs",
+      "reference": "MA50",
+      "local_notes": "May add up to 2 levels, granting up to 2 DR to legs ",
+      "tags": [
+        "Cinematic",
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1,
+      "points_per_level": 2,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to ST and HT to resist injury from Leg Lock, Wrench Leg and similar techniques",
+          "amount": 3
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "leg"
+          ],
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true
+    },
+    {
+      "id": "tNVFRC7g_fHHWALVE",
+      "name": "Iron Neck",
+      "reference": "MA50",
+      "local_notes": "May add up to 2 levels, granting up to 2 DR to neck ",
+      "tags": [
+        "Cinematic",
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1,
+      "points_per_level": 1,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to ST and HT to resist injury from chokes, strangles, and Neck Snaps",
+          "amount": 3
+        },
+        {
+          "type": "dr_bonus",
+          "locations": [
+            "neck"
+          ],
+          "amount": 1,
+          "per_level": true
+        }
+      ],
+      "can_level": true
+    },
+    {
+      "id": "tJuR50v0C_7m2IzVF",
+      "name": "Limited Camouflage (@Environment@)",
+      "reference": "PU2:11",
+      "tags": [
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tgVMBAz22D2nVz6eS",
+      "name": "Long Fingers",
+      "reference": "PU2:11",
+      "tags": [
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tKaIG6bBEHwdmMUbn",
+      "name": "Masked",
+      "reference": "PU2:14",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t43JgQgm_uh6PUUuz",
+      "name": "Naval Training",
+      "reference": "MA50",
+      "local_notes": "You may ignore -2 to attacks and -1 to defend from bad footing due to naval vessels movement.",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tDhb0QibLR5NNkOzd",
+      "name": "Neck Control (@Striking Skill@)",
+      "reference": "MA50",
+      "local_notes": "+1 to hit head, neck or torso in a clinch",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tCZe2pdlyU3HlHVvj",
+      "name": "Neck Control (@Unarmed Striking Skill@)",
+      "reference": "PU2:6",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tY0Av4ju1G0hegtYr",
+      "name": "Off-Hand Training (@Skill@)",
+      "reference": "PU2:16",
+      "tags": [
+        "Mental",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t2giSA70Q0xRoRUfG",
+      "name": "Off-Hand Weapon Training (@One Handed Weapon Skill@)",
+      "reference": "MH1:25",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tz-fCVpAfUwflvCRx",
+      "name": "Off-Hand Weapon Training (@Weapon@)",
+      "reference": "MA50",
+      "local_notes": "Replaces equal-named technique on p. B232",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tInLbF0poXXnDBm4a",
+      "name": "Pants-Positive Safety",
+      "reference": "PU2:6",
+      "tags": [
+        "Cinematic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tUfSKMSU4Ak1xeUlW",
+      "name": "Parthenogenesis",
+      "reference": "PU2:11",
+      "tags": [
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tpAUveREhUweyiWaQ",
+      "name": "Passing Appearance (@Group@)",
+      "reference": "PU2:4",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t7z4P-Vt3amPfl38M",
+      "name": "Passing Appearance (Androgynous)",
+      "reference": "PU2:4",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tLa8Iy_joliJkaIN9",
+      "name": "Passing Appearance (Passing Complexion)",
+      "reference": "PU2:4",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tbl9415SHHknnPpSO",
+      "name": "Peg-Leg Fighting",
+      "reference": "PU2:6",
+      "tags": [
+        "Cinematic",
+        "Mental",
+        "Perk"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "starts_with",
+              "qualifier": "Lame"
+            }
+          }
+        ]
+      },
+      "base_points": 1
+    },
+    {
+      "id": "tCEeERl4WCmeDBN-R",
+      "name": "Perfume",
+      "reference": "PU2:11",
+      "tags": [
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t5voxzcjWoRAuvJOT",
+      "name": "Periscope",
+      "reference": "PU2:11",
+      "tags": [
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t8oPmSwGQXT4BHID9",
+      "name": "Power Grappling",
+      "reference": "MA51",
+      "local_notes": "You may base DX-based grappling rolls on ST",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tTYJMUrVfMOrUxrwj",
+      "name": "Pressure-Tolerant Lungs",
+      "reference": "PU2:11",
+      "tags": [
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tea-hVVaz0PQ9prZb",
+      "name": "Purpose (@Purpose@)",
+      "reference": "PU2:19",
+      "tags": [
+        "Cinematic",
+        "Perk",
+        "Supernatural"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tpJP2gl9haLDeKQU7",
+      "name": "Quick Reload (@Weapon Skill@)",
+      "reference": "MH1:25",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tKN0Yedaum-_Jp33-",
+      "source": {
+        "library": "richardwilkes/gcs_master_library",
+        "path": "Power Ups/Power Ups Traits.adq",
+        "id": "tJn1z2k57M7tKqMdb"
+      },
+      "name": "Quick-Sheathe (@Fast-Draw Specialty@)",
+      "reference": "PU2:7,HT249,MA51,GF21,TS40",
+      "local_notes": "Lets you use Fast-Draw to save one second when sheathing",
+      "tags": [
+        "Perk",
+        "Physical",
+        "Tactical Shooting"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tCHcTAM04DWaGUiw2",
+      "name": "Quick-Swap (@Weapon@)",
+      "reference": "PU2:7",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tE3HquK8TKWejd1AR",
+      "name": "Rapid Retraction (@Kick or Punch@)",
+      "reference": "MA51",
+      "local_notes": "+1 to avoid Arm Lock or Leg Grapple after been parried",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tb7rqOjkljKbYQi5Z",
+      "name": "Rapid Retraction (Bites)",
+      "reference": "PU2:7",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tiPJ9dtk8FrjNVRBY",
+      "name": "Rapid Retraction (Kicks)",
+      "reference": "PU2:7",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tmZP_P6X0UKC79Joe",
+      "name": "Rapid Retraction (Punches)",
+      "reference": "PU2:7",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tMtuGX1ZBuSR-91Mz",
+      "name": "Razor Kicks",
+      "reference": "PU2:7",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t442DkDgXxWP1dtFM",
+      "name": "Reach Mastery (@Weapon@)",
+      "reference": "PU2:7",
+      "local_notes": "Let you change reach as a free action",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tX2IrzNQdXqIc_wSV",
+      "name": "Reproductive Control (Fertility Control)",
+      "reference": "PU2:12",
+      "tags": [
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "toxb1yXTtQ3dYmbrg",
+      "name": "Reproductive Control (Reabsorption)",
+      "reference": "PU2:12",
+      "tags": [
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tjN5dY71JBg-JcKND",
+      "name": "Rinse",
+      "reference": "PU2:12",
+      "tags": [
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "thEL0Cd_UwAmEqpAC",
+      "name": "Rule of 17 (@Skill@)",
+      "reference": "PU2:20",
+      "tags": [
+        "Perk",
+        "Supernatural"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t6y5J6MIc4dheZZzk",
+      "name": "Rules Exemption (@Rule@)",
+      "reference": "PU2:20",
+      "tags": [
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t2DBrcTFMnmnhDR0o",
+      "name": "Sacrificial Block",
+      "reference": "DFA28",
+      "tags": [
+        "Advantage",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t40dtAjJbrJO0wLw1",
+      "name": "Sacrificial Parry",
+      "reference": "DFA29",
+      "tags": [
+        "Advantage",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tdn2l6fJxVbAB8AzH",
+      "name": "Sacrificial Parry (@Weapon@)",
+      "reference": "PU2:7",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tQFxVL_bPK5wffLX_",
+      "name": "Scales",
+      "reference": "PU2:12",
+      "tags": [
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tC56WXp9R7YUash_x",
+      "name": "School Adaptation (@School@)",
+      "reference": "MA51",
+      "local_notes": "Lets you learn traits belonging to other schools.",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tarJCvjBsyWSQ57sm",
+      "name": "Secret Knowledge (@Skill@)",
+      "reference": "MA51",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tyOZQMvFO4y01pnBC",
+      "name": "Secret Style (@Style@)",
+      "reference": "MA49",
+      "tags": [
+        "Cinematic",
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tnN4TlHFDG1n_WVcH",
+      "name": "Secret Styles (@Move Name@)",
+      "reference": "PU2:7",
+      "tags": [
+        "Cinematic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tUyacnirdDwGDIE78",
+      "name": "Sexy Pose",
+      "reference": "SE78, B101",
+      "local_notes": "Sex Appeal",
+      "tags": [
+        "Perk",
+        "Social"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tQV4tGL33kRHMDHIQ",
+      "name": "Shield-Wall Training",
+      "reference": "MA51",
+      "local_notes": "You may block attacks on an ally beside you and ignore attack penalty for large shields",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tvqhThpHwbTBfUTdS",
+      "name": "Shoves and Tackles (@Long Weapon@)",
+      "reference": "PU2:7",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tv1m1wECnppd1-gJ4",
+      "name": "Skill Adaptation (@Speciality@)",
+      "reference": "MA51",
+      "local_notes": "Lets you base Techniques on different skill.",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tf6739Kf7DJXQqKO0",
+      "name": "Skill Adaptation (@Specific skill use@)",
+      "reference": "PU2:17",
+      "tags": [
+        "Mental",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tj4mlvjXvvlrvp3VB",
+      "name": "Skintight",
+      "reference": "PU2:14",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tvi9Mr8hLgSf7Fx65",
+      "name": "Special Excercises (@Trait@)",
+      "reference": "MA51",
+      "local_notes": "Let you buy a trait normally off-limits",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t2lfqJo6aJJg6BU1d",
+      "name": "Special Exercises",
+      "reference": "TCEP16",
+      "local_notes": "@Normally inaccessible advantage or trait@",
+      "tags": [
+        "Mental",
+        "Perk",
+        "Physical"
+      ],
+      "points_per_level": 1,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tUb1WgnlPp2f7cFWb",
+      "name": "Special Exercises (@Attribute, Characteristics or Advantage@)",
+      "reference": "PU2:21",
+      "tags": [
+        "Perk"
+      ],
+      "points_per_level": 1,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tMxR-NVl-YVPotwAX",
+      "name": "Special Setup (@New setup > Technique@)",
+      "reference": "PU2:7",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tcr5KlC8B4qdX43GH",
+      "name": "Special Setup (@Setup@)",
+      "reference": "MA51",
+      "local_notes": "Lets you use a setup attack differently",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t8wZMDquxL7QcMh90",
+      "name": "Striking Surface",
+      "reference": "PU2:12",
+      "local_notes": "Requires DR 3+ without Flexible, Force Field, or Tough Skin.",
+      "tags": [
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Damage Resistance"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 3
+            }
+          }
+        ]
+      },
+      "base_points": 1
+    },
+    {
+      "id": "txXLFV1IG0giDdATv",
+      "name": "Strongbow",
+      "reference": "MA51, PU2:7, DFA35",
+      "local_notes": "Let you ignore some penalties when shooting a bow too strong for you",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1,
+      "features": [
+        {
+          "type": "weapon_min_st_bonus",
+          "selection_type": "weapons_with_required_skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Bow"
+          },
+          "level": {
+            "compare": "at_least",
+            "qualifier": 1
+          },
+          "amount": -1
+        },
+        {
+          "type": "weapon_min_st_bonus",
+          "selection_type": "weapons_with_required_skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Bow"
+          },
+          "level": {
+            "compare": "at_least",
+            "qualifier": 2
+          },
+          "amount": -1
+        }
+      ]
+    },
+    {
+      "id": "t-y16JRcvPxUMWuYJ",
+      "name": "Style Adaptation (@Styles@)",
+      "reference": "MA51",
+      "local_notes": "Lets you learn techniques belonging to other styles",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tVocutivX7BymI5R0",
+      "name": "Style Familiarity (@Style@)",
+      "reference": "MA49",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "toVR1t9UQQ2nawTi0",
+      "name": "Suit Familiarity (@Environment Suit skill@)",
+      "reference": "PU2:9",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tuPvdWub4Xq0cv1xD",
+      "name": "Suit Familiarity (@Suit Skill@)",
+      "reference": "MA52",
+      "local_notes": "Let you ignore DX penalties when using environmental suits.",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t8tz7Q0eYhw4O9DYT",
+      "name": "Supersuit",
+      "reference": "PU2:9",
+      "tags": [
+        "Cinematic",
+        "Perk",
+        "Physical",
+        "Supernatural"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t-qx8UqUDr-qfelxp",
+      "name": "Sure-Footed (@Surface@)",
+      "reference": "PU2:8",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tjPM5qlYla_5Grlhk",
+      "name": "Sure-Footed (Ice)",
+      "reference": "PU2:8",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "ta9etQ1Hg5aU3qqUQ",
+      "name": "Sure-Footed (Sand)",
+      "reference": "PU2:8",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t3r9Qw_BYbJIeYFN5",
+      "name": "Sure-Footed (Slippery)",
+      "reference": "PU2:8",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tYRF38LY4uYlkCicV",
+      "name": "Sure-Footed (Snow)",
+      "reference": "PU2:8",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "txJYqdgFZ7HQJ3eB1",
+      "name": "Sure-Footed (Uneven)",
+      "reference": "PU2:8",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tkPYQ95Wpd9jbpxpb",
+      "name": "Sure-Footed (Water)",
+      "reference": "PU2:8",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tJ_J_ERFYD6LnypKc",
+      "name": "Tail Slap",
+      "reference": "FUR13",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tvuBGXdIalX4zo6Hn",
+      "name": "Teamwork",
+      "reference": "SE79",
+      "tags": [
+        "Perk",
+        "Social"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "ttvZzzYMFmo5lk7fH",
+      "name": "Teamwork (@Group@)",
+      "reference": "PU2:8",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tKvaagUOEudHuQUki",
+      "name": "Teamwork (@Style or Team@)",
+      "reference": "MA52",
+      "local_notes": "Let you work in a team action",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tcnDJo0Nq34aGf_bV",
+      "name": "Technique Adaptation (@Technique@)",
+      "reference": "MA52",
+      "local_notes": "Let you learn a style's technique for a skill it doesn't teach",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "teiyuxHc0TAGYR1KC",
+      "name": "Technique Mastery (@Technique@)",
+      "reference": "MA52",
+      "local_notes": "Increases your maximum level in a technique",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t-xOx7CaVHOgg7Z6i",
+      "name": "Template Adaptation (@Templates@)",
+      "reference": "MA51",
+      "local_notes": "Lets you learn traits belonging to other templates.",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tvqrJoN4K3h7U6rKY",
+      "name": "Trademark Move",
+      "reference": "DFA53",
+      "local_notes": "@One turn of detailed combat actions@",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to @One turn of detailed combat actions@",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "tMjPh4gmco_spftUQ",
+      "name": "Twirl (@Weapon Skill@)",
+      "reference": "PU2:15",
+      "tags": [
+        "Mental",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tdhV0KAFjd-SesQj5",
+      "name": "Unarmed Parry (@Weapon@)",
+      "reference": "PU2:8",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tc6B2HXPJdmK7KSx9",
+      "name": "Unique Technique (@Technique@)",
+      "reference": "MA52",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t6yX1wNr3dxm_mPw4",
+      "name": "Unusual Technique (Speed-Picking)",
+      "reference": "PU2:21",
+      "tags": [
+        "Perk"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Divine Favor"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 10
+            }
+          }
+        ]
+      },
+      "base_points": 1
+    },
+    {
+      "id": "tMSWhBhZwk8L-xO9A",
+      "name": "Unusual Training (@Cinematic Skill@)",
+      "reference": "MA52",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tZsZ8qiLc8GhZSRBO",
+      "name": "Unusual Training (@Cinematic Technique@)",
+      "reference": "PU2:21",
+      "tags": [
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t_5__Yuk3SjWbVdEh",
+      "name": "Weapon Adaptation (@Skill to Skill@)",
+      "reference": "MA52",
+      "local_notes": "Let you use one class of weapons with a different skill.",
+      "tags": [
+        "Mental",
+        "Perk"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tSQf2STsFR_C3XX5G",
+      "name": "Weapon Adaptation (@Weapon@ to @Other Weapon@)",
+      "reference": "PU2:8",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tHTlMKaNpzE8Uxx9n",
+      "name": "Weapon Bond",
+      "reference": "F132",
+      "tags": [
+        "Perk",
+        "Social"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t5J5bT7EIRKzR4GZB",
+      "name": "Weapon Bond (@Specific Weapon@)",
+      "reference": "DFA54",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "weapons_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "@Specific Weapon@"
+          },
+          "amount": 1
+        }
+      ]
+    }
+  ]
+}

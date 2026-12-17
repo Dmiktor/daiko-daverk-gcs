@@ -1,0 +1,222 @@
+{
+  "file_type": "template",
+  "version": 5,
+  "id": "BVFVJ-GtKwFr3lRB_",
+  "skills": [
+    {
+      "id": "SNsFYIYg6ppxDYzRZ",
+      "name": "Обличчя",
+      "local_notes": "Роль «Обличчя», 20 очок: відчиняє двері словом, торгується, бреше й чує, коли брешуть йому.\n\nРоль — це ремесло, за яке тобі платять. Хто ти такий — каже архетип (папка «Архетипи/Обличчя», 70 очок і вади на −20): фішка, вибір, вади, стартовий набір. Звідки ти — походження (папка «Походження», 10 очок).\n\nНа справі. У місті, де панує совран, говорять усі, а чують одиниці. Ти проводиш команду туди, куди пускають за словом, і дістаєш із людей те, чого не взяти ножем: правду, ціну, дозвіл, ім'я. Кидок реакції NPC можна замінити кидком впливу (К 359): твоя навичка проти Will. Diplomacy — надійно, бо при провалі ГМ ще кидає звичайну реакцію й бере кращу; Fast-Talk — швидко, але провал злить. Detect Lies проти IQ, Acting чи Fast-Talk співрозмовника — помітити брехню. Merchant — торг із замовником. Пам'ятай: найкраще, що дає вмовляння, — «добра» реакція, а за велике прохання треба ще важіль — совран, борг чи компромат. Питай ГМа: «Хто тут вирішує і чого він хоче?»",
+      "children": [
+        {
+          "id": "siAXOcJi1CrByLGxT",
+          "name": "Fast-Talk",
+          "reference": "B195",
+          "tags": [
+            "Criminal",
+            "Social",
+            "Spy",
+            "Street"
+          ],
+          "difficulty": "iq/a",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Acting"
+              },
+              "modifier": -5
+            }
+          ],
+          "points": 4,
+          "local_notes": "Заговорити, обдурити, переконати швидко (Х 195)."
+        },
+        {
+          "id": "s5Fw1F2zYgl0NVae8",
+          "name": "Diplomacy",
+          "reference": "B187",
+          "tags": [
+            "Business",
+            "Police",
+            "Social"
+          ],
+          "difficulty": "iq/h",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -6
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Politics"
+              },
+              "modifier": -6
+            }
+          ],
+          "points": 4,
+          "local_notes": "Домовитися всерйоз; гірше за звичайну реакцію не буде (Х 187)."
+        },
+        {
+          "id": "sBzUKOvExx9Vabqx7",
+          "name": "Detect Lies",
+          "reference": "B187",
+          "tags": [
+            "Police",
+            "Social",
+            "Spy"
+          ],
+          "difficulty": "per/h",
+          "defaults": [
+            {
+              "type": "per",
+              "modifier": -6
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Body Language"
+              },
+              "modifier": -4
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Psychology"
+              },
+              "modifier": -4
+            }
+          ],
+          "points": 4,
+          "local_notes": "Зрозуміти, що тобі брешуть (Х 187)."
+        },
+        {
+          "id": "sT0r6PjCYdL05hZ1W",
+          "name": "Merchant",
+          "reference": "B209",
+          "tags": [
+            "Business",
+            "Social"
+          ],
+          "difficulty": "iq/a",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Merchant"
+              },
+              "modifier": -2
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Finance"
+              },
+              "modifier": -6
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Market Analysis"
+              },
+              "modifier": -4
+            }
+          ],
+          "points": 2,
+          "local_notes": "Торгуватися; у торгівлі +1 до реакції просто тому, що вмієш (Х 209)."
+        },
+        {
+          "id": "snNBzvJY46qarsWuJ",
+          "name": "Psychology",
+          "reference": "B216",
+          "tags": [
+            "Humanities",
+            "Social Sciences"
+          ],
+          "difficulty": "iq/h",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -6
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Sociology"
+              },
+              "modifier": -4
+            }
+          ],
+          "points": 2,
+          "local_notes": "Передбачити, що людина зробить під тиском (Х 216)."
+        },
+        {
+          "id": "sryk3SiKvtj2ENAJq",
+          "name": "Body Language",
+          "reference": "B181",
+          "tags": [
+            "Police",
+            "Social",
+            "Spy"
+          ],
+          "difficulty": "per/a",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Detect Lies"
+              },
+              "modifier": -4
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Psychology"
+              },
+              "modifier": -4
+            }
+          ],
+          "points": 2,
+          "local_notes": "Читати поставу й обличчя того, кого бачиш (Х 181)."
+        },
+        {
+          "id": "sWAHxnFEcAGSExFmF",
+          "name": "Carousing",
+          "reference": "B183",
+          "tags": [
+            "Criminal",
+            "Social",
+            "Street"
+          ],
+          "difficulty": "ht/e",
+          "defaults": [
+            {
+              "type": "ht",
+              "modifier": -4
+            }
+          ],
+          "points": 2,
+          "local_notes": "Пити й гуляти: успіх — +2 до реакції тих, з ким гуляв, провал — −2 (Х 183)."
+        }
+      ]
+    }
+  ]
+}

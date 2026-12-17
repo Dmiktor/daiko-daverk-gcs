@@ -1,0 +1,562 @@
+{
+  "file_type": "equipment_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "eCN9bnuMra-ktd1iN",
+      "description": "Astrolabe Plate (Fixed) (@Latitude@)",
+      "reference": "LT34",
+      "local_notes": "Requires Astrolabe Instrument.  Once affixed may not be removed.",
+      "tech_level": "4",
+      "tags": [
+        "Astronomy",
+        "Cartography",
+        "Engineering",
+        "Instrument",
+        "Military Equipment",
+        "Navigation"
+      ],
+      "base_value": "50",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ehYmOcbfyS57_YPU4",
+      "description": "Astrolabe Plate (Removable) (@Latitude@)",
+      "reference": "LT34",
+      "local_notes": "Requires Astrolabe Instrument.  May be replaced. Only 1 may be mounted in instrument.",
+      "tech_level": "4",
+      "tags": [
+        "Astronomy",
+        "Cartography",
+        "Engineering",
+        "Instrument",
+        "Military Equipment",
+        "Navigation"
+      ],
+      "base_value": "100",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eJIeCUAWjOA5vsDTf",
+      "description": "Balance and Weights",
+      "reference": "B289",
+      "local_notes": "For weighing goods",
+      "tech_level": "1",
+      "tags": [
+        "Tools"
+      ],
+      "base_value": "35",
+      "base_weight": "3 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ePvLLGiQbNC9v3AMd",
+      "description": "Balance and Weights",
+      "reference": "DFA112",
+      "local_notes": "Can precisely weigh up to 2 lb",
+      "tags": [
+        "Tools"
+      ],
+      "base_value": "35",
+      "base_weight": "3 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e6lMJXwS5QfpW3nLi",
+      "description": "Chain",
+      "reference": "DFA111",
+      "local_notes": "1 yard long; Supports 2000 lb",
+      "tags": [
+        "Miscellaneous Hardware"
+      ],
+      "base_value": "15",
+      "base_weight": "6 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eM7K2eDEvIRoxEFOy",
+      "description": "Chalk",
+      "reference": "DFA112",
+      "tags": [
+        "Tools"
+      ],
+      "base_value": "1",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e2EM4f2gj2GhCjQ1u",
+      "description": "Chorobates",
+      "reference": "LT43",
+      "local_notes": "10' long",
+      "tech_level": "2",
+      "tags": [
+        "Cartography",
+        "Engineering",
+        "Instrument"
+      ],
+      "base_value": "540",
+      "base_weight": "145 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eBTOQeyrYd1tgJbqf",
+      "description": "Cord, 3/16”",
+      "reference": "DFA111",
+      "local_notes": "10 yards long; Supports 90 lb",
+      "tags": [
+        "Miscellaneous Hardware"
+      ],
+      "base_value": "1",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "etUMywF6YC0A6_b5U",
+      "description": "Cross-Staff",
+      "reference": "LT43",
+      "local_notes": "3'-4' long",
+      "tech_level": "2",
+      "tags": [
+        "Cartography",
+        "Engineering",
+        "Instrument"
+      ],
+      "base_value": "45",
+      "base_weight": "4 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eagNeDAzMvfoSiLMi",
+      "description": "Dioptra",
+      "reference": "LT43",
+      "local_notes": "2-3 minutes per observation",
+      "tech_level": "2",
+      "tags": [
+        "Cartography",
+        "Engineering",
+        "Instrument"
+      ],
+      "base_value": "35",
+      "base_weight": "5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "edxnPiHoVhfJ3Afws",
+      "description": "File",
+      "reference": "DFA112",
+      "local_notes": "Can saw through hinge, padlock, or similar hardware in (DR+HP) minutes",
+      "tags": [
+        "Tools"
+      ],
+      "base_value": "40",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eFPh9eYuOIZZ8EqRQ",
+      "description": "Iron Spike",
+      "reference": "DFA111",
+      "tags": [
+        "Miscellaneous Hardware"
+      ],
+      "base_value": "1",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ecbd4IWIokAPH1zOL",
+      "description": "Knitting Needles, Pair",
+      "reference": "B289",
+      "tech_level": "3",
+      "tags": [
+        "Tools"
+      ],
+      "base_value": "5",
+      "quantity": 1
+    },
+    {
+      "id": "emcXDCg8ui4hw9Sr3",
+      "description": "Ladder, 10’",
+      "reference": "DFA111",
+      "local_notes": "Wooden",
+      "tags": [
+        "Miscellaneous Hardware"
+      ],
+      "base_value": "25",
+      "base_weight": "15 lb",
+      "quantity": 1
+    },
+    {
+      "id": "etvtu9guUsSVPajYW",
+      "description": "Metalworking File",
+      "reference": "LT30",
+      "local_notes": "Various lengths and patterns.  Metal removal and edge finishing.",
+      "tech_level": "2",
+      "tags": [
+        "Armoury",
+        "Smith",
+        "Tools"
+      ],
+      "base_value": "45",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eurizWPBgjJ_aa1JN",
+      "description": "Pickaxe",
+      "reference": "B289",
+      "local_notes": "Improves digging speed",
+      "tech_level": "2",
+      "tags": [
+        "Tools"
+      ],
+      "base_value": "15",
+      "base_weight": "8 lb",
+      "quantity": 1
+    },
+    {
+      "id": "esXCiwb8APtCpZWAX",
+      "description": "Pickaxe",
+      "reference": "DFA112",
+      "local_notes": "Required to dig through rock; Improves digging speed",
+      "tags": [
+        "Tools"
+      ],
+      "base_value": "15",
+      "base_weight": "8 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e5wCyEi7aLMxPxMpT",
+      "description": "Plow, Iron",
+      "reference": "B289",
+      "local_notes": "Works rough soils",
+      "tech_level": "2",
+      "tags": [
+        "Tools"
+      ],
+      "base_value": "220",
+      "base_weight": "120 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eHWZTZtGXQDYm96Jq",
+      "description": "Plow, Wooden",
+      "reference": "B289",
+      "local_notes": "Pulled by oxen",
+      "tech_level": "1",
+      "tags": [
+        "Tools"
+      ],
+      "base_value": "55",
+      "base_weight": "60 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ehRSOFabF8qDE9xg2",
+      "description": "Pole, 10’",
+      "reference": "DFA111",
+      "tags": [
+        "Miscellaneous Hardware"
+      ],
+      "base_value": "8",
+      "base_weight": "5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eKenNHU4SrIelCHmg",
+      "description": "Pole, 6’",
+      "reference": "DFA111",
+      "tags": [
+        "Miscellaneous Hardware"
+      ],
+      "base_value": "5",
+      "base_weight": "3 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eyb4kKaekp2NXBCm2",
+      "description": "Portable Tool Kit, Armoury",
+      "reference": "B289",
+      "tech_level": "1",
+      "tags": [
+        "Tools"
+      ],
+      "base_value": "600",
+      "base_weight": "20 lb",
+      "quantity": 1
+    },
+    {
+      "id": "evi-ZAd4fKJ7Jvknc",
+      "description": "Portable Tool Kit, Carpentry",
+      "reference": "B289",
+      "tech_level": "1",
+      "tags": [
+        "Tools"
+      ],
+      "base_value": "300",
+      "base_weight": "20 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ejlfLCzlgoqgGYDSH",
+      "description": "Quadrant",
+      "reference": "LT43",
+      "tech_level": "4",
+      "tags": [
+        "Astronomy",
+        "Cartography",
+        "Engineering",
+        "Instrument",
+        "Military Equipment",
+        "Navigation"
+      ],
+      "base_value": "35",
+      "base_weight": "3 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e9OBs0nLDuGSybH8-",
+      "description": "Rope, 3/4”",
+      "reference": "DFA111",
+      "local_notes": "10 yards; Supports 1,100 lb",
+      "tags": [
+        "Miscellaneous Hardware"
+      ],
+      "base_value": "25",
+      "base_weight": "5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eG-x5podxbEj32Kq9",
+      "description": "Rope, 3/8”",
+      "reference": "DFA111",
+      "local_notes": "10 yards; Supports 300 lb",
+      "tags": [
+        "Miscellaneous Hardware"
+      ],
+      "base_value": "5",
+      "base_weight": "1.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "exUewr-h-E_8CkLW3",
+      "description": "Saw",
+      "reference": "B289",
+      "local_notes": "A lumberjack's tool, not a carpentry saw",
+      "tech_level": "0",
+      "tags": [
+        "Tools"
+      ],
+      "base_value": "150",
+      "base_weight": "3 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eDwG0DrPgK-yu5C9P",
+      "description": "Saw",
+      "reference": "DFA112",
+      "tags": [
+        "Tools"
+      ],
+      "base_value": "150",
+      "base_weight": "3 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e_rly-fies7nYUEpb",
+      "description": "Shovel",
+      "reference": "B289",
+      "local_notes": "Speeds up digging",
+      "tech_level": "1",
+      "tags": [
+        "Tools"
+      ],
+      "base_value": "12",
+      "base_weight": "6 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eTU1SB-BpZuDKi9lC",
+      "description": "Shovel",
+      "reference": "DFA112",
+      "local_notes": "Speeds up digging",
+      "tags": [
+        "Tools"
+      ],
+      "base_value": "12",
+      "base_weight": "6 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e5_o6AbaJmKG4Ix0P",
+      "description": "Smithing Anvil",
+      "reference": "LT30,B271",
+      "tech_level": "1",
+      "tags": [
+        "Armoury",
+        "Smith",
+        "Tools"
+      ],
+      "base_value": "1300",
+      "base_weight": "100 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ejpiVQboQt1N0jwbA",
+      "description": "Smithing Draw Plate",
+      "reference": "LT30,B271",
+      "local_notes": "Multi-diameter wire drawing die",
+      "tech_level": "1",
+      "tags": [
+        "Armoury",
+        "Smith",
+        "Tools"
+      ],
+      "base_value": "50",
+      "base_weight": "2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eST7Vy8g5GMnD_8GO",
+      "description": "Spinning Wheel",
+      "reference": "B289",
+      "local_notes": "Produces yarn six times as fast.",
+      "tech_level": "3",
+      "tags": [
+        "Tools"
+      ],
+      "base_value": "100",
+      "base_weight": "40 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eqNSGzB0RJrd3T5LV",
+      "description": "Spy Glass",
+      "reference": "LT42",
+      "local_notes": "Bulk -2, Reduce range penalties by -2 for search and -4 for target.",
+      "tech_level": "4",
+      "tags": [
+        "Instrument",
+        "Military Equipment",
+        "Navigation",
+        "Optical Equipment"
+      ],
+      "base_value": "100",
+      "base_weight": "4 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eFBlSI4VoA6w9F3kP",
+      "description": "Surveyor's Cross",
+      "reference": "LT43",
+      "tech_level": "1",
+      "tags": [
+        "Cartography",
+        "Engineering",
+        "Instrument"
+      ],
+      "base_value": "75",
+      "base_weight": "6 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e0HDpkZ6Y5Ih_gNlc",
+      "description": "Tongs",
+      "reference": "DFA112",
+      "tags": [
+        "Tools"
+      ],
+      "base_value": "40",
+      "base_weight": "3 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ed8gnNSUfe96TyoGL",
+      "description": "Toolkit, Backpack",
+      "reference": "DFA112",
+      "local_notes": "Basic equipment for Armory (@Specialty@); -2 for other specialties",
+      "tags": [
+        "Tools"
+      ],
+      "base_value": "600",
+      "base_weight": "20 lb",
+      "quantity": 1
+    },
+    {
+      "id": "E-MXefQLoh0gLvM3g",
+      "description": "Wheelbarrow",
+      "reference": "B289",
+      "local_notes": "Divide effective weight of load by 5a",
+      "tech_level": "2",
+      "tags": [
+        "Tools"
+      ],
+      "base_value": "60",
+      "base_weight": "18 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "350 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "Ezyb1QoCM0lEO4lpx",
+      "description": "Wheelbarrow",
+      "reference": "DFA112",
+      "local_notes": "Divides effective weight of the load by 5",
+      "tags": [
+        "Tools"
+      ],
+      "base_value": "60",
+      "base_weight": "18 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "350 lb"
+            }
+          }
+        ]
+      },
+      "features": [
+        {
+          "type": "contained_weight_reduction",
+          "reduction": "80%"
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "eZzh7dG8IqPw0RZ_T",
+      "description": "Whetstone",
+      "reference": "B289",
+      "local_notes": "For sharpening tools and wapons",
+      "tech_level": "1",
+      "tags": [
+        "Tools"
+      ],
+      "base_value": "5",
+      "base_weight": "1 lb",
+      "quantity": 1
+    }
+  ]
+}

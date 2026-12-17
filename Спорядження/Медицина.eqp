@@ -1,0 +1,488 @@
+{
+  "file_type": "equipment_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "eHtaE_KMYPX_RSVIr",
+      "description": "Arrow Spoon",
+      "reference": "LT148",
+      "tech_level": "2",
+      "tags": [
+        "Medical Gear"
+      ],
+      "base_value": "30",
+      "quantity": 1
+    },
+    {
+      "id": "ecGY4bFwKLkPjlxE8",
+      "description": "Bandages",
+      "reference": "B289",
+      "local_notes": "Bandages for a  half-dozen wounds. Might be clean cloth, adhesive dressings, or spray-on \"Plastiskin\", depending on TL. Basic equipment for First Aid skill.",
+      "tech_level": "0",
+      "tags": [
+        "Medical Gear"
+      ],
+      "base_value": "10",
+      "base_weight": "2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ehPKICZHFRgXumPaB",
+      "description": "Bandages",
+      "reference": "DFA111",
+      "local_notes": "Basic equipment for First Aid",
+      "tags": [
+        "Medical Gear"
+      ],
+      "base_value": "10",
+      "base_weight": "1 lb",
+      "max_uses": 6,
+      "quantity": 1
+    },
+    {
+      "id": "e1rT2rIoF08oizY0x",
+      "description": "Barber's Kit",
+      "reference": "LT148",
+      "local_notes": "Can be used for minor surgery, at -1 to skill (equip to apply penalty)",
+      "tech_level": "1",
+      "tags": [
+        "Medical Gear"
+      ],
+      "base_value": "100",
+      "base_weight": "3 lb",
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Surgery"
+          },
+          "amount": -1
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "emO8lO2MEw35QJ2qa",
+      "description": "Bleeding Cup",
+      "reference": "LT153",
+      "tech_level": "1",
+      "tags": [
+        "Medical Gear"
+      ],
+      "base_value": "25",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eYlVLGLKGZHKDG0f2",
+      "description": "Cataract Needles",
+      "reference": "LT149",
+      "tech_level": "2",
+      "tags": [
+        "Medical Gear"
+      ],
+      "base_value": "50",
+      "quantity": 1
+    },
+    {
+      "id": "e6dRznKyzm_brZSZw",
+      "description": "Catheter",
+      "reference": "LT148",
+      "tech_level": "2",
+      "tags": [
+        "Medical Gear"
+      ],
+      "base_value": "50",
+      "quantity": 1
+    },
+    {
+      "id": "emOO7pH-QGXMr1J4c",
+      "description": "Cautery",
+      "reference": "LT149",
+      "tech_level": "2",
+      "tags": [
+        "Medical Gear"
+      ],
+      "base_value": "50",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e5U-jpGIgDMWy4Ysy",
+      "description": "Crash Kit/TL0-5",
+      "reference": "B289",
+      "local_notes": "A complete kit for treating serous injuries. Includes sterile bandages, sutures, and drugs appropriate for the TL. Counts as improvised gear (-5) for Surgery",
+      "tech_level": "0-5",
+      "tags": [
+        "Medical Gear"
+      ],
+      "base_value": "200",
+      "base_weight": "10 lb",
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "First Aid"
+          },
+          "amount": 2
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "egVnnE1IpcXzVdXed",
+      "description": "Diagnostic Manual, Basic",
+      "reference": "LT145",
+      "tech_level": "1",
+      "tags": [
+        "Medical Gear"
+      ],
+      "base_value": "35",
+      "base_weight": "2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eEh3Utg9dPEIzKnuU",
+      "description": "Diagnostic Manual, Comprehensive",
+      "reference": "LT145",
+      "tech_level": "1",
+      "tags": [
+        "Medical Gear"
+      ],
+      "base_value": "175",
+      "base_weight": "20 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eZ6cOvigpmMl6oMra",
+      "description": "Eyelash Cautery",
+      "reference": "LT149",
+      "tech_level": "2",
+      "tags": [
+        "Medical Gear"
+      ],
+      "base_value": "125",
+      "quantity": 1
+    },
+    {
+      "id": "e-bz-rfUUBtLkT75A",
+      "description": "Eyelash Forceps",
+      "reference": "LT149",
+      "tech_level": "2",
+      "tags": [
+        "Medical Gear"
+      ],
+      "base_value": "125",
+      "quantity": 1
+    },
+    {
+      "id": "e_PaGgHAerk0ePuSq",
+      "description": "First Aid Kit",
+      "reference": "B289",
+      "local_notes": "A complete kit for treating wounds, with bandages, ointments, etc.",
+      "tech_level": "0",
+      "tags": [
+        "Medical Gear"
+      ],
+      "base_value": "50",
+      "base_weight": "2 lb",
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "First Aid"
+          },
+          "amount": 1
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "eXja1Lp7IjF0n1pYc",
+      "description": "First Aid Kit",
+      "reference": "DFA111",
+      "tags": [
+        "Medical Gear"
+      ],
+      "base_value": "50",
+      "base_weight": "2 lb",
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "First Aid"
+          },
+          "amount": 1
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "eKdnDc9p-kWUP2xb6",
+      "description": "Forceps",
+      "reference": "LT148",
+      "tech_level": "1",
+      "tags": [
+        "Medical Gear"
+      ],
+      "base_value": "25",
+      "quantity": 1
+    },
+    {
+      "id": "e7BbIGgIBZaoi7oKE",
+      "description": "Forceps, Dental",
+      "reference": "LT148",
+      "tech_level": "2",
+      "tags": [
+        "Medical Gear"
+      ],
+      "base_value": "50",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ejfn_FRAliUBg3EAl",
+      "description": "Forceps, Dental Splinter",
+      "reference": "LT148",
+      "tech_level": "2",
+      "tags": [
+        "Medical Gear"
+      ],
+      "base_value": "50",
+      "quantity": 1
+    },
+    {
+      "id": "efrZtScCWGBiKoQ-s",
+      "description": "Forceps, Staphylagra",
+      "reference": "LT148",
+      "tech_level": "2",
+      "tags": [
+        "Medical Gear"
+      ],
+      "base_value": "75",
+      "quantity": 1
+    },
+    {
+      "id": "e25o2UBNLB_Yzn-_K",
+      "description": "Hook, Surgical",
+      "reference": "LT148",
+      "tech_level": "1",
+      "tags": [
+        "Medical Gear"
+      ],
+      "base_value": "10",
+      "quantity": 1
+    },
+    {
+      "id": "eBbf6LndKa7CaoAWw",
+      "description": "Lancet",
+      "reference": "LT153",
+      "tech_level": "2",
+      "tags": [
+        "Medical Gear"
+      ],
+      "base_value": "25",
+      "quantity": 1
+    },
+    {
+      "id": "EkXK1G1Xi946vXNbA",
+      "description": "Litter",
+      "reference": "DFA111",
+      "local_notes": "Requires 2 bearers",
+      "tags": [
+        "Medical Gear"
+      ],
+      "base_value": "50",
+      "base_weight": "25 lb",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "contained_weight_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": "200 lb"
+            }
+          }
+        ]
+      },
+      "quantity": 1
+    },
+    {
+      "id": "evvl2KzpAlCB_5a_C",
+      "description": "Needle, Surgical",
+      "reference": "LT148",
+      "tech_level": "1",
+      "tags": [
+        "Medical Gear"
+      ],
+      "base_value": "5",
+      "quantity": 1
+    },
+    {
+      "id": "eHUaWOdJbyABX9PNF",
+      "description": "Probe, Surgical",
+      "reference": "LT148",
+      "tech_level": "1",
+      "tags": [
+        "Medical Gear"
+      ],
+      "base_value": "10",
+      "quantity": 1
+    },
+    {
+      "id": "eJ5t7HQAdARrZBj_c",
+      "description": "Scalpel",
+      "reference": "LT148",
+      "tech_level": "1",
+      "tags": [
+        "Medical Gear"
+      ],
+      "base_value": "30",
+      "quantity": 1
+    },
+    {
+      "id": "eaLPOkMG_TzX5NUsu",
+      "description": "Speculum",
+      "reference": "LT148",
+      "tech_level": "2",
+      "tags": [
+        "Medical Gear"
+      ],
+      "base_value": "60",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eelSAw66g58lVK02x",
+      "description": "Splints, Arm",
+      "reference": "LT146",
+      "tech_level": "0",
+      "tags": [
+        "Medical Gear"
+      ],
+      "base_value": "25",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "erEs3dL0FzeCZQHhq",
+      "description": "Splints, Leg",
+      "reference": "LT146",
+      "tech_level": "0",
+      "tags": [
+        "Medical Gear"
+      ],
+      "base_value": "50",
+      "base_weight": "2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eejH9jCf9xl0asT13",
+      "description": "Surgeon Kit, Large",
+      "reference": "LT149",
+      "local_notes": "Gives +1 to skill (equip to apply bonus)",
+      "tech_level": "1",
+      "tags": [
+        "Medical Gear"
+      ],
+      "base_value": "1500",
+      "base_weight": "40 lb",
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "Surgery"
+          },
+          "amount": 1
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "eQ5U8sKHqL1kSP07H",
+      "description": "Surgeon Kit, Small",
+      "reference": "LT149",
+      "local_notes": "Basic equipment for Surgery",
+      "tech_level": "1",
+      "tags": [
+        "Medical Gear"
+      ],
+      "base_value": "300",
+      "base_weight": "15 lb",
+      "quantity": 1
+    },
+    {
+      "id": "el3Msb18zC62rlzpq",
+      "description": "Surgical Instruments",
+      "reference": "B289",
+      "local_notes": "Includes scalpels, forceps, etc. Basic equipment for Surgery skill.",
+      "tech_level": "1",
+      "tags": [
+        "Medical Gear"
+      ],
+      "base_value": "300",
+      "base_weight": "15 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e28nQQcYuKoXtU580",
+      "description": "Surgical Instruments",
+      "reference": "DFA111",
+      "local_notes": "Basic equipment for Surgery",
+      "tags": [
+        "Medical Gear"
+      ],
+      "base_value": "300",
+      "base_weight": "15 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e2XqBPFz3KLqiv9Vo",
+      "description": "Tourniquet",
+      "reference": "LT145",
+      "tech_level": "0",
+      "tags": [
+        "Medical Gear"
+      ],
+      "base_value": "2",
+      "quantity": 1
+    },
+    {
+      "id": "e3RPvg2hFZ43Ectb_",
+      "description": "Traction Bench",
+      "reference": "LT149",
+      "tech_level": "2",
+      "tags": [
+        "Medical Gear"
+      ],
+      "base_value": "500",
+      "base_weight": "125 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e8O7210AO9EjMAbfk",
+      "description": "Trephin",
+      "reference": "LT148",
+      "tech_level": "2",
+      "tags": [
+        "Medical Gear"
+      ],
+      "base_value": "120",
+      "base_weight": "1 lb",
+      "quantity": 1
+    }
+  ]
+}

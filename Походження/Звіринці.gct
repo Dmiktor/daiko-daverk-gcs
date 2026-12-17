@@ -1,0 +1,105 @@
+{
+  "file_type": "template",
+  "version": 5,
+  "id": "BkCx5baLTRngwqfIk",
+  "skills": [
+    {
+      "id": "SveklU5AE-oi2KfH6",
+      "name": "Звіринці",
+      "local_notes": "Походження, 10 очок. Виріс серед Звіробоїв ДайРьо на околиці, де звірі — це духи Рьо, і з ними треба вміти домовлятися або вбивати. Якщо навичка звідси вже є в ролі чи архетипі, GCS покаже її двічі: залиш один рядок і додай очки до нього.",
+      "children": [
+        {
+          "id": "syM1n9_01uZL5QFiJ",
+          "name": "Animal Handling",
+          "reference": "B175",
+          "tags": [
+            "Animal"
+          ],
+          "specialization": "Звірі околиць",
+          "difficulty": "iq/a",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -5
+            }
+          ],
+          "points": 4,
+          "local_notes": "Звірі околиць: не пси, а те, на що полюють Звіробої."
+        },
+        {
+          "id": "sYDMBC3YNAMEQdZh4",
+          "name": "Packing",
+          "reference": "B212",
+          "tags": [
+            "Animal"
+          ],
+          "difficulty": "iq/a",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -5
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Animal Handling"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "Equines"
+              },
+              "modifier": -5
+            }
+          ],
+          "points": 2,
+          "local_notes": "В'ючити й вести навантажених звірів."
+        },
+        {
+          "id": "sOTmP2cSqp7Ey9rjd",
+          "name": "Leatherworking",
+          "reference": "B205",
+          "tags": [
+            "Craft"
+          ],
+          "difficulty": "dx/e",
+          "defaults": [
+            {
+              "type": "dx",
+              "modifier": -4
+            }
+          ],
+          "points": 2,
+          "local_notes": "Шкіри, нашийники, упряж."
+        },
+        {
+          "id": "sENasMXbrGeVa3RKv",
+          "name": "Area Knowledge",
+          "reference": "B176",
+          "local_notes": "Околиці міста й звіринці.",
+          "tags": [
+            "Everyman",
+            "Knowledge"
+          ],
+          "specialization": "Околиці",
+          "difficulty": "iq/e",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Geography"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "@Specialty@"
+              },
+              "modifier": -3
+            }
+          ],
+          "points": 2
+        }
+      ]
+    }
+  ]
+}

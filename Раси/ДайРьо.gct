@@ -1,0 +1,403 @@
+{
+  "file_type": "template",
+  "version": 5,
+  "id": "BSFyyBK9v9dmYMd6L",
+  "traits": [
+    {
+      "id": "TymlGYALB3rlLK7zY",
+      "name": "ДайРьо",
+      "local_notes": "Расовий шаблон, 47 очок. Мисливці, наполовину звірі; голод Рьо. Докладно — нотатка «ДайРё» у волті (російською).",
+      "ancestry": "Human",
+      "container_type": "ancestry",
+      "children": [
+        {
+          "id": "tsXciuE2IpOGx5i9b",
+          "name": "Increased Perception",
+          "reference": "B16",
+          "tags": [
+            "Advantage",
+            "Attribute",
+            "Mental",
+            "Physical"
+          ],
+          "points_per_level": 5,
+          "features": [
+            {
+              "type": "attribute_bonus",
+              "attribute": "per",
+              "amount": 1,
+              "per_level": true
+            }
+          ],
+          "can_level": true,
+          "levels": 1,
+          "local_notes": "Загострені інстинкти Рьо: +1 до Per."
+        },
+        {
+          "id": "t3gM8V-uzOpmGPyH2",
+          "name": "Acute Taste & Smell",
+          "reference": "B35",
+          "tags": [
+            "Advantage",
+            "Physical"
+          ],
+          "points_per_level": 2,
+          "features": [
+            {
+              "type": "attribute_bonus",
+              "attribute": "taste_smell",
+              "amount": 1,
+              "per_level": true
+            }
+          ],
+          "can_level": true,
+          "levels": 2,
+          "local_notes": "Ніс мисливця: +2 до перевірок смаку й нюху."
+        },
+        {
+          "id": "tSGrUV-sHRjR7MWhj",
+          "name": "Animal Empathy",
+          "reference": "B40,P48",
+          "tags": [
+            "Advantage",
+            "Mental"
+          ],
+          "modifiers": [
+            {
+              "id": "migM2qhMTXST73_UH",
+              "name": "Remote",
+              "reference": "P48",
+              "cost_adj": "50%",
+              "disabled": true
+            },
+            {
+              "id": "mz_Gudp9wJkzAnsQZ",
+              "name": "Specialized",
+              "reference": "B87",
+              "local_notes": "All aquatic animals",
+              "cost_adj": "-40%",
+              "disabled": true
+            },
+            {
+              "id": "mN7YHMHG5U7qj8x6Y",
+              "name": "Specialized",
+              "reference": "B87",
+              "local_notes": "All land animals",
+              "cost_adj": "-40%",
+              "disabled": true
+            },
+            {
+              "id": "mpJ7BgGdiCVEcXVYF",
+              "name": "Specialized",
+              "reference": "B87",
+              "local_notes": "@One class: Mammals, Birds, etc.@",
+              "cost_adj": "-50%",
+              "disabled": true
+            },
+            {
+              "id": "mLz6_eV0ahZFfWWyc",
+              "name": "Specialized",
+              "reference": "B87",
+              "local_notes": "@One family: Felines, Parrots, etc.@",
+              "cost_adj": "-60%",
+              "disabled": true
+            },
+            {
+              "id": "mIVXZFH4dh1Ojbry-",
+              "name": "Specialized",
+              "reference": "B87",
+              "local_notes": "@One species: House Cats, Macaws, etc.@",
+              "cost_adj": "-80%",
+              "disabled": true
+            }
+          ],
+          "base_points": 5,
+          "local_notes": "ГМ перевіряє IQ і каже, що відчуває звір; навички впливу діють на звірів."
+        },
+        {
+          "id": "tg7cxfMYyesSpLZ88",
+          "name": "Sharp Claws",
+          "reference": "B42",
+          "tags": [
+            "Advantage",
+            "Exotic",
+            "Physical"
+          ],
+          "base_points": 5,
+          "weapons": [
+            {
+              "id": "wl-MJyaBu5aNmzA6-",
+              "sv": 1,
+              "damage": {
+                "type": "cut",
+                "st": "thr",
+                "base": "-1"
+              },
+              "usage": "Slash",
+              "reach": "C",
+              "parry": "0",
+              "defaults": [
+                {
+                  "type": "dx"
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Brawling"
+                  }
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Boxing"
+                  }
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Karate"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "wQqbg0lXDLzCiVIi6",
+              "sv": 1,
+              "damage": {
+                "type": "cut",
+                "st": "thr"
+              },
+              "usage": "Kick",
+              "reach": "C,1",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -2
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Karate"
+                  },
+                  "modifier": -2
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Brawling"
+                  },
+                  "modifier": -2
+                }
+              ]
+            }
+          ],
+          "local_notes": "Пазурі: удар рукою чи ногою ріже. Слабкі без ST 12+ чи Brawling на DX+2."
+        },
+        {
+          "id": "t1rGiP5STXZSgkPCl",
+          "name": "Impaling Striker (Jaws)",
+          "reference": "B88",
+          "tags": [
+            "Advantage",
+            "Exotic",
+            "Physical"
+          ],
+          "modifiers": [
+            {
+              "id": "m8hFf7gdZEcgAcBkF",
+              "name": "Cannot Parry",
+              "reference": "B88",
+              "cost_adj": "-40%"
+            },
+            {
+              "id": "mFYVEscJehcmJ66Nl",
+              "name": "Clumsy",
+              "reference": "B88",
+              "cost_adj": "-20%",
+              "features": [
+                {
+                  "type": "skill_bonus",
+                  "selection_type": "this_weapon",
+                  "name": {
+                    "compare": "is"
+                  },
+                  "amount": -1,
+                  "per_level": true
+                }
+              ],
+              "levels": 1,
+              "disabled": true
+            },
+            {
+              "id": "m9AH31OcDp50i4EOA",
+              "name": "Limited Arc (@Direction@)",
+              "reference": "B88",
+              "cost_adj": "-40%",
+              "disabled": true
+            },
+            {
+              "id": "mUIzO_ndAt0-ctS5Y",
+              "name": "Weak",
+              "reference": "B88",
+              "cost_adj": "-50%",
+              "features": [
+                {
+                  "type": "weapon_bonus",
+                  "selection_type": "this_weapon",
+                  "name": {
+                    "compare": "is"
+                  },
+                  "level": {
+                    "compare": "at_least"
+                  },
+                  "amount": -1,
+                  "per_die": true
+                }
+              ],
+              "disabled": true
+            },
+            {
+              "id": "mkcMXoEDZLuDM4dxr",
+              "name": "Long",
+              "reference": "B88",
+              "cost_adj": "100%",
+              "levels": 1,
+              "disabled": true
+            },
+            {
+              "id": "mpg7Ql34aGX7rouZ1",
+              "name": "Long, max reach only",
+              "reference": "B88",
+              "cost_adj": "75%",
+              "levels": 1,
+              "disabled": true
+            }
+          ],
+          "base_points": 8,
+          "weapons": [
+            {
+              "id": "wikCQLjpStMCORiNe",
+              "sv": 1,
+              "damage": {
+                "type": "imp",
+                "st": "thr",
+                "modifier_per_die": 1
+              },
+              "reach": "C",
+              "defaults": [
+                {
+                  "type": "dx"
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Brawling"
+                  }
+                }
+              ],
+              "usage": "Bite"
+            }
+          ],
+          "local_notes": "Ікла Рьо: укус коле, шкода thr +1 за кубик. У книжці Striker — роги, бивні, хвіст; щелепи-капкан — наше прочитання. Парирувати іклами не можна."
+        },
+        {
+          "id": "t9ThEdYE32wIHd9pT",
+          "name": "Universal Digestion",
+          "reference": "B95,P86",
+          "tags": [
+            "Advantage",
+            "Exotic",
+            "Physical"
+          ],
+          "modifiers": [
+            {
+              "id": "m0KDGjQBTifI6wtk3",
+              "name": "Matter Eater",
+              "reference": "P86",
+              "cost_adj": "300%",
+              "disabled": true
+            }
+          ],
+          "base_points": 5,
+          "local_notes": "Сила Рьо «їсти по-особливому»: насичується будь-яким нетоксичним м'ясом і рослинами."
+        },
+        {
+          "id": "t3HD1rjARBwB2FQAC",
+          "name": "Пожирання (сила Рьо)",
+          "reference": "B71",
+          "local_notes": "З'їв серце чи печінку здобичі, вбитої не більш як годину тому (хвилина їди), — до світанку отримуєш її фізичні риси на суму до [рівень] очок. Що в здобичі є, називає ГМ. Нове пожирання замінює попереднє. Рівень = місткість в очках, підвищується за власні очки. Побудовано як Modular Abilities.",
+          "tags": [
+            "Advantage",
+            "Exotic",
+            "Physical"
+          ],
+          "modifiers": [
+            {
+              "id": "meg1-vPjISdWl_C-g",
+              "name": "Лише фізичні риси",
+              "reference": "B71",
+              "cost_adj": "50%"
+            },
+            {
+              "id": "mCcwEOQIRvRRccLrM",
+              "name": "Accessibility (лише риси з'їденої свіжої здобичі)",
+              "reference": "B110",
+              "cost_adj": "-30%"
+            },
+            {
+              "id": "mnd9I1pDnlCgIBN8b",
+              "name": "Фізичні й ментальні риси (навички й пам'ять з'їденого)",
+              "reference": "B71",
+              "local_notes": "Похмурий варіант: вмикати замість «Лише фізичні риси». Вирішує ГМ.",
+              "cost_adj": "100%",
+              "disabled": true
+            }
+          ],
+          "base_points": 5,
+          "points_per_level": 3,
+          "can_level": true,
+          "levels": 5
+        },
+        {
+          "id": "tLPZ9jV7hdsmUTZoA",
+          "name": "Gluttony",
+          "reference": "B137",
+          "local_notes": "Голод Рьо: перед їжею, від якої треба відмовитися, — самоконтроль 12.",
+          "tags": [
+            "Disadvantage",
+            "Mental"
+          ],
+          "cr": 12,
+          "base_points": -5
+        },
+        {
+          "id": "tjVRU4oI318IBUfwO",
+          "name": "Їсть напівсире",
+          "local_notes": "Расова примха: не займає п'яти особистих.",
+          "tags": [
+            "Mental",
+            "Quirk"
+          ],
+          "reference": "B163",
+          "base_points": -1
+        },
+        {
+          "id": "tw2WmyoxKBpNTuT9n",
+          "name": "Особливість: місцями шерсть чи пір'я",
+          "local_notes": "Зовнішність за 0 очок. Для дайкода — норма.",
+          "tags": [
+            "Feature",
+            "Physical"
+          ],
+          "reference": "B261"
+        }
+      ]
+    }
+  ]
+}

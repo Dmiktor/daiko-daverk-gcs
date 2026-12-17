@@ -1,0 +1,883 @@
+{
+  "file_type": "skill_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "sWkGdSIoeJoESKSyO",
+      "name": "Artillery",
+      "reference": "B178",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "specialization": "@Weapon type@",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sXLbMOSGQN3tqgJIz",
+      "name": "Artillery",
+      "reference": "B178",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "specialization": "Bombs",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sYUfjzLvTbJsJg_nE",
+      "name": "Artillery",
+      "reference": "B178",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "specialization": "Catapult",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sV3pz4PD1fkpxk2BZ",
+      "name": "Artillery",
+      "reference": "B178",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "specialization": "Torpedoes",
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -5
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "spqL9qytk0_n0Ablr",
+      "name": "Blowpipe",
+      "reference": "B180",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/h",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -6
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "selMU_msfwBZBEtxJ",
+      "name": "Bolas",
+      "reference": "B181",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/a",
+      "points": 1
+    },
+    {
+      "id": "sltFEpzyGKN36bSGG",
+      "name": "Bow",
+      "reference": "B182",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sxNBgxqhFFmVdAkhr",
+      "name": "Crossbow",
+      "reference": "B186",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/e",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sHd1eAjfWuHD7a21f",
+      "name": "Dropping",
+      "reference": "B189",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Throwing"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sEGFozBlqL_zRuWTW",
+      "name": "Fast-Draw",
+      "reference": "DFA76",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "specialization": "@Item@",
+      "difficulty": "dx/e",
+      "points": 1
+    },
+    {
+      "id": "sV72aNs7-M4OLQkVw",
+      "name": "Fast-Draw",
+      "reference": "B194,MA56",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "specialization": "@Specialization@",
+      "difficulty": "dx/e",
+      "points": 1
+    },
+    {
+      "id": "syz5eEgIEg8BCbP5L",
+      "name": "Fast-Draw",
+      "reference": "B194,MA56",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "specialization": "Ammo",
+      "difficulty": "dx/e",
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "svumUT1VhO5tqvOyx",
+      "name": "Fast-Draw",
+      "reference": "B194,MA56",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "specialization": "Arrow",
+      "difficulty": "dx/e",
+      "points": 1
+    },
+    {
+      "id": "sKlJdmDNE4dkaQfy_",
+      "name": "Fast-Draw",
+      "reference": "ACT1:16",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "specialization": "Gizmo",
+      "difficulty": "dx/e",
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "soTjkActor5HCkcEz",
+      "name": "Fast-Draw",
+      "reference": "B194,MA56",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "specialization": "Long Arm",
+      "difficulty": "dx/e",
+      "points": 1
+    },
+    {
+      "id": "sotuaEXO_NqxgwPHd",
+      "name": "Fast-Draw",
+      "reference": "ACT1:13",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "specialization": "Medical Gear",
+      "difficulty": "dx/e",
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "srxTvuLpPS2P3-PlR",
+      "name": "Gunner",
+      "reference": "B198",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "specialization": "Catapult",
+      "difficulty": "dx/e",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Gunner"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "sK5lCFX2E0er1ii8X",
+      "name": "Innate Attack",
+      "reference": "B201",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "specialization": "Beam",
+      "difficulty": "dx/e",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Innate Attack"
+          },
+          "modifier": -2
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sv4YC9mf3fmd7w395",
+      "name": "Innate Attack",
+      "reference": "B201",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "specialization": "Breath",
+      "difficulty": "dx/e",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Innate Attack"
+          },
+          "modifier": -2
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sNWiHAVVufy6ptigY",
+      "name": "Innate Attack",
+      "reference": "B201",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "specialization": "Gaze",
+      "difficulty": "dx/e",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Innate Attack"
+          },
+          "modifier": -2
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sn91hjcd0UXNiMV1l",
+      "name": "Innate Attack",
+      "reference": "B201",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "specialization": "Projectile",
+      "difficulty": "dx/e",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Innate Attack"
+          },
+          "modifier": -2
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "suviy_bsgp44I3gMa",
+      "name": "Innate Attack",
+      "reference": "FUR15, B201",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "specialization": "Spray",
+      "difficulty": "dx/e",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Innate Attack"
+          },
+          "modifier": -2
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sGYUyB5YIcW-ReCFZ",
+      "name": "Lasso",
+      "reference": "B204",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/a",
+      "points": 1
+    },
+    {
+      "id": "sPfiyca6U_tk4l88S",
+      "name": "Liquid Projector",
+      "reference": "B205",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "specialization": "@Weapon class@",
+      "difficulty": "dx/e",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Liquid Projector"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "s1p3_swu_8rnMTChP",
+      "name": "Liquid Projector",
+      "reference": "B205",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "specialization": "Sprayer",
+      "difficulty": "dx/e",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Liquid Projector"
+          },
+          "modifier": -4
+        }
+      ],
+      "tech_level": "",
+      "points": 1
+    },
+    {
+      "id": "s2bukbOz8hhc4KaiW",
+      "name": "Net",
+      "reference": "B211",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/h",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Cloak"
+          },
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "s9xj8bxskYd5VUCKj",
+      "name": "Sling",
+      "reference": "B221",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/h",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -6
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sLapdSce9oNkNeXok",
+      "name": "Spear Thrower",
+      "reference": "B222",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Thrown Weapon"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Spear"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sas8IYelfJwepqSMK",
+      "name": "Throwing",
+      "reference": "B226",
+      "tags": [
+        "Athletic",
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/a",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -3
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Dropping"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sgZ6t9z-5_j7rlkRQ",
+      "name": "Thrown Weapon",
+      "reference": "B226",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "specialization": "@Specialty@",
+      "difficulty": "dx/e",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "swj9zRXLKG_Qsrx89",
+      "name": "Thrown Weapon",
+      "reference": "B226",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "specialization": "Axe/Mace",
+      "difficulty": "dx/e",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "s7qjChspkBOxE5c5s",
+      "name": "Thrown Weapon",
+      "reference": "B226",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "specialization": "Dart",
+      "difficulty": "dx/e",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Throwing"
+          },
+          "modifier": -2
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sba7Vyxpg4kw5S_Zo",
+      "name": "Thrown Weapon",
+      "reference": "F136",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "specialization": "Disc",
+      "difficulty": "dx/e",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sMm5xjM8SKDZ6wkEr",
+      "name": "Thrown Weapon",
+      "reference": "B226",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "specialization": "Harpoon",
+      "difficulty": "dx/e",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Thrown Weapon"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Spear"
+          },
+          "modifier": -2
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "soyVjLDQFLu6y6COu",
+      "name": "Thrown Weapon",
+      "reference": "B226",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "specialization": "Knife",
+      "difficulty": "dx/e",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "svYG9DqL7PJRIGejk",
+      "name": "Thrown Weapon",
+      "reference": "B226",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "specialization": "Shuriken",
+      "difficulty": "dx/e",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Throwing"
+          },
+          "modifier": -2
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sf_PYcKuksMivAkjj",
+      "name": "Thrown Weapon",
+      "reference": "B226",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "specialization": "Spear",
+      "difficulty": "dx/e",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Spear Thrower"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Thrown Weapon"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Harpoon"
+          },
+          "modifier": -2
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "s4XApsdHLbh0HPlrb",
+      "name": "Thrown Weapon",
+      "reference": "B226",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "specialization": "Stick",
+      "difficulty": "dx/e",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sOJfPqtntthuwliN_",
+      "name": "Вогнепальна зброя",
+      "reference": "B179,B205",
+      "specialization": "Вогнемет",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/e",
+      "points": 1,
+      "local_notes": "Вогнемети ДаЯлтів. Працює як Liquid Projector (Flamethrower) з Basic Set.",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Вогнепальна зброя"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Пістоль"
+          },
+          "modifier": -4
+        }
+      ]
+    },
+    {
+      "id": "syuGkAvrnFJLkD8R_",
+      "name": "Вогнепальна зброя",
+      "reference": "B179,B205",
+      "specialization": "Пістоль",
+      "tags": [
+        "Combat",
+        "Ranged Combat",
+        "Weapon"
+      ],
+      "difficulty": "dx/e",
+      "points": 1,
+      "local_notes": "Вогняні пістолі ДаЯлтів. Працює як Beam Weapons (Pistol) з Basic Set.",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Вогнепальна зброя"
+          },
+          "specialization": {
+            "compare": "is",
+            "qualifier": "Вогнемет"
+          },
+          "modifier": -4
+        }
+      ]
+    }
+  ]
+}

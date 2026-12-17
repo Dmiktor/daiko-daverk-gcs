@@ -1,0 +1,322 @@
+{
+  "file_type": "template",
+  "version": 5,
+  "id": "BTs8uARxNjSZwc6Tx",
+  "traits": [
+    {
+      "id": "TMdrqOuLbtdCKIbum",
+      "name": "Напівкровка",
+      "local_notes": "Расовий шаблон, −12 очок плюс одна мутація на вибір. Нестабільна мутація; слово грубе, ставлення зневажливе.",
+      "children": [
+        {
+          "id": "tjvK2GqE2-txi_ZNX",
+          "name": "Social Stigma (Second-Class Citizen)",
+          "reference": "B155",
+          "local_notes": "«Напівкровка», «покруч»: −1 до реакції всіх, крім таких самих.",
+          "tags": [
+            "Disadvantage",
+            "Social"
+          ],
+          "base_points": -5,
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from others except those of your own kind",
+              "amount": -1
+            }
+          ]
+        },
+        {
+          "id": "taOcKt9Fj4kn3Ev0i",
+          "name": "Unusual Biochemistry",
+          "reference": "B160",
+          "tags": [
+            "Disadvantage",
+            "Exotic",
+            "Physical"
+          ],
+          "base_points": -5,
+          "local_notes": "Мутація нестабільна: ліки й зілля діють непередбачувано."
+        },
+        {
+          "id": "tugs7ppWlEmzqduVb",
+          "name": "Unnatural Features 2",
+          "local_notes": "Видно, що «щось не те»: легше впізнати й запам'ятати.",
+          "tags": [
+            "Disadvantage",
+            "Physical"
+          ],
+          "reference": "B22",
+          "base_points": -2
+        },
+        {
+          "id": "Tp5HUh-aX_LvwF2cA",
+          "name": "Мутація (вибери одну)",
+          "local_notes": "Одна риса від якогось роду, але без самого роду.",
+          "template_picker": {
+            "type": "count",
+            "qualifier": {
+              "compare": "is",
+              "qualifier": 1
+            }
+          },
+          "children": [
+            {
+              "id": "tanqj5NRzpeceF4PG",
+              "name": "Sharp Claws",
+              "reference": "B42",
+              "tags": [
+                "Advantage",
+                "Exotic",
+                "Physical"
+              ],
+              "base_points": 5,
+              "weapons": [
+                {
+                  "id": "wCJB0cg_MBbWTQA0Q",
+                  "sv": 1,
+                  "damage": {
+                    "type": "cut",
+                    "st": "thr",
+                    "base": "-1"
+                  },
+                  "usage": "Slash",
+                  "reach": "C",
+                  "parry": "0",
+                  "defaults": [
+                    {
+                      "type": "dx"
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Brawling"
+                      }
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Boxing"
+                      }
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Karate"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "wLWvxETV6PqT5CM8y",
+                  "sv": 1,
+                  "damage": {
+                    "type": "cut",
+                    "st": "thr"
+                  },
+                  "usage": "Kick",
+                  "reach": "C,1",
+                  "defaults": [
+                    {
+                      "type": "dx",
+                      "modifier": -2
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Karate"
+                      },
+                      "modifier": -2
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Brawling"
+                      },
+                      "modifier": -2
+                    }
+                  ]
+                }
+              ],
+              "local_notes": "Пазурі."
+            },
+            {
+              "id": "teZsfIF76AA96SUMn",
+              "name": "Infravision",
+              "reference": "B60,P87",
+              "tags": [
+                "Advantage",
+                "Exotic",
+                "Physical"
+              ],
+              "modifiers": [
+                {
+                  "id": "manhlPxyVqPR0kVSx",
+                  "name": "No normal vision",
+                  "reference": "B60",
+                  "cost_adj": "-10",
+                  "disabled": true
+                }
+              ],
+              "base_points": 10,
+              "local_notes": "Бачить тепло."
+            },
+            {
+              "id": "t-Q57yo4yXz2Jyuu7",
+              "name": "Doesn't Breathe (Gills)",
+              "local_notes": "Зябра.",
+              "tags": [
+                "Advantage",
+                "Exotic",
+                "Physical"
+              ],
+              "reference": "B49",
+              "base_points": 10
+            },
+            {
+              "id": "tCRKIyuHWrGsCdRSq",
+              "name": "Amphibious",
+              "reference": "B40,P42",
+              "tags": [
+                "Advantage",
+                "Exotic",
+                "Physical"
+              ],
+              "base_points": 10,
+              "local_notes": "Перетинки."
+            },
+            {
+              "id": "tsmh1kD_I8ZW73IIl",
+              "name": "Вогняне дихання (Burning Attack 1d)",
+              "local_notes": "Як у ДаЯлтів.",
+              "tags": [
+                "Advantage",
+                "Exotic",
+                "Physical"
+              ],
+              "reference": "B61",
+              "base_points": 4,
+              "weapons": [
+                {
+                  "id": "WPu7GG2FHw47KWA9Y",
+                  "sv": 1,
+                  "damage": {
+                    "type": "burn",
+                    "base": "1d"
+                  },
+                  "usage": "Breath",
+                  "accuracy": "3",
+                  "range": "2/20",
+                  "rate_of_fire": "1",
+                  "defaults": [
+                    {
+                      "type": "dx",
+                      "modifier": -4
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Innate Attack"
+                      },
+                      "specialization": {
+                        "compare": "is",
+                        "qualifier": "Breath"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "tEL2vcQBGBIX7Ljm5",
+              "name": "Морозне дихання (Fatigue Attack 1d)",
+              "local_notes": "Як у ДАятів.",
+              "tags": [
+                "Advantage",
+                "Exotic",
+                "Physical"
+              ],
+              "reference": "B61",
+              "base_points": 8,
+              "weapons": [
+                {
+                  "id": "WD8eBWcMVhIVZ7HaW",
+                  "sv": 1,
+                  "damage": {
+                    "type": "fat",
+                    "base": "1d"
+                  },
+                  "usage": "Breath",
+                  "accuracy": "3",
+                  "range": "2/20",
+                  "rate_of_fire": "1",
+                  "defaults": [
+                    {
+                      "type": "dx",
+                      "modifier": -4
+                    },
+                    {
+                      "type": "skill",
+                      "name": {
+                        "compare": "is",
+                        "qualifier": "Innate Attack"
+                      },
+                      "specialization": {
+                        "compare": "is",
+                        "qualifier": "Breath"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "tZWUxpL_MWEiqAAjh",
+              "name": "High Pain Threshold",
+              "reference": "B59",
+              "local_notes": "Не відчуває болю.",
+              "tags": [
+                "Advantage",
+                "Physical"
+              ],
+              "base_points": 10,
+              "features": [
+                {
+                  "type": "conditional_modifier",
+                  "situation": "on all HT rolls to avoid knockdown and stunning",
+                  "amount": 3
+                },
+                {
+                  "type": "conditional_modifier",
+                  "situation": "to resist torture",
+                  "amount": 3
+                }
+              ]
+            },
+            {
+              "id": "t-qL0e7e2aYLRO6kf",
+              "name": "Night Vision",
+              "reference": "B71,P87",
+              "tags": [
+                "Advantage",
+                "Physical"
+              ],
+              "points_per_level": 1,
+              "can_level": true,
+              "levels": 3,
+              "local_notes": "Бачить у сутінках."
+            }
+          ]
+        }
+      ],
+      "ancestry": "Human",
+      "container_type": "ancestry"
+    }
+  ]
+}

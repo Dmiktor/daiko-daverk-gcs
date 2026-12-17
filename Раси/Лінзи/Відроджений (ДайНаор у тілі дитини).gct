@@ -1,0 +1,116 @@
+{
+  "file_type": "template",
+  "version": 5,
+  "id": "BM8V8so-eZPU3mlDl",
+  "traits": [
+    {
+      "id": "TS3CPPffusEqs6Zl-",
+      "name": "Відроджений",
+      "local_notes": "Лінза до ДайНаора, −35 очок. Розум того, хто прожив життя, у тілі п'ятирічної дитини; так — десятки років.",
+      "children": [
+        {
+          "id": "tEFtDhL6vLindC7sw",
+          "name": "Decreased Strength",
+          "reference": "B14",
+          "tags": [
+            "Attribute",
+            "Disadvantage",
+            "Physical"
+          ],
+          "points_per_level": -10,
+          "features": [
+            {
+              "type": "attribute_bonus",
+              "attribute": "st",
+              "amount": -1,
+              "per_level": true
+            }
+          ],
+          "can_level": true,
+          "levels": 3,
+          "local_notes": "Тіло дитини."
+        },
+        {
+          "id": "twRj8f7V5d1J9KAXI",
+          "name": "Decreased Basic Move",
+          "reference": "B17",
+          "tags": [
+            "Attribute",
+            "Disadvantage",
+            "Physical"
+          ],
+          "points_per_level": -5,
+          "features": [
+            {
+              "type": "attribute_bonus",
+              "attribute": "basic_move",
+              "amount": -1,
+              "per_level": true
+            }
+          ],
+          "can_level": true,
+          "levels": 1,
+          "local_notes": "Короткі ноги."
+        },
+        {
+          "id": "tHe863Y1RYlol2Krc",
+          "name": "Decreased Size Modifier",
+          "reference": "B19",
+          "tags": [
+            "Attribute",
+            "Disadvantage",
+            "Physical"
+          ],
+          "features": [
+            {
+              "type": "attribute_bonus",
+              "attribute": "sm",
+              "amount": -1,
+              "per_level": true
+            }
+          ],
+          "can_level": true,
+          "levels": 1,
+          "local_notes": "Зростом як дитина: SM −1, у тебе важче влучити."
+        },
+        {
+          "id": "t--2X5lPV5uG0c7YF",
+          "name": "Social Stigma (Minor)",
+          "reference": "B155",
+          "local_notes": "Для всіх ти дитина: дорослі не сприймають всерйоз.",
+          "tags": [
+            "Disadvantage",
+            "Social"
+          ],
+          "base_points": -5,
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from others whenever you try to deal with them as an adult; they might like you, but they do not fully respect you",
+              "amount": -2
+            }
+          ]
+        },
+        {
+          "id": "tX3K9iKgCdaOutg4r",
+          "name": "Pitiable",
+          "reference": "B22",
+          "tags": [
+            "Advantage",
+            "Physical",
+            "Social"
+          ],
+          "base_points": 5,
+          "features": [
+            {
+              "type": "reaction_bonus",
+              "situation": "from those who consider you to be in a position of helplessness, weakness, or need (which never includes those with the Callous disadvantage)",
+              "amount": 3
+            }
+          ],
+          "local_notes": "Дитину жаліють і захищають — доки не зрозуміють, хто перед ними."
+        }
+      ]
+    }
+  ]
+}

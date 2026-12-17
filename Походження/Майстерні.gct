@@ -1,0 +1,172 @@
+{
+  "file_type": "template",
+  "version": 5,
+  "id": "BMVUdsAy1crthhoAO",
+  "skills": [
+    {
+      "id": "SiTuWmN_0X-A9euM8",
+      "name": "Майстерні",
+      "local_notes": "Походження, 10 очок. Виріс у майстернях Кузнечного ярусу, де гуде вогонь ДаЯлтів і крутяться вузли. Руки пам'ятають ремесло, навіть коли голова зайнята іншим. Якщо навичка звідси вже є в ролі чи архетипі, GCS покаже її двічі: залиш один рядок і додай очки до нього.",
+      "children": [
+        {
+          "id": "SeDGaIhzAUAsi1DKJ",
+          "name": "Ремесло: вибери одне (4 очки)",
+          "local_notes": "Чим заробляла твоя родина.",
+          "template_picker": {
+            "type": "count",
+            "qualifier": {
+              "compare": "is",
+              "qualifier": 1
+            }
+          },
+          "children": [
+            {
+              "id": "sEt6exB8mt5oMFkeV",
+              "name": "Smith",
+              "reference": "B221",
+              "tags": [
+                "Craft"
+              ],
+              "specialization": "Iron",
+              "difficulty": "iq/a",
+              "defaults": [
+                {
+                  "type": "iq",
+                  "modifier": -5
+                },
+                {
+                  "type": "skill",
+                  "name": {
+                    "compare": "is",
+                    "qualifier": "Smith"
+                  },
+                  "modifier": -4
+                }
+              ],
+              "tech_level": "",
+              "points": 4,
+              "local_notes": "Кувати."
+            },
+            {
+              "id": "shvpcnW6ZEmlcGWia",
+              "name": "Carpentry",
+              "reference": "B183",
+              "tags": [
+                "Craft"
+              ],
+              "difficulty": "iq/e",
+              "defaults": [
+                {
+                  "type": "iq",
+                  "modifier": -4
+                }
+              ],
+              "points": 4,
+              "local_notes": "Теслярувати."
+            },
+            {
+              "id": "sx_jwXL-jbzs5NM6b",
+              "name": "Masonry",
+              "reference": "B207",
+              "tags": [
+                "Craft"
+              ],
+              "difficulty": "iq/e",
+              "defaults": [
+                {
+                  "type": "iq",
+                  "modifier": -4
+                }
+              ],
+              "points": 4,
+              "local_notes": "Кам'яна кладка."
+            },
+            {
+              "id": "sNRbvTFlEI7AZ1TI-",
+              "name": "Leatherworking",
+              "reference": "B205",
+              "tags": [
+                "Craft"
+              ],
+              "difficulty": "dx/e",
+              "defaults": [
+                {
+                  "type": "dx",
+                  "modifier": -4
+                }
+              ],
+              "points": 4,
+              "local_notes": "Шкіра й ремені."
+            }
+          ]
+        },
+        {
+          "id": "sKNd1cqygGpSPcSaI",
+          "name": "Area Knowledge",
+          "reference": "B176",
+          "local_notes": "Кузнечний ярус: майстерні й цехи.",
+          "tags": [
+            "Everyman",
+            "Knowledge"
+          ],
+          "specialization": "Кузнечний ярус",
+          "difficulty": "iq/e",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Geography"
+              },
+              "specialization": {
+                "compare": "is",
+                "qualifier": "@Specialty@"
+              },
+              "modifier": -3
+            }
+          ],
+          "points": 2
+        },
+        {
+          "id": "sZPV6kBFMdFGvDn0O",
+          "name": "Connoisseur",
+          "reference": "B185,MA56",
+          "tags": [
+            "Arts",
+            "Entertainment",
+            "Knowledge",
+            "Social"
+          ],
+          "specialization": "Метал і робота",
+          "difficulty": "iq/a",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -5
+            }
+          ],
+          "points": 2,
+          "local_notes": "Оцінити метал і роботу."
+        },
+        {
+          "id": "sSiioVX8koEjbJ9vu",
+          "name": "Professional Skill",
+          "reference": "B215",
+          "tags": [
+            "Knowledge"
+          ],
+          "specialization": "Підмайстер",
+          "difficulty": "iq/a",
+          "defaults": [
+            {
+              "type": "iq",
+              "modifier": -5
+            }
+          ],
+          "points": 2,
+          "local_notes": "Підмайстер: порядки цеху."
+        }
+      ]
+    }
+  ]
+}

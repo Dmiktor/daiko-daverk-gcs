@@ -1,0 +1,280 @@
+{
+  "file_type": "skill_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "s-Z6dtWxuaBlNVsdx",
+      "name": "Cooking",
+      "reference": "B185",
+      "tags": [
+        "Everyman"
+      ],
+      "difficulty": "iq/a",
+      "defaults": [
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Cooking"
+          },
+          "modifier": -2
+        },
+        {
+          "type": "iq",
+          "modifier": -5
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Housekeeping"
+          },
+          "modifier": -5
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "sCfsofm6FGzqA4vHz",
+      "name": "Housekeeping",
+      "reference": "B200",
+      "tags": [
+        "Everyman"
+      ],
+      "difficulty": "iq/e",
+      "defaults": [
+        {
+          "type": "iq",
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "srTuiCqTttdZx22QG",
+      "name": "Hypnotic Hands",
+      "reference": "MA61",
+      "tags": [
+        "Martial Arts"
+      ],
+      "difficulty": "iq/h",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Trained by a Master"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Hypnotism"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 14
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "ss09ZHAgKRW51P6S0",
+      "name": "Knot-Tying",
+      "reference": "B203,MA58",
+      "tags": [
+        "Everyman"
+      ],
+      "difficulty": "dx/e",
+      "defaults": [
+        {
+          "type": "dx",
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Climbing"
+          },
+          "modifier": -4
+        },
+        {
+          "type": "skill",
+          "name": {
+            "compare": "is",
+            "qualifier": "Seamanship"
+          },
+          "modifier": -4
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "s-5ew8PJEqe5Ivdqf",
+      "name": "Lizard Climb",
+      "reference": "MA61",
+      "tags": [
+        "Martial Arts"
+      ],
+      "difficulty": "dx/h",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Climbing"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 14
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Trained by a Master"
+            }
+          },
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Acrobatics"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 14
+            }
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "s9fY7rmJbRCgG7_h5",
+      "name": "Precognitive Parry",
+      "reference": "MA62",
+      "tags": [
+        "Martial Arts"
+      ],
+      "difficulty": "iq/h",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "skill_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "@melee combat skill@"
+            },
+            "level": {
+              "compare": "at_least",
+              "qualifier": 18
+            }
+          },
+          {
+            "type": "prereq_list",
+            "all": false,
+            "prereqs": [
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Precognition"
+                }
+              },
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Danger Sense"
+                }
+              }
+            ]
+          },
+          {
+            "type": "prereq_list",
+            "all": false,
+            "prereqs": [
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Weapon Master"
+                }
+              },
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Trained by a Master"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "points": 1
+    },
+    {
+      "id": "s_hf7Ihy5Cwzsx4Gk",
+      "name": "Sensitivity",
+      "reference": "MA62",
+      "tags": [
+        "Martial Arts"
+      ],
+      "difficulty": "per/vh",
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "prereq_list",
+            "all": false,
+            "prereqs": [
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Weapon Master"
+                }
+              },
+              {
+                "type": "trait_prereq",
+                "has": true,
+                "name": {
+                  "compare": "is",
+                  "qualifier": "Trained by a Master"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "points": 1
+    }
+  ]
+}

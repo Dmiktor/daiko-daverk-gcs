@@ -1,0 +1,283 @@
+{
+  "file_type": "trait_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "tAmzTCnUtk5IFk16Z",
+      "name": "Accessory (@Tool@)",
+      "reference": "B100",
+      "tags": [
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tcJ3lg_KE3MC4JZZB",
+      "name": "Accessory (Lock)",
+      "reference": "TT2:45",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tieYjFwmuIEgCqp7d",
+      "name": "Fur",
+      "reference": "B101",
+      "tags": [
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tT_jGQmv70rs2q0f8",
+      "name": "Long-Range Smell",
+      "reference": "PES26",
+      "tags": [
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "points_per_level": 1,
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tti3sa3ySSBT84GKV",
+      "name": "Low Rejection Threshold",
+      "reference": "PU2:14",
+      "tags": [
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tDDIaBYoCNFI_Eswk",
+      "name": "No Visible Damage",
+      "reference": "PU2:11",
+      "tags": [
+        "Cinematic",
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": true,
+            "name": {
+              "compare": "is",
+              "qualifier": "Unkillable"
+            }
+          }
+        ]
+      },
+      "base_points": 1
+    },
+    {
+      "id": "tFzigaQOslWBfY0B9",
+      "name": "Pestilent",
+      "reference": "H22",
+      "tags": [
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "t7MMaYxchu0CGc0-l",
+      "name": "Radiation Recovery",
+      "reference": "TT2:45",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tpV56EACnHQv2o6uE",
+      "name": "Sails",
+      "reference": "TT2:45",
+      "tags": [
+        "Advantage",
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1
+    },
+    {
+      "id": "tyO8tJWtMhvpxRKit",
+      "name": "Sanitized Metabolism",
+      "reference": "B101",
+      "tags": [
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "base_points": 1,
+      "features": [
+        {
+          "type": "reaction_bonus",
+          "situation": "from others in close confines",
+          "amount": 1
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "to attempts to track you by scent",
+          "amount": -1
+        }
+      ]
+    },
+    {
+      "id": "tfGC9g2gQjCXwse89",
+      "name": "Sharp Beak",
+      "reference": "B91",
+      "tags": [
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mF7gp06hBjYyIR4Ve",
+          "name": "Provided by Vampiric Bite",
+          "reference": "B96",
+          "cost_adj": "-1",
+          "disabled": true
+        }
+      ],
+      "base_points": 1,
+      "weapons": [
+        {
+          "id": "wTt_Go_r3bR5MnN7p",
+          "sv": 1,
+          "damage": {
+            "type": "pi+",
+            "st": "thr",
+            "base": "-1"
+          },
+          "usage": "Peck",
+          "reach": "C",
+          "defaults": [
+            {
+              "type": "dx"
+            },
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Brawling"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tiGqRf3YK3CRNV8VU",
+      "name": "Sharp Teeth",
+      "reference": "B91",
+      "tags": [
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "muIknjQfjsEtdM9Gq",
+          "name": "Provided by Vampiric Bite",
+          "reference": "B96",
+          "cost_adj": "-1",
+          "disabled": true
+        }
+      ],
+      "base_points": 1,
+      "weapons": [
+        {
+          "id": "wPYPpFPz05X5peUVo",
+          "sv": 1,
+          "damage": {
+            "type": "cut",
+            "st": "thr",
+            "base": "-1"
+          },
+          "usage": "Bite",
+          "reach": "C",
+          "defaults": [
+            {
+              "type": "skill",
+              "name": {
+                "compare": "is",
+                "qualifier": "Brawling"
+              }
+            },
+            {
+              "type": "dx"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tOAboTuqgdIwtvOhT",
+      "name": "Short Spines",
+      "reference": "B88",
+      "tags": [
+        "Exotic",
+        "Perk",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mapr6Haaj31PhKtVZ",
+          "name": "Can't wear armor",
+          "reference": "B47, FUR13",
+          "cost_adj": "-40%",
+          "disabled": true
+        },
+        {
+          "id": "mOXbI-ximah-2qpcg",
+          "name": "Directional",
+          "reference": "B47, FUR13",
+          "local_notes": "@Direction: Back, Right, Left, Top or Underside@",
+          "cost_adj": "-40%",
+          "disabled": true
+        }
+      ],
+      "base_points": 1,
+      "weapons": [
+        {
+          "id": "wQQizSER-FjRHFNnC",
+          "sv": 1,
+          "damage": {
+            "type": "imp",
+            "base": "1d-2"
+          },
+          "usage": "Stab",
+          "reach": "C",
+          "defaults": [
+            {
+              "type": "dx",
+              "modifier": -4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

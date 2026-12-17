@@ -1,0 +1,1100 @@
+{
+  "file_type": "equipment_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "eINyywTMUxkpu9uvY",
+      "description": "Abacus",
+      "reference": "LT50",
+      "tech_level": "2",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "50",
+      "base_weight": "2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ejgn5Or71-Y75AaqX",
+      "description": "Asafetida",
+      "reference": "H49",
+      "tech_level": "0",
+      "legality_class": "4",
+      "tags": [
+        "General Equipment",
+        "Herb"
+      ],
+      "base_value": "3",
+      "base_weight": "0.0625",
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "eHgjrHUdc2AZfJ4n8",
+      "description": "Asafetida Resin",
+      "reference": "H49",
+      "tech_level": "0",
+      "legality_class": "4",
+      "tags": [
+        "General Equipment",
+        "Herb"
+      ],
+      "base_value": "10",
+      "base_weight": "0.0625",
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "emqp2m2dI2R-5TGJY",
+      "description": "Bathtub, Earthenware",
+      "reference": "LT36",
+      "tech_level": "1",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "160",
+      "base_weight": "60 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eg25wE-qYdnhx925B",
+      "description": "Bathtub, Metal",
+      "reference": "LT36",
+      "tech_level": "1",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "1600",
+      "base_weight": "80 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eX0gqfvPLh-kqUiXX",
+      "description": "Billon Coin",
+      "reference": "DFX73",
+      "tags": [
+        "Money"
+      ],
+      "base_value": "10",
+      "base_weight": "0.02 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e-khswnr7uRjI4OzW",
+      "description": "Brush",
+      "reference": "LT46",
+      "tech_level": "1",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "2",
+      "quantity": 1
+    },
+    {
+      "id": "e7ywmIE_Y8BhTfZNT",
+      "description": "Brush",
+      "reference": "LT36",
+      "tech_level": "1",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "6",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e9hzW0cjVM8nwMlsn",
+      "description": "Burning Glass, Glass",
+      "reference": "LT35",
+      "tech_level": "3",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "20",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eOpsW1Ybd5a9k-gb6",
+      "description": "Burning Glass, Quartz",
+      "reference": "LT35",
+      "tech_level": "2",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "40",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eUavXPnlfW0orYWcU",
+      "description": "Candle Case",
+      "reference": "LT44",
+      "tech_level": "3",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "15",
+      "base_weight": "0.7 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eN08eC2LcIOnGIpp4",
+      "description": "Candle, Graduated",
+      "reference": "LT44",
+      "tech_level": "3",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "40",
+      "base_weight": "6 lb",
+      "quantity": 6
+    },
+    {
+      "id": "eOwCHazDXU48ammdt",
+      "description": "Comb",
+      "reference": "LT36",
+      "tech_level": "0",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "3",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ePdS2F0K64T3V5ZlV",
+      "description": "Compass",
+      "reference": "LT52",
+      "tech_level": "3",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "25",
+      "base_weight": "1 lb",
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "contains",
+            "qualifier": "Navigation"
+          },
+          "amount": 1
+        }
+      ],
+      "quantity": 1
+    },
+    {
+      "id": "eYHSPCnXVsB-fRXRg",
+      "description": "Copper Coin",
+      "reference": "DFX73",
+      "tags": [
+        "Money"
+      ],
+      "base_value": "1",
+      "base_weight": "0.02 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ehL33_7Lk8xd4aK5H",
+      "description": "Cosmetics, Better, Cheap, per use",
+      "reference": "LT36",
+      "tech_level": "0",
+      "tags": [
+        "Luxuries"
+      ],
+      "base_value": "2",
+      "base_weight": "0.05 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eN54V2NN6W9_TfpdA",
+      "description": "Cosmetics, Better, Expensive, per use",
+      "reference": "LT36",
+      "tech_level": "0",
+      "tags": [
+        "Luxuries"
+      ],
+      "base_value": "5",
+      "base_weight": "0.05 lb",
+      "quantity": 1
+    },
+    {
+      "id": "elsa9OjeuHYvGKt3I",
+      "description": "Cosmetics, Common, Cheap, per use",
+      "reference": "LT36",
+      "tech_level": "0",
+      "tags": [
+        "Luxuries"
+      ],
+      "base_value": "0.25",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eBzpXGpikJdlE6BBD",
+      "description": "Cosmetics, Common, Expensive, per use",
+      "reference": "LT36",
+      "tech_level": "0",
+      "tags": [
+        "Luxuries"
+      ],
+      "base_value": "1",
+      "base_weight": "0.025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eyeEOrSilT4w_kFAg",
+      "description": "Crucifix, Silver",
+      "reference": "H48",
+      "tech_level": "1",
+      "legality_class": "4",
+      "tags": [
+        "General Equipment"
+      ],
+      "base_value": "25",
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "eRMsh2gAsY0aHczUZ",
+      "description": "Cylinder Seal",
+      "reference": "LT46",
+      "tech_level": "1",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "20",
+      "quantity": 1
+    },
+    {
+      "id": "eAMDX7rgeFa9o2Rc4",
+      "description": "Distilled LIquor (@Name@) (1 Gallon)",
+      "reference": "LT37",
+      "local_notes": "Ethanol 20%-90%",
+      "tech_level": "2",
+      "tags": [
+        "Drink",
+        "Food"
+      ],
+      "base_value": "160",
+      "base_weight": "8 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eHlfKn7-wnELMFopX",
+      "description": "Distilled LIquor (@Name@) (1 Pint)",
+      "reference": "LT37",
+      "local_notes": "Ethanol 20%-90%",
+      "tech_level": "2",
+      "tags": [
+        "Drink",
+        "Food"
+      ],
+      "base_value": "20",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e0gmCb1gOIOPoAJPN",
+      "description": "Ear Trumpet",
+      "reference": "LT42",
+      "tech_level": "4",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "15",
+      "base_weight": "2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eUsg_uAt3cbsHggwN",
+      "description": "Electrum Coin",
+      "reference": "DFX73",
+      "tags": [
+        "Money"
+      ],
+      "base_value": "200",
+      "base_weight": "0.02 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e_zHk2jwCj5WtIh7c",
+      "description": "Enhanced Tinder",
+      "reference": "LT35",
+      "tech_level": "1",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "2",
+      "base_weight": "0.1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eZScucR7hFufeX6gK",
+      "description": "Eyeglasses",
+      "reference": "LT42",
+      "tech_level": "3",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "100",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eTOGkj2DFmokBm-7W",
+      "description": "Fermented Beverage (@Name@) (1 Gallon)",
+      "reference": "LT37",
+      "local_notes": "Ales, Beers, Ciders, Meades and Wines",
+      "tech_level": "1",
+      "tags": [
+        "Drink",
+        "Food"
+      ],
+      "base_value": "5",
+      "base_weight": "8 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eD9rjEECini_UbeGA",
+      "description": "Fermented Beverage (@Name@) (1 Pint)",
+      "reference": "LT37",
+      "local_notes": "Ales, Beers, Ciders, Meades and Wines",
+      "tech_level": "1",
+      "tags": [
+        "Drink",
+        "Food"
+      ],
+      "base_value": "0.63",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eeXb_HkBk0e_QrSpf",
+      "description": "Fermented Beverage (@Name@) (1 Quart)",
+      "reference": "LT37",
+      "local_notes": "Ales, Beers, Ciders, Meades and Wines",
+      "tech_level": "1",
+      "tags": [
+        "Drink",
+        "Food"
+      ],
+      "base_value": "1.25",
+      "base_weight": "2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eLqWCxrPQJlMB65dy",
+      "description": "Firebow",
+      "reference": "LT35",
+      "tech_level": "0",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "5",
+      "base_weight": "0.75 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eoPocG2MgW0MSo4iU",
+      "description": "Flint",
+      "reference": "LT35",
+      "tech_level": "0",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "2",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eG6tG_lZ0ve-DILuL",
+      "description": "Garlic",
+      "reference": "H49",
+      "tech_level": "0",
+      "legality_class": "4",
+      "tags": [
+        "General Equipment",
+        "Herb"
+      ],
+      "base_value": ".5",
+      "base_weight": ".0625",
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "eVL9SUtgqFvnGb9Lt",
+      "description": "Gold Coin",
+      "reference": "DFX73",
+      "tags": [
+        "Money"
+      ],
+      "base_value": "400",
+      "base_weight": "0.02 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e3ETXILFL_m4Pd6Gh",
+      "description": "Gold Coin (Halved)",
+      "reference": "DFA95",
+      "tags": [
+        "Money"
+      ],
+      "base_value": "200",
+      "base_weight": "0.01 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ebr-AToRzOdOHZzYZ",
+      "description": "Gold Coin (Piece of Eight)",
+      "reference": "DFA95",
+      "tags": [
+        "Money"
+      ],
+      "base_value": "50",
+      "base_weight": "0.0025 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e9e3_lH5JvP5KQQvL",
+      "description": "Gold Coin (Quartered)",
+      "reference": "DFA95",
+      "tags": [
+        "Money"
+      ],
+      "base_value": "100",
+      "base_weight": "0.005 lb",
+      "quantity": 1
+    },
+    {
+      "id": "en8JaYMeBqn5vZWvh",
+      "description": "Holy Water",
+      "reference": "H48",
+      "local_notes": "1 pint. May burn some monsters like acid (see Acid, p. [B428](B428))",
+      "tech_level": "0",
+      "legality_class": "4",
+      "tags": [
+        "General Equipment"
+      ],
+      "base_value": "0",
+      "base_weight": "1",
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "efTwxSKa6wFP6rfsI",
+      "description": "Incense, Cheap, per ounce",
+      "reference": "LT36",
+      "tech_level": "0",
+      "tags": [
+        "Luxuries"
+      ],
+      "base_value": "6",
+      "base_weight": "0.1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eL1j1YDAwqwINrByl",
+      "description": "Incense, Fine, per ounce",
+      "reference": "LT36",
+      "tech_level": "0",
+      "tags": [
+        "Luxuries"
+      ],
+      "base_value": "15",
+      "base_weight": "0.1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eA-fX6D06kJdHXISG",
+      "description": "Ink Stone",
+      "reference": "LT46",
+      "tech_level": "1",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "20",
+      "base_weight": "2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "en7pejdDWqaJwZFRH",
+      "description": "Ink, per pint",
+      "reference": "LT46",
+      "tech_level": "1",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "2.5",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eRmoqk7JLVPOm5eJY",
+      "description": "Luxury Travel Kit",
+      "reference": "LT36",
+      "tech_level": "2",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "226",
+      "base_weight": "25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eIwxVLCeylNsGAnvc",
+      "description": "Parchment, per sheet",
+      "reference": "LT46",
+      "tech_level": "2",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "0.6",
+      "base_weight": "0.05 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e_gOhs049yA74A4oT",
+      "description": "Pencil, dozen",
+      "reference": "LT47",
+      "tech_level": "4",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "4",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eTI2q-VpDIcCa4KoE",
+      "description": "Perfume, Cheap, per application",
+      "reference": "LT36",
+      "tech_level": "0",
+      "tags": [
+        "Luxuries"
+      ],
+      "base_value": "3",
+      "base_weight": "0.01 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eTwmYC9UoH5ou5ftL",
+      "description": "Perfume, Expensive, per application",
+      "reference": "LT36",
+      "tech_level": "0",
+      "tags": [
+        "Luxuries"
+      ],
+      "base_value": "20",
+      "base_weight": "0.01 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eIcFBMkeb6RWDxchA",
+      "description": "Pilgrim's Kit",
+      "reference": "LT36",
+      "tech_level": "2",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "210",
+      "base_weight": "40 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eRwVYeyuALd5SBpez",
+      "description": "Pipe",
+      "reference": "LT36",
+      "tech_level": "0",
+      "tags": [
+        "Luxuries"
+      ],
+      "base_value": "1",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eTauImUzVBbuT4uuT",
+      "description": "Platinum Coin",
+      "reference": "DFX73",
+      "tags": [
+        "Money"
+      ],
+      "base_value": "800",
+      "base_weight": "0.02 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e8rHtfYg8kadZRMyu",
+      "description": "Portable Sundial",
+      "reference": "LT44",
+      "tech_level": "2",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "100",
+      "base_weight": "2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ea8JzFPiOIkJ1IcaF",
+      "description": "Prepared Block",
+      "reference": "LT35",
+      "tech_level": "0",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "3",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eIY2QMvBpOjCHcl-D",
+      "description": "Pumice",
+      "reference": "LT47",
+      "tech_level": "1",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "3",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "euT3IZmvwOdCxGlOk",
+      "description": "Quill, Cheap",
+      "reference": "LT46",
+      "local_notes": "Lasts for 20 pages",
+      "tech_level": "3",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "0.25",
+      "quantity": 1
+    },
+    {
+      "id": "ex4g2wTC2NHAc1ZsN",
+      "description": "Quill, Fine",
+      "reference": "LT46",
+      "local_notes": "Lasts for 100 pages",
+      "tech_level": "3",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "0.75",
+      "quantity": 1
+    },
+    {
+      "id": "efK4L4AZ_BWR4CHKT",
+      "description": "Razor",
+      "reference": "LT36",
+      "tech_level": "0",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "18",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ed-NH1I3KbJ9IGHV8",
+      "description": "Sandglass",
+      "reference": "LT45",
+      "tech_level": "3",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "50",
+      "base_weight": "3 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eEW6xseoRcADaL4RR",
+      "description": "Shackles, Iron",
+      "reference": "LT130",
+      "tech_level": "2",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "50",
+      "base_weight": "2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e4lBtBxKV5qYnUgHv",
+      "description": "Signet Ring",
+      "reference": "LT46",
+      "tech_level": "2",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "30",
+      "quantity": 1
+    },
+    {
+      "id": "eDC2OjSR4TYqdy0Bu",
+      "description": "Silver Coin",
+      "reference": "DFX73",
+      "tags": [
+        "Money"
+      ],
+      "base_value": "20",
+      "base_weight": "0.02 lb",
+      "quantity": 1
+    },
+    {
+      "id": "emk4kAnkIc983oMAp",
+      "description": "Soap, Liquid, Pint",
+      "reference": "LT36",
+      "tech_level": "2",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "20",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e0lMIr967djOc5n2U",
+      "description": "Soap, Solid, Bar",
+      "reference": "LT36",
+      "tech_level": "2",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "27",
+      "base_weight": "1 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eg2t2zmIZoRxIWaLr",
+      "description": "Starting Wealth",
+      "reference": "B25,B27",
+      "tech_level": "0",
+      "tags": [
+        "Money"
+      ],
+      "modifiers": [
+        {
+          "id": "FR2mGhD3kkIPZ0-Vx",
+          "name": "Tech Level",
+          "reference": "B27",
+          "children": [
+            {
+              "id": "fVrMcbr8j22nXaOv8",
+              "name": "TL0",
+              "reference": "B27",
+              "cost": "+250",
+              "disabled": true
+            },
+            {
+              "id": "fgEHpxBoNnBjL8j1J",
+              "name": "TL1",
+              "reference": "B27",
+              "cost": "+500",
+              "disabled": true
+            },
+            {
+              "id": "fhTMlrkzmeiRTxbey",
+              "name": "TL2",
+              "reference": "B27",
+              "cost": "+750",
+              "disabled": true
+            },
+            {
+              "id": "f6WS8ODfYgnK6eole",
+              "name": "TL3",
+              "reference": "B27",
+              "cost": "+1000",
+              "disabled": true
+            },
+            {
+              "id": "faCQ4E1sKhG5TjgHp",
+              "name": "TL4",
+              "reference": "B27",
+              "cost": "+2000",
+              "disabled": true
+            },
+            {
+              "id": "fmewaeruzSLyl1dXq",
+              "name": "TL5",
+              "reference": "B27",
+              "cost": "+5000",
+              "disabled": true
+            },
+            {
+              "id": "fK-UmeoHiMZht4DL9",
+              "name": "TL6",
+              "reference": "B27",
+              "cost": "+10000",
+              "disabled": true
+            },
+            {
+              "id": "fUpDqXcogSIdm2R_P",
+              "name": "TL7",
+              "reference": "B27",
+              "cost": "+15000",
+              "disabled": true
+            },
+            {
+              "id": "fgTa-x1u4P8E_mxTo",
+              "name": "TL8",
+              "reference": "B27",
+              "cost": "+20000",
+              "disabled": true
+            },
+            {
+              "id": "fpkN-5p1TeNtN4ZCr",
+              "name": "TL9",
+              "reference": "B27",
+              "cost": "+30000",
+              "disabled": true
+            },
+            {
+              "id": "fumFsQRDZZO_o-Zeg",
+              "name": "TL10",
+              "reference": "B27",
+              "cost": "+50000",
+              "disabled": true
+            },
+            {
+              "id": "fu2hhIAbj0gd3oRO2",
+              "name": "TL11",
+              "reference": "B27",
+              "cost": "+75000",
+              "disabled": true
+            },
+            {
+              "id": "fmRnYrl8untRvLE2C",
+              "name": "TL12",
+              "reference": "B27",
+              "cost": "+100000",
+              "disabled": true
+            }
+          ]
+        },
+        {
+          "id": "FptalDZ4M8udiS3dq",
+          "name": "Wealth Level",
+          "reference": "B25",
+          "children": [
+            {
+              "id": "ffcU2BpdC3Q_Mtitl",
+              "name": "Poor",
+              "reference": "B25",
+              "cost_type": "to_base_cost",
+              "cost": "x0.2",
+              "disabled": true
+            },
+            {
+              "id": "faNJr-ZyqYPWDCuVn",
+              "name": "Struggling",
+              "reference": "B25",
+              "cost_type": "to_base_cost",
+              "cost": "x0.5",
+              "disabled": true
+            },
+            {
+              "id": "fPr3pf3h6TgqyONtV",
+              "name": "Average",
+              "reference": "B25",
+              "cost_type": "to_base_cost",
+              "cost": "x1",
+              "disabled": true
+            },
+            {
+              "id": "f3ccO2Br0yvIbdtDi",
+              "name": "Comfortable",
+              "reference": "B25",
+              "cost_type": "to_base_cost",
+              "cost": "x2",
+              "disabled": true
+            },
+            {
+              "id": "f8i4MO7CV7boYMaNk",
+              "name": "Wealthy",
+              "reference": "B25",
+              "cost_type": "to_base_cost",
+              "cost": "x5",
+              "disabled": true
+            },
+            {
+              "id": "fpM0979LX-1NwL_8b",
+              "name": "Very Wealthy",
+              "reference": "B25",
+              "cost_type": "to_base_cost",
+              "cost": "x20",
+              "disabled": true
+            },
+            {
+              "id": "fyK0ra0GHem_TdbtV",
+              "name": "Filthy Rich",
+              "reference": "B25",
+              "cost_type": "to_base_cost",
+              "cost": "x100",
+              "disabled": true
+            },
+            {
+              "id": "fjUArHvWvzKDP-ksN",
+              "name": "Multimillionaire 1",
+              "reference": "B25",
+              "cost_type": "to_base_cost",
+              "cost": "x1000",
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "eS9sMCTnYainrPH65",
+      "description": "Strigil",
+      "reference": "LT36",
+      "tech_level": "1",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "6",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eL89mVHLfM9tmDEfL",
+      "description": "Stylus",
+      "reference": "LT47",
+      "tech_level": "1",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "6",
+      "quantity": 1
+    },
+    {
+      "id": "e1MEkKsuBFUyMseNA",
+      "description": "Sulfur Matches",
+      "reference": "LT35",
+      "tech_level": "3",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "5",
+      "quantity": 4
+    },
+    {
+      "id": "esFhb7K_Qth7wUbgX",
+      "description": "Tobacco",
+      "reference": "LT36",
+      "tech_level": "0",
+      "tags": [
+        "Luxuries"
+      ],
+      "base_value": "10",
+      "base_weight": "0.25 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ezZTFPE5__yKW5tLB",
+      "description": "Tumbaga Coin",
+      "reference": "DFX73",
+      "tags": [
+        "Money"
+      ],
+      "base_value": "60",
+      "base_weight": "0.02 lb",
+      "quantity": 1
+    },
+    {
+      "id": "erL4O90UrRInJSHcj",
+      "description": "Tweezers",
+      "reference": "LT36",
+      "tech_level": "1",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "5",
+      "quantity": 1
+    },
+    {
+      "id": "ehc4665AgUpih7Ibu",
+      "description": "Vellum, per sheet",
+      "reference": "LT46",
+      "tech_level": "2",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "1.2",
+      "base_weight": "0.02 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e8qJk7vMr5TX6O3_R",
+      "description": "Water Pipe",
+      "reference": "LT36",
+      "tech_level": "2",
+      "tags": [
+        "Luxuries"
+      ],
+      "base_value": "35",
+      "base_weight": "5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "eXY9a37ewBf0g2PBz",
+      "description": "Wax Tablet, Large",
+      "reference": "LT46",
+      "tech_level": "2",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "20",
+      "base_weight": "0.5 lb",
+      "quantity": 1
+    },
+    {
+      "id": "e7TgBMPG3YDCGJzew",
+      "description": "Wax Tablet, Small",
+      "reference": "LT46",
+      "tech_level": "2",
+      "tags": [
+        "Personal Gear"
+      ],
+      "base_value": "7",
+      "base_weight": "0.2 lb",
+      "quantity": 1
+    },
+    {
+      "id": "ezcvZHom1yzbJfnQ0",
+      "description": "Wolfsbane, Fresh",
+      "reference": "H49",
+      "tech_level": "0",
+      "legality_class": "4",
+      "tags": [
+        "General Equipment",
+        "Herb"
+      ],
+      "base_value": "5",
+      "base_weight": ".0625",
+      "quantity": 1,
+      "equipped": true
+    },
+    {
+      "id": "eQFOqIawije2yB-8J",
+      "description": "Wolfsbane, Sachet",
+      "reference": "H49",
+      "tech_level": "0",
+      "legality_class": "4",
+      "tags": [
+        "General Equipment",
+        "Herb"
+      ],
+      "base_value": "15",
+      "base_weight": ".0625",
+      "quantity": 1,
+      "equipped": true
+    }
+  ]
+}

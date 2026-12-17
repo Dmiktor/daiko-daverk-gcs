@@ -1,0 +1,924 @@
+{
+  "file_type": "trait_list",
+  "version": 5,
+  "rows": [
+    {
+      "id": "tRsw6OQA0a2gUGM1x",
+      "name": "Bad Back",
+      "reference": "B123",
+      "local_notes": "Throw out your back whenever you make a ST roll, and whenever you roll 17 or 18 on an attack or defense roll in melee combat, or on a roll for an “athletic” skill such as Acrobatics, make a HT roll as well",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "m1ilvo3PS-tOzDEHB",
+          "name": "Severe",
+          "reference": "B123",
+          "local_notes": "The HT roll is at -2",
+          "cost_adj": "-10",
+          "disabled": true
+        }
+      ],
+      "base_points": -15
+    },
+    {
+      "id": "titySV0YE-p-GkfiU",
+      "name": "Bad Grip",
+      "reference": "B123",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "no fine manipulators"
+            }
+          }
+        ]
+      },
+      "points_per_level": -5,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to tasks that require a firm grip (max 3 levels)",
+          "amount": -2,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "tL9wUterxH54DlNZl",
+      "name": "Cannot Speak",
+      "reference": "B125",
+      "tags": [
+        "Disadvantage",
+        "Language",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "stuttering"
+            }
+          }
+        ]
+      },
+      "base_points": -15
+    },
+    {
+      "id": "tOGNCGldbKiR_MCa3",
+      "name": "Dwarfism",
+      "reference": "B19",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -15,
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "basic_move",
+          "amount": -1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "disguise"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "shadowing"
+          },
+          "amount": -2
+        },
+        {
+          "type": "attribute_bonus",
+          "attribute": "sm",
+          "amount": -1
+        }
+      ]
+    },
+    {
+      "id": "t3JXytPb3yIxzdLGh",
+      "name": "Fat",
+      "reference": "B19",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "attribute_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": 15
+            },
+            "which": "ht"
+          }
+        ]
+      },
+      "base_points": -3,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "disguise"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "shadowing"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "swimming"
+          },
+          "amount": 3
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "to ST vs knockback",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "id": "tk_M6shIoJ4XApNtS",
+      "name": "Fewer Fatigue Points",
+      "reference": "B16",
+      "tags": [
+        "Attribute",
+        "Disadvantage",
+        "Physical"
+      ],
+      "points_per_level": -3,
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "fp",
+          "amount": -1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "thGz9mFSYtecgp8Ux",
+      "name": "Gigantism",
+      "reference": "B20",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "features": [
+        {
+          "type": "attribute_bonus",
+          "attribute": "basic_move",
+          "amount": 1
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "disguise"
+          },
+          "specialization": {
+            "compare": "is_not",
+            "qualifier": "animals"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "shadowing"
+          },
+          "amount": -2
+        },
+        {
+          "type": "attribute_bonus",
+          "attribute": "sm",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "tf664Es2-C5af0okf",
+      "name": "Ham-Fisted",
+      "reference": "B138",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "high manual dexterity"
+            }
+          }
+        ]
+      },
+      "points_per_level": -5,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "contains",
+            "qualifier": "artist"
+          },
+          "amount": -3,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "jeweler"
+          },
+          "amount": -3,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "knot-tying"
+          },
+          "amount": -3,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "leatherworking"
+          },
+          "amount": -3,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "lockpicking"
+          },
+          "amount": -3,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "pickpocket"
+          },
+          "amount": -3,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "sewing"
+          },
+          "amount": -3,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "sleight of hand"
+          },
+          "amount": -3,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "surgery"
+          },
+          "amount": -3
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "machinist"
+          },
+          "amount": -3
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "contains",
+            "qualifier": "mechanic"
+          },
+          "amount": -3
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "contains",
+            "qualifier": "fast-draw"
+          },
+          "amount": -3
+        },
+        {
+          "type": "reaction_bonus",
+          "situation": "from others where being tidy or well-groomed would matter",
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "reaction_bonus",
+          "situation": "to any Influence roll where being tidy or well-groomed would matter",
+          "amount": -1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "t7seIQ2Y--zD6gu50",
+      "name": "Hunchback",
+      "reference": "B139",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Appearance (Beautiful)"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Appearance (Handsome)"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Appearance (Very Beautiful)"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Appearance (Very Handsome)"
+            }
+          },
+          {
+            "type": "trait_prereq",
+            "has": false,
+            "name": {
+              "compare": "is",
+              "qualifier": "Appearance (Attractive)"
+            }
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "mmB7jt7tBTk77tlpM",
+          "name": "DX penalty if not wearing custom-made clothing and armor",
+          "reference": "B139",
+          "local_notes": "Clothing and armor costs 10% more than usual",
+          "features": [
+            {
+              "type": "attribute_bonus",
+              "attribute": "dx",
+              "amount": -1
+            }
+          ],
+          "disabled": true
+        }
+      ],
+      "base_points": -10,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "disguise"
+          },
+          "amount": -3
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "shadowing"
+          },
+          "amount": -3
+        },
+        {
+          "type": "reaction_bonus",
+          "situation": "from others",
+          "amount": -1
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "to others attempting to identify or follow you",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "id": "to5H0fbs2sB4QP-Zg",
+      "name": "Klutz",
+      "reference": "B141",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "attribute_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": 13
+            },
+            "which": "dx"
+          }
+        ]
+      },
+      "modifiers": [
+        {
+          "id": "m1Pqkja4fJaBk_MOo",
+          "name": "Total",
+          "reference": "B141",
+          "cost_adj": "-10",
+          "disabled": true
+        }
+      ],
+      "base_points": -5
+    },
+    {
+      "id": "t2ONgURbWVP40w-oW",
+      "name": "Lame (Crippled Leg)",
+      "reference": "DFA62",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -10
+    },
+    {
+      "id": "tkuW2BG93UYa7bN13",
+      "name": "Lame (Crippled Legs)",
+      "reference": "B141",
+      "local_notes": "You must reduce your Basic Move to half your Basic Speed (round down)",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mMkEI6eVud7ZVOdLQ",
+          "name": "Mitigator: Flight",
+          "reference": "FFWF13",
+          "reference_highlight": "Lame",
+          "cost_adj": "-80%",
+          "disabled": true
+        }
+      ],
+      "base_points": -10,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to use any skill that requires the use of your legs, including all Melee Weapon and unarmed combat skills (but not ranged combat skills)",
+          "amount": -3
+        }
+      ]
+    },
+    {
+      "id": "tzrmB-L9WhS-WBwKy",
+      "name": "Lame (Legless)",
+      "reference": "B141",
+      "local_notes": "You cannot stand, kick, or walk at all and must reduce Basic Move to 0.",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mPrdybMoQQa-pVu_2",
+          "name": "Mitigator: Flight",
+          "reference": "FFWF13",
+          "reference_highlight": "Lame",
+          "cost_adj": "-80%",
+          "disabled": true
+        }
+      ],
+      "base_points": -30,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to use any skill that requires the use of your legs, including all Melee Weapon and unarmed combat skills (but not ranged combat skills)",
+          "amount": -6
+        }
+      ]
+    },
+    {
+      "id": "tC_p1LiWzKrwwXTtS",
+      "name": "Lame (Missing Leg)",
+      "reference": "DFA62",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -20
+    },
+    {
+      "id": "twElLOXMpL9niT2G3",
+      "name": "Lame (Missing Legs)",
+      "reference": "B141",
+      "local_notes": "Using crutches or a peg leg, you can stand up and walk slowly. You must reduce Basic Move to 2.",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mp0AEnYYBdR_KtNqW",
+          "name": "Mitigator: Flight",
+          "reference": "FFWF13",
+          "reference_highlight": "Lame",
+          "cost_adj": "-80%",
+          "disabled": true
+        }
+      ],
+      "base_points": -20,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to use any skill that requires the use of your legs, including all Melee Weapon and unarmed combat skills (but not ranged combat skills)",
+          "amount": -6
+        }
+      ]
+    },
+    {
+      "id": "ttSWZLYJ3L9UXEk97",
+      "name": "Lame (Paraplegic)",
+      "reference": "B141",
+      "local_notes": "You cannot stand, kick, or walk at all and must reduce Basic Move to 0.",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mpHvyvcrHxIvaN7yO",
+          "name": "Mitigator: Flight",
+          "reference": "FFWF13",
+          "reference_highlight": "Lame",
+          "cost_adj": "-80%",
+          "disabled": true
+        }
+      ],
+      "base_points": -30,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "to use any skill that requires the use of your legs, including all Melee Weapon and unarmed combat skills (but not ranged combat skills)",
+          "amount": -6
+        }
+      ]
+    },
+    {
+      "id": "t4biZbV-Hmb_5oAwj",
+      "name": "Missing Digit",
+      "reference": "B144",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "modifiers": [
+        {
+          "id": "mnmk-MSOCpI7-TPf4",
+          "name": "Finger",
+          "reference": "B144",
+          "local_notes": "Gives -1 DX with that hand (only)",
+          "cost_adj": "-2",
+          "disabled": true
+        },
+        {
+          "id": "mf4mNlNT7SZ-Dhood",
+          "name": "Thumb",
+          "reference": "B144",
+          "local_notes": "Gives -5 DX with that hand (only)",
+          "cost_adj": "-5",
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "tg2ETwVdSMKbN0C3G",
+      "name": "Missing Digit (Finger)",
+      "reference": "B144",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -2
+    },
+    {
+      "id": "tYSdlTljizVzOmy-L",
+      "name": "Missing Digit (Thumb)",
+      "reference": "B144",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -5
+    },
+    {
+      "id": "tC_NcOOGrgRE_PikQ",
+      "name": "One Arm",
+      "reference": "B147",
+      "local_notes": "You cannot use two-handed weapons, wield two weapons at once (or a weapon and a shield), or perform any task that requires two arms",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -20,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "on tasks that are possible with one arm but that are usually executed with two",
+          "amount": -4
+        }
+      ]
+    },
+    {
+      "id": "tjeFHs_aOJHjqgRqZ",
+      "name": "One Hand",
+      "reference": "B147",
+      "local_notes": "You cannot use two-handed weapons, wield two weapons at once (or a weapon and a shield), or perform any task that requires two arms",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "base_points": -15,
+      "features": [
+        {
+          "type": "conditional_modifier",
+          "situation": "on tasks that are possible with one arm but that are usually executed with two",
+          "amount": -4
+        }
+      ]
+    },
+    {
+      "id": "twymdNP94KGfpCZtX",
+      "name": "Skinny",
+      "reference": "B18",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "attribute_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": 14
+            },
+            "which": "ht"
+          }
+        ]
+      },
+      "base_points": -5,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "disguise"
+          },
+          "amount": -2
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "shadowing"
+          },
+          "amount": -2
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "to ST vs. knockback",
+          "amount": -2
+        }
+      ]
+    },
+    {
+      "id": "tqm6MDK5QTs5fVd2K",
+      "name": "Total Klutz",
+      "reference": "DFA62",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "attribute_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": 13
+            },
+            "which": "dx"
+          }
+        ]
+      },
+      "base_points": -15
+    },
+    {
+      "id": "tbHej9koh4Mxi3m8J",
+      "name": "Unnatural Features (@Description@)",
+      "reference": "B22",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "points_per_level": -1,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "disguise"
+          },
+          "amount": -1,
+          "per_level": true
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "shadowing"
+          },
+          "amount": -1,
+          "per_level": true
+        }
+      ],
+      "can_level": true,
+      "levels": 1
+    },
+    {
+      "id": "t3SWcSh1Bq4NQvTBu",
+      "name": "Very Fat",
+      "reference": "B19",
+      "tags": [
+        "Disadvantage",
+        "Physical"
+      ],
+      "prereqs": {
+        "type": "prereq_list",
+        "all": true,
+        "prereqs": [
+          {
+            "type": "attribute_prereq",
+            "has": true,
+            "qualifier": {
+              "compare": "at_most",
+              "qualifier": 13
+            },
+            "which": "ht"
+          }
+        ]
+      },
+      "base_points": -5,
+      "features": [
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "disguise"
+          },
+          "amount": -3
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "shadowing"
+          },
+          "amount": -3
+        },
+        {
+          "type": "skill_bonus",
+          "selection_type": "skills_with_name",
+          "name": {
+            "compare": "is",
+            "qualifier": "swimming"
+          },
+          "amount": 5
+        },
+        {
+          "type": "conditional_modifier",
+          "situation": "to ST vs knockback",
+          "amount": 3
+        }
+      ]
+    }
+  ]
+}
